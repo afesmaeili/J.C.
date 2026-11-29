@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-29",
+  "part": "news",
+  "window_start": "2026-11-28T08:10:09+01:00",
+  "cutoff": "2026-11-29T08:11:00+01:00",
+  "starting_part": "content-parts/2026-11-28/news.json",
+  "review_head": "98124adfa72c3f930e13f73e80b14f6678347b10",
+  "checks": [
+    {
+      "field": "Non-alert physics, astrophysics, instrumentation and scientific community",
+      "scope": "Searched CERN, DESY, CTAO, Pierre Auger, IceCube and ESO for dated collaboration announcements, NASA mission updates and ESA/JAXA mission reporting. Reviewed the NASA pad-arrival status, the JAXA BepiColombo result already covered and the ISRO release about earlier tests. Searched APS, IOP and RAS records for awards, losses and meetings. Results included earlier notices and routine logistics. Targeted public searches do not cover every collaboration bulletin or society obituary.",
+      "sources": [
+        "https://home.cern/news",
+        "https://particle-physics.desy.de/index_eng.html",
+        "https://www.eso.org/public/news/",
+        "https://www.isas.jaxa.jp/en/topics/004702.html",
+        "https://www.nasa.gov/blogs/spacestation/",
+        "https://www.iop.org/about/awards/gold-medals",
+        "https://www.ras.ac.uk/calendar-field_date/day/20261128"
+      ]
+    },
+    {
+      "field": "Condensed-matter physics",
+      "scope": "Read Huang et al., accepted manuscript, including Figures 2–4, the doping estimates, scattering methods and detection limits. Compared the 2012 primary study for the underdoped regime. Measurement calendar dates unverified. Crossref DOI creation 2026-11-28T17:13:57Z.",
+      "sources": [
+        "https://doi.org/10.1038/s42005-026-02942-8",
+        "https://www.nature.com/articles/s42005-026-02942-8_reference.pdf",
+        "https://doi.org/10.1126/science.1223532"
+      ]
+    },
+    {
+      "field": "Mathematics and AI-assisted mathematics",
+      "scope": "Reviewed the ECCC posting and exposition (especially its statement, reduction and discussion of earlier codes), the September manuscript's theorem, and the documented scope of its Lean formalization. This is independent exposition by an author who discloses AI assistance. A local compilation or line-by-line audit of the proof was not performed. The ECCC record distinguishes submission at 00:10 and posting at 00:16 on 29 November, without a stated time zone. Screened the dated Riemann exposition changes and an Erdős-problem preprint without selecting those.",
+      "sources": [
+        "https://eccc.weizmann.ac.il/report/2026/353/",
+        "https://eccc.weizmann.ac.il/report/2026/353/download/",
+        "https://github.com/openai/math/tree/main/preprints/The-Unique-Games-Theorem-September-23-2026",
+        "https://github.com/openai/math/blob/main/lean/docs/102.md",
+        "https://nasqret.github.io/riemann-rev/writeup/index.html",
+        "https://hexagonmath.org/2611.01306v1"
+      ]
+    },
+    {
+      "field": "AI-assisted science and chemistry",
+      "scope": "Inspected EGMOF’s peer-reviewed accepted manuscript, hydrogen uptake benchmark, target ranges, out-of-distribution test, and molecular simulation methods. Evaluation used calculated uptake for generated structures. Crossref DOI creation 2026-11-28T07:47:26Z. Also checked the Scientific Reports article record on AI-assisted microplastic research.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79640-0",
+        "https://www.nature.com/articles/s41467-026-79640-0_reference.pdf",
+        "https://doi.org/10.1038/s41598-026-81809-y"
+      ]
+    },
+    {
+      "field": "Biology, genetics and medicine",
+      "scope": "Reviewed influenza study Figures 1–2, national surveillance sampling, date range, patient selection, and limitations in the accepted manuscript. Clinical case mix shifted and jurisdiction-specific surveillance cannot establish global extinction. Crossref DOI creation 2026-11-28T13:54:59Z. Screened publisher records for bacterial translation initiation and TransRBP. Date-restricted clinical journal and PubMed searches, RSNA’s public meeting and advance press pages, and the date of the earlier kidney ultrasound announcement were checked. Same-day clinical indexing and restricted meeting materials remain gaps.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79716-x",
+        "https://www.nature.com/articles/s41467-026-79716-x_reference.pdf",
+        "https://doi.org/10.1038/s41467-026-79699-9",
+        "https://doi.org/10.1038/s41467-026-79776-z",
+        "https://pubmed.ncbi.nlm.nih.gov/",
+        "https://www.rsna.org/news/2026/november/rsna-2026-advance-press-releases",
+        "https://www.rsna.org/media/save-the-date"
+      ]
+    },
+    {
+      "field": "Earth science and palaeontology",
+      "scope": "Inspected the Radoboj primary article, geological age constraint, counts of leaf damage, rarefaction comparison and leaf-climate reconstruction methods. Catch-up reviewed 29 November 2026. The paper was online-dated 28 November and its DOI was created at 06:34:05 UTC, before Saturday’s cutoff. Not previously selected. Also checked the publisher record on a proposed fossil stomatal sampling standard.",
+      "sources": [
+        "https://doi.org/10.1038/s43247-026-04228-x",
+        "https://api.crossref.org/works/10.1038/s43247-026-04228-x",
+        "https://doi.org/10.1038/s41598-026-82302-2"
+      ]
+    },
+    {
+      "field": "Neuroscience",
+      "scope": "Searched dated neuroscience and dementia reports, including the Scientific Reports record for a longitudinal plasma p-tau217 study. Reviewed that record as observational research. Same-day reports across neurology journals and conferences may be incompletely indexed.",
+      "sources": [
+        "https://doi.org/10.1038/s41598-026-81882-3"
+      ]
+    }
+  ],
+  "coverage": "Partial coverage from 2026-11-28T08:10:09+01:00 through 2026-11-29T08:11:00+01:00. The 28 November news part supplies the start. Checked the current arxiv and alerts parts against the selected stories and previous saved parts for duplicates. Five stories, including one 28 November catch-up (Radoboj) from the previous partial window. Crossref created its DOI record before the Saturday cutoff. The three other journal DOI records were created after it. Publisher dates have day precision, and registry times are not exact release times. Checked collaboration, mission and society announcements and deliberately searched mathematics, AI-assisted science, biology/genetics, chemistry, geology/palaeontology, neuroscience and clinical medicine. All five selected reports were inspected beyond their abstracts. Limits include unindexed weekend releases, public-only conference information, incomplete meeting, obituary and institutional coverage, and incomplete same-day clinical indexing. The source-by-source record is content-parts/2026-11-29/news-audit.json."
+}
