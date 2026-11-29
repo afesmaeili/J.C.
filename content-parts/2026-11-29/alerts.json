@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-29",
+  "part": "alerts",
+  "cutoff": "2026-11-29T08:03:54+01:00",
+  "status": "partial",
+  "coverage": "Partial coverage, 2026-11-28T07:06:56Z to 2026-11-29T07:03:54Z. Three events from GCN 46389–46391 and ATel 18170. Verified original reports, prior localizations, three CALET flight packets, public neutrino and mission tables, SVOM VOEvents and H.E.S.S. Checked 24 new GraceDB mock-data events and 424 log entries from the latest 20 public production superevents. Kafka-only streams, older archive edits and several collaboration event ledgers remain incompletely covered. See content-parts/2026-11-29/alerts-audit.json for source-specific times and gaps.",
+  "topics": [
+    "GeV blazar flares",
+    "Fast X-ray transients",
+    "Gamma-ray bursts",
+    "Optical and infrared counterpart searches"
+  ],
+  "papers": [],
+  "alerts_count": 3,
+  "news_count": 0,
+  "sections": {
+    "Astrophysical Alerts": "#### PMN J0533−7216 — Fermi-LAT measures a daily gamma-ray flux more than 200 times the catalog average\n\nOn **27 November 2026**, Fermi-LAT measured a daily mean photon flux above 100 MeV of **(5.0 ± 1.0) × 10⁻⁷ photons cm⁻² s⁻¹** from a source positionally consistent with the BL Lac object PMN J0533−7216 (4FGL J0534.1−7218). The uncertainty is statistical. In its preliminary report issued **29 November at 00:49 UTC**, the LAT team identified this as the highest daily flux it had measured for this source. The BL Lac counterpart is at **RA 83.43629°, Dec −72.27342°** (J2000). Its redshift is unknown. [Fermi-LAT telegram](https://www.astronomerstelegram.org/?read=18170)\n\nIntegrating the published 4FGL-DR4 power-law model above 100 MeV gives a catalog mean of approximately **2.36 × 10⁻⁹ photons cm⁻² s⁻¹**. The central daily measurement is about **212 times** that value. The flare photon index, **2.3 ± 0.1**, is consistent with the long-term spectrum. The telegram quotes a catalog index of 2.34 ± 0.18, while the public DR4 FITS row gives 2.36 ± 0.18. Neither comparison establishes spectral hardening during the flare. [Fermi 14-year catalog and source table](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog/)\n\n#### EP261126a — infrared and optical imaging constrain a counterpart out to 40 hours\n\nEinstein Probe recorded the X-ray onset on **26 November at 21:55:53 UTC** and triggered at **22:04:27 UTC**. The refined FXT position is **RA 35.5409°, Dec −0.6357°** (J2000), with a **10″ radius at 90% confidence**. On **27 November from 16:55:58 to about 17:57 UTC**, the Sun Yat-sen University (SYSU) 80 cm telescope obtained 3,400 s of J-band exposure, starting 18.86 h after the trigger. Its **28 November 14:41:06 UTC** report found no new source inside that region down to **J > 19.63 mag** (Vega, 5σ). [Einstein Probe trigger](https://gcn.nasa.gov/circulars/46378) · [Refined X-ray analysis](https://gcn.nasa.gov/circulars/46387) · [SYSU infrared follow-up](https://gcn.nasa.gov/circulars/46389)\n\nSVOM/VT began imaging on **28 November at 12:52:34 UTC**, 38.80 h after the onboard trigger or 38.94 h after the refined X-ray onset. At the reported 40.10 h midpoint, stacked images gave **VT_B > 23.9** and **VT_R > 23.8** (AB, 3σ, uncorrected for Galactic extinction). The **29 November 04:36:42 UTC** circular identifies no uncatalogued candidate. These limits extend earlier Nordic Optical Telescope imaging at +1.20 h in r and +1.50 h in z. A fainter or already faded counterpart remains possible. [SVOM optical follow-up](https://gcn.nasa.gov/circulars/46391) · [Earlier Nordic Optical Telescope limits](https://gcn.nasa.gov/circulars/46377)\n\n#### GRB 261126A — a J-band limit extends the search for the fading X-ray source\n\nSVOM/ECLAIRs triggered on this burst on **26 November at 19:03:25 UTC**. The fading MXT candidate afterglow was localized to **RA 27.29583°, Dec +9.74389°** (J2000), with an **89″ radius at 90% confidence**. On **27 November from 14:45:48 to about 15:49 UTC**, starting 19.71 h after the trigger, the SYSU 80 cm telescope obtained 104 J-band exposures of 20 s each. Its **28 November 14:42:08 UTC** circular reported **J > 19.38 mag** (Vega, 5σ) at the refined MXT position. [SVOM trigger](https://gcn.nasa.gov/circulars/46373) · [MXT localization](https://gcn.nasa.gov/circulars/46384) · [SYSU infrared follow-up](https://gcn.nasa.gov/circulars/46390)\n\nEarlier SVOM/VT observations reached **VT_B > 23.0** at +4.09 h and **VT_R > 22.5** at +4.12 h (5σ). The J-band observation adds a later epoch at a longer wavelength. A counterpart fainter than the respective limits is still allowed. [SVOM optical limits](https://gcn.nasa.gov/circulars/46388)"
+  },
+  "source_audit": {
+    "window_start_utc": "2026-11-28T07:06:56Z",
+    "window_end_utc": "2026-11-29T07:03:54Z",
+    "checklist": "content-parts/2026-11-29/alerts-audit.json"
+  }
+}
