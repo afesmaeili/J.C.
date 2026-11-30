@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "part": "alerts",
+  "status": "partial",
+  "cutoff": "2026-11-30T08:02:31+01:00",
+  "coverage": "Partial coverage from 2026-11-29T07:03:54Z through 2026-11-30T07:02:31Z. Two stories: the NuSTAR automated short candidate N261129A and revised optical classification of AT 2026aikp. An IPN Konus-Wind timestamp is recorded separately from the NuSTAR detection evidence. GCN stayed at 46391; ATel advanced from 18170 to 18171 (last verified index clock 06:57 UTC). Checked public neutrino and gamma-ray mission notices, ground facilities, the GCN revision archive and GraceDB (24 new mock-data entries; 424 public log entries for 20 production superevents). Gaps include Kafka-only notices, the final minutes of the ATel index, older edits and private or incomplete ground and cosmic-ray streams. Exact source times and limitations are in content-parts/2026-11-30/alerts-audit.json.",
+  "topics": [
+    "Short gamma-ray candidates",
+    "InterPlanetary Network",
+    "Optical transient classification"
+  ],
+  "papers": [],
+  "alerts_count": 2,
+  "news_count": 0,
+  "sections": {
+    "Astrophysical Alerts": "#### N261129A — NuSTAR flags a short gamma-ray candidate near a gap in its event data\n\nNuSTAR’s automated SINGS search marked **29 November 2026 at 21:14:38.259 UTC** as a short-event candidate, **N261129A**. The discovery and summary files were generated on **30 November at 01:42:34 and 01:42:59 UTC**, respectively. In the discovery plot, the marked time falls just before a gap of several minutes in the event data. The summary shows the detector counts above **100 keV** in **0.25 s** and **5 s** bins. Those intervals are bin widths. The public products give no measured burst duration, calibrated false-alarm rate, fluence or sky localization. A short GRB identification remains unconfirmed. [NuSTAR automated candidate table](https://nustarsoc.caltech.edu/NuSTAR_Public/grbs/automated_search/nustar_grbs.html) · [Discovery plot](https://nustarsoc.caltech.edu/NuSTAR_Public/grbs/automated_search/N261129A/N261129A_short_discovery.pdf) · [Event summary](https://nustarsoc.caltech.edu/NuSTAR_Public/grbs/automated_search/N261129A/grb_report.pdf)\n\nThe InterPlanetary Network separately lists a **Konus-Wind** count-rate trigger at **21:13:08.20 UTC** on 29 November, **90.06 s earlier**. Its public notice gives only the event time. The available records contain no triangulation or common sky position linking the two triggers. Their association remains unverified. [IPN raw notice table](https://gcn.gsfc.nasa.gov/ipn/gcn_ipn_raw.html)\n\n#### AT 2026aikp — monitoring weakens the proposed M31 nova classification\n\nThe Xingming Observatory Sky Survey detected **AT 2026aikp** (NEXT26V001, PNV J00422048+4120278) on **4 November 2026 at 13:24:25 UTC**, at **RA 00h42m20.48s, Dec +41°20′27.8″** (J2000). Unfiltered images gave **19.14 ± 0.26 mag** on 4 November and **18.86 ± 0.21 mag** on 6 November. The Transient Name Server received the discovery report on **6 November at 17:53:56 UTC**. XOSS flagged the object as a possible nova in the direction of M31. [XOSS discovery photometry](https://xjltp.china-vo.org/next26v001.html) · [Transient Name Server record](https://www.wis-tns.org/object/2026aikp/)\n\nIn **ATel 18171**, issued **29 November at 21:07 UTC**, Hornoch, Kucáková and Shafter reported independent imaging with the Ondřejov 0.65 m telescope on several nights between **29 October and 23 November**. The source stayed near **R = 20.0–20.2 mag** and **Hα ≈ 19.8 mag** at the sampled epochs. The team found neither a significant brightening nor a significant Hα excess and favored a variable star, possibly in the foreground. Its distance and variable-star subtype remain undetermined. The clear-band discovery and filtered follow-up magnitudes alone do not establish a decline. [Ondřejov follow-up and revised interpretation](https://www.astronomerstelegram.org/?read=18171)"
+  },
+  "source_audit": {
+    "window_start_utc": "2026-11-29T07:03:54Z",
+    "window_end_utc": "2026-11-30T07:02:31Z",
+    "checklist": "content-parts/2026-11-30/alerts-audit.json"
+  }
+}
