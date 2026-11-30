@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-30",
+  "part": "news",
+  "window_start": "2026-11-29T08:11:00+01:00",
+  "cutoff": "2026-11-30T08:06:02+01:00",
+  "starting_part": "content-parts/2026-11-29/news.json",
+  "review_head": "22fd24fc6d841ecf40f7861c305b74ba186e7208",
+  "checks": [
+    {
+      "field": "Mission and instrument milestones",
+      "review": "Read NASA’s dated CRS-25 launch confirmation and the ISS National Laboratory’s 17 November description of radiation dosimetry controls on the external MISSE facility. Capture was scheduled for 1 December. No deployed experiment, dose result or superiority to aluminium was verified. Checked BepiColombo updates against the already reported orbital result, and Rubin, ESO and Subaru announcement listings. ESO’s 26 November statement was previously covered.",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+        "https://issnationallab.org/press-releases/ng-25-technology-development/",
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+        "https://www.eso.org/public/news/",
+        "https://rubinobservatory.org/news",
+        "https://subarutelescope.org/en/news/"
+      ]
+    },
+    {
+      "field": "Particle physics, astroparticle physics, scientific community",
+      "review": "Searched ATLAS, CERN, KM3NeT, IceCube, Auger, CTAO, DESY, Fermilab and Chinese/Japanese sources for news and milestones. CERN’s general news page did not render the list, so dated collaboration-site searches and ATLAS updates supplemented it. Checked the 27–30 November PhenoX timetable and contribution records. Timetables alone do not establish a new experimental result. Society/award searches included IAU and AAS obituary listings, APS, Cornell honours and the Imperial Comet Interceptor award (earlier announcement). Examined publisher records for computational graphene torque without selecting it. Coverage of internal meeting presentations and non-indexed announcements remains incomplete.",
+      "sources": [
+        "https://home.cern/news",
+        "https://atlas.cern/Updates/News",
+        "https://www.km3net.org/category/news/",
+        "https://news.fnal.gov/category/in-the-news/",
+        "https://indico.ihep.ac.cn/event/30376/",
+        "https://www.iau.org/IAU/Iau/Membership/Deceased-Members.aspx",
+        "https://baas.aas.org/obituaries",
+        "https://as.cornell.edu/conferred-awards-honors",
+        "https://doi.org/10.1038/s41699-026-00750-w"
+      ]
+    },
+    {
+      "field": "Mathematics and AI-assisted science",
+      "review": "Inspected the Hexagon v1 date, provenance, proof strategy and introductory theorem discussion, the public Lean declarations and all three external axiom declarations, and the companion Ramanujan–Petersson README. Compared Álvaro Lozano-Robledo’s number-theory account and independent repo/verification reporting. The scope is broader than Dirichlet L-functions over the rationals and narrower than all number fields. The external theorems require a match between formal and literature statements. No independent matching audit and full kernel check for this specific extension was verified. No local build was performed. Also read Struniawski’s accepted benchmark paper, especially the twelve linear tasks, speed versus accuracy and multiple-comparison limits. Its operator-checked comparisons are hardware- and budget-specific.",
+      "sources": [
+        "https://hexagonmath.org/2611.01389v1",
+        "https://hexagonmath.org/pdf/2611.01389v1",
+        "https://github.com/AxiomMath/erh-totally-real/blob/main/main.lean",
+        "https://github.com/AxiomMath/erh-totally-real/blob/main/external.lean",
+        "https://github.com/AxiomMath/RamanujanPetersson",
+        "https://mathandcobb.org/rh-claims/",
+        "https://vibemathlab.com/news/axiom-extended-riemann-hypothesis-ramanujan-petersson-2026-11",
+        "https://doi.org/10.1038/s41598-026-82031-6"
+      ]
+    },
+    {
+      "field": "Chemistry and prebiotic geochemistry",
+      "review": "Read Yang et al. full text, chimney sampling description, isotope evidence, mineral comparison and the natural-versus-laboratory setting. Verified the 25 November peer-reviewed publication against the 30 November Science Tokyo/RIKEN/JAMSTEC press release. The announcement defines this window’s news. An exact sampling day for the principal chimney specimen was not verified. Publisher and ACS/RSC discovery searches also covered photocatalytic materials, carbon capture and electrolysis, with an earlier carbon-capture result already reported.",
+      "sources": [
+        "https://doi.org/10.1038/s42004-026-02263-5",
+        "https://www.isct.ac.jp/en/news/bb2sx2aicytz",
+        "https://www.jamstec.go.jp/j/about/press_release/20261130_2/",
+        "https://doi.org/10.1038/s41598-026-83107-z",
+        "https://pubs.acs.org/journal/iecred",
+        "https://doi.org/10.1038/s41560-026-02158-8"
+      ]
+    },
+    {
+      "field": "Earth science and palaeontology",
+      "review": "Read the full Arroyo Serrucho study, U–Pb and ammonite chronology, volcanic ash data, organic carbon, nitrogen and sulfur isotopes, competing preservation effects and regional setting. DOI record created 29 November 10:02:03 UTC. Considered the Mangabeira Formation accepted paper, including field stratigraphy, six sedimentary cycles and Raman results, and checked recent palaeontology reports against the primary publication dates.",
+      "sources": [
+        "https://doi.org/10.1038/s43247-026-04245-w",
+        "https://api.crossref.org/works/10.1038/s43247-026-04245-w",
+        "https://doi.org/10.1038/s41598-026-82373-1",
+        "https://doi.org/10.1038/s41586-026-11155-6"
+      ]
+    },
+    {
+      "field": "Biology, genetics and ageing",
+      "review": "Checked Nature Communications genomics and structural biology records. Read Zhang et al.’s accepted PDF including human transcriptomic comparisons, mouse T-cell-specific knockout phenotypes, IRE1α intervention and limitations. Catch-up reviewed 30 November 2026: the paper was dated 29 November and Crossref had created its DOI record at 05:33:56 UTC, before the previous edition’s cutoff. This is distinct from the earlier EI24-unrelated neuronal and genetics stories.",
+      "sources": [
+        "https://www.nature.com/subjects/genomics/ncomms",
+        "https://www.nature.com/subjects/structural-biology/ncomms",
+        "https://doi.org/10.1038/s41467-026-79778-x",
+        "https://www.nature.com/articles/s41467-026-79778-x_reference.pdf",
+        "https://api.crossref.org/works/10.1038/s41467-026-79778-x"
+      ]
+    },
+    {
+      "field": "Neuroscience and medicine",
+      "review": "Read the full Oxford digital/plasma biomarker study (cross-sectional, imbalanced groups, no second validation cohort) and screened the EEG microstate study of frontotemporal dementia and Alzheimer’s disease. Searched JAMA, BMJ, NEJM, Lancet and PubMed records and checked the RSNA programme, press site and Sunday high-impact trial titles. The public programme confirms scheduled presentations but lacked complete methods and results for the MRI throughput and tumour-burden items. Restricted abstracts were not reviewed. The manganese contrast-agent result was announced by its sponsor on 19 November with a 1 December presentation still ahead. Same-day journal indexing is incomplete.",
+      "sources": [
+        "https://doi.org/10.1038/s41380-026-03958-w",
+        "https://doi.org/10.1038/s41598-026-82836-5",
+        "https://jamanetwork.com/journals/jama/newonline/2026/11",
+        "https://pubmed.ncbi.nlm.nih.gov/",
+        "https://www.rsna.org/media/press",
+        "https://www.rsna.org/-/media/files/press/2026/newsroom/rsna-2026-high-impact-clinical-trials.pdf",
+        "https://www.rsna.org/news/2026/november/rsna-2026-advance-press-releases",
+        "https://www.gehealthcare.com/en-us/about/newsroom/press-releases/ge-healthcare-s-phase-2-results-support-advancement-of-manganese-based-mri-contrast-agent-mangaciclanol-into-phase-3-of-lumina-clinical-trial"
+      ]
+    }
+  ],
+  "coverage": "Partial coverage from 2026-11-29T08:11:00+01:00 to 2026-11-30T08:06:02+01:00. Sunday’s saved news cutoff and all earlier three-part assembly fingerprints were checked. The Monday alerts part was available and checked for overlap. The Monday arxiv part was not yet available at the review head. Five stories were selected. Axiom’s preprint and code were inspected without independently compiling the proof. The three journal papers were checked beyond their abstracts. The hydrothermal chemistry paper was published on 25 November and publicly announced by the collaborating Japanese institutions on 30 November. The EI24 paper is catch-up from Sunday’s partial coverage. Crossref created its DOI record at 05:33:56 UTC on 29 November, before the previous cutoff. Same-day clinical trial indexing, the restricted RSNA material, CERN’s dynamic news listing, and unindexed collaboration, award and obituary notices are coverage gaps. The field-by-field audit is in content-parts/2026-11-30/news-audit.json."
+}
