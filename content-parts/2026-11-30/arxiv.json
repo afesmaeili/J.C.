@@ -1,0 +1,403 @@
+{
+  "date": "2026-11-30",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-11-30T08:20:27+01:00",
+  "coverage": "UTC listing of 30 November 2026. All seven primary listings, all six astrophysics subcategories and their cross-lists were screened. 359 distinct new/cross-listed titles and abstracts screened in two passes, 6 papers selected and read in full, 9 other full texts consulted for targeted comparisons, 0 unresolved high-priority candidates. Duplicate and replacement records excluded. The initial dated views were incomplete cached snapshots. Fresh abstract and compact views agreed row for row in all seven categories and HE/CO, and the six primary astrophysics subsets reproduced the aggregate exactly. Audit, dated URLs, exclusions and version histories: https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-11-30/arxiv-screening.json.",
+  "topics": [
+    "Cosmic rays",
+    "UHECRs",
+    "Gamma rays",
+    "Astrophysical neutrinos",
+    "Multimessenger astrophysics",
+    "Dark matter",
+    "Particle interactions",
+    "Air showers",
+    "Radio detection",
+    "Magnetic fields",
+    "Electromagnetic cascades",
+    "Cosmology",
+    "Axions",
+    "Particle astrophysics",
+    "X-rays",
+    "Galactic centre"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2611-37878",
+      "arxiv": "2611.37878",
+      "primary_category": "astro-ph.HE",
+      "title": "Multimessenger probes of the galactic to extragalactic cosmic-ray transition",
+      "authors": "Clément Prévotat, Rafael Alves Batista, Dmitri Semikoz, Sergey Koldobskiy",
+      "label": "Cosmic-ray propagation model",
+      "teaser": "Extragalactic protons can dominate the local flux above 100 PeV while supplying only a small fraction of the PeV photons in the inner Galactic plane.",
+      "tags": [
+        "Cosmic rays",
+        "UHECRs",
+        "Gamma rays",
+        "Astrophysical neutrinos",
+        "Multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-11-30?abs=%54rue&&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-11-30",
+        "version": "v1",
+        "submitted_utc": "2026-11-27T18:31:34+00:00",
+        "version_record": "https://arxiv.org/abs/2611.37878v1",
+        "current_version_history": "https://arxiv.org/abs/2611.37878",
+        "verified_at": "2026-11-30T08:16:18+01:00",
+        "full_text": "https://arxiv.org/html/2611.37878v1",
+        "pdf": "https://arxiv.org/pdf/2611.37878v1",
+        "pdf_sha256": "24b7e3dbb9cdc43303cd27ad6494a1413e4dc07badc08ea188d649481d9071b5",
+        "reviewed_material": "II–V, Figs. 1–4, Appendices A–F",
+        "historical_full_texts": [
+          "https://arxiv.org/pdf/2402.04759",
+          "https://arxiv.org/pdf/2502.18268",
+          "https://arxiv.org/pdf/1502.01608"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2611-36488",
+      "arxiv": "2611.36488",
+      "primary_category": "hep-ph",
+      "title": "Cosmic Ray-Dark Matter Interactions shining as PeV photons",
+      "authors": "Pedro De la Torre Luque, Jorge Terol Calvo",
+      "label": "Observed, model-dependent constraint",
+      "teaser": "Masked inner-plane photons constrain inelastic cosmic-ray scattering on light dark matter. Quark flavour and background assumptions set the interpretation.",
+      "tags": [
+        "Cosmic rays",
+        "Dark matter",
+        "Gamma rays",
+        "Particle interactions"
+      ],
+      "source_audit": {
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-11-30?abs=%54rue&&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-11-30",
+        "version": "v1",
+        "submitted_utc": "2026-11-26T18:00:39+00:00",
+        "version_record": "https://arxiv.org/abs/2611.36488v1",
+        "current_version_history": "https://arxiv.org/abs/2611.36488",
+        "verified_at": "2026-11-30T08:16:18+01:00",
+        "full_text": "https://arxiv.org/html/2611.36488v1",
+        "pdf": "https://arxiv.org/pdf/2611.36488v1",
+        "pdf_sha256": "e997c0e956148645dfcf7da51d3111049eb280f6d810734df691245c42229517",
+        "reviewed_material": "Sections 2–7, Figs. 2–7, Appendices A–D",
+        "historical_full_texts": [
+          "https://arxiv.org/pdf/2008.12137",
+          "https://arxiv.org/pdf/2607.05335",
+          "https://arxiv.org/pdf/0908.2840",
+          "https://arxiv.org/pdf/1106.4568"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2611-36375",
+      "arxiv": "2611.36375",
+      "primary_category": "astro-ph.IM",
+      "title": "Amplitude informed interferometry: Reconstruction of air shower direction and maximum with low signal-to-noise radio transients",
+      "authors": "Arsène Ferrière, Valentin Decoene, Sergio Cabana Freire, Olivier Martineau-Huynh",
+      "label": "Detector method and simulation",
+      "teaser": "Weighting faint radio traces by the shower footprint improves pointing. Clock jitter limits the reconstructed distance to shower maximum.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Air showers",
+        "Radio detection"
+      ],
+      "source_audit": {
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.IM/2026-11-30?abs=%54rue&&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-11-30",
+        "version": "v1",
+        "submitted_utc": "2026-11-26T16:49:04+00:00",
+        "version_record": "https://arxiv.org/abs/2611.36375v1",
+        "current_version_history": "https://arxiv.org/abs/2611.36375",
+        "verified_at": "2026-11-30T08:16:22+01:00",
+        "full_text": "https://arxiv.org/html/2611.36375v1",
+        "pdf": "https://arxiv.org/pdf/2611.36375v1",
+        "pdf_sha256": "59fd2c70c436756c211fce36b1232b10d8e066bee9d9da035c8520dafc8536f1",
+        "reviewed_material": "Sections II–VI, Figs. 6, 13–17, Table I, Appendices A–C",
+        "historical_full_texts": [
+          "https://arxiv.org/pdf/1304.5663",
+          "https://arxiv.org/pdf/2006.10348",
+          "https://arxiv.org/pdf/2102.13577",
+          "https://arxiv.org/pdf/2504.18257",
+          "https://arxiv.org/pdf/1512.02216"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2611-35097",
+      "arxiv": "2611.35097",
+      "primary_category": "astro-ph.CO",
+      "title": "How far do galactic magnetic fields diffuse into cosmic voids?",
+      "authors": "Deepen Lark, Ruth Durrer, Jennifer Schober",
+      "label": "Magnetic transport model",
+      "teaser": "A 0.52 Mpc diffusion front can magnetize a radius of 2.4 Mpc above a field threshold motivated by blazar cascades.",
+      "tags": [
+        "Magnetic fields",
+        "Electromagnetic cascades",
+        "Cosmology"
+      ],
+      "source_audit": {
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.CO/2026-11-30?abs=%54rue&&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-11-30",
+        "version": "v1",
+        "submitted_utc": "2026-11-25T19:00:04+00:00",
+        "version_record": "https://arxiv.org/abs/2611.35097v1",
+        "current_version_history": "https://arxiv.org/abs/2611.35097",
+        "verified_at": "2026-11-30T08:16:22+01:00",
+        "full_text": "https://arxiv.org/html/2611.35097v1",
+        "pdf": "https://arxiv.org/pdf/2611.35097v1",
+        "pdf_sha256": "ad1f8e706dff63d0b4b325e97c43868b7a7dcba0451996dd154e0bc678f11313",
+        "reviewed_material": "Sections II–VIII, Eqs. 20–31, Figs. 2 and 5–7, Tables I and III",
+        "historical_full_texts": [
+          "https://arxiv.org/pdf/1009.1782",
+          "https://arxiv.org/pdf/2510.26918",
+          "https://arxiv.org/pdf/2607.09484",
+          "https://arxiv.org/pdf/2011.11581",
+          "https://arxiv.org/pdf/2506.22285",
+          "https://arxiv.org/pdf/2210.03321"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2611-37658",
+      "arxiv": "2611.37658",
+      "primary_category": "hep-ph",
+      "title": "Searching for axions from the Galactic nuclear star cluster with NuSTAR",
+      "authors": "Ruben Zatini, Francesca Calore, Jorge Martin Camalich, Pasquale Dario Serpico",
+      "label": "Observed coupling constraint",
+      "teaser": "NuSTAR tests stellar axion production in the young nuclear cluster. The inner-Galaxy field controls the high-mass reach.",
+      "tags": [
+        "Axions",
+        "Particle astrophysics",
+        "X-rays"
+      ],
+      "source_audit": {
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-11-30?abs=%54rue&&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-11-30",
+        "version": "v1",
+        "submitted_utc": "2026-11-27T15:56:59+00:00",
+        "version_record": "https://arxiv.org/abs/2611.37658v1",
+        "current_version_history": "https://arxiv.org/abs/2611.37658",
+        "verified_at": "2026-11-30T08:16:22+01:00",
+        "full_text": "https://arxiv.org/html/2611.37658v1",
+        "pdf": "https://arxiv.org/pdf/2611.37658v1",
+        "pdf_sha256": "47040aab50144baeb247710a83b6ec951943fadf0d7fae6070238bab5f80008c",
+        "reviewed_material": "Sections II–VII, Figs. 3 and 5–6, Appendices A–D",
+        "historical_full_texts": [
+          "https://arxiv.org/pdf/2008.03305",
+          "https://arxiv.org/pdf/2404.14476",
+          "https://arxiv.org/pdf/2204.03121",
+          "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevLett.134.171003/fulltext"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2611-36862",
+      "arxiv": "2611.36862",
+      "primary_category": "astro-ph.HE",
+      "title": "A Quantitative Reconciliation of Conflicting Galactic Center Excess Inferences",
+      "authors": "Afeefa Anwar, Oren Pernica, Prithiga Ravichandran, Hussain Dalal, Tianbo Shen",
+      "label": "Gamma-ray data reanalysis",
+      "teaser": "The GeV excess persists across foreground models, while their fits disagree on whether its morphology favours a stellar bulge or a dark halo.",
+      "tags": [
+        "Gamma rays",
+        "Dark matter",
+        "Galactic centre"
+      ],
+      "source_audit": {
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-11-30?abs=%54rue&&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-11-30",
+        "version": "v1",
+        "submitted_utc": "2026-11-27T03:59:19+00:00",
+        "version_record": "https://arxiv.org/abs/2611.36862v1",
+        "current_version_history": "https://arxiv.org/abs/2611.36862",
+        "verified_at": "2026-11-30T08:16:22+01:00",
+        "full_text": "https://arxiv.org/html/2611.36862v1",
+        "pdf": "https://arxiv.org/pdf/2611.36862v1",
+        "pdf_sha256": "4da93671caae8f2ab6801a335eeb4a668abb5da8d0e8b93da3e97fc82dc5d3d1",
+        "reviewed_material": "Sections 2–5, Figs. 1–3, Tables 1–5",
+        "historical_full_texts": [
+          "https://arxiv.org/pdf/1611.06644",
+          "https://arxiv.org/pdf/2605.22913",
+          "https://arxiv.org/pdf/2203.11626",
+          "https://arxiv.org/pdf/1704.03910",
+          "https://arxiv.org/pdf/2209.00006"
+        ]
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-11-30",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 167,
+      "hep-ph": 56,
+      "hep-ex": 6,
+      "hep-th": 40,
+      "gr-qc": 41,
+      "nucl-ex": 1,
+      "nucl-th": 10
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 27,
+      "astro-ph.CO": 27
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-11-30?abs=%54rue&&",
+      "https://arxiv.org/catchup/hep-ph/2026-11-30?abs=%54rue&&",
+      "https://arxiv.org/catchup/hep-ex/2026-11-30?abs=%54rue&&",
+      "https://arxiv.org/catchup/hep-th/2026-11-30?abs=%54rue&&",
+      "https://arxiv.org/catchup/gr-qc/2026-11-30?abs=%54rue&&",
+      "https://arxiv.org/catchup/nucl-ex/2026-11-30?abs=%54rue&&",
+      "https://arxiv.org/catchup/nucl-th/2026-11-30?abs=%54rue&&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-11-30?abs=%54rue&&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-11-30?abs=%54rue&&"
+    ],
+    "verified_at": "2026-11-30T08:01:53+01:00",
+    "confirmation_sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-11-30?abs=%46alse&&",
+      "https://arxiv.org/catchup/hep-ph/2026-11-30?abs=%46alse&&",
+      "https://arxiv.org/catchup/hep-ex/2026-11-30?abs=%46alse&&",
+      "https://arxiv.org/catchup/hep-th/2026-11-30?abs=%46alse&&",
+      "https://arxiv.org/catchup/gr-qc/2026-11-30?abs=%46alse&&",
+      "https://arxiv.org/catchup/nucl-ex/2026-11-30?abs=%46alse&&",
+      "https://arxiv.org/catchup/nucl-th/2026-11-30?abs=%46alse&&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-11-30?abs=%46alse&&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-11-30?abs=%46alse&&"
+    ],
+    "screening_counts": {
+      "unique_ids_all_sections": 535,
+      "unique_candidates": 359,
+      "title_abstract_screened": 359,
+      "second_pass_records": 359,
+      "replacement_only_ids": 176,
+      "older_or_ineligible_crosslists": 5,
+      "selected": 6,
+      "selected_unique_by_primary_category": {
+        "astro-ph.HE": 2,
+        "hep-ph": 2,
+        "astro-ph.IM": 1,
+        "astro-ph.CO": 1
+      },
+      "full_text_read": 6,
+      "other_targeted_full_text_consultations": 9,
+      "unresolved_high_priority": 0
+    },
+    "screening_audit_url": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-11-30/arxiv-screening.json"
+  },
+  "source_audit": {
+    "edition_date": "2026-11-30",
+    "timezone": "Europe/Berlin",
+    "listing_date_convention": "UTC announcement date",
+    "source_check_cutoff": "2026-11-30T08:20:27+01:00",
+    "coverage": "UTC listing of 30 November 2026. All seven primary listings, all six astrophysics subcategories and their cross-lists were screened. 359 distinct new/cross-listed titles and abstracts screened in two passes, 6 papers selected and read in full, 9 other full texts consulted for targeted comparisons, 0 unresolved high-priority candidates. Duplicate and replacement records excluded. The initial dated views were incomplete cached snapshots. Fresh abstract and compact views agreed row for row in all seven categories and HE/CO, and the six primary astrophysics subsets reproduced the aggregate exactly. Audit, dated URLs, exclusions and version histories: https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-11-30/arxiv-screening.json.",
+    "screening_counts": {
+      "unique_ids_all_sections": 535,
+      "unique_candidates": 359,
+      "title_abstract_screened": 359,
+      "second_pass_records": 359,
+      "replacement_only_ids": 176,
+      "older_or_ineligible_crosslists": 5,
+      "selected": 6,
+      "selected_unique_by_primary_category": {
+        "astro-ph.HE": 2,
+        "hep-ph": 2,
+        "astro-ph.IM": 1,
+        "astro-ph.CO": 1
+      },
+      "full_text_read": 6,
+      "other_targeted_full_text_consultations": 9,
+      "unresolved_high_priority": 0
+    },
+    "listing_statistics": {
+      "date": "2026-11-30",
+      "basis": "new_primary_submissions",
+      "counts": {
+        "astro-ph": 167,
+        "hep-ph": 56,
+        "hep-ex": 6,
+        "hep-th": 40,
+        "gr-qc": 41,
+        "nucl-ex": 1,
+        "nucl-th": 10
+      },
+      "astro_subcategories": {
+        "astro-ph.HE": 27,
+        "astro-ph.CO": 27
+      },
+      "sources": [
+        "https://arxiv.org/catchup/astro-ph/2026-11-30?abs=%54rue&&",
+        "https://arxiv.org/catchup/hep-ph/2026-11-30?abs=%54rue&&",
+        "https://arxiv.org/catchup/hep-ex/2026-11-30?abs=%54rue&&",
+        "https://arxiv.org/catchup/hep-th/2026-11-30?abs=%54rue&&",
+        "https://arxiv.org/catchup/gr-qc/2026-11-30?abs=%54rue&&",
+        "https://arxiv.org/catchup/nucl-ex/2026-11-30?abs=%54rue&&",
+        "https://arxiv.org/catchup/nucl-th/2026-11-30?abs=%54rue&&",
+        "https://arxiv.org/catchup/astro-ph.HE/2026-11-30?abs=%54rue&&",
+        "https://arxiv.org/catchup/astro-ph.CO/2026-11-30?abs=%54rue&&"
+      ],
+      "verified_at": "2026-11-30T08:01:53+01:00",
+      "confirmation_sources": [
+        "https://arxiv.org/catchup/astro-ph/2026-11-30?abs=%46alse&&",
+        "https://arxiv.org/catchup/hep-ph/2026-11-30?abs=%46alse&&",
+        "https://arxiv.org/catchup/hep-ex/2026-11-30?abs=%46alse&&",
+        "https://arxiv.org/catchup/hep-th/2026-11-30?abs=%46alse&&",
+        "https://arxiv.org/catchup/gr-qc/2026-11-30?abs=%46alse&&",
+        "https://arxiv.org/catchup/nucl-ex/2026-11-30?abs=%46alse&&",
+        "https://arxiv.org/catchup/nucl-th/2026-11-30?abs=%46alse&&",
+        "https://arxiv.org/catchup/astro-ph.HE/2026-11-30?abs=%46alse&&",
+        "https://arxiv.org/catchup/astro-ph.CO/2026-11-30?abs=%46alse&&"
+      ],
+      "screening_counts": {
+        "unique_ids_all_sections": 535,
+        "unique_candidates": 359,
+        "title_abstract_screened": 359,
+        "second_pass_records": 359,
+        "replacement_only_ids": 176,
+        "older_or_ineligible_crosslists": 5,
+        "selected": 6,
+        "selected_unique_by_primary_category": {
+          "astro-ph.HE": 2,
+          "hep-ph": 2,
+          "astro-ph.IM": 1,
+          "astro-ph.CO": 1
+        },
+        "full_text_read": 6,
+        "other_targeted_full_text_consultations": 9,
+        "unresolved_high_priority": 0
+      },
+      "screening_audit_url": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-11-30/arxiv-screening.json"
+    },
+    "coverage_gaps": [],
+    "source_recovery": "Initial catchup subsets and 26 November /recent snapshots were superseded by full dated responses. RSS feeds dated 30 November contained no records and did not enter the inventory or totals.",
+    "revision_provenance": "Initial 30 November edition. No previous batch relabelled or retroactively highlighted.",
+    "result_relationships": {
+      "distinct_highlighted_studies": 6,
+      "separately_highlighted_companion_papers": 0,
+      "correlated_inputs": [
+        {
+          "ids": [
+            "2611.37878",
+            "2611.36488"
+          ],
+          "description": "Both compare predictions with diffuse LHAASO Galactic-plane photons; overlapping measurements, different targets and masks."
+        }
+      ],
+      "statistically_independent_measurements": "No joint count or combined significance is inferred; the highlights include models, a detector simulation and reanalyses."
+    }
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2611-37878 -->\n#### Multimessenger probes of the galactic to extragalactic cosmic-ray transition\n\n**Clément Prévotat, Rafael Alves Batista, Dmitri Semikoz, Sergey Koldobskiy.** Cosmic-ray propagation model. Submitted 27 November 2026 at 18:31 UTC. First announced 30 November 2026 in astro-ph.HE. The v1 record lists no journal reference. [arXiv 2611.37878v1](https://arxiv.org/abs/2611.37878v1) · [Full text](https://arxiv.org/html/2611.37878v1)\n\nA PeV photon from the Galactic plane tells us where the photon was made. Its parent proton could still have entered the Milky Way from outside. Prévotat and colleagues calculate how much diffuse gamma-ray and neutrino emission such particles can produce on their way through the Galaxy.\n\nThe authors inject nuclei isotropically across a sphere of radius 35 kpc, with a Lambertian distribution of inward directions. CRPropa follows trajectories through the UF23 regular field and a turbulent field with 60 pc coherence length. The simulations include gas collisions, photopion production, photodisintegration and photon absorption. Hadronic collisions dominate most of the neutral secondary signal. The authors reweight about three billion proton trajectories and a similar number of helium trajectories to match an Auger-based extragalactic spectrum above 0.6 EeV. Below that energy they try injection indices of 2.0–2.5 and a limiting case in which the incoming population accounts for the measured local light-component spectrum.\n\nAt 1 PeV, the index-2.5 model supplies about one twentieth of the unmasked LHAASO photon intensity in the inner plane ($15^\\circ<l<125^\\circ$, $|b|<5^\\circ$). Only the maximal light-component scenario approaches the scale of a future measurement around 2 PeV, particularly in the outer plane. The predicted all-flavour, all-sky neutrino intensity around 1–10 PeV is roughly two orders of magnitude below the IceCube measurement. Even the maximal case falls about a factor of three below the cited ten-year IceCube-Gen2 sensitivity. Helium can contribute about as much as protons to secondaries near 1 EeV in the adopted composition model. [Figures 1–4 and outer-plane comparison](https://arxiv.org/html/2611.37878v1)\n\nThese results allow extragalactic protons to dominate above $10^{17}$ eV while Galactic accelerators supply most of the observed PeV-plane photons. The transition energy itself remains undetermined. Galactic winds could suppress the low-rigidity inflow. The authors also extrapolate several nuclear production tables beyond about 3 EeV. The gas-map uncertainty band covers neither effect.\n\n##### History\n\nBérat and colleagues had already calculated an unavoidable neutrino component from extragalactic cosmic rays striking Milky Way gas. Using the observed ultrahigh-energy composition, they estimated an all-sky energy-weighted intensity near $10^{-13}$ GeV cm$^{-2}$ s$^{-1}$ sr$^{-1}$ at $10^{18}$ eV, with roughly half a decade of uncertainty on either side from composition and gas modelling. A complementary calculation by De La Torre Luque and colleagues showed that a spatially varying Galactic cosmic-ray population can account for the LHAASO spectrum using local cosmic-ray measurements and a treatment of source contamination. The new calculation extends the incoming-particle component down to the transition region, follows magnetic trajectories and predicts both neutral messengers in the actual inner and outer sky windows. The two origins can illuminate the same gas. The useful discriminator is how much emission the measured light-component spectrum permits in each window. [Bérat et al.](https://arxiv.org/abs/2402.04759) · [Galactic cosmic-ray sea calculation](https://arxiv.org/abs/2502.18268) · [LHAASO measurement](https://doi.org/10.1103/PhysRevLett.131.151001)\n\n<!-- paper:arxiv-2611-36488 -->\n#### Cosmic Ray-Dark Matter Interactions shining as PeV photons\n\n**Pedro De la Torre Luque, Jorge Terol Calvo.** Observed, model-dependent constraint. Submitted 26 November 2026 at 18:00 UTC. First announced 30 November 2026 in hep-ph. The v1 record lists no journal reference. [arXiv 2611.36488v1](https://arxiv.org/abs/2611.36488v1) · [Full text](https://arxiv.org/html/2611.36488v1)\n\nAn energetic Galactic proton can resolve a quark in a collision with light halo dark matter. Neutral mesons formed in the resulting shower decay to photons. The authors ask how large that contribution could be in the diffuse TeV–PeV emission measured by LHAASO, H.E.S.S. and HAWC. Its spatial distribution follows the overlap of cosmic rays and the halo, extending farther from the gas disk than ordinary pion emission.\n\nThe calculation takes Dirac dark matter of mass 1 keV–100 MeV, with scalar, pseudoscalar, vector or axial-vector exchange at fixed mediator masses of 100 MeV and 5 GeV. The baseline couples equally to quark flavours. MadGraph and Pythia provide the deep-inelastic yields for $Q^2\\gtrsim4$ GeV$^2$ and $\\sqrt{s}\\geq5$ GeV. Proton and helium intensities follow the spatially varying Min propagation model. A line-of-sight integral includes photon attenuation and an NFW halo normalized to 0.4 GeV cm$^{-3}$ at 8.3 kpc. The calculation omits resonance production below the hadronization cut.\n\nThe published, source-masked LHAASO inner-plane spectrum gives the tightest baseline limit. At $m_\\chi=1$ keV and $m_V=5$ GeV, the inferred upper limit on the zero-momentum, spin-independent **elastic** proton cross section is $3\\times10^{-41}$ cm$^2$ when conventional gas emission is included. The photons probe **inelastic** scattering. Translating to an elastic cross section requires the stated mediator model. The underlying dimensionless coupling product $G_D^2=(g_\\chi g_q)^2$ is best constrained around 10–50 keV, reaching about 0.25 with the gas background or 1.4 with zero background for the 5 GeV vector. Its best sensitivity and the smallest reported elastic cross section occur at different masses because the elastic conversion contains the reduced mass squared. [Figures 3, 5 and 6](https://arxiv.org/html/2611.36488v1)\n\nOnly bins where signal plus background exceeds the measured flux contribute to the statistic. The authors use a sum of squared excesses equal to four as a **nominal approximately 95%** one-parameter criterion. They hold the background, masses, halo and transport prescription fixed in each scan. The band between background choices is a modelling range. No nuisance-parameter marginalization or coverage calibration is reported. Changing cosmic-ray transport can move the background-free limit by up to an order of magnitude for the lightest particles. This analysis and the cosmic-ray transition study in this edition use overlapping LHAASO observations.\n\n##### History\n\nGuo et al. had already calculated gamma rays and neutrinos from cosmic-ray collisions with sub-GeV dark matter using a vector portal, including resonant excitation and deep-inelastic scattering. Their Fermi and H.E.S.S. comparisons used different photon energies and cosmic-ray distributions, and their mediator mass tracked the dark-matter mass. Terol Calvo et al. then constrained the charged-meson channel with ANTARES Galactic Ridge neutrinos. That study required the prediction to stay below each bin's **99%** upper limit. The new work changes the messenger and uses masked TeV–PeV spectra, with greater sensitivity to the high-energy tail of the collisions. The different statistical constructions preclude a like-for-like improvement factor between the published photon and neutrino bounds. [Guo et al.](https://arxiv.org/abs/2008.12137) · [ANTARES-based analysis](https://arxiv.org/abs/2607.05335)\n\nFor a vector coupled equally to all flavours, the laboratory comparison is particularly important. BaBar found a 90% upper limit of $3.0\\times10^{-4}$ on the invisible branching fraction of the $\\Upsilon(1S)$ using tagged $\\Upsilon(3S)$ decays. For the fixed 5 GeV vector and the light masses above, the new paper maps this to $G_D^2<5.9\\times10^{-6}$ under off-shell exchange. Removing the bottom-quark coupling removes this particular decay constraint. The Galactic measurement tests scattering against the actual halo population and retains that interpretation for asymmetric dark matter. [BaBar measurement](https://arxiv.org/abs/0908.2840) · [Mediator and flavour comparisons, Appendix B](https://arxiv.org/html/2611.36488v1)\n\n<!-- paper:arxiv-2611-36375 -->\n#### Amplitude informed interferometry: Reconstruction of air shower direction and maximum with low signal-to-noise radio transients\n\n**Arsène Ferrière, Valentin Decoene, Sergio Cabana Freire, Olivier Martineau-Huynh.** Detector method and simulation. Submitted 26 November 2026 at 16:49 UTC. First announced 30 November 2026 in astro-ph.IM. The authors report submission to *Physical Review D*. [arXiv 2611.36375v1](https://arxiv.org/abs/2611.36375v1) · [Full text](https://arxiv.org/html/2611.36375v1)\n\nA sparse radio array observing a distant, nearly horizontal air shower can point toward the bright patch of antennas while missing the actual shower axis. Wavefront curvature carries little distance information when the array subtends a small angle. Ferrière and colleagues use a second observable that remains accessible when most individual antenna traces contain no identifiable pulse: the predicted variation in radio amplitude across the Cherenkov footprint.\n\nFor each trial direction and emission point they time-shift the electric-field traces, weight them by the predicted field amplitudes normalized in quadrature, and maximize the coherent sum. For aligned pulse peaks, a correct footprint and equal independent noise variances, the Cauchy–Schwarz inequality gives these weights as the optimum for signal-to-noise. The fit also uses the upward-going geometry and the expected location of the Cherenkov ring. A finite array that samples only part of a ring can still admit two directions.\n\nDANTON and ZHAireS-RASPASS generate 972 Earth-skimming tau-neutrino events for the proposed HERON geometry. The visible showers span $2\\times10^{16}$–$10^{18}$ eV, and 548 events trigger at least one modelled phased station. For these events, with Gaussian noise in the 50–200 MHz band and perfect relative timing, the median directional error falls from **2.03° to 0.23°**. The median three-dimensional position error for shower maximum is **0.54 km**. With 1 ns RMS timing jitter the errors become 0.34° and 1.15 km. At 3 ns they are 0.96° and 10.71 km. Timing precision matters much more for distance than for pointing. A fit to coherent fluence and reconstructed distance has 37% scatter in visible shower energy. Invisible energy in tau decay prevents this from being a neutrino-energy resolution. [Figures 6 and 16, Table I](https://arxiv.org/html/2611.36375v1)\n\nThis is simulated performance. The search is initialized within 4° per angular coordinate and 20 km per position coordinate of truth to emulate an external seed. Full antenna and electronic responses, radio interference, and the performance of that seed on data remain to be tested. The reconstruction uses all 65 positions, including antennas outside a triggering station's immediate neighbourhood.\n\n##### History\n\nANITA previously used interferometric delay maps on measured impulsive radio signals to determine arrival directions. Schoorlemmer and Carvalho showed how interferometry can also localize air-shower development in simulations. Schlüter and Huege quantified the trade-off between station multiplicity and clock precision for a ground array. Guelfand et al. subsequently fitted the angular distribution of radio amplitude using measurable station amplitudes and times. HERON targets the regime in which many of those individual measurements fail. Here the predicted amplitude pattern enters the coherent waveform sum itself, providing directional information without first estimating a peak at every station. The comparison with timing alone uses the same HERON events. Performance figures for higher-signal cosmic-ray samples have different geometries and thresholds. [ANITA interferometry](https://arxiv.org/abs/1304.5663) · [Schoorlemmer and Carvalho](https://arxiv.org/abs/2006.10348) · [Schlüter and Huege](https://arxiv.org/abs/2102.13577) · [Guelfand et al.](https://arxiv.org/abs/2504.18257)\n\n<!-- paper:arxiv-2611-35097 -->\n#### How far do galactic magnetic fields diffuse into cosmic voids?\n\n**Deepen Lark, Ruth Durrer, Jennifer Schober.** Magnetic transport model. Submitted 25 November 2026 at 19:00 UTC. First announced 30 November 2026 in astro-ph.CO. The v1 record lists no journal reference. [arXiv 2611.35097v1](https://arxiv.org/abs/2611.35097v1) · [Full text](https://arxiv.org/html/2611.35097v1)\n\nCould galaxies magnetize enough of the low-density Universe to affect the electron–positron cascades produced by TeV blazars? A diffusion length alone cannot answer this question. The magnetic field needed to deflect the pairs is extremely weak, so the tail of a galactic field can matter several diffusion lengths from its source.\n\nLark, Durrer and Schober solve the mean-field induction equation for a sustained galactic multipole in an expanding Universe. The accumulated diffusion scales as $\\int \\eta(t)\\,dt/a^2(t)$, with $a$ the scale factor and $\\eta$ the effective magnetic diffusivity. They calculate the radius where the root-mean-square field drops below a chosen threshold and combine magnetized shells along void walls with overlapping spheres around interior galaxies. Their SDSS DR7 sample contains 883 voids. They partition overlapping volumes before weighting the result by volume.\n\nFor a dipole of 1 μG at 7 kpc established at redshift 2, a void-galaxy density of 0.005 Mpc$^{-3}$ and a field threshold of $3\\times10^{-17}$ G, the required effective diffusivity is **4.3 Mpc km s$^{-1}$**. The front width is 0.52 Mpc, yet the field exceeds the threshold out to **2.4 Mpc**. The resulting magnetized fraction is 46% of void volume and 65% of total volume, since the model assumes the 35% outside voids is already magnetized. Removing interior galaxies raises the required diffusivity to about 17 Mpc km s$^{-1}$. These are conditions imposed on the model. The paper does not infer diffusivity from a likelihood or measure the field in a void. [Figures 2 and 5–7, Tables I and III](https://arxiv.org/html/2611.35097v1)\n\nThe field in the Gaussian tail, the abundance and clustering of faint galaxies, and the history of turbulent transport determine how much of this mechanism survives in real voids. Interior galaxies are placed as a Poisson process. Clustering in filaments would increase overlap and reduce coverage. Cosmic-ray transport in galaxy halos gives an empirical scale for comparison, but the turbulent diffusivity of void gas remains unmeasured.\n\n##### History\n\nDolag et al. used cascade simulations for the blazar 1ES 0229+200 to show why volume filling matters as well as field strength: sparse magnetized structures can leave much of the pair emission undeflected. Ghosh et al. subsequently calculated how plasma conductivity screens galactic dynamo fields and found characteristic turbulent diffusion scales of only a few hundred kiloparsecs for their inputs. Yamashita, Tashiro and Ichiki inferred larger turbulent transport from IllustrisTNG and obtained a screening length of approximately 6–7 Mpc under their definition. These lengths describe different field and transport models. The new calculation compares them through a common observable, the fraction of volume above a specified field level, and shows how the same nominal diffusivity can produce substantial coverage through the weak-field tail and interior galaxies. Outflow-driven magnetic bubbles seen separately in IllustrisTNG constitute another contribution. The present calculation isolates diffusion from sustained multipoles. [Cascade filling factors](https://arxiv.org/abs/1009.1782) · [Ghosh et al.](https://arxiv.org/abs/2510.26918) · [Yamashita et al.](https://arxiv.org/abs/2607.09484) · [Outflow-driven magnetization](https://arxiv.org/abs/2011.11581)\n\nThe numerical field threshold also depends on the observational model. MAGIC and Fermi-LAT used the measured activity history of 1ES 0229+200 to constrain delayed emission. An independent multi-blazar reanalysis obtained a long-coherence lower bound of order $2\\times10^{-17}$ G at one-sided 95% confidence when the sources turn on at the start of their observed very-high-energy activity. This explains the scale of the threshold adopted here. Neither cascade study identifies the origin of the field. [MAGIC and Fermi-LAT analysis](https://arxiv.org/abs/2210.03321) · [Multi-blazar analysis and source-activity assumptions](https://arxiv.org/abs/2506.22285)\n\n<!-- paper:arxiv-2611-37658 -->\n#### Searching for axions from the Galactic nuclear star cluster with NuSTAR\n\n**Ruben Zatini, Francesca Calore, Jorge Martin Camalich, Pasquale Dario Serpico.** Observed coupling constraint. Submitted 27 November 2026 at 15:56 UTC. First announced 30 November 2026 in hep-ph. The v1 record lists no journal reference. [arXiv 2611.37658v1](https://arxiv.org/abs/2611.37658v1) · [Full text](https://arxiv.org/html/2611.37658v1)\n\nThe massive young stars surrounding Sgr A* provide a hard-X-ray test of axion–photon coupling. Thermal photons in their cores could convert into axions by the Primakoff process. A fraction could convert back to photons in the central molecular zone and along the line of sight to Earth. Each step is proportional to the square of the coupling, so the predicted count rate scales as $g_{a\\gamma\\gamma}^4$.\n\nThe authors model the stellar population with MESA. In the fiducial burst, centred at 3.9 Myr with a 1 Myr duration, stars born with 60–100 solar masses supply about 95% of the 30–70 keV axion luminosity. The conversion calculation follows the coherent magnetic field and the electron density through the central parsecs, inner kiloparsec and Galactic disk. At these photon energies even bound electrons in molecular gas affect the phase of conversion. The observational test uses eleven archival NuSTAR pointings from July 2012 to May 2021, with 1.65 Ms of summed module exposure after flare cuts.\n\n**Observed constraint.** For $10^{-12}\\leq m_a\\lesssim2\\times10^{-11}$ eV, the one-sided 95% upper limit is $|g_{a\\gamma\\gamma}|<3.0\\times10^{-12}$ GeV$^{-1}$, against a median background-only expectation of $2.8\\times10^{-12}$ GeV$^{-1}$. By $m_a=4\\times10^{-9}$ eV, the observed limit is $1.3\\times10^{-11}$ GeV$^{-1}$, reaching $2.2\\times10^{-11}$ GeV$^{-1}$ at the upper scan edge of $10^{-8}$ eV. The largest local excess is 1.02 standard deviations. [Figures 3, 5 and 6](https://arxiv.org/html/2611.37658v1)\n\nAt each fixed mass, a joint Poisson fit uses eight energy bins in each of 22 module spectra, a 30-arcsecond source aperture and an off-source annulus. It profiles background in each bin, separate continuum normalizations and a common power-law index with a Gaussian constraint of $2.4\\pm0.5$. The upper endpoint uses $-2\\Delta\\ln L=2.71$. The stellar population, foreground column and field prescription are fixed for the fiducial curve. Varying the population, gas and field inputs separately is a sensitivity test. The dominant uncertainty is the inner magnetic field: keeping only the large-scale JF12 component weakens the bound at $4\\times10^{-9}$ eV by a factor of 54. The cluster therefore tests a distinct sightline with particularly strong dependence on parsec-scale conversion at high mass.\n\n##### History\n\nDessert, Foster and Safdi combined stellar-evolution calculations with NuSTAR observations of the Quintuplet and Westerlund 1 clusters, obtaining a 95% upper limit of $3.6\\times10^{-12}$ GeV$^{-1}$ below about $5\\times10^{-11}$ eV for their adopted populations and fields. Ning and Safdi then used the extended populations of M82 and M87, modelled the external magnetic environments with galaxy or cluster analogues, and profiled continuum backgrounds. Their published analysis reports a low-mass fiducial M82 limit of $6.4\\times10^{-13}$ GeV$^{-1}$ and a conservative reach of $7.8\\times10^{-13}$ GeV$^{-1}$ at 95% confidence for masses below about $10^{-10}$ eV. Both are tighter in the overlapping low-mass range. The Galactic nuclear cluster adds a nearby, resolved stellar population and a path through the central molecular zone that retains conversion sensitivity at neV masses. A separate Betelgeuse search also illustrates why the assumed production channel matters: adding electron-coupled production makes its X-ray flux depend on a second coupling. [Galactic super star clusters](https://doi.org/10.1103/PhysRevLett.125.261102) · [Published M82 and M87 analysis](https://doi.org/10.1103/PhysRevLett.134.171003) · [Betelgeuse analysis](https://arxiv.org/abs/2204.03121)\n\n<!-- paper:arxiv-2611-36862 -->\n#### A Quantitative Reconciliation of Conflicting Galactic Center Excess Inferences\n\n**Afeefa Anwar, Oren Pernica, Prithiga Ravichandran, Hussain Dalal, Tianbo Shen.** Gamma-ray data reanalysis. Submitted 27 November 2026 at 03:59 UTC. First announced 30 November 2026 in astro-ph.HE. The v1 record lists no journal reference. [arXiv 2611.36862v1](https://arxiv.org/abs/2611.36862v1) · [Full text](https://arxiv.org/html/2611.36862v1)\n\nThe extended GeV excess around the Galactic centre persists when the diffuse background model changes. A harder question is whether the same photons follow the stellar bulge closely enough to distinguish a population of unresolved sources from dark-matter annihilation. Anwar and colleagues repeat the morphology comparison while changing the Galactic foreground, point-source mask, source-finding procedure and freedom allowed to refit the background.\n\nThey use 16.5 years of Fermi-LAT data from August 2008 to February 2025 in a $40^\\circ\\times40^\\circ$ region. The broad spectral analysis covers 0.5–50 GeV. The cross-model morphology comparison is restricted to 1–10 GeV with the minimally masked configuration that passed the injection controls. The library includes a near-infrared stellar-bulge map, generalized NFW profiles and flattened halo templates. On six simulated skies the pipeline recovers the injected morphology class six times and the exact template four times. This checks discrimination for those injections, without assigning an origin to the real photons.\n\nUnder the ring-decomposed Pohl22 foreground, the Akaike information criterion favours the VVV stellar bulge over the best tested dark-matter map by **888**. That foreground gives the poorest overall fit of the 25 alternatives in the comparison. In the 23-model Cholis family, a stellar template places first in **3 of 23** cases with a common point-source list and **4 of 23** when sources are found anew under each hypothesis. The six best-fitting foregrounds disagree on the preferred class. With a single diffuse template, changing its spatial freedom moves the bulge's likelihood-ratio test statistic by about a factor of 30 across admissible configurations. That ratio describes the test statistic, not a Gaussian significance. [Figures 1 and 3, Tables 1–5](https://arxiv.org/html/2611.36862v1)\n\nThese models are alternative fits to the same photons, so counting wins supplies no probability for either physical origin. The most aggressive mask retains just 0.4% of the region at 0.59 GeV. A signal lost in that configuration provides little evidence about morphology. A separate limitation concerns the projected simulation templates: squaring a column-density map and integrating squared density along the sightline are different operations. The authors check flattening with particle-based maps, but the template comparison alone cannot establish an annihilation signal or identify individual pulsars.\n\n##### History\n\nThe Fermi-LAT collaboration had already shown that gas modelling, cosmic-ray propagation and emission from the base of the Fermi bubbles change the inferred residual. Macias et al. used hydrodynamical gas maps and found that adding stellar bulge components greatly reduced the need for a spherical template. Di Mauro's later analysis iterated the point-source search and reconstructed a centrally peaked profile consistent with an inner density slope near 1.15, even with bulge templates present. The new paper demonstrates how rankings can change on one event selection; its Pohl22 calculation should be understood as a modern comparison. The original 2018 analysis used its own hydrodynamical gas maps, and the Pohl et al. H I absorption reconstruction appeared in 2022. The experiments therefore share a genuine foreground degeneracy without being literal reruns of the same historical model. [Fermi-LAT foreground study](https://arxiv.org/abs/1704.03910) · [Macias et al.](https://arxiv.org/abs/1611.06644) · [Pohl et al.](https://arxiv.org/abs/2203.11626) · [Di Mauro](https://arxiv.org/abs/2605.22913)"
+  }
+}
