@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-01",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-01T08:29:25+01:00",
+  "coverage": "1 December 2026 UTC batch. All seven primary listings and six astrophysics subsets checked, including cross-lists. 458 unique titles and abstracts screened in two passes, 5 highlights read in full, zero unresolved high-priority candidates. Repeated dated listings agreed by section and ID after incomplete cached views were reconciled. Inventory, source snapshots and version checks: https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-01/arxiv-screening.json",
+  "topics": [
+    "Astrophysical neutrinos",
+    "Gravitational waves",
+    "Multimessenger astrophysics",
+    "Cosmic rays",
+    "Particle acceleration",
+    "Composition",
+    "Gamma rays",
+    "Particle propagation",
+    "Pulsar wind nebulae",
+    "Particle energy losses",
+    "Interstellar medium",
+    "Solar neutrinos",
+    "Particle phenomenology",
+    "Stellar energy losses"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2611-41349",
+      "arxiv": "2611.41349",
+      "primary_category": "astro-ph.HE",
+      "title": "Search for Coincidences between IceCube Sub-TeV Neutrinos and Sub-Threshold Gravitational Wave Events in the LIGO-Virgo-KAGRA Third Observing Run",
+      "authors": "R. Abbasi et al. (IceCube Collaboration)",
+      "label": "Archival multimessenger search",
+      "teaser": "A search at tens of GeV finds no significant neutrino counterpart to 103 lower-significance gravitational-wave triggers.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Gravitational waves",
+        "Multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-01?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-01",
+        "submitted_utc": "2026-11-30T15:02:43+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2611.41349v1",
+        "current_version_history": "https://arxiv.org/abs/2611.41349",
+        "full_text": "https://arxiv.org/pdf/2611.41349v1",
+        "pdf_sha256": "ac68d06f3ceb2198c2d52872b2628d83b557fc5acb468a54d9e22ec324a24ab5",
+        "reviewed_material": "Secs. 2–6, Eqs. 1–5, Figs. 1–8 and the 103 observed fluence limits in Table 2.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/2509.13003",
+          "https://arxiv.org/pdf/2507.13698",
+          "https://arxiv.org/pdf/2607.28539"
+        ],
+        "complete_author_list": "R. Abbasi, M. Ackermann, J. Adams, J. A. Aguilar, M. Ahlers, S. Ali, O. Altug, N. M. Amin, K. Andeen, C. Argüelles, S. Athanasiadou, S. N. Axani, R. Babu, X. Bai, A. Balagopal V., S. W. Barwick, V. Basu, R. Bay, J. J. Beatty, J. Becker Tjus, J. Beise, C. Bellenghi, S. Benkel, S. BenZvi, D. Berley, E. Bernardini, D. Z. Besson, E. Blaufuss, L. Bloom, S. Blot, F. Bontempo, J. Y. Book Motzkin, C. Boscolo Meneguolo, S. Böser, O. Botner, J. Braun, B. Brinson, Z. Brisson-Tsavoussis, L. Brusa, A. Burgos Mondéjar, R. T. Burley, D. Butterfield, K. Carloni, J. Carpio, N. Chau, Y. C. Chen, Z. Chen, D. Chirkin, S. Choi, A. Chubarov, B. A. Clark, D. A. Coloma Borja, A. Connolly, J. M. Conrad, D. F. Cowen, C. De Clercq, J. J. DeLaunay, D. Delgado, T. Delmeulle, S. Deng, P. Desiati, K. D. de Vries, G. de Wasseige, T. DeYoung, J. C. Díaz-Vélez, S. DiKerby, T. Ding, M. Dittmer, A. Domi, L. Draper, L. Dueser, D. Durnford, K. Dutta, M. A. DuVernois, T. Ehrhardt, L. Eidenschink, A. Eimer, C. Eldridge, P. Eller, E. Ellinger, D. Elsässer, R. Engel, H. Erpenbeck, W. Esmail, S. Eulig, J. Evans, P. A. Evenson, K. L. Fan, K. Fang, A. Fattorini, A. R. Fazely, A. Fedynitch, N. Feigl, C. Finley, C. Fisher, D. Fox, A. Franckowiak, S. Fukami, P. Fürst, J. Gallagher"
+      }
+    },
+    {
+      "id": "arxiv-2611-41198",
+      "arxiv": "2611.41198",
+      "primary_category": "astro-ph.HE",
+      "title": "The Galactic Cosmic-Ray Knee in the LHAASO Era",
+      "authors": "Bing Theodore Zhang, Zhen Cao",
+      "label": "Review of Galactic cosmic rays",
+      "teaser": "The proton and helium breaks provide a rigidity test for Galactic accelerators, with iron near 86 PeV as a discriminant.",
+      "tags": [
+        "Cosmic rays",
+        "Particle acceleration",
+        "Composition",
+        "Gamma rays"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-01?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-01",
+        "submitted_utc": "2026-11-30T13:46:20+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2611.41198v1",
+        "current_version_history": "https://arxiv.org/abs/2611.41198",
+        "full_text": "https://arxiv.org/pdf/2611.41198v1",
+        "pdf_sha256": "8eb313c68d184ddf874a9be2155d4a079c3e06c5c8dea2f42ece89524d1d5157",
+        "reviewed_material": "Secs. 1–5, composition and spectrum comparison in Fig. 1 and candidate accelerator classes in Table 1.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/2511.05013",
+          "https://arxiv.org/pdf/2610.28751",
+          "https://arxiv.org/pdf/2606.29830"
+        ],
+        "publication_registry": "https://api.crossref.org/works/10.3724/phea-20260003"
+      }
+    },
+    {
+      "id": "arxiv-2611-40780",
+      "arxiv": "2611.40780",
+      "primary_category": "astro-ph.HE",
+      "title": "Multi-Zone Modeling and Origin of Nonthermal Emission from HESS J1813−178",
+      "authors": "Yujun Xian, Huan Yu, Bo Wang, Jun Fang",
+      "label": "Electron transport model",
+      "teaser": "One pulsar-injected electron population can reproduce the compact and extended spectra under different transport conditions.",
+      "tags": [
+        "Particle propagation",
+        "Gamma rays",
+        "Pulsar wind nebulae"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-01?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-01",
+        "submitted_utc": "2026-11-30T09:36:35+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2611.40780v1",
+        "current_version_history": "https://arxiv.org/abs/2611.40780",
+        "full_text": "https://arxiv.org/pdf/2611.40780v1",
+        "pdf_sha256": "799fd7457514f913124aa3d3c6622bfbc9677497217665d6a563c57a2ccb6e45",
+        "reviewed_material": "Secs. 1–4, Eqs. 1–21, Table 1, spectral, cooling and spatial profiles in Figs. 1–10.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/2403.16802",
+          "https://arxiv.org/pdf/1711.06223"
+        ],
+        "publication_registry": "https://api.crossref.org/works/10.3847/1538-4357/aeb3ec"
+      }
+    },
+    {
+      "id": "arxiv-2611-39574",
+      "arxiv": "2611.39574",
+      "primary_category": "astro-ph.GA",
+      "title": "Cosmic rays in photodissociation regions I: Sensitivity of cosmic ray ionization rate calibrators",
+      "authors": "Theodoros Topkaras, Volker Ossenkopf-Okada, Markus Röllig, Thomas G. Bisbas, Brandt Gaches, Aditi Sinha",
+      "label": "Cosmic-ray ionization model",
+      "teaser": "Molecular tracers in dense gas can underestimate the incident cosmic-ray ionization rate by 0.4–0.7 dex.",
+      "tags": [
+        "Cosmic rays",
+        "Particle energy losses",
+        "Interstellar medium"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.GA/2026-12-01?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-01",
+        "submitted_utc": "2026-11-29T11:47:50+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2611.39574v1",
+        "current_version_history": "https://arxiv.org/abs/2611.39574",
+        "full_text": "https://arxiv.org/pdf/2611.39574v1",
+        "pdf_sha256": "83c7a966e905fc472fc7ec5f4e149e6706b83016d2cc2758130d9eaac426e7d4",
+        "reviewed_material": "Secs. 1–5, Eqs. 3–15, Figs. 1–8, and Appendices A–K including the matching prescription and Table I.1.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/0904.4149",
+          "https://arxiv.org/pdf/1704.03877",
+          "https://arxiv.org/pdf/2508.20168"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2611-38165",
+      "arxiv": "2611.38165",
+      "primary_category": "astro-ph.SR",
+      "title": "Neutrinos Probe Exotic Energy Losses from the Sun",
+      "authors": "Pablo Martínez Miravé, Irene Tamborra",
+      "label": "Solar-neutrino and helioseismic constraint",
+      "teaser": "Solar neutrinos and helioseismology constrain the temperature dependence and normalization of unseen solar energy loss.",
+      "tags": [
+        "Solar neutrinos",
+        "Particle phenomenology",
+        "Stellar energy losses"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.SR/2026-12-01?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-01",
+        "submitted_utc": "2026-11-27T19:00:08+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2611.38165v1",
+        "current_version_history": "https://arxiv.org/abs/2611.38165",
+        "full_text": "https://arxiv.org/pdf/2611.38165v1",
+        "pdf_sha256": "64cd1ba8b2c3fb682a78f7dbfc48d132f175ae6809282c5d9715bdcdc19c0dbf",
+        "reviewed_material": "Stellar grid and likelihood in Eqs. 1–3, Table I and Figs. 1–2. Supplement A–C, Figs. S1–S2 and Table S1.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/1501.01639",
+          "https://arxiv.org/pdf/2406.16840",
+          "https://arxiv.org/pdf/2207.03102"
+        ]
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-01",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 194,
+      "hep-ph": 70,
+      "hep-ex": 6,
+      "hep-th": 62,
+      "gr-qc": 64,
+      "nucl-ex": 4,
+      "nucl-th": 14
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 35,
+      "astro-ph.CO": 30
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-01?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-01?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-01?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-th/2026-12-01?abs=%54rue&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-01?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-01?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-01?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-01?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-01?abs=%54rue&"
+    ],
+    "verified_at": "2026-12-01T08:21:51+01:00",
+    "confirmation_sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-01?abs=True&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-01?abs=True&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-01?abs=True&",
+      "https://arxiv.org/catchup/hep-th/2026-12-01?abs=%46alse&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-01?abs=True&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-01?abs=True&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-01?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-01?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-01?abs=True&"
+    ],
+    "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-01/arxiv-screening.json",
+    "screening_counts": {
+      "unique_listing_ids": 672,
+      "unique_titles_and_abstracts_screened": 458,
+      "second_pass_screened": 458,
+      "unique_first_announcements_confirmed": 455,
+      "replacement_only_excluded": 214,
+      "older_new_crosslists_excluded": 3,
+      "selected": 5,
+      "selected_full_text_read": 5,
+      "unresolved_high_priority": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 3,
+        "astro-ph.GA": 1,
+        "astro-ph.SR": 1
+      }
+    }
+  },
+  "source_audit": {
+    "edition_date": "2026-12-01",
+    "source_check_cutoff": "2026-12-01T08:29:25+01:00",
+    "time_zone": "Europe/Berlin",
+    "screening_counts": {
+      "unique_listing_ids": 672,
+      "unique_titles_and_abstracts_screened": 458,
+      "second_pass_screened": 458,
+      "unique_first_announcements_confirmed": 455,
+      "replacement_only_excluded": 214,
+      "older_new_crosslists_excluded": 3,
+      "selected": 5,
+      "selected_full_text_read": 5,
+      "unresolved_high_priority": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 3,
+        "astro-ph.GA": 1,
+        "astro-ph.SR": 1
+      }
+    },
+    "listing_statistics": {
+      "date": "2026-12-01",
+      "basis": "new_primary_submissions",
+      "counts": {
+        "astro-ph": 194,
+        "hep-ph": 70,
+        "hep-ex": 6,
+        "hep-th": 62,
+        "gr-qc": 64,
+        "nucl-ex": 4,
+        "nucl-th": 14
+      },
+      "astro_subcategories": {
+        "astro-ph.HE": 35,
+        "astro-ph.CO": 30
+      },
+      "sources": [
+        "https://arxiv.org/catchup/astro-ph/2026-12-01?abs=%54rue&",
+        "https://arxiv.org/catchup/hep-ph/2026-12-01?abs=%54rue&",
+        "https://arxiv.org/catchup/hep-ex/2026-12-01?abs=%54rue&",
+        "https://arxiv.org/catchup/hep-th/2026-12-01?abs=%54rue&",
+        "https://arxiv.org/catchup/gr-qc/2026-12-01?abs=%54rue&",
+        "https://arxiv.org/catchup/nucl-ex/2026-12-01?abs=%54rue&",
+        "https://arxiv.org/catchup/nucl-th/2026-12-01?abs=%54rue&",
+        "https://arxiv.org/catchup/astro-ph.HE/2026-12-01?abs=%54rue&",
+        "https://arxiv.org/catchup/astro-ph.CO/2026-12-01?abs=%54rue&"
+      ],
+      "verified_at": "2026-12-01T08:21:51+01:00",
+      "confirmation_sources": [
+        "https://arxiv.org/catchup/astro-ph/2026-12-01?abs=True&",
+        "https://arxiv.org/catchup/hep-ph/2026-12-01?abs=True&",
+        "https://arxiv.org/catchup/hep-ex/2026-12-01?abs=True&",
+        "https://arxiv.org/catchup/hep-th/2026-12-01?abs=%46alse&",
+        "https://arxiv.org/catchup/gr-qc/2026-12-01?abs=True&",
+        "https://arxiv.org/catchup/nucl-ex/2026-12-01?abs=True&",
+        "https://arxiv.org/catchup/nucl-th/2026-12-01?abs=True&",
+        "https://arxiv.org/catchup/astro-ph.HE/2026-12-01?abs=True&",
+        "https://arxiv.org/catchup/astro-ph.CO/2026-12-01?abs=True&"
+      ],
+      "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-01/arxiv-screening.json",
+      "screening_counts": {
+        "unique_listing_ids": 672,
+        "unique_titles_and_abstracts_screened": 458,
+        "second_pass_screened": 458,
+        "unique_first_announcements_confirmed": 455,
+        "replacement_only_excluded": 214,
+        "older_new_crosslists_excluded": 3,
+        "selected": 5,
+        "selected_full_text_read": 5,
+        "unresolved_high_priority": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 3,
+          "astro-ph.GA": 1,
+          "astro-ph.SR": 1
+        }
+      }
+    },
+    "screening_inventory": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-01/arxiv-screening.json",
+    "coverage_gaps": [],
+    "source_reconciliation": "Initial dated views contained smaller sets and one inconsistent heading. Later matching snapshots agreed on the identifiers in every section of all thirteen pages and on every primary total. The six astrophysics primary sets partitioned the parent. A stale hep-th confirmation was replaced with two agreeing dated responses. Mutable new/recent pages still displayed 30 November and were not used for eligibility.",
+    "revision_provenance": "Original 1 December edition; no backfilled papers.",
+    "result_relationships": "Five distinct highlighted records. One review synthesizes previous experiments. The IceCube analysis was previously reported in proceedings based on the same 103 triggers. No highlighted companion papers or shared event-count combinations. These five records do not represent five new experimental measurements."
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2611-41349 -->\n#### Search for Coincidences between IceCube Sub-TeV Neutrinos and Sub-Threshold Gravitational Wave Events in the LIGO-Virgo-KAGRA Third Observing Run\n\n**R. Abbasi et al. (IceCube Collaboration).** Archival multimessenger search. Submitted 30 November 2026 at 15:02 UTC. First announced 1 December 2026 in astro-ph.HE. Preprint. [arXiv 2611.41349v1](https://arxiv.org/abs/2611.41349v1) · [Full text](https://arxiv.org/pdf/2611.41349v1)\n\nHow much neutrino emission could accompany a gravitational-wave trigger too weak to qualify as a confident merger? IceCube compared 103 such triggers from LVK’s third observing run (April 2019–March 2020) with contained, all-flavour DeepCore events at energies of order 10–100 GeV. The trigger selection required an estimated astrophysical probability of at least 0.1. It yielded 74 binary-black-hole candidates, 16 neutron-star–black-hole candidates and 13 burst triggers. These classifications describe candidates whose signals can still have a terrestrial origin.\n\nFor each trigger the team searched the 500 seconds on either side of the event. An unbinned likelihood combined neutrino energy, direction and angular uncertainty with the gravitational-wave sky map. The search maximized over signal strength, spectral index and sky position. Scrambling arrival times within five days of the trigger supplied 10,000 background trials per event. The strongest coincidence occurred on 30 December 2019. Its gravitational-wave trigger had an astrophysical probability of 0.16 and a 90% localization area of about 2,399 square degrees. Its local neutrino coincidence probability was 0.0004, rising to 0.04 after the 103 trials (1.76σ). The catalogue is consistent with background.\n\nFor the **observed 90% confidence upper limits**, IceCube fixed the spectrum to \\(E^{-2}\\) and the duration to 1,000 s. Table 2 gives \\(E^2 dN/(dE\\,dA)\\) of **1.03–9.65 GeV cm⁻² per flavour**, summed over neutrinos and antineutrinos. This is a fluence accumulated over the window. Signal injections sampled source positions from each gravitational-wave localization. The median-background sensitivities shown separately in Fig. 3 answer a different question. Broad cascade angular errors, often of order 10°, and atmospheric background limit the test. The limits do not exclude the merger emission models discussed in the paper.\n\n##### History\n\nMukherjee and colleagues had already unblinded this same 103-trigger search. Their ICRC proceedings give the same leading event, a local probability of 0.00038, and the same 0.04 probability after trials. The 1 December preprint supplies the collaboration account, a numerical limit for every trigger and additional joint sky maps. Counting the two publications as independent evidence would double-count the observations. [Earlier analysis, Figs. 4–6](https://arxiv.org/abs/2509.13003)\n\nThe closest comparison within the new paper is the earlier DeepCore follow-up of confidently detected mergers. The overlapping-energy limits in Fig. 6 are of similar magnitude despite the less secure triggers. TeV–PeV track analyses have sharper directions and sample a different part of a source spectrum. A complementary LVK–IceCube study reversed the search, using high-energy neutrinos to identify times and directions in which to look for weak gravitational waves. It also found no significant association. These searches test different trigger selections and emission assumptions, so their limits do not define a single improvement factor. [IceCube compact-merger analysis](https://arxiv.org/abs/2507.13698) · [Neutrino-triggered gravitational-wave analysis](https://arxiv.org/abs/2607.28539)\n\n<!-- paper:arxiv-2611-41198 -->\n#### The Galactic Cosmic-Ray Knee in the LHAASO Era\n\n**Bing Theodore Zhang, Zhen Cao.** Review of Galactic cosmic rays. Submitted 30 November 2026 at 13:46 UTC. First announced 1 December 2026 in astro-ph.HE. Published online 30 November 2026 in Progress in High Energy Astrophysics. [Journal article](https://doi.org/10.3724/phea-20260003) [arXiv 2611.41198v1](https://arxiv.org/abs/2611.41198v1) · [Full text](https://arxiv.org/pdf/2611.41198v1)\n\nThe all-particle cosmic-ray spectrum steepens near 3.7 PeV. Measuring separate nuclei makes this feature more diagnostic. Zhang and Cao compare LHAASO air-shower measurements with direct composition measurements, gamma-ray source spectra and models of Galactic transport. The proton spectrum steepens near 3.3 PeV, from an index of about 2.5 to 3.5, and helium steepens near 7 PeV. Doubling the nuclear charge roughly doubles the break energy. The mean logarithmic mass falls from about 1.7 at 0.3 PeV to 1.3 near 3 PeV, then rises as the light spectra steepen.\n\nFigure 1 shows how a hard component with a common rigidity dependence for protons and helium can explain these features and the changing proton-to-helium ratio. Its illustrative exponential proton cutoff of 6.2 PeV and the measured 3.3 PeV spectral break describe different features of different fitting functions. If the measured break scales with charge all the way to iron, iron should steepen near **86 PeV**. A heavy-nucleus spectrum around that energy would test the interpretation more directly than the second knee of the all-particle spectrum alone.\n\nThe review assesses microquasar jets alongside supernova remnants, pulsars and massive stellar clusters. A few to tens of active jets with powers of order 10³⁸–10³⁹ erg s⁻¹ could supply sufficient energy under an assumed cosmic-ray efficiency near 10%. Photons up to roughly 4 PeV from Cygnus X-3 demonstrate extreme acceleration. Inferring tens-of-PeV protons requires a hadronic emission mechanism. Establishing a contribution at Earth also requires particle escape and transport over the activity histories of the sources. The review presents a synthesis of published data and models.\n\n##### History\n\nLHAASO isolated a light-enriched air-shower sample and extracted helium by subtracting the proton spectrum. Its measurement resolves helium hardening near 1 PeV and subsequent steepening at several PeV. That subtraction couples the proton and helium results, and shower-interaction models enter the reconstructed composition. Evoli’s independent joint fit found that finite, charge-ordered steepenings can describe the data, with limited leverage on the asymptotic shape above the helium knee. These analyses establish a rigidity scale more securely than they identify the accelerator responsible. [LHAASO composition measurement](https://arxiv.org/abs/2511.05013) · [Independent joint spectral analysis](https://arxiv.org/abs/2610.28751)\n\nA separate calculation normalized the contributions of known microquasars using their environments and injection histories. With isotropic diffusion, 0.1 Myr of injection and 10% acceleration efficiency, the detected systems supplied at most about 4% of the local 1 PeV flux in that calculation. The percentage is a model outcome. Longer-lived activity, past sources and magnetic connections to Earth can change it. The review’s population-wide energy argument and this source-by-source estimate can therefore both hold. The open test is whether one population model can reproduce the elemental breaks, the arrival-direction anisotropy and the photons from the sources. [Hadronic emission and propagation calculation](https://arxiv.org/abs/2606.29830)\n\n<!-- paper:arxiv-2611-40780 -->\n#### Multi-Zone Modeling and Origin of Nonthermal Emission from HESS J1813−178\n\n**Yujun Xian, Huan Yu, Bo Wang, Jun Fang.** Electron transport model. Submitted 30 November 2026 at 09:36 UTC. First announced 1 December 2026 in astro-ph.HE. Published online 23 November 2026 in The Astrophysical Journal. [Journal article](https://doi.org/10.3847/1538-4357/aeb3ec) [arXiv 2611.40780v1](https://arxiv.org/abs/2611.40780v1) · [Full text](https://arxiv.org/pdf/2611.40780v1)\n\nCan electrons supplied by PSR J1813−1749 account for both its compact nebula and the much wider TeV emission? Xian and colleagues evolve a continuously injected electron population through spherical shells. The transport equation includes radial advection, energy-dependent diffusion, adiabatic losses, synchrotron radiation and inverse Compton scattering. They compare radio, X-ray and gamma-ray spectra inside 0.06° and 0.7°. The model integrates the outer aperture over the central nebula as well as the surrounding region.\n\nAt the adopted distance of 6.2 kpc and age of 4.7 kyr, a representative solution puts 60% of the pulsar spin-down power into electrons. The injection slopes are 1.8 and 2.9, with a break at 2.5 erg (1.56 TeV) and an exponential cutoff at 100 erg (62 TeV). The present magnetic field at the inner reference radius is 6.5 μG. The inner and outer diffusion normalizations are \\(10^{25}\\) and \\(10^{26}\\) cm² s⁻¹ at the model reference energy, with a fixed energy exponent of 0.95. Synchrotron radiation accounts for the radio and X-ray emission. Inverse Compton scattering on infrared and microwave photons dominates the TeV emission. Particles that reach the same shell have different cooling histories, so the high-energy spectrum softens outward without developing a single sharp cooling break.\n\nThe larger aperture can be powered by escaping electrons under suppressed diffusion. The 6–50 TeV radial profiles in Fig. 8 are predictions. The authors did not fit a measured surface-brightness profile point by point. A distance nearer 12 kpc, also allowed by pulsar dispersion models, would require a larger source and more power. Spherical symmetry, omission of the supernova-remnant contribution and degeneracies between transport and magnetic field limit the inference of a developing TeV halo.\n\n##### History\n\nThe H.E.S.S. Collaboration had already resolved the compact and extended components in a combined H.E.S.S./Fermi-LAT analysis and shown that a pulsar-powered leptonic interpretation was viable. Its fit to the measured angular extent as a function of energy gave a diffusion exponent of \\(0.30\\pm0.06\\) and an outer coefficient compatible with interstellar diffusion. The new calculation connects the spectra with one continuously evolving population, but adopts nearly Bohm-like energy scaling and a suppressed outer normalization. Comparing the two diffusion laws requires a common energy convention and spatial observable. The observed energy dependence of the extension offers a way to distinguish them. [H.E.S.S. spectral and spatial analysis, Fig. 8](https://arxiv.org/abs/2403.16802)\n\nHAWC used resolved TeV surface brightness around Geminga and PSR B0656+14 to infer slow diffusion of the emitting particles. Those older pulsars illustrate what an angular profile can establish beyond an integrated spectrum. Applying the same test to a roughly 4.7-kyr nebula would address whether the extended emission already has the transport properties of a mature halo. [HAWC measurements](https://arxiv.org/abs/1711.06223)\n\n<!-- paper:arxiv-2611-39574 -->\n#### Cosmic rays in photodissociation regions I: Sensitivity of cosmic ray ionization rate calibrators\n\n**Theodoros Topkaras, Volker Ossenkopf-Okada, Markus Röllig, Thomas G. Bisbas, Brandt Gaches, Aditi Sinha.** Cosmic-ray ionization model. Submitted 29 November 2026 at 11:47 UTC. First announced 1 December 2026 in astro-ph.GA. Preprint submitted to Astronomy & Astrophysics. [arXiv 2611.39574v1](https://arxiv.org/abs/2611.39574v1) · [Full text](https://arxiv.org/pdf/2611.39574v1)\n\nA molecular ion can trace the cosmic rays that reach the interior of a cloud while giving a biased estimate of the flux incident on its surface. Topkaras and colleagues use the KOSMA-τ photodissociation-region code to quantify the difference. Their 100-solar-mass clumps span gas densities of 10–10⁶ cm⁻³, far-ultraviolet intensities from 1 to 10⁵ times the Draine field and ambient ionization parameters from 10⁻¹⁸ to 10⁻¹³ s⁻¹. A 202-species gas and grain network couples chemistry to heating and cooling. In the network, the total molecular-hydrogen ionization rate is \\(\\zeta_{\\mathrm{H}_2}=0.945\\,\\zeta_{\\mathrm{CR}}\\).\n\nThe calculation compares uniform ionization with a rate that decreases as \\(N_{\\mathrm{eff}}^{-0.4}\\) above an effective column of 10²⁰ cm⁻². For each integrated molecular abundance, it finds what incident rate produces the same abundance in the two grids. In dense, shielded gas, a uniform-rate interpretation of H₃⁺, HCO⁺ or N₂H⁺ can underestimate the incident rate by **0.4–0.7 dex**, a factor of about 2.5–5. There is also a separate ultraviolet-field degeneracy. At 10³ cm⁻³ a one-decade error in the field can shift an HCO⁺ estimate by about 0.4 dex. H₃⁺ is predominantly sensitive to cosmic rays across more than 90% of the field–ionization grid at 10⁵ cm⁻³, compared with about 47% at 10³ cm⁻³.\n\nThese offsets describe the adopted clumps and input spectrum through its prescribed attenuation law. They are model systematics rather than observational confidence intervals. The calculation compares abundances. Turning a line brightness into an ambient ionization rate additionally requires excitation, radiative transfer and independent information about the radiation field. In regions where an abundance varies nonmonotonically, the same abundance can correspond to several ionization rates.\n\n##### History\n\nPadovani, Galli and Glassgold propagated protons and electrons through molecular gas with ionization and other energy losses. They showed how slowing particles and their secondaries produce a column-dependent ionization rate, with considerable uncertainty from the incident sub-GeV spectrum. Neufeld and Wolfire subsequently interpreted multiple molecular ions in diffuse gas, separating tracers of mainly atomic and mainly molecular material. The new grid adds a practical distinction for dense irradiated clumps. Even an ion whose abundance responds mostly to cosmic rays can accurately trace the interior while giving the wrong surface normalization. [Particle-energy-loss calculation](https://arxiv.org/abs/0904.4149) · [Diffuse-cloud molecular-ion analysis](https://arxiv.org/abs/1704.03877)\n\nA complementary observational test comes from JWST spectroscopy of Barnard 68. Bialy and colleagues separated cosmic-ray and ultraviolet excitation of H₂ and inferred a slit-averaged total H₂ ionization rate of \\((1.7\\pm0.1)\\times10^{-16}\\) s⁻¹ in their joint model. That probes gas along the observed sightline. Applying the new clump grid’s surface correction to this number would require matching the cloud structure and the spatial weighting of the two diagnostics. [Barnard 68 spectrum and excitation model](https://doi.org/10.1038/s41550-025-02771-9)\n\n<!-- paper:arxiv-2611-38165 -->\n#### Neutrinos Probe Exotic Energy Losses from the Sun\n\n**Pablo Martínez Miravé, Irene Tamborra.** Solar-neutrino and helioseismic constraint. Submitted 27 November 2026 at 19:00 UTC. First announced 1 December 2026 in astro-ph.SR. Preprint. [arXiv 2611.38165v1](https://arxiv.org/abs/2611.38165v1) · [Full text](https://arxiv.org/pdf/2611.38165v1)\n\nHow much power could leave the Sun through an unseen channel while its neutrino output and internal structure still agree with observations? Martínez Miravé and Tamborra evolved more than 13,000 one-solar-mass MESA models with a specific energy loss \\(\\epsilon=\\alpha(T/10^7\\,\\mathrm{K})^\\beta\\). The exponent runs from 0 to 10. The fit combines pp, beryllium-7, boron-8 and CNO neutrino fluxes with solar luminosity, effective temperature, surface abundances, convection-zone depth and sound speed. The steep temperature dependence of boron-8 production gives sensitivity to small changes in the core. CNO neutrinos also respond to composition.\n\nThe best fit has zero exotic loss. The reported joint 3σ contour uses \\(\\Delta\\chi^2=11.8\\) for two parameters. Across the tested exponents the upper envelope of \\(\\alpha\\) is about **0.25 erg g⁻¹ s⁻¹** at the reference temperature. The corresponding present-day exotic luminosity can be up to roughly 10% of the solar photon luminosity, depending on where the energy leaves. Reading slices of that joint contour gives about 0.05 erg g⁻¹ s⁻¹ at \\(\\beta=7\\) and 0.2 erg g⁻¹ s⁻¹ at \\(\\beta=1\\). The first approximates Primakoff axion emission and the second resonant longitudinal hidden-photon emission. The local density, screening and plasma frequency enter the exact emissivities.\n\nThe authors profile the stellar age over 4.54–4.68 Gyr and optimize the initial helium fraction (0.269–0.289), separate CNO and other-metal fractions (each 0–0.02), mixing length (1.8–2.0) and overshoot (0.014–0.022). They fix the relative isotope mixtures within each metal group. The fit treats observables as uncorrelated and triples the observational errors for four surface or seismic quantities. The bounds depend on this calibration and on the assumed radial form of the loss. Solar energy generation readjusts, so the exotic luminosity is not a predicted equal decrease in visible sunlight.\n\n##### History\n\nVinyoles and colleagues had already combined solar neutrinos and helioseismology in models with explicit particle production. Their 3σ solar limits were \\(g_{a\\gamma}<4.1\\times10^{-10}\\) GeV⁻¹ for light Primakoff axions and \\(\\chi m<1.8\\times10^{-12}\\) eV for low-mass longitudinal hidden photons, where \\(\\chi\\) is kinetic mixing. The longitudinal approximation is especially relevant below about an eV. The new analysis adds pp and CNO fluxes, explores a continuous family of temperature dependences through a grid and recalibrates stellar evolution at each grid point. Its representative core conditions give approximate 3σ translations of \\(5.6\\times10^{-10}\\) GeV⁻¹ and \\(4\\times10^{-12}\\) eV, respectively. The earlier particle-specific solar limits remain tighter. [Earlier global solar fit](https://doi.org/10.1088/1475-7516/2015/10/015)\n\nDirect and stellar-evolution comparisons also matter. The extended CAST helioscope run reports \\(g_{a\\gamma}<5.7\\times10^{-11}\\) GeV⁻¹ at 95% for \\(m_a\\lesssim0.02\\) eV, assuming Primakoff production and coherent conversion. Globular-cluster counts of asymptotic-giant-branch relative to horizontal-branch stars give \\(4.7\\times10^{-11}\\) GeV⁻¹ for sufficiently light axions using the observed 95% interval and semiconvective stellar models. These test a particular coupling. The solar loss-law contour can also be used for mechanisms with other temperature dependences. [CAST final vacuum run](https://arxiv.org/abs/2406.16840) · [Globular-cluster stellar counts and mixing assumptions](https://arxiv.org/abs/2207.03102)"
+  }
+}
