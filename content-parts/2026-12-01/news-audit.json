@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-01",
+  "part": "news",
+  "window_start": "2026-11-30T08:06:02+01:00",
+  "cutoff": "2026-12-01T08:16:16+01:00",
+  "starting_part": "content-parts/2026-11-30/news.json",
+  "review_head": "b8401b2175b6a3acbd62435608c138a93efcbc88",
+  "checks": [
+    {
+      "field": "Mission and observatory results",
+      "review": "Checked Chandra’s release, frame dates and observing log, the published Tycho paper (full PDF, including Table 2 and §6), its author manuscript, and original spectroscopy. The final paper gives 2.83 ± 0.33 kpc in §6 and ±0.30 kpc in the conclusion, so uncertainty is rounded. Its adopted velocity depends on a shock model. ESA and ESO sites and the recent Euclid, Hera, BepiColombo and ESO archive stories were compared. Coverage is for institutional releases, without transient-alert follow-up.",
+      "sources": [
+        "https://www.chandra.si.edu/photo/2026/tycho/index.html",
+        "https://doi.org/10.3847/1538-4357/ae2268",
+        "https://arxiv.org/abs/2511.17763",
+        "https://doi.org/10.1086/156435",
+        "https://doi.org/10.1086/318408",
+        "https://www.esa.int/Science_Exploration/Space_Science",
+        "https://www.eso.org/public/news/"
+      ]
+    },
+    {
+      "field": "Particle and laboratory physics, awards, deaths and meetings",
+      "review": "Checked CERN, Fermilab, SLAC and ESO. Dated searches also covered ATLAS, CMS, LHCb, KEK, DESY, IceCube, KM3NeT, Auger and CTAO instrument news. CERN’s landing page lacked a complete article feed. DESY’s index surfaced in search, but could not be used as an exhaustive December feed. Read SLAC’s zirconium measurement account, Nature’s abstract, figure descriptions and extended data, and the 20 October Nature Photonics study’s abstract. Full Sun et al. methods and supplement could not be recovered. The beamtime dates were unverified. Checked UPR’s notice of Sudhir Malik’s 2027 APS mentoring award, AAS Solar Physics Division calls and KEK’s events list. The AAS obituary listing returned 403 on retry; unindexed community notices remain unchecked.",
+      "sources": [
+        "https://home.cern/news",
+        "https://news.fnal.gov/",
+        "https://atlas.cern/Updates/Press-Statement",
+        "https://desy.de/desy_latest_news/index_eng.html?year=2026",
+        "https://www.kek.jp/ja/conference",
+        "https://www6.slac.stanford.edu/news/2026-11-30-slac-team-reports-first-direct-measurement-shortest-ever-high-energy-x-ray-pulses",
+        "https://doi.org/10.1038/s41586-026-11245-5",
+        "https://doi.org/10.1038/s41566-026-02026-7",
+        "https://aas.org/obituaries",
+        "https://solarnews.aas.org/2026/call-for-nominations-for-the-hale-gonzalez-hernandez-and-harvey-prizes/",
+        "https://www.upr.edu/en/catedratico-de-fisica-del-rum-es-seleccionado-para-recibir-el-meenakshi-narain-mentoring-award-2027-de-la-american-physical-society/"
+      ]
+    },
+    {
+      "field": "Mathematics and AI-assisted science",
+      "review": "Read the overview and scope of Anthropic’s primary lattice manuscript, the formalization documentation, its stated departures from the written papers, and CIRG’s assessment. Public announcement at 15:01 Pacific on 30 November (00:01 CET on 1 December), earlier disclosure to some reviewers on 16 November. Manuscripts attributed to Anthropic, no journal status verified and no local Lean/Comparator run. Checked prior Axiom claim, Axiom’s issues, Sutherland’s MIT page, Clay Mathematics Institute, Google DeepMind news and Nature Communications’ short-peptide assembly paper (accepted PDF). No verified independent update to Monday’s Axiom story was selected. AMS’s news landing page was unavailable on retry.",
+      "sources": [
+        "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "https://github.com/anthropics/formal-math/blob/main/lattices/README.md",
+        "https://github.com/anthropics/formal-math/blob/main/lattices/docs/departures.md",
+        "https://x.com/AnthropicAI/status/2127538548119339339",
+        "https://vibemathlab.com/news/anthropic-post-quantum-ml-kem-announcement-2026-11",
+        "https://cirg.org/statements/1/",
+        "https://www.ibm.com/think/news/anthropic-claude-math-behind-quantum-safe-security",
+        "https://math.mit.edu/~drew/grh/",
+        "https://github.com/AxiomMath/erh-totally-real/issues",
+        "https://www.claymath.org/news/",
+        "https://www.ams.org/news",
+        "https://deepmind.google/blog/",
+        "https://doi.org/10.1038/s41467-026-79591-6"
+      ]
+    },
+    {
+      "field": "Biology and genetics",
+      "review": "Read the full peer-reviewed accepted manuscript by Bauer, Zali and colleagues. Checked genome-wide origin maps, the two yeast structures, mutational tests, protein binding, human complex comparison and explicit coverage limits of the sequence model. Crossref created the record at 09:52:19Z on 30 November.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80203-6",
+        "https://www.nature.com/articles/s41467-026-80203-6_reference.pdf",
+        "https://api.crossref.org/works/10.1038/s41467-026-80203-6"
+      ]
+    },
+    {
+      "field": "Chemistry",
+      "review": "Read Tang and colleagues’ full peer-reviewed accepted manuscript, including the structure table, spin-resonance and susceptibility measurements and two-day solid-state observation. Catch-up from 30 November: DOI metadata were already deposited by 06:45:54 UTC, before the previous cutoff of 07:06:02 UTC. Also checked Nature Catalysis on enzymatic ring expansion and the short-peptide assembly research.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79015-5",
+        "https://www.nature.com/articles/s41467-026-79015-5_reference.pdf",
+        "https://api.crossref.org/works/10.1038/s41467-026-79015-5",
+        "https://doi.org/10.1038/s41929-026-01640-6",
+        "https://doi.org/10.1038/s41467-026-79591-6"
+      ]
+    },
+    {
+      "field": "Geology and paleontology",
+      "review": "Read Oxford’s online accepted-article abstract and downloaded the original supplemental DOCX, including U–Pb dating, map/volume reconstruction, decarbonation estimates and model assumptions. Main accepted PDF returned 403 on two routes. Journal dates online publication to 30 November and gives no public time; Crossref record creation on 29 November is not evidence of earlier publication. Submission and acceptance dates unverified. Compared November’s independent Southern Ocean carbon-pump study and checked the fossil turtle report from Upparhatti as a separate paleontological lead.",
+      "sources": [
+        "https://doi.org/10.1093/nsr/nwag739",
+        "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag739/9137633#supplementary-data",
+        "https://api.crossref.org/works/10.1093/nsr/nwag739",
+        "https://doi.org/10.1038/s41561-026-02142-7",
+        "https://phys.org/news/2026-11-fossil-skull-india-species-ancient.html"
+      ]
+    },
+    {
+      "field": "Neuroscience",
+      "review": "Read the full Nature Communications study by Dion-Albert et al., particularly Figures 1–3, the secondary human analyses and limitations. The intervention produced different degrees of target cell loss in females and males. Human data were cross-sectional or postmortem. Publication is dated 30 November; its public release hour was unverified.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79439-z"
+      ]
+    },
+    {
+      "field": "Clinical medicine and AI",
+      "review": "Read RSNA’s official investigator interview, double-checked the study window, site denominators, percentage-point change, and the Sunday breast-imaging session listing. No public peer-reviewed manuscript, interval-cancer outcome or estimate of diagnostic equivalence was verified. Attendee-only presentation material was unavailable. Checked JAMA’s November online-first list including its complicated-UTI trial and accompanying clinical-outcomes editorial. Journal indexing and restricted conference materials limit same-day coverage.",
+      "sources": [
+        "https://dailybulletin.rsna.org/en/2026/mon/mon09",
+        "https://screenpoint-medical.com/rsna-2026",
+        "https://jamanetwork.com/journals/jama/newonline/2026/11",
+        "https://doi.org/10.1001/jama.2026.22301",
+        "https://doi.org/10.1001/jama.2026.22623"
+      ]
+    }
+  ],
+  "deduplication": "Read recent saved news, checked the report and parts archive for identifiers and story subjects, verified all previous complete part sets against assembled report fingerprints, and inspected the 1 December alerts section on the review head. The 1 December arxiv part was absent. The January Tycho study and November 4 X-ray experiment are older results linked to fresh institutional releases. No listing-day screening was undertaken.",
+  "status": "partial",
+  "news_count": 8
+}
