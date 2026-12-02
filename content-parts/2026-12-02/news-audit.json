@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-02",
+  "part": "news",
+  "status": "partial",
+  "timezone": "Europe/Berlin",
+  "previous_cutoff": "2026-12-01T08:16:16+01:00",
+  "cutoff": "2026-12-02T08:18:23+01:00",
+  "previous_part": "content-parts/2026-12-01/news.json",
+  "companion_parts_checked_on_main": "14109e5a0ee38b57de90a9276b58aa044728862b",
+  "provenance": [
+    "Both 2 December companion parts checked for overlap. Earlier reports and saved Science News parts checked for duplicates. All earlier completed sets had assembled sources with matching part fingerprints at the start of this run.",
+    "Catch-up reviewed on 2 December: SARAO page metadata dates its release to 2026-12-01T07:00:56Z, 15 minutes 20 seconds before the previous news cutoff. Announcement missed in the previous edition.",
+    "Date-only sources are identified by their online or announced calendar day. They do not establish an embargo-lift hour. Dates of historic data collection, conference presentations and earlier papers are specified when documented."
+  ],
+  "field_checks": [
+    {
+      "field": "Physics, astrophysics, facilities and the scientific community",
+      "checked": "ATLAS/CERN release and author manuscript, Fermilab, ESA/Euclid, ESO, NASA/Roman, SARAO, Chinese Academy of Sciences/Tianma, HAWC and IceCube, APS and University of Illinois prize notices. Searched for awards, deaths, meetings and laboratory or mission milestones.",
+      "selected": [
+        "ATLAS Higgs combination",
+        "SARAO/MeerKAT announcement"
+      ],
+      "dispositions": [
+        "HAWC galaxy-plane neutrino/gamma-ray analysis already covered on 22 September (2609.22577).",
+        "A departmental Yunes prize notice repeated the November award announcement. The Euclid comet item concerned a previously announced observation. The Roman notice previewed a later image release."
+      ],
+      "material_gaps": "A final refereed MeerKAT paper and dates covering the entire sample could not be verified using the observatory, author conference materials and bibliographic searches."
+    },
+    {
+      "field": "Mathematics",
+      "checked": "Clay mathematical news, AxiomMath source README, dated GitHub commit and Faltings and Weil source declarations, LeanEval formalization evaluation, independent assessment of the earlier Faltings formalization.",
+      "selected": [
+        "LeanEval proof files"
+      ],
+      "material_gaps": "No independent run of all eleven projects or dated record of benchmark acceptance for all eleven verified."
+    },
+    {
+      "field": "AI-assisted science",
+      "checked": "Checked DeepMind and AI-assisted mathematics leads and the accepted npj Computational Materials paper on a machine-learned Fe–N–H interatomic potential. Looked at the methods and author code documentation behind the mathematics entry.",
+      "references": [
+        "https://doi.org/10.1038/s41524-026-02393-3",
+        "https://lean-lang.org/eval/"
+      ]
+    },
+    {
+      "field": "Biology and genetics",
+      "checked": "New Phytologist Viewpoint and cited 2010 living-liverwort experiment, Algoma University, and Communications Biology study of genome instability in Bloom syndrome cell models.",
+      "references": [
+        "https://doi.org/10.1038/s42003-026-11350-1",
+        "https://doi.org/10.1111/nph.71775"
+      ]
+    },
+    {
+      "field": "Chemistry",
+      "checked": "Nature Communications accepted manuscript on irradiated copper oxide (including phase fractions, micrographs, gas analysis and simulation limitations). Also checked Communications Chemistry electrochemical conversion and Nature Communications vesicle research.",
+      "references": [
+        "https://doi.org/10.1038/s41467-026-79589-0",
+        "https://doi.org/10.1038/s42004-026-02291-1",
+        "https://doi.org/10.1038/s41467-026-79496-4"
+      ]
+    },
+    {
+      "field": "Geology and palaeontology",
+      "checked": "Emory University illustrated account of Corral Bluffs, journal DOI and GeoScienceWorld landing page, university-supplied publication metadata, and the New Phytologist fossil evidence table.",
+      "material_gaps": "GeoScienceWorld article retrieval failed; author and institutional material used after trying alternate routes. Exact publication date is attributed to Emory’s distributed release."
+    },
+    {
+      "field": "Neuroscience",
+      "checked": "Searched Nature Neuroscience, Nature Communications and Nature research on neurons, brain imaging and recent results, and meeting coverage from RSNA. Followed a highlight to its earlier Nature paper. No standalone neuroscience item selected.",
+      "references": [
+        "https://doi.org/10.1038/s41586-026-11190-3",
+        "https://www.nature.com/subjects/neuronal-cell-fate-and-cell-lineage"
+      ]
+    },
+    {
+      "field": "Medicine",
+      "checked": "JAMA Network Open BETTER trial, including recruitment sites, randomized arms, endpoint and complete primary and post hoc results, and study registration. Also reviewed RSNA meeting material.",
+      "references": [
+        "https://doi.org/10.1001/jamanetworkopen.2026.46620",
+        "https://clinicaltrials.gov/study/NCT04118595"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "title": "ATLAS measures the inclusive Higgs rate to about 5% with its final Run 2 combination",
+      "evidence": "ATLAS collaboration announcement 2026-12-01 and full 2026-08-07 preprint, including conclusions and uncertainty breakdown. 2015–2018 observations and 2022-07-04 peer-reviewed comparison. Journal publication of the new manuscript not verified.",
+      "sources": [
+        "https://atlas.cern/Updates/Briefing/Higgs-Run2-Portrait",
+        "https://arxiv.org/abs/2608.07332",
+        "https://doi.org/10.1038/s41586-022-04893-w"
+      ]
+    },
+    {
+      "title": "MeerKAT finds no credible narrowband transmitter in 18 galaxy clusters",
+      "evidence": "Official SARAO announcement, author's earlier conference abstract (July–September 2023 observations) and 2025-12-25 conference archive. Final sample numbers from SARAO.",
+      "sources": [
+        "https://www.sarao.ac.za/news/breakthrough-listen-searches-for-alien-technology-among-trillions-of-stars/",
+        "https://tps2025.conf.tw/site/order/1600/PaperPreview3.aspx?pid=0133",
+        "https://doi.org/10.5281/zenodo.18056646"
+      ]
+    },
+    {
+      "title": "Eleven classical theorems get a public set of Lean proof files",
+      "evidence": "Public code release at 2026-12-01T20:08:51Z, commit 0d9be0a3aaad5d3c5479e7ea883224f9e040e07c. Read pinned repository documentation and sample theorem declarations. Code not executed. Independent November assessment refers to the earlier Faltings release.",
+      "sources": [
+        "https://github.com/AxiomMath/LeanEval-solutions/tree/0d9be0a3aaad5d3c5479e7ea883224f9e040e07c",
+        "https://doi.org/10.4171/JEMS/220",
+        "https://lean-lang.org/eval/",
+        "https://aiprovedwhat.com/episodes/ax09-faltings-theorem-lean/"
+      ]
+    },
+    {
+      "title": "The solvent determines whether laser-treated copper oxide becomes metallic copper",
+      "evidence": "Peer-reviewed accepted manuscript and full experimental results. Received 2026-03-26, accepted 2026-10-21, published online 2026-12-01. Fig. 5b gives the two XRD metallic Cu fractions after eight minutes.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79589-0"
+      ]
+    },
+    {
+      "title": "Fossils leave open whether the first land plants needed fungal partners",
+      "evidence": "Peer-reviewed Viewpoint, published online 2026-12-01, full text including Table 1 and discussion. Primary 2010-11-02 living-liverwort experiment checked at abstract level.",
+      "sources": [
+        "https://doi.org/10.1111/nph.71775",
+        "https://algomau.ca/news/algoma-universitys-international-collaboration-challenges-a-long-standing-hypothesis-on-the-evolution-of-terrestrial-plants/",
+        "https://doi.org/10.1038/ncomms1105"
+      ]
+    },
+    {
+      "title": "Colorado burrows and nests record behaviour across the end-Cretaceous extinction",
+      "evidence": "Illustrated 2026-12-01 account by Emory with researchers’ interpretations. Its distributed release dates the journal paper 2026-11-01. Journal full text unavailable.",
+      "sources": [
+        "https://news.emory.edu/features/2026/12/how-life-recovered-from-worst-one-day-disaster-trace-fossils",
+        "https://doi.org/10.24872/rmgjournal.61.2.85"
+      ]
+    },
+    {
+      "title": "A randomized trial finds no clear six-month pain benefit from a video or nurse follow-up",
+      "evidence": "Full peer-reviewed article including methods, outcomes and limitations. Trial 2020-02-02 through 2023-06-20, accepted 2026-09-01, published 2026-12-01. No manuscript-submission date verified.",
+      "sources": [
+        "https://doi.org/10.1001/jamanetworkopen.2026.46620",
+        "https://clinicaltrials.gov/study/NCT04118595",
+        "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857181"
+      ]
+    }
+  ],
+  "coverage": "Partial coverage from 2026-12-01T08:16:16+01:00 through 2026-12-02T08:18:23+01:00 (Europe/Berlin). Seven stories. Compared the 2 December arxiv and alerts parts on main and the earlier archive. Reviewed ATLAS, observatory, laboratory, mission and scientific-community sources, with separate searches in mathematics, AI-assisted science, biology/genetics, chemistry, geology/palaeontology, neuroscience and medicine. Catch-up: SARAO posted its MeerKAT announcement at 08:00:56 CET on 1 December, before the previous cutoff. Some journals give an online publication date without a public release hour. No published full survey paper or complete observing log was verified for MeerKAT; the Colorado fossil journal full text was inaccessible, and LeanEval acceptance of all eleven proofs was unverified. These gaps remain open. Field checks and evidence by story are in the dated news-audit.json."
+}
