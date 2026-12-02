@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-02",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-02T08:11:24+01:00",
+  "coverage": "UTC listing batch of 2 December 2026. All seven tracked categories, six astrophysics subsets and relevant cross-lists were screened. 305 unique titles and abstracts screened in two passes, 6 selected papers read in full, zero unresolved high-priority candidates. Complete dated listings agreed by section and identifier. Screening audit: https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-02/arxiv-screening.json",
+  "topics": [
+    "Astrophysical neutrinos",
+    "Neutrino flavor",
+    "Meson cooling",
+    "Ultrahigh-energy cosmic rays",
+    "Gamma rays",
+    "Electromagnetic cascades",
+    "Multimessenger astrophysics",
+    "Cosmic rays",
+    "Air showers",
+    "Hadronic interactions",
+    "Composition",
+    "Particle acceleration",
+    "Particle energy losses",
+    "Intergalactic medium",
+    "Cosmology",
+    "Seyfert galaxies",
+    "Dark matter",
+    "Supernova neutrinos",
+    "Particle interactions"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-02406",
+      "arxiv": "2612.02406",
+      "title": "Measuring the flavor composition of high-energy astrophysical neutrino sources",
+      "authors": "Mauricio Bustamante",
+      "primary_category": "astro-ph.HE",
+      "label": "Point-source flavor forecast",
+      "teaser": "A repeat of the 2014–15 TXS flare could distinguish neutron decay from pion decay in an eight-detector network.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Neutrino flavor",
+        "Meson cooling"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-02?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-02",
+        "submitted_utc": "2026-12-01T18:46:39+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.02406v1",
+        "current_version_history": "https://arxiv.org/abs/2612.02406",
+        "version_history_evidence": "[v1] Tue, 1 Dec 2026 18:46:39 UTC (4,100 KB)",
+        "full_text": "https://arxiv.org/pdf/2612.02406v1",
+        "pdf_sha256": "a7b9933e6f76e86931ae72ffca09f5cf0678af8c1c78e94a51b9901920b0daae",
+        "reviewed_material": "Secs. II–VII, Table II, Figs. 1–10 and Apps. A–F, including response uncertainties and the pion, muon and kaon cooling model.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/astro-ph/0507599",
+          "https://arxiv.org/pdf/2509.15421",
+          "https://arxiv.org/pdf/2510.24957",
+          "https://arxiv.org/pdf/2611.34797"
+        ],
+        "publication_status": "Preprint.",
+        "shared_inputs": "Both papers use IceCube observations of Seyfert galaxies. Their distinct forecasts concern flavor composition and luminosity calibration."
+      }
+    },
+    {
+      "id": "arxiv-2612-02225",
+      "arxiv": "2612.02225",
+      "title": "Line-of-sight cascade origin of very-high-energy emission from 3C 273",
+      "authors": "Koichiro Yasuda, Warren Essey, Yoshiyuki Inoue, Alexander Kusenko, Soebur Razzaque",
+      "primary_category": "astro-ph.HE",
+      "label": "Cosmic-ray propagation model",
+      "teaser": "Protons escaping the quasar can regenerate its TeV spectrum along a sufficiently weakly magnetized line of sight.",
+      "tags": [
+        "Ultrahigh-energy cosmic rays",
+        "Gamma rays",
+        "Electromagnetic cascades",
+        "Multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-02?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-02",
+        "submitted_utc": "2026-12-01T17:05:06+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.02225v1",
+        "current_version_history": "https://arxiv.org/abs/2612.02225",
+        "version_history_evidence": "[v1] Tue, 1 Dec 2026 17:05:06 UTC (465 KB)",
+        "full_text": "https://arxiv.org/pdf/2612.02225v1",
+        "pdf_sha256": "097d5d374831de1d7879043e5c469990eb984cf3ad97d334371dc4a9b1f15388",
+        "reviewed_material": "Secs. 2–10, source and propagation equations, Figs. 1–11 and Tables 1–7, including confinement, beaming and field-dependent angular and time delays.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/1011.6340",
+          "https://indico.cern.ch/event/1258933/contributions/6491204/attachments/3104111/5500883/Benbow_ICRC2025.pdf",
+          "https://arxiv.org/pdf/1504.00577",
+          "https://arxiv.org/pdf/2511.04433"
+        ],
+        "publication_status": "Preprint prepared for JCAP."
+      }
+    },
+    {
+      "id": "arxiv-2612-02352",
+      "arxiv": "2612.02352",
+      "title": "Measuring the Lateral Distribution of Muons in Air Showers with IceTop",
+      "authors": "Lincoln Draper, Dennis Soldin (for the IceCube Collaboration)",
+      "primary_category": "astro-ph.HE",
+      "label": "Air-shower reconstruction and pilot data",
+      "teaser": "A four-day IceTop sample tests how well individual showers reveal the radial distribution of GeV muons.",
+      "tags": [
+        "Cosmic rays",
+        "Air showers",
+        "Hadronic interactions",
+        "Composition"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-02?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-02",
+        "submitted_utc": "2026-12-01T18:11:11+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.02352v1",
+        "current_version_history": "https://arxiv.org/abs/2612.02352",
+        "version_history_evidence": "[v1] Tue, 1 Dec 2026 18:11:11 UTC (11,201 KB)",
+        "full_text": "https://arxiv.org/pdf/2612.02352v1",
+        "pdf_sha256": "0f01cec63a461eac5c608b389c208eb15abb68206d4b01385da286dc81c40ab3",
+        "reviewed_material": "Secs. 1–6, Eqs. 1–2 and Figs. 1–5, including statistical-only data comparisons and the simulation assumptions.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/astro-ph/0004233",
+          "https://arxiv.org/pdf/2201.12635",
+          "https://pos.sissa.it/501/424/pdf"
+        ],
+        "publication_status": "Conference proceeding presented at ISVHECRI, 5–10 July 2026."
+      }
+    },
+    {
+      "id": "arxiv-2612-00621",
+      "arxiv": "2612.00621",
+      "title": "Cosmic Rays from High-z Massive Halos",
+      "authors": "Zhi-Qiu Huang, Yutaka Ohira",
+      "primary_category": "astro-ph.HE",
+      "label": "Particle acceleration and energy-loss model",
+      "teaser": "Escape from a photoionized precursor decides which protons from early halos ever reach intergalactic gas.",
+      "tags": [
+        "Particle acceleration",
+        "Cosmic rays",
+        "Particle energy losses",
+        "Intergalactic medium"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-02?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-02",
+        "submitted_utc": "2026-12-01T00:34:00+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.00621v1",
+        "current_version_history": "https://arxiv.org/abs/2612.00621",
+        "version_history_evidence": "[v1] Tue, 1 Dec 2026 00:34:00 UTC (2,020 KB)",
+        "full_text": "https://arxiv.org/pdf/2612.00621v1",
+        "pdf_sha256": "598ed727061ca028e21c35714e3e32301d2c576f1c5d89e3779808efa38dbf0e",
+        "reviewed_material": "Secs. 2–6, Eqs. 1–40 and Figs. 1–10. Numerical evaluation of the symbolic Eq. 16 checked against the printed coefficient.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/1812.02950",
+          "https://arxiv.org/pdf/1509.08408",
+          "https://arxiv.org/pdf/2611.15858"
+        ],
+        "publication_status": "Preprint submitted to The Astrophysical Journal."
+      }
+    },
+    {
+      "id": "arxiv-2612-00166",
+      "arxiv": "2612.00166",
+      "title": "Cosmic Distances from Neutrino Spectra",
+      "authors": "Gonzalo Herrera",
+      "primary_category": "astro-ph.CO",
+      "label": "Neutrino distance-ladder proposal",
+      "teaser": "A moving proton cutoff connects Seyfert neutrino hardness to luminosity, with a calibration tested on two galaxies.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Particle acceleration",
+        "Cosmology",
+        "Seyfert galaxies"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/astro-ph.CO/2026-12-02?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-02",
+        "submitted_utc": "2026-11-30T19:00:55+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.00166v1",
+        "current_version_history": "https://arxiv.org/abs/2612.00166",
+        "version_history_evidence": "[v1] Mon, 30 Nov 2026 19:00:55 UTC (330 KB)",
+        "full_text": "https://arxiv.org/pdf/2612.00166v1",
+        "pdf_sha256": "9e0b41c047513e8ea598eaa39a0b0a45c65c3bd95d4bff54036b046058ce803b",
+        "reviewed_material": "Main analysis, Figs. 1–4, supplemental sections S1–S7, Figs. S1–S3, Tables S1–S4, and mock coverage tests.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/2406.06684",
+          "https://arxiv.org/pdf/2602.20145",
+          "https://arxiv.org/pdf/2608.00923",
+          "https://arxiv.org/pdf/2610.12577"
+        ],
+        "publication_status": "Preprint, Fermilab report FERMILAB-PUB-26-0846-T.",
+        "shared_inputs": "Both papers use IceCube observations of Seyfert galaxies. Their distinct forecasts concern flavor composition and luminosity calibration."
+      }
+    },
+    {
+      "id": "arxiv-2612-01000",
+      "arxiv": "2612.01000",
+      "title": "Supernova 1987A strongly constrains light dark matter-nucleon scattering",
+      "authors": "Jayden L. Newstead",
+      "primary_category": "hep-ph",
+      "label": "Supernova cooling constraint",
+      "teaser": "Pion capture connects the 1987 neutrino burst to a band of MeV dark-matter scattering cross sections.",
+      "tags": [
+        "Dark matter",
+        "Supernova neutrinos",
+        "Particle interactions"
+      ],
+      "source_audit": {
+        "listing": "https://arxiv.org/catchup/hep-ph/2026-12-02?abs=%54rue&",
+        "listing_section": "New submissions",
+        "first_announced_utc_date": "2026-12-02",
+        "submitted_utc": "2026-12-01T05:27:29+00:00",
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.01000v1",
+        "current_version_history": "https://arxiv.org/abs/2612.01000",
+        "version_history_evidence": "[v1] Tue, 1 Dec 2026 05:27:29 UTC (74 KB)",
+        "full_text": "https://arxiv.org/pdf/2612.01000v1",
+        "pdf_sha256": "b3c7241964dc565b1c99fcacf2434c9e3c35e15acff127ae2f01aa3837d63edf",
+        "reviewed_material": "Secs. I–IV, Eqs. 1–14 and Fig. 1, including the production and estimated trapping boundaries.",
+        "historical_primary_full_texts": [
+          "https://arxiv.org/pdf/2010.02943",
+          "https://arxiv.org/pdf/1907.05020",
+          "https://arxiv.org/pdf/2408.12144"
+        ],
+        "publication_status": "Preprint."
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-02",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 124,
+      "hep-ph": 45,
+      "hep-ex": 3,
+      "hep-th": 47,
+      "gr-qc": 32,
+      "nucl-ex": 2,
+      "nucl-th": 9
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 24,
+      "astro-ph.CO": 19
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-02?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-02?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-02?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-th/2026-12-02?abs=%54rue&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-02?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-02?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-02?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-02?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-02?abs=%54rue&"
+    ],
+    "verified_at": "2026-12-02T08:11:24+01:00",
+    "confirmation_sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-02?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-02?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-02?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-th/2026-12-02?abs=%46alse&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-02?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-02?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-02?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-02?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-02?abs=%46alse&"
+    ],
+    "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-02/arxiv-screening.json",
+    "screening_counts": {
+      "unique_listing_ids": 465,
+      "unique_titles_and_abstracts_screened": 305,
+      "second_pass_screened": 305,
+      "unique_first_announcements_confirmed": 288,
+      "replacement_only_excluded": 160,
+      "older_crosslists_excluded": 17,
+      "selected": 6,
+      "selected_full_text_read": 6,
+      "unresolved_high_priority": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 4,
+        "astro-ph.CO": 1,
+        "hep-ph": 1
+      }
+    }
+  },
+  "source_audit": {
+    "edition_date": "2026-12-02",
+    "source_check_cutoff": "2026-12-02T08:11:24+01:00",
+    "time_zone": "Europe/Berlin",
+    "screening_counts": {
+      "unique_listing_ids": 465,
+      "unique_titles_and_abstracts_screened": 305,
+      "second_pass_screened": 305,
+      "unique_first_announcements_confirmed": 288,
+      "replacement_only_excluded": 160,
+      "older_crosslists_excluded": 17,
+      "selected": 6,
+      "selected_full_text_read": 6,
+      "unresolved_high_priority": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 4,
+        "astro-ph.CO": 1,
+        "hep-ph": 1
+      }
+    },
+    "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-02/arxiv-screening.json",
+    "listing_verification": "All parsed totals equal the displayed New submissions counts. Full and compact dated views agree on every section and ID. Smaller cached views add no IDs.",
+    "revision_provenance": "Original 2 December 2026 part. All highlighted texts are v1, no retrospective substitutions.",
+    "coverage_gaps": [],
+    "shared_inputs": "Six distinct papers. The two Seyfert neutrino forecasts share source data and report separate conditional analyses, not independent observations.",
+    "distinct_highlighted_analyses": 6,
+    "correlated_inputs": [
+      [
+        "2612.02406",
+        "2612.00166"
+      ]
+    ],
+    "result_types": {
+      "detector_forecast": 1,
+      "propagation_or_acceleration_model": 2,
+      "air_shower_reconstruction_with_pilot_data": 1,
+      "distance_calibration_proposal_with_forecasts": 1,
+      "historical_burst_cooling_constraint": 1
+    }
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-02406 -->\n#### Measuring the flavor composition of high-energy astrophysical neutrino sources\n\n**Mauricio Bustamante.** Point-source flavor forecast. Submitted 1 December 2026 at 18:46 UTC. First announced 2 December 2026 in astro-ph.HE. Preprint. [arXiv 2612.02406v1](https://arxiv.org/abs/2612.02406v1) · [Full text](https://arxiv.org/pdf/2612.02406v1)\n\nCan the neutrinos from one galaxy reveal whether its muons decay or cool first? At production, an ordinary charged-pion decay chain yields one electron-flavor neutrino for every two muon-flavor neutrinos, counting antiparticles. If muons cool before decay, only the prompt muon flavor survives at high energy. Neutron beta decay instead supplies electron antineutrinos. After oscillations average out, the predicted muon fractions at Earth are about 0.34, 0.41 and 0.22, respectively. Distinguishing the first two requires particular precision.\n\nBustamante folds source spectra through the track, shower and double-cascade responses of eight existing or proposed telescopes. For a repeat of the 158-day TXS 0506+056 excess in 2014–15, the input spectrum has index 2.2. The published muon-flavor fluence of \\(E^2 dN/dE=2.2\\times10^{-4}\\) TeV cm⁻² at 100 TeV is rescaled by 0.64 to reproduce the 13 fitted IceCube events with the public response. If pion decay is the truth, the eight-detector forecast gives a 68% interval of **0.25–0.43 for the muon fraction at Earth**. The median experiment rejects pure neutron decay at nominal 95% confidence. Separating pure muon damping at the same confidence takes about four times the fluence. The completed IceCube, ARCA and Baikal-GVD combination alone cannot distinguish either alternative at 95% for the historical flare.\n\nFor the much softer NGC 1068 spectrum (index 3.4), ten years per instrument yield roughly 750 source tracks but fewer than 40 source showers across the network. The atmospheric background makes those showers particularly difficult to identify. Pure neutron decay becomes distinguishable at 95% if most water arrays select showers down to a few TeV, or if four Seyferts share one composition and are fitted together. The lowered-threshold scenario assumes continued atmospheric-muon rejection. The largest detector uncertainty is the angular resolution of showers in HUNT. A cooled-source calculation also includes pion and kaon decays, with 0.1 charged kaons injected per charged pion. Muons cool first, so a change of flavor with energy helps distinguish cooling from intrinsic curvature in the spectrum.\n\nThese are median Poisson-likelihood forecasts for known source positions and time windows. The fit profiles source flux, spectral index (1–5) and 55 atmospheric, diffuse-flux and detector nuisance parameters, using Gaussian penalties or bounded ranges. It fixes oscillation parameters to the normal-ordering NuFIT 6.1 best fit. Inferring the source electron fraction further assumes zero tau flavor at production. The nominal confidence contours use a large-sample approximation whose coverage near the flavor-triangle boundaries has yet to be verified.\n\n##### History\n\nKashti and Waxman showed that charged-pion and muon energy losses produce a gradual flavor transition across one to two decades in neutrino energy. Blanco and colleagues later proposed that a field of order 10⁷ G in NGC 1068 could soften its spectrum by cooling muons and pions. Bustamante tests whether an experiment could distinguish that explanation: even the combined network has little field sensitivity for the soft, steady source. A hard flare puts a larger share of its showers above threshold during a much shorter background exposure. [Kashti & Waxman](https://arxiv.org/abs/astro-ph/0507599) · [Blanco et al.](https://arxiv.org/abs/2509.15421)\n\nIceCube’s 11.4-year starting-event measurement found a diffuse best-fit flavor ratio at Earth of 0.30 : 0.37 : 0.33. With a broken-power-law flux, zero source tau fraction and normal ordering, its **Bayesian** 95% interval for the population’s source electron fraction was 0–0.82. A recent Galactic-plane forecast used several of the same detector responses. The present analysis changes the observable to one identified source and treats its local background and, for a flare, its duration. The population result cannot determine which mechanism operates in TXS 0506+056 or NGC 1068. [IceCube diffuse measurement](https://arxiv.org/abs/2510.24957) · [Galactic-plane forecast](https://arxiv.org/abs/2611.34797)\n\n<!-- paper:arxiv-2612-02225 -->\n#### Line-of-sight cascade origin of very-high-energy emission from 3C 273\n\n**Koichiro Yasuda, Warren Essey, Yoshiyuki Inoue, Alexander Kusenko, Soebur Razzaque.** Cosmic-ray propagation model. Submitted 1 December 2026 at 17:05 UTC. First announced 2 December 2026 in astro-ph.HE. Preprint prepared for JCAP. [arXiv 2612.02225v1](https://arxiv.org/abs/2612.02225v1) · [Full text](https://arxiv.org/pdf/2612.02225v1)\n\nThe GeV spectrum of 3C 273 falls steeply, yet VERITAS reported photons well above its extrapolation. Its preliminary conference result above 350 GeV reached 4.9σ after trials, with photon index 2.45 ± 0.44 over 0.225–4 TeV. Yasuda and colleagues ask whether the quasar could launch a beam of protons whose observable photons are produced much closer to Earth.\n\nThey fit the core spectrum with AM3, using interferometric radii of 0.12 pc for the broad-line region and 0.567 ± 0.106 pc for the hot dust. The fiducial emitting region sits 1 pc from the black hole and has a comoving field of 0.156 G and bulk Lorentz and Doppler factors of 15. Outside the dust ring, the target radiation is dilute enough for protons to escape. CRPropa then propagates them over 652 comoving Mpc. Bethe–Heitler pair production on the microwave background feeds an electromagnetic cascade. At 10¹⁹ eV a proton transfers about 37% of its energy to pairs along this path.\n\nWith an injected proton index of 2 above 1.2 GeV and comoving exponential cutoffs of 10¹⁷, 10¹⁸ and 9.6 × 10¹⁸ eV, the light-crossing escape model releases 99.6%, 98.7% and 97.7% of the proton energy. The respective **one-sided proton powers** fitting the TeV data are 1.2 × 10⁴⁴, 1.5 × 10⁴³ and 6.1 × 10⁴² erg s⁻¹. For the middle cutoff, Bohm diffusion plus advection raises the required power to 1.1 × 10⁴⁴ erg s⁻¹. These are fitted benchmarks. The paper’s ceiling on proton power is set by requiring the modeled core emission to stay within the error bar of the 0.5 TeV point while holding the electron model fixed. It has no assigned statistical confidence level.\n\nA testable prediction is a secondary component extending to about 10 TeV, where primary photons from the quasar are strongly attenuated. In a homogeneous turbulent intergalactic field with coherence length 1.07 Mpc, the model at 10⁻¹⁵ G gives a 1 TeV median delay of 26 years and retains 96% of the flux within 0.1°. A tangled radio lobe or magnetized foreground filament could deflect the proton beam enough to remove the point-source signal. The fit uses digitized preliminary TeV data and largely non-simultaneous lower-energy data. A steeper proton spectrum raises its energy cost, and the calculation omits the photodisintegration of heavier nuclei. The observations establish neither a proton beam nor a field strength on this sightline.\n\n##### History\n\nEssey and colleagues had already reproduced three hard-TeV blazar spectra with secondary photons generated along the line of sight. Their calculation prescribed the escaping cosmic-ray beam. The VERITAS result for 3C 273 brought a different problem into focus: a quasar with bright internal radiation fields must first allow the requisite protons out without already overproducing the core emission. Coupling escape and propagation is the advance here. [Essey et al.](https://arxiv.org/abs/1011.6340) · [VERITAS discovery presentation, slides 6–10](https://indico.cern.ch/event/1258933/contributions/6491204/attachments/3104111/5500883/Benbow_ICRC2025.pdf)\n\nThere is a competing site for the same TeV photons. Fermi observations by Meyer and colleagues restricted inverse-Compton emission from the resolved large-scale knots. Tavecchio subsequently modeled the two brightest knots with shear-accelerated electrons scattering local synchrotron light. The knots and the core are too close on the sky for current Cherenkov telescopes to separate. A hard extension well past the source’s photon horizon would favor regeneration in transit. A rapid decline of the entire component would challenge it, particularly if proton passage through the radio lobes smooths the signal over many years. [Meyer et al.](https://arxiv.org/abs/1504.00577) · [Tavecchio’s knot model](https://arxiv.org/abs/2511.04433)\n\n<!-- paper:arxiv-2612-02352 -->\n#### Measuring the Lateral Distribution of Muons in Air Showers with IceTop\n\n**Lincoln Draper, Dennis Soldin (for the IceCube Collaboration).** Air-shower reconstruction and pilot data. Submitted 1 December 2026 at 18:11 UTC. First announced 2 December 2026 in astro-ph.HE. Conference proceeding presented at ISVHECRI, 5–10 July 2026. [arXiv 2612.02352v1](https://arxiv.org/abs/2612.02352v1) · [Full text](https://arxiv.org/pdf/2612.02352v1)\n\nMuons carry information about the charged pions and kaons produced in an air shower. Their density as a function of distance from the shower axis can distinguish interaction models whose predictions for the total muon count overlap. Draper and Soldin test whether IceTop’s ice-Cherenkov tanks can recover the *shape* of that distribution for individual showers even though the same tanks also register electromagnetic particles.\n\nThe fit uses both coincident signals in neighboring tanks and single-tank signals, the latter especially valuable far from the core. An electromagnetic lateral distribution is normalized at 125 m and a modified Greisen muon distribution at 550 m. The outer muon slope is free, while the inner slope depends on reconstructed shower size. The comparison uses 4.1 days of livetime, about 1% of the 2012 IceTop sample, over approximately 2.5–100 PeV and zenith angles below 45°. CORSIKA showers for proton, helium, oxygen and iron were simulated with Sibyll 2.1, EPOS-LHC and QGSJet-II-04, weighted to the H4a flux and propagated through the detector with 2012 snow depths.\n\nIn simulation the energy resolution is better than 0.1 in log₁₀(E) above 2.5 PeV, and the zenith-angle resolution is better than 0.4° above 10 PeV. At fixed primary species the predicted muon profiles change differently with zenith angle. For example, averaging all angles nearly hides the difference between the two post-LHC models for iron, whereas separating inclined showers reveals a slope difference. Figures 4 and 5 compare reconstructed data and simulations: the pilot sample’s statistical band is too wide to identify a preferred model or infer a mass composition. Simulated events also omit accidental single-tank hits. This is a validation with real data of an observable that could be used in a larger composition analysis.\n\n##### History\n\nKASCADE used detectors with different shielding thresholds to separate electron and muon distributions. Integrating the measured muon profile only from 40 to 200 m reduced the extrapolation error in its shower-size estimator. IceTop’s later three-year ensemble measurement reached farther out, reporting GeV muon densities at 600 m for 2.5–40 PeV primaries and at 800 m for 9–120 PeV. With the tested composition models, both post-LHC generators tended to predict more muons than those data contained. That finding is energy- and detector-dependent. [KASCADE lateral distributions](https://arxiv.org/abs/astro-ph/0004233) · [IceTop three-year measurement](https://arxiv.org/abs/2201.12635)\n\nAn IceCube study presented at ICRC 2025 had already demonstrated the two-component reconstruction on simulated showers. The new proceeding applies it to measured tank signals and compares the radial shape in three zenith bins. Its advantage is access to the shape and the electromagnetic energy proxy in the *same* event. Its small verification sample cannot update the earlier ensemble constraint on hadronic models. [ICRC 2025 simulation study](https://pos.sissa.it/501/424/)\n\n<!-- paper:arxiv-2612-00621 -->\n#### Cosmic Rays from High-z Massive Halos\n\n**Zhi-Qiu Huang, Yutaka Ohira.** Particle acceleration and energy-loss model. Submitted 1 December 2026 at 00:34 UTC. First announced 2 December 2026 in astro-ph.HE. Preprint submitted to The Astrophysical Journal. [arXiv 2612.00621v1](https://arxiv.org/abs/2612.00621v1) · [Full text](https://arxiv.org/pdf/2612.00621v1)\n\nA shock can accelerate many protons and still heat very little intergalactic gas. Huang and Ohira calculate which particles escape from quasi-steady accretion shocks at the virial radii of massive dark-matter halos before reionization. They require a shock speed of about 220 km s⁻¹ to photoionize the upstream gas. Outside that ionized layer, the magnetic fluctuations needed to scatter particles cease. Balancing acceleration, escape and energy losses selects the particles that can actually reach the intergalactic medium.\n\nFor a halo at the critical mass at redshift 8, with 1% of the downstream shock energy density in turbulent magnetic fields, the predicted proton cutoff is **about 10 GeV** for scattering in small-scale Weibel turbulence. The optimistic Bohm diffusion prescription gives **about 1 PeV** for the same shock. Escape across the precursor sets both cutoffs. The corresponding electron cutoffs are about 1 and 100 GeV, with inverse-Compton losses on the cosmic microwave background setting the scale. These alternative transport laws illustrate a physical uncertainty of five orders of magnitude in the proton energy.\n\nLow-energy protons are swept downstream before they can cross the precursor. Those that escape efficiently deposit little heat by binary collisions in the diffuse gas. One numerical detail matters for reproducing this argument: the symbolic proton–proton loss time in Eq. (16), evaluated with the paper’s inelasticity 0.5, cross section 30 mb, density 1 cm⁻³ and speed near light, gives **2.2 × 10¹⁵ s**. The printed coefficient is 6.7 × 10²⁵ s. The lower intergalactic density still makes the corrected hadronic loss time much longer than the cosmic age at redshift 8. The effect of collective plasma heating remains unquantified.\n\nInverse-Compton X-rays provide another path for the shock energy. For a 2 × 10¹² solar-mass halo near redshift 10, putting 1% of the shock power into electrons and all their radiation into 0.7 keV photons gives an optimistic local temperature rise near 1 K, within a mean free path of about 8.5 Mpc. This is a local energy-budget estimate. The number of such halos, the electron efficiency, the emergent spectrum and its absorption all affect the observable signal.\n\n##### History\n\nOhira and Murase had already considered cosmological accretion shocks in weak primordial fields. For their smaller, slower shocks near or below redshift 10, Coulomb losses restricted protons to hundreds of keV, and only electrons escaped without severe losses. The new calculation selects massive halos fast enough to ionize their own upstream gas. Its conclusion that energetic protons can escape follows from changing the accelerator environment. [Ohira & Murase](https://arxiv.org/abs/1812.02950)\n\nSazonov and Sunyaev estimated that primordial supernova remnants releasing protons below about 30 MeV could preheat the gas by 10–100 K at redshift 15. More recently, Pagano and colleagues found that almost all of the collisional heating in their galaxy-population calculation came from injected protons below about 40 MeV. The present paper asks whether halo accretion shocks can *supply* that low-energy population. In its fiducial model the useful particles remain trapped. The supernova estimates address different sources and escape histories. [Sazonov & Sunyaev](https://arxiv.org/abs/1509.08408) · [Pagano et al.](https://arxiv.org/abs/2611.15858)\n\n<!-- paper:arxiv-2612-00166 -->\n#### Cosmic Distances from Neutrino Spectra\n\n**Gonzalo Herrera.** Neutrino distance-ladder proposal. Submitted 30 November 2026 at 19:00 UTC. First announced 2 December 2026 in astro-ph.CO. Preprint, Fermilab report FERMILAB-PUB-26-0846-T. [arXiv 2612.00166v1](https://arxiv.org/abs/2612.00166v1) · [Full text](https://arxiv.org/pdf/2612.00166v1)\n\nCould the neutrino spectrum of a Seyfert galaxy tell us its distance? In Herrera’s corona model the detector samples the falling side of a neutrino spectrum. If protons reach a higher maximum energy, their pion-decay neutrinos have a higher cutoff: the 1–100 TeV muon-neutrino band becomes both brighter and harder. Proton loading also controls the luminosity, so sources with identical spectral shapes can have different intrinsic powers.\n\nThe model balances stochastic acceleration against photomeson, Bethe–Heitler, proton–proton and synchrotron losses, diffusion and infall. Each modeled spectrum is folded through the same reference IceCube effective area. Of 600 trial populations, 250 pass both the visibility and soft-spectrum requirements. The index-only relation has a median slope of −3.1 dex in luminosity per unit spectral index. In the subset tested with a second predictor, adding an independently measured black-hole mass reduces the median scatter from 0.59 to 0.29 dex. This calibration assumes substantial shared physics within each population. Drawing all coronal parameters separately for every source raises the mass-corrected scatter to 0.45 dex.\n\nWith NGC 1068 as the Cepheid anchor, the index-only estimate for NGC 4151 is **22 Mpc, with a 68% interval of 4–128 Mpc**, versus its Cepheid distance of 15.8 ± 0.4 Mpc. Two objects cannot establish the slope. For mock full-sky surveys five times as sensitive to flux as the 14-year IceCube sample, the median fractional posterior width on the Hubble constant is 21% with anchors to 60 Mpc and 13% with anchors to 100 Mpc. It reaches 10% at ten times the flux sensitivity with 100 Mpc anchors. These forecasts assume 0.2 dex mass errors, 5% anchor distances, 300 km s⁻¹ peculiar velocities and a Hubble-flow sample at 0.023 < z < 0.05. The fit includes detections and nondetections, fits the population and calibration parameters, and uses a prior proportional to 1/H₀.\n\nThe precision depends on the calibration transferring from nearby hosts to the more luminous objects detectable farther away. A 0.04 dex offset in the mean luminosity calibration shifts H₀ by almost 5%. In the higher-sensitivity mocks the nominal 68% intervals contain the input value in only about half of the catalogs. This limits how literally their widths can be interpreted. The analysis shares Seyfert sources and IceCube observations with the flavor forecast in this edition, but tests a different property of their neutrino emission.\n\n##### History\n\nIceCube’s hard-X-ray-selected AGN analysis supplied the per-source fluxes and indices used for the two-object check. Murase and colleagues showed independently that coronal proton interactions could reproduce both a bend in the diffuse spectrum at roughly 3–30 TeV and the multimessenger observations of NGC 1068. That gives the proposed spectral calibration a physical starting point. A fit to the diffuse population cannot determine the luminosity scatter among individual galaxies. [IceCube AGN analysis](https://arxiv.org/abs/2406.06684) · [Murase et al.](https://arxiv.org/abs/2602.20145)\n\nHerrera, Kamp and Argüelles had already constructed a distance ladder using the relation between intrinsic X-ray and neutrino luminosities, anchored on NGC 1068. That analysis and subsequent network forecasts both depend on how the intrinsic X-ray output is inferred through obscuring gas. Here the proposed standardization uses the neutrino slope and black-hole mass. It removes an X-ray flux correction from the distance estimator, while retaining electromagnetic anchor distances, source selection and mass estimates. The new work tests the consistency of one distance and forecasts future precision. It supplies no new measured H₀. [Earlier distance ladder](https://arxiv.org/abs/2608.00923) · [Earlier network forecast](https://arxiv.org/abs/2610.12577)\n\n<!-- paper:arxiv-2612-01000 -->\n#### Supernova 1987A strongly constrains light dark matter-nucleon scattering\n\n**Jayden L. Newstead.** Supernova cooling constraint. Submitted 1 December 2026 at 05:27 UTC. First announced 2 December 2026 in hep-ph. Preprint. [arXiv 2612.01000v1](https://arxiv.org/abs/2612.01000v1) · [Full text](https://arxiv.org/pdf/2612.01000v1)\n\nThe duration of the neutrino burst observed on 23 February 1987 limits the energy a cooling proto-neutron star could have lost to invisible particles. Newstead asks what this implies for elastic scattering of a light Dirac dark-matter particle on a nucleon when a heavy scalar mediates the interaction. The calculation uses equal proton and neutron scalar couplings. Radiation from the initial and final nucleons largely cancels in ordinary nucleon bremsstrahlung. Thermal negative pions open a different channel, \\(\\pi^-+p\\rightarrow n+\\chi+\\bar\\chi\\).\n\nThe calculation integrates the pair-production cross section over the thermal pions, with Pauli blocking for the outgoing neutron. At a fixed core temperature of 30 MeV, density of 3 × 10¹⁴ g cm⁻³, negative-pion fraction of 0.031 per baryon and proton fraction of 0.13, the adopted cooling criterion is an exotic emissivity below 10¹⁹ erg g⁻¹ s⁻¹. For masses below about 10 MeV, this gives a weak-coupling edge at \\(f_N\\simeq1.7\\times10^{-7}\\) GeV⁻². At **1 MeV** the inferred excluded band begins near **4 × 10⁻⁴⁸ cm²** in the nonrelativistic spin-independent per-nucleon cross section. Its estimated trapping edge is near **4 × 10⁻⁴⁴ cm²**. Both edges scale approximately as mass squared at small mass. Figure 1 shows the cooling contour weakening toward 170 MeV. Gravitational trapping may matter already above about 30 MeV.\n\nThese edges have **no assigned confidence level**. This is an energy-loss criterion applied to a fixed core, with no marginalization over the core profile, pion fraction or explosion history. The upper edge equates a dark particle’s mean free path to a neutrino’s at energy 3T. A transport calculation would be needed to locate it more reliably. Even at the lower edge the estimated mean free path is about 3 km in a core about 10 km across. The contact calculation assumes a mediator heavy relative to the pair momentum transfer, conservatively of order 1 GeV or heavier, and omits direct mediator couplings to pions.\n\n##### History\n\nCarenza and colleagues showed that the thermal abundance of negative pions in hot, dense matter can make pion conversion a major axion-emission channel. Newstead uses that microphysical insight for emission of a pair of Dirac fermions and translates the loss rate into the same low-momentum cross section sought by scattering experiments. The 1987 burst is the common astrophysical input. Bar, Blum and D’Amico showed that an accretion-powered contribution to the late neutrinos in an alternative explosion model would weaken the inference from their duration. This remains a systematic of the cooling argument. [Thermal-pion calculation](https://arxiv.org/abs/2010.02943) · [SN 1987A cooling-systematics study](https://arxiv.org/abs/1907.05020)\n\nCox, Dolan and Wood previously constrained heavy-mediator hadronic dark matter with light-element abundances, freeze-in production and rare kaon decays. For the quark-coupled Dirac case used in the comparison, they translated NA62’s pion-plus-missing-energy data into a two-standard-deviation branching-fraction limit of about 10⁻¹⁰, assuming the signal acceptance of the neutrino mode. Their kaon curve tests stronger scattering and sits above the estimated supernova trapping edge at low mass. The freeze-in curve additionally depends on the reheating temperature. These probes are complementary: their operators and thermal assumptions determine the comparison, and the cooling band cannot be extended through the trapping region as a one-sided laboratory limit. [Cox, Dolan & Wood](https://arxiv.org/abs/2408.12144)"
+  }
+}
