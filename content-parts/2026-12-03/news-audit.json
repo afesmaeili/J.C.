@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-03",
+  "part": "news",
+  "status": "partial",
+  "timezone": "Europe/Berlin",
+  "previous_cutoff": "2026-12-02T08:18:23+01:00",
+  "cutoff": "2026-12-03T08:07:39+01:00",
+  "previous_part": "content-parts/2026-12-02/news.json",
+  "main_checked": "31c34ff6eb1c2e5f34f173b6273fa76c1116642f",
+  "coverage": "Partial coverage from 2026-12-02T08:18:23+01:00 to 2026-12-03T08:07:39+01:00 (Europe/Berlin). Nine stories. Read the previous edition and saved parts. At the final pre-commit check on main neither the 3 December arxiv nor alerts part was present, so comparison with their selections was pending. Checked non-alert mission and facility news, prizes, meetings and deaths, and searched mathematics, AI-assisted science, biology/genetics, chemistry, geology/palaeontology, neuroscience and medicine separately. Gaia DR4: checked the orbit catalogue, ESA release and publisher-deposited abstract and publication metadata. Direct journal full text returned HTTP 403. The polymer article was reviewed through its abstract, full supplementary experiments and MIT announcement; the vortex study through the public manuscript and journal record. From 2 December, the complete MeerKAT observing log and survey paper, full Corral Bluffs paper, and independent acceptance of all eleven Lean files remain unverified. Field-level sources and evidence are in news-audit.json.",
+  "coordination": [
+    "All earlier complete sets had matching fingerprints in the assembled Markdown sources. On main neither companion had saved a 3 December part at the pre-commit check. Archive searched by titles, identifiers and subject terms.",
+    "No astrophysical alert follow-up or arXiv listing screening. The October vortex manuscript was accessed by title for the December journal article. Dates given for earlier laboratory work, collection and observation windows only where supported.",
+    "All nine stories have a dated in-window publication or release. The January shock-wave and October vortex preprints preceded the December journal publications. No earlier edition has been amended."
+  ],
+  "field_checks": [
+    {
+      "field": "Physics, astrophysics and the scientific community",
+      "checks": "ESA Gaia DR4 release, catalogue definitions and public mission briefing; A&A DOI via publisher-deposited Crossref metadata; NASA mission newsroom and Roman first-image plans; ATLAS trigger farm recommissioning for offline analysis (the move was completed in mid-November); TU Delft gas-dynamics data and publication; Princeton-led vortex measurements; HAWC, Rubin, American Physical Society and AAS community notices; Florida State and Harvard award announcements cross-checked against society or award information. The AIP Compton Medal was previously announced. No December Roman images inferred from advance publicity.",
+      "sources": [
+        "https://gaia.aip.de/metadata/gaiadr4/bh_two_body_orbit/",
+        "https://api.crossref.org/works/10.1051/0004-6361/202662927",
+        "https://www.atlas.cern/Updates/News/HLT-Farm-at-P8",
+        "https://svs.gsfc.nasa.gov/15123",
+        "https://public.hawc-observatory.org/news/",
+        "https://www.aip.org/aip/john-holdren-awarded-2026-aip-karl-compton-medal",
+        "https://baas.aas.org/obituaries"
+      ],
+      "gap": "Direct Gaia journal, PDF and alternate publisher pages returned HTTP 403. Quantitative selection criteria and counts checked against the publisher-deposited abstract, orbit-table metadata and ESA. The published full text could not be inspected."
+    },
+    {
+      "field": "Mathematics",
+      "checks": "Checked the Clay Mathematics Institute president’s 2 December Numberphile interview announcement and the official Millennium Prize rules, LeanEval verification and formalization listings, and IAS/Simons event searches. The Clay notice describes an interview and establishes no new ruling on any proposed proof.",
+      "sources": [
+        "https://www.claymath.org/news/podcast-interview-what-next-for-the-millennium-prizes/",
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://lean-lang.org/eval/",
+        "https://www.ias.edu/calendar",
+        "https://www.simonsfoundation.org/all-events/"
+      ],
+      "gap": "No independent comparator result for all eleven files bundled in the previous edition verified."
+    },
+    {
+      "field": "AI-assisted science",
+      "checks": "Checked Nature’s PEINT model of protein evolution and followed coverage of the Gemini/Molecule.one chemistry demonstration to the 30 November primary announcement. Later press coverage of that demonstration did not establish a new experiment.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11370-1",
+        "https://molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria"
+      ]
+    },
+    {
+      "field": "Biology and genetics",
+      "checks": "Nature Genetics and Sanger on mitochondrial mutation and drift, six ancient human genomes from southwestern France, Nature Matters Arising exchange about inference of Asgard archaeal contributions to eukaryotes. Checked the primary critique and response; their full arguments could not both be assessed from the public previews and they are not reported as a settled conclusion.",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02858-7",
+        "https://doi.org/10.1038/s41586-026-11193-0",
+        "https://doi.org/10.1038/s41586-026-11261-5",
+        "https://doi.org/10.1038/s41586-026-11260-6"
+      ]
+    },
+    {
+      "field": "Chemistry and planetary materials",
+      "checks": "Nature experimental results, controls and standards for organophosphates on Bennu; JAMSTEC and NASA; MIT authors’ report and the complete supplement of the Nature polyester study, including time-resolved partial degradation, reference to complete digestion and rheology Fig. S4.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11329-2",
+        "https://www.jamstec.go.jp/j/about/press_release/20261203/",
+        "https://doi.org/10.1038/s41586-026-11343-4",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11343-4/MediaObjects/41586_2026_11343_MOESM1_ESM.pdf"
+      ],
+      "gap": "Polymer journal main text access was limited to the public preview and abstract. Primary supplementary experiments and institute methods account were read."
+    },
+    {
+      "field": "Geology, palaeontology and palaeoanthropology",
+      "checks": "Read the French palaeogenomic study including radiocarbon dates and allele-sharing tests. Checked Smithsonian, Senckenberg, and Earth-science searches at AGU and USGS. Distinguished the Smithsonian museum acquisition and advance AGU programme from peer-reviewed findings. Retried the earlier Colorado fossil DOI.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11193-0",
+        "https://www.si.edu/newsdesk/research-news",
+        "https://www.senckenberg.de/en/press-releases/",
+        "https://www.agu.org/agu26",
+        "https://doi.org/10.24872/rmgjournal.61.2.85"
+      ]
+    },
+    {
+      "field": "Neuroscience",
+      "checks": "Reviewed reptile melatonin study with behaviour, physiological recordings, light controls and circadian manipulations, and searched Nature Neuroscience and the Nature experimental report on dopamine and next-trial movement timing.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11363-0",
+        "https://doi.org/10.1038/s41586-026-11286-w",
+        "https://www.nature.com/subjects/neuroscience/neuro"
+      ]
+    },
+    {
+      "field": "Medicine and clinical research",
+      "checks": "Read full joint oncology editorial and reporting table in JNCI and checked original ASCO language-study abstract. Examined JAMA Cardiology EMPAVR randomized study and published protocol. Checked the 2 December imlifidase announcement against its stated 24 November publication and single-arm design.",
+      "sources": [
+        "https://doi.org/10.1093/jnci/djag426",
+        "https://doi.org/10.1001/jamaoncol.2026.5419",
+        "https://pubmed.ncbi.nlm.nih.gov/39643116/",
+        "https://pubmed.ncbi.nlm.nih.gov/41903746/",
+        "https://jamanetwork.com/journals/jamacardiology/newonline/2026/12"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "title": "Gaia adds 23 dormant black holes to its binary-star catalogue",
+      "evidence": "Peer-reviewed paper online 2 December 2026, accepted 14 November; precise submission day unverified. Date in the live mission bibliography still said submitted, superseded by DOI deposit with published-online date and version of record. Read original abstract and catalogue schema. ESA original DR4 release time noon CET, observations 25 July 2014 through 20 January 2020. Prior BH3 discovery mass is distinguished from a DR4 refit.",
+      "sources": [
+        "https://doi.org/10.1051/0004-6361/202662927",
+        "https://gaia.aip.de/metadata/gaiadr4/bh_two_body_orbit/",
+        "https://www.esa.int/media/about-us/directorates/science/gaia/gaia-s-new-data-release-reveals-23-dormant-black-holes",
+        "https://doi.org/10.1051/0004-6361/202449763"
+      ]
+    },
+    {
+      "title": "A pressure drop travels as a supersonic shock in dense vapour",
+      "evidence": "Full published experiment, methods and extended data, particularly samples 2–4 and their lower Mach estimates and model disagreement. Research Square preprint is dated 16 January 2026. The Delft institutional page is dated 27 November. December date is the publication.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11310-z",
+        "https://doi.org/10.4121/E29D584F-601A-43F3-A1C6-32FFE5770436",
+        "https://doi.org/10.1017/S002211207300011X",
+        "https://doi.org/10.21203/rs.3.rs-8563199/v1",
+        "https://www.tudelft.nl/en/2026/tu-delft/tu-delft-scientists-demonstrate-elusive-physical-phenomenon-predicted-more-than-80-years-ago"
+      ]
+    },
+    {
+      "title": "Bennu samples preserve a chemical bond used by life",
+      "evidence": "Full Nature paper, two sample identifiers, standards, procedural blank, fragmentation detection limits, concentrations and evaporation experiments, compared with earlier brine study. The team’s JAMSTEC institutional release is dated 3 December in Japan.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11329-2",
+        "https://science.nasa.gov/mission/osiris-rex/",
+        "https://doi.org/10.1038/s41586-024-08495-6"
+      ]
+    },
+    {
+      "title": "A charge pattern in graphene follows the prediction for a vortex lattice",
+      "evidence": "Nature journal record, full author preprint including Figs. 2–4 and Wigner-crystal comparison, plus 22 August 2025 theoretical paper. The author preprint was initially submitted 27 October 2026. No claim that STM directly determined vortex winding.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11393-8",
+        "https://arxiv.org/abs/2610.37781",
+        "https://doi.org/10.1103/83f9-pln9"
+      ]
+    },
+    {
+      "title": "Identical chemical bonds break at different rates depending on where a polymer loops",
+      "evidence": "Peer-reviewed journal abstract, primary supplementary methods including time-course analysis and Fig. S4, and MIT author announcement. Numerical rates are not generalized across reagents.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11343-4",
+        "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202"
+      ]
+    },
+    {
+      "title": "A genome from ice-age France records ancestry shared with ancient Siberians",
+      "evidence": "Full Nature paper including age range, duplicate/relatedness and low-coverage checks, Fig. 2, D-statistics and model comparisons. The Cuzoul de Vers genome is about 0.91-fold coverage.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11193-0"
+      ]
+    },
+    {
+      "title": "Mitochondrial DNA turns over fast enough to blur a cell’s family tree",
+      "evidence": "Full Nature Genetics paper, age dependence, comparison to nuclear lineages, Wright–Fisher drift fit and assumptions relating effective population size to generation time.",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02858-7",
+        "https://www.sanger.ac.uk/news_item/frequent-turnover-of-mitochondrial-dna-drives-a-hidden-evolutionary-process-inside-cells/"
+      ]
+    },
+    {
+      "title": "A bearded dragon can show a sleep-related brain rhythm while awake",
+      "evidence": "Full Nature paper including freely moving lizards, recordings, hormone replacement, light/dark controls, and differences between behavioural and electrical measures.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11363-0"
+      ]
+    },
+    {
+      "title": "Cancer journals set common expectations for reporting treatment harms",
+      "evidence": "Joint editorial published online 2 December and co-published by journals. Full JNCI text and recommended table checked. Earlier analysis of 2024 ASCO abstracts, originally published online 4 December 2024, checked at abstract level.",
+      "sources": [
+        "https://doi.org/10.1093/jnci/djag426",
+        "https://doi.org/10.1001/jamaoncol.2026.5419",
+        "https://doi.org/10.1016/j.jtho.2024.12.003"
+      ]
+    }
+  ],
+  "carry_forward": [
+    "2 December MeerKAT survey: no final refereed 18-cluster study or observation log verified after a fresh search.",
+    "2 December Corral Bluffs: journal DOI retried and author-copy search made, full paper remains unverified.",
+    "2 December LeanEval: benchmark rechecked, independent acceptance of the full eleven-file release remains unverified."
+  ]
+}
