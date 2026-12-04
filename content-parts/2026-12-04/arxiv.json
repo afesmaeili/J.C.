@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-04",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-04T08:06:24+01:00",
+  "coverage": "All seven dated listings and all six astrophysics subsets were checked to the last entry. Compact and abstract listings agree by identifier and section. 262 unique titles and abstracts screened in two passes; 7 selected papers read in full. No unresolved high-priority candidates. Screening audit: https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-04/arxiv-screening.json",
+  "topics": [
+    "Gamma rays",
+    "Pulsar halos",
+    "Particle diffusion",
+    "Particle acceleration",
+    "Collisionless shocks",
+    "Cosmic rays",
+    "Blazars",
+    "Jet emission",
+    "AGN coronae",
+    "Synchrotron radiation",
+    "Neutrinos",
+    "Flavor evolution",
+    "Core-collapse supernovae",
+    "Deep-inelastic scattering",
+    "Charm",
+    "Neutrino telescopes",
+    "Axions",
+    "Nuclear transitions",
+    "Direct searches"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-05895",
+      "arxiv": "2612.05895",
+      "title": "A Pulsar Halo Candidate around PSR J2006+3102 Observed with LHAASO",
+      "authors": "LHAASO Collaboration",
+      "primary_category": "astro-ph.HE",
+      "label": "Galactic particle transport",
+      "teaser": "A TeV source near PSR J2006+3102 allows a diffusion measurement conditional on its distance and on electrons producing the emission.",
+      "tags": [
+        "Gamma rays",
+        "Pulsar halos",
+        "Particle diffusion"
+      ],
+      "source_audit": {
+        "version": 1,
+        "submitted_utc": "2026-12-03T15:19:33+00:00",
+        "announced_utc_date": "2026-12-04",
+        "announcement_section": "New submissions",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-04?abs=%54rue&",
+        "version_record": "https://arxiv.org/abs/2612.05895v1",
+        "current_history": "https://arxiv.org/abs/2612.05895",
+        "version_history": [
+          {
+            "version": 1,
+            "submitted_utc": "2026-12-03T15:19:33+00:00"
+          }
+        ],
+        "version_record_sha256": "3163b1e5a6f35e3fb07e2d5a8cc3826e628addc51ac26453d1534abc3b4e4980",
+        "current_history_sha256": "a66f97dfd6087680f769d4d56fcc07856755343c3e4d12b0324b04997b7d0367",
+        "full_text_url": "https://arxiv.org/pdf/2612.05895v1",
+        "full_text_sha256": "62e7cc38acb3fcdf1dcb3a9e6fd655fadc0d5b365e8337c29a1cbc118da7faa4",
+        "pages": 11,
+        "full_text_status": "Full version-1 paper reviewed",
+        "reviewed_material": "Sections 2–5, Figs. 1–6, Tables 1–2.",
+        "history_sources": [
+          "https://arxiv.org/abs/1711.06223",
+          "https://arxiv.org/abs/2007.08582",
+          "https://arxiv.org/abs/2305.17030",
+          "https://arxiv.org/abs/1903.05647"
+        ],
+        "history_pdfs": [
+          {
+            "arxiv": "1711.06223",
+            "sha256": "c624ce4932c7b78fb2a6368b53eee22dbc88feea57c42a997ac1de1d09f087a7"
+          },
+          {
+            "arxiv": "2007.08582",
+            "sha256": "4fad1047ad189f5d9aa9c5cc3af6b744342f941c834b7abbc88fe747eacb295b"
+          },
+          {
+            "arxiv": "2305.17030",
+            "sha256": "95875e25f5ce8cd1de299223ee44d7b6fc764741e92e0e50f0acca04c6ab9829"
+          },
+          {
+            "arxiv": "1903.05647",
+            "sha256": "4b51fa6c174ba5e060f33c95dd34c6ffc235d2cd618e0c20b01a9437295c9bf3"
+          }
+        ],
+        "publication_status": "Preprint."
+      }
+    },
+    {
+      "id": "arxiv-2612-04898",
+      "arxiv": "2612.04898",
+      "title": "Relativistic electron acceleration at the bow shock of Jupiter and beyond",
+      "authors": "Savvas Raptis, Drew L. Turner, Damiano Caprioli, Jamey R. Szalay, George Clark, Colby C. Haggerty",
+      "primary_category": "astro-ph.HE",
+      "label": "Electron acceleration at collisionless shocks",
+      "teaser": "Juno measured a harder and more extended electron tail upstream of Jupiter than at the bow-shock crossing later that day.",
+      "tags": [
+        "Particle acceleration",
+        "Collisionless shocks",
+        "Cosmic rays"
+      ],
+      "source_audit": {
+        "version": 1,
+        "submitted_utc": "2026-12-03T03:21:01+00:00",
+        "announced_utc_date": "2026-12-04",
+        "announcement_section": "New submissions",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-04?abs=%54rue&",
+        "version_record": "https://arxiv.org/abs/2612.04898v1",
+        "current_history": "https://arxiv.org/abs/2612.04898",
+        "version_history": [
+          {
+            "version": 1,
+            "submitted_utc": "2026-12-03T03:21:01+00:00"
+          }
+        ],
+        "version_record_sha256": "4af25ac2429811dccc0bde25a7d0ec469eae9fe97ef2316d8d68495208e7f31b",
+        "current_history_sha256": "aa0b4241b9af539108dcf28458687d28b22ccb5a321d483cafa8616b165a1a12",
+        "full_text_url": "https://arxiv.org/pdf/2612.04898v1",
+        "full_text_sha256": "81dc807650a3c306410da63396ba91b64204a12911a2f44367397047cbd665b3",
+        "pages": 21,
+        "full_text_status": "Full version-1 paper reviewed",
+        "reviewed_material": "Main text, Methods, Figs. 1–3, extended data and parameter tables.",
+        "history_sources": [
+          "https://arxiv.org/abs/1301.1438",
+          "https://arxiv.org/abs/2411.12815",
+          "https://doi.org/10.1038/s41586-026-10473-z"
+        ],
+        "history_pdfs": [
+          {
+            "arxiv": "2411.12815",
+            "sha256": "5a0e38cad508aaee8f47779d21fdff01f9e1ec291e8c3ad89114f70e021acbac"
+          },
+          {
+            "arxiv": "1301.1438",
+            "sha256": "7bfef83d5573a4a10c99153f2ad3b2d32c0c5daafd2b8b299e063d9489fa2818"
+          }
+        ],
+        "publication_status": "Published online in Nature on 3 June 2026 (volume 654, pp. 47–51).",
+        "publication_date": "2026-06-03",
+        "publisher": "https://doi.org/10.1038/s41586-026-10473-z"
+      }
+    },
+    {
+      "id": "arxiv-2612-06150",
+      "arxiv": "2612.06150",
+      "title": "Do the Hardest Fermi-LAT Photons from Flat Spectrum Radio Quasars Follow Their GeV Flares?",
+      "authors": "Sikandar Akbar, Zahir Shah, Naseer Iqbal",
+      "primary_category": "astro-ph.HE",
+      "label": "Hard gamma rays from blazar jets",
+      "teaser": "GeV flares contain a modest excess of photons above 20 GeV after accounting for the changing source flux and exposure.",
+      "tags": [
+        "Gamma rays",
+        "Blazars",
+        "Jet emission"
+      ],
+      "source_audit": {
+        "version": 1,
+        "submitted_utc": "2026-12-03T17:42:42+00:00",
+        "announced_utc_date": "2026-12-04",
+        "announcement_section": "New submissions",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-04?abs=%54rue&",
+        "version_record": "https://arxiv.org/abs/2612.06150v1",
+        "current_history": "https://arxiv.org/abs/2612.06150",
+        "version_history": [
+          {
+            "version": 1,
+            "submitted_utc": "2026-12-03T17:42:42+00:00"
+          }
+        ],
+        "version_record_sha256": "74a63e7ce56ac938906426cad026bbb1b0914323b36129c538287fdb6c44f937",
+        "current_history_sha256": "a44bc9c81f432885f414b36f0738c139d028938adea60bec87ef84168da42ef9",
+        "full_text_url": "https://arxiv.org/pdf/2612.06150v1",
+        "full_text_sha256": "cc0e8666d607260048eef30ff3902b483c83e0cf29b9acb5e6407c2e40fa1dd5",
+        "pages": 21,
+        "full_text_status": "Full version-1 paper reviewed",
+        "reviewed_material": "Sections 2–8, Figs. 1–7, Tables 1–4, Appendices A–B.",
+        "history_sources": [
+          "https://arxiv.org/abs/1806.05367",
+          "https://arxiv.org/abs/2309.07229",
+          "https://arxiv.org/abs/2607.10407"
+        ],
+        "history_pdfs": [
+          {
+            "arxiv": "2607.10407",
+            "sha256": "9db9c87c9332ccc17bcf5f71b73dac81a0c304f5201b5e44c041bd7c988f38bc"
+          },
+          {
+            "arxiv": "1806.05367",
+            "sha256": "e774f6cfd0a912c3e525fe6efad153068ef85ac7091fbe12aa3ddf812cc622d5"
+          },
+          {
+            "arxiv": "2309.07229",
+            "sha256": "f604a85f6f3cf0cc7a1520febf50727c900a6bd95a5cb819d4736318ca819c5f"
+          }
+        ],
+        "publication_status": "Preprint."
+      }
+    },
+    {
+      "id": "arxiv-2612-05249",
+      "arxiv": "2612.05249",
+      "title": "Millimeter Synchrotron Emission from Radially Structured AGN Coronae: a Magnetic-Field Profile for IC 4329A",
+      "authors": "Momoka Hamamoto, Yoshiyuki Inoue, Akihiro Doi",
+      "primary_category": "astro-ph.HE",
+      "label": "Magnetic fields in active galactic nuclei",
+      "teaser": "The millimetre spectrum of IC 4329A can sample weak fields far outside a substantially stronger inner corona.",
+      "tags": [
+        "AGN coronae",
+        "Synchrotron radiation",
+        "Particle acceleration"
+      ],
+      "source_audit": {
+        "version": 1,
+        "submitted_utc": "2026-12-03T08:35:36+00:00",
+        "announced_utc_date": "2026-12-04",
+        "announcement_section": "New submissions",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-04?abs=%54rue&",
+        "version_record": "https://arxiv.org/abs/2612.05249v1",
+        "current_history": "https://arxiv.org/abs/2612.05249",
+        "version_history": [
+          {
+            "version": 1,
+            "submitted_utc": "2026-12-03T08:35:36+00:00"
+          }
+        ],
+        "version_record_sha256": "3a316e8fda066fe4ae76817b477e0c61267662d3b1eb88ddd03e0ff134e9f2ee",
+        "current_history_sha256": "e4dcf1092fd14020c3db959fe62e36a59a6c82122902887137a7e80aa9568552",
+        "full_text_url": "https://arxiv.org/pdf/2612.05249v1",
+        "full_text_sha256": "dd84b54a1a8b561b1dee81c3eb5ac2977189aadb8704dc9633559116385f355f",
+        "pages": 22,
+        "full_text_status": "Full version-1 paper reviewed",
+        "reviewed_material": "Sections 2–6, radial transfer and self-absorption equations, Figs. 1–11 and Tables 1–5, Appendices A–B.",
+        "history_sources": [
+          "https://arxiv.org/abs/1810.10732",
+          "https://arxiv.org/abs/2403.19524"
+        ],
+        "history_pdfs": [
+          {
+            "arxiv": "1810.10732",
+            "sha256": "48fe12bed07a0cf247aa81d9235b44821995471d243d3ec237b8c5ac05e2f1b8"
+          },
+          {
+            "arxiv": "2403.19524",
+            "sha256": "71d9a9803a51ebb25e457d033b19258eef845e879d9309a113223cb8679de7c7"
+          }
+        ],
+        "publication_status": "Preprint submitted to The Astrophysical Journal."
+      }
+    },
+    {
+      "id": "arxiv-2612-04490",
+      "arxiv": "2612.04490",
+      "title": "Nonlocal Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae",
+      "authors": "Damiano F. G. Fiorillo, Georg G. Raffelt",
+      "primary_category": "hep-ph",
+      "label": "Neutrino flavor in collapsing stars",
+      "teaser": "A small finite-W-mass correction can exceed the vacuum splitting that controls early collective flavor growth.",
+      "tags": [
+        "Neutrinos",
+        "Flavor evolution",
+        "Core-collapse supernovae"
+      ],
+      "source_audit": {
+        "version": 1,
+        "submitted_utc": "2026-12-02T19:00:02+00:00",
+        "announced_utc_date": "2026-12-04",
+        "announcement_section": "New submissions",
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-12-04?abs=%54rue&",
+        "version_record": "https://arxiv.org/abs/2612.04490v1",
+        "current_history": "https://arxiv.org/abs/2612.04490",
+        "version_history": [
+          {
+            "version": 1,
+            "submitted_utc": "2026-12-02T19:00:02+00:00"
+          }
+        ],
+        "version_record_sha256": "231fe5deddb19062a1140a16be06165c6ab477db71ab60967803f948d8e410ba",
+        "current_history_sha256": "b56096e35496345bf02c4bf59fcdcdb5b6195f88413b0210c4c1cff3894c3167",
+        "full_text_url": "https://arxiv.org/pdf/2612.04490v1",
+        "full_text_sha256": "08632a559bad1265a5cc4415347263088a6e44d9d4c03090633ba15a7be4c385",
+        "pages": 6,
+        "full_text_status": "Full version-1 paper reviewed",
+        "reviewed_material": "Eqs. 1–8, both simulated snapshots and Figs. 1–2, End Matter opacities and damping.",
+        "history_sources": [
+          "https://wwwth.mpp.mpg.de/members/raffelt/mypapers/198803.pdf",
+          "https://arxiv.org/abs/2412.02747",
+          "https://arxiv.org/abs/2507.22985"
+        ],
+        "history_pdfs": [
+          {
+            "arxiv": "2507.22985",
+            "sha256": "66f533e12f2c5fee813a411e6be70ac3b4fc6d032ffd12bba57aa4eb1f6a655b"
+          },
+          {
+            "arxiv": "2412.02747",
+            "sha256": "97edf522a95674da764acb2983f8e313af9a45b464172227e9659c29284d76dc"
+          }
+        ],
+        "publication_status": "Preprint."
+      }
+    },
+    {
+      "id": "arxiv-2612-05376",
+      "arxiv": "2612.05376",
+      "title": "Heavy charm quark production in deep-inelastic scattering of atmospheric neutrinos",
+      "authors": "Frank Krauss, Daniel Reichelt",
+      "primary_category": "hep-ph",
+      "label": "Atmospheric neutrino interactions",
+      "teaser": "Fragmentation choices can change predicted charm-hadron yields in ice by a factor of two, even when inclusive spectra agree.",
+      "tags": [
+        "Neutrinos",
+        "Deep-inelastic scattering",
+        "Charm",
+        "Neutrino telescopes"
+      ],
+      "source_audit": {
+        "version": 1,
+        "submitted_utc": "2026-12-03T09:56:02+00:00",
+        "announced_utc_date": "2026-12-04",
+        "announcement_section": "New submissions",
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-12-04?abs=%54rue&",
+        "version_record": "https://arxiv.org/abs/2612.05376v1",
+        "current_history": "https://arxiv.org/abs/2612.05376",
+        "version_history": [
+          {
+            "version": 1,
+            "submitted_utc": "2026-12-03T09:56:02+00:00"
+          }
+        ],
+        "version_record_sha256": "3609226476ca0a3f24eb8004ddc640eb49083591fd999a806251b158554da41e",
+        "current_history_sha256": "82bab4cedba73d2ac2b4ba09033aed0592a0795c56aede4f91b5f8ba62fa4fec",
+        "full_text_url": "https://arxiv.org/pdf/2612.05376v1",
+        "full_text_sha256": "9a900efaabaf6b7139d0c867843f9f2565d236d314c55d1bd69b4eb0e56c22ca",
+        "pages": 10,
+        "full_text_status": "Full version-1 paper reviewed",
+        "reviewed_material": "Sections 2–5, charm production and shower matching, HERA validation, Figs. 1–5.",
+        "history_sources": [
+          "https://arxiv.org/abs/1808.07629",
+          "https://arxiv.org/abs/2110.02974",
+          "https://arxiv.org/abs/1306.4862"
+        ],
+        "history_pdfs": [
+          {
+            "arxiv": "1808.07629",
+            "sha256": "a20bc616e90ed91c5c17022d3dd2c5b26c09974f76b74c13cb1b8d01fbf2b8d3"
+          },
+          {
+            "arxiv": "2110.02974",
+            "sha256": "d6cca0a79c1b2c4d3f2042cdc6c01bd423773f988745a47d1bd7da67f33c248e"
+          },
+          {
+            "arxiv": "1306.4862",
+            "sha256": "665a27aa14a30bdf2a3ceb2e19bf4c18a0f20299c996b70d88493e4761ed3050"
+          }
+        ],
+        "publication_status": "Preprint."
+      }
+    },
+    {
+      "id": "arxiv-2612-04861",
+      "arxiv": "2612.04861",
+      "title": "Search for galactic ²³Na axions via resonant absorption in the NEON NaI(Tl) detector",
+      "authors": "Seo Hyun Lee, Sungjin Cho, Eunju Jeon, Jinyu Kim, Kyungwon Kim, Sung Hyun Kim, Sun Kee Kim, Yeongduk Kim, Young Ju Ko, Byoung-Cheol Koh, Chang Hyon Ha, In Soo Lee, Hyun Su Lee, Jaison Lee, Yoomin Oh, Kihong Park, Héloïse Pimbert, Gyun Ho Yu, Kyu Jung Bae, Sedong Shin, Seokhoon Yun",
+      "primary_category": "hep-ex",
+      "label": "Direct search for Galactic axions",
+      "teaser": "The absence of a 440 keV sodium line constrains a predominantly proton coupling for axions emitted by carbon-burning stars.",
+      "tags": [
+        "Axions",
+        "Nuclear transitions",
+        "Direct searches"
+      ],
+      "source_audit": {
+        "version": 1,
+        "submitted_utc": "2026-12-03T02:43:15+00:00",
+        "announced_utc_date": "2026-12-04",
+        "announcement_section": "New submissions",
+        "primary_listing": "https://arxiv.org/catchup/hep-ex/2026-12-04?abs=%54rue&",
+        "version_record": "https://arxiv.org/abs/2612.04861v1",
+        "current_history": "https://arxiv.org/abs/2612.04861",
+        "version_history": [
+          {
+            "version": 1,
+            "submitted_utc": "2026-12-03T02:43:15+00:00"
+          }
+        ],
+        "version_record_sha256": "939b6d896342cf40e26e7a70a322f0d14db9329cbf52de42e2d2ac54ca9c66fc",
+        "current_history_sha256": "0a32ba94626b511d3aa73dea68dd2af10179795b3b54771896b535138dd6dc53",
+        "full_text_url": "https://arxiv.org/pdf/2612.04861v1",
+        "full_text_sha256": "a4fdc5b3f1a429c58001517ad1cb86f6a996880f9dce5bc1a1bc34d30307d413",
+        "pages": 20,
+        "full_text_status": "Full version-1 paper reviewed",
+        "reviewed_material": "Sections II–VII, Eqs. 2–18, data selection, background and nuisance fits, Figs. 1–11 and Tables I–IV.",
+        "history_sources": [
+          "https://arxiv.org/abs/2505.03038",
+          "https://arxiv.org/abs/0906.0256",
+          "https://doi.org/10.1134/S1063778811040041",
+          "https://doi.org/10.1134/S0021364015100069"
+        ],
+        "history_pdfs": [
+          {
+            "arxiv": "2505.03038",
+            "sha256": "a0ac3c27906c3fc35d3263d313de90186ee595b1f0f9da67ca0f4596be11ba49"
+          },
+          {
+            "arxiv": "0906.0256",
+            "sha256": "a68bdddc90789b53f18fad6daf3bb53e28aeb2e520d619238ce798fd33b30a96"
+          }
+        ],
+        "publication_status": "Preprint.",
+        "related_record": {
+          "arxiv": "2612.04846",
+          "relationship": "same NEON exposure and limit; Letter screened out",
+          "independent_results": 1
+        }
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-04",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 118,
+      "hep-ph": 38,
+      "hep-ex": 5,
+      "hep-th": 43,
+      "gr-qc": 30,
+      "nucl-ex": 0,
+      "nucl-th": 4
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 20,
+      "astro-ph.CO": 12,
+      "astro-ph.GA": 35,
+      "astro-ph.SR": 25,
+      "astro-ph.IM": 12,
+      "astro-ph.EP": 14
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-th/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-04?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-04?abs=%54rue&"
+    ],
+    "verified_at": "2026-12-04T08:06:24+01:00",
+    "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-04/arxiv-screening.json",
+    "screening_counts": {
+      "unique_listing_ids": 382,
+      "unique_titles_and_abstracts_screened": 262,
+      "eligible_new_unique_ids": 255,
+      "replacement_only_ids": 120,
+      "older_cross_list_ids": 7,
+      "selected_unique_papers": 7,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 4,
+        "hep-ph": 2,
+        "hep-ex": 1
+      },
+      "independent_highlighted_results": 7,
+      "selected_full_texts_read": 7,
+      "unresolved_high_priority": 0,
+      "unresolved_eligibility": 0
+    },
+    "source_check_provenance": "4 December 2026 UTC announcement batch, original edition. All highlighted version histories checked at the source cutoff. The published Jupiter result first appeared in Nature on 3 June; its first arXiv announcement is 4 December."
+  },
+  "source_audit": {
+    "edition_date": "2026-12-04",
+    "source_check_cutoff": "2026-12-04T08:06:24+01:00",
+    "time_zone": "Europe/Berlin",
+    "screening_counts": {
+      "unique_listing_ids": 382,
+      "unique_titles_and_abstracts_screened": 262,
+      "eligible_new_unique_ids": 255,
+      "replacement_only_ids": 120,
+      "older_cross_list_ids": 7,
+      "selected_unique_papers": 7,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 4,
+        "hep-ph": 2,
+        "hep-ex": 1
+      },
+      "independent_highlighted_results": 7,
+      "selected_full_texts_read": 7,
+      "unresolved_high_priority": 0,
+      "unresolved_eligibility": 0
+    },
+    "coverage_gaps": [],
+    "provenance": "4 December 2026 UTC announcement batch, original edition. All highlighted version histories checked at the source cutoff. The published Jupiter result first appeared in Nature on 3 June; its first arXiv announcement is 4 December.",
+    "correlated_results": [
+      {
+        "highlighted": "2612.04861",
+        "screened_out": "2612.04846",
+        "shared_result": "NEON sodium-23 axion search; one exposure and one coupling exclusion"
+      }
+    ],
+    "audit_url": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-04/arxiv-screening.json"
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-05895 -->\n#### A Pulsar Halo Candidate around PSR J2006+3102 Observed with LHAASO\n\n**LHAASO Collaboration.** Preprint. Submitted 3 December 2026 at 15:19 UTC. First announced 4 December 2026 in astro-ph.HE. [arXiv:2612.05895v1](https://arxiv.org/abs/2612.05895v1) · [Full text](https://arxiv.org/pdf/2612.05895v1)\n\nDoes the extended TeV emission near PSR J2006+3102 trace electrons and positrons escaping the pulsar? LHAASO fitted the sky intensity and energy spectrum independently with its Water Cherenkov Detector Array (5 March 2021–31 July 2024) and its square-kilometre air-shower array (20 July 2021–31 July 2024). Both detect the source above 10σ. Gaussian angular widths are 0.307° ± 0.032° at roughly 1–20 TeV and 0.171° ± 0.066° above 20 TeV. This apparent contraction is only about 1.9σ using statistical errors alone. The joint photon spectrum has index 1.78 ± 0.14 and exponential cutoff energy 25.7 ± 4.1 TeV. Fermi-LAT supplies upper limits at lower energies.\n\nA halo fit converts the measured widths into diffusion lengths by folding the electron population through its inverse-Compton emission and estimating the cooling time. For a pulsar distance of 6.03 kpc, the inferred diffusion coefficient at 100 TeV is 2.0 (+1.8/−0.9) × 10²⁸ cm² s⁻¹. Its energy exponent, 0.00 ± 0.55, is poorly determined. Each gamma-ray bin samples a broad electron-energy distribution that the fit represents by its median. The normalization scales as distance squared and inherits the uncertainty of the pulsar dispersion-measure distance.\n\nThe emission is secure, but the object’s identity remains open. The diffusion profile improves the Akaike information criterion over a Gaussian by only 3.75 and 1.42 in the two arrays. A proton–gas model can also fit the spectrum. For a molecular hydrogen density of 0.48 cm⁻³ it requires roughly 3 × 10⁴⁹ erg in protons and an unusually hard proton index of 0.36 (+0.55/−0.40). The preference for escaping leptons comes partly from the physical demands of that alternative.\n\n##### History\n\nHAWC established the transport diagnostic around Geminga and Monogem by fitting extended inverse-Compton surface brightness from cooling pairs. A joint fit gave a diffusion coefficient of (4.5 ± 1.2) × 10²⁷ cm² s⁻¹ at 100 TeV with the energy exponent fixed at one third. The nominal value around J2006+3102 is higher, but freeing the energy dependence and adopting a much less certain distance prevents a precise environmental comparison. [HAWC halo measurement](https://arxiv.org/abs/1711.06223)\n\nThe source itself has a catalogue history. HAWC listed 3HWC J2005+311 near the pulsar, and the first LHAASO catalogue reported 1LHAASO J2005+3050, 0.32° from the HAWC position, with a possible pulsar association. The dedicated analysis adds a joint cutoff spectrum, an energy-dependent morphology test and a transport estimate to those detections. The positions and profile fits still allow other origins. [Third HAWC catalogue](https://arxiv.org/abs/2007.08582) · [First LHAASO catalogue](https://arxiv.org/abs/2305.17030)\n\nAt lower energies, Di Mauro and colleagues fitted Geminga with ten different Galactic foreground models and included proper motion, since longer-lived electrons can radiate far from the pulsar’s present position. That analysis illustrates what a resolved GeV halo adds to a TeV width. For J2006+3102 the LAT upper limits cannot yet trace such a population. [Geminga with Fermi-LAT](https://arxiv.org/abs/1903.05647)\n\n<!-- paper:arxiv-2612-04898 -->\n#### Relativistic electron acceleration at the bow shock of Jupiter and beyond\n\n**Savvas Raptis, Drew L. Turner, Damiano Caprioli, Jamey R. Szalay, George Clark, Colby C. Haggerty.** Published online in Nature on 3 June 2026 (volume 654, pp. 47–51). Submitted 3 December 2026 at 03:21 UTC. First announced 4 December 2026 in astro-ph.HE. [arXiv:2612.04898v1](https://arxiv.org/abs/2612.04898v1) · [Full text](https://arxiv.org/pdf/2612.04898v1)\n\nOn 1 October 2023, Juno encountered a transient upstream of Jupiter’s bow shock around 12:30–12:50 UTC. Combining JADE and JEDI spectra and subtracting the ambient solar-wind signal reveals a tail extending to about 1 MeV, the upper edge of the measurement. A power-law fit above 10 keV gives a differential intensity index of roughly −1.85 ± 0.20 (bootstrap 95% interval). At the bow shock itself, crossed at about 18:05 UTC, detectable enhancement reached only tens of keV. The comparison localizes the most energetic population sampled that day to the upstream transient. The spectral endpoint of the accelerator is still unknown.\n\nFrom the passage time and inferred motion, the authors estimate a structure about 300,000 km across. They combine measurements from six planetary environments and fit an acceleration-region size proportional to the shock standoff distance raised to 0.61 for typical structures or 0.67 for the largest examples. In a strong-scattering model the maximum energy scales with charge, upstream magnetic field, shock speed and acceleration-region size. Extrapolating the upper 95% prediction envelope for extreme structures gives tens of GeV in the protostellar jet HH 211 and energies of order 10–100 TeV in the supernova-remnant examples. Those estimates depend on an extrapolated size law, assumed scattering and adopted shock parameters. A single spacecraft also measures passage time more directly than three-dimensional geometry.\n\n##### History\n\nCassini measured electrons approaching MeV energies at a strong, quasi-parallel shock at Saturn, demonstrating that this geometry could accelerate electrons efficiently under high-Mach-number conditions. Multispacecraft observations near Earth later tracked energetic electrons associated with upstream transients and their passage downstream, with energies up to roughly 200 keV in the reported event. The Jovian comparison brings those two strands together by resolving the contrast between a large upstream structure and a later shock crossing in the same environment. The empirical step from planetary data to stellar jets and remnants remains untested in situ. This is the first arXiv announcement of a result already published online in June. [Cassini at Saturn](https://arxiv.org/abs/1301.1438) · [Earth’s foreshock transients](https://arxiv.org/abs/2411.12815) · [Nature article, 3 June 2026](https://doi.org/10.1038/s41586-026-10473-z)\n\n<!-- paper:arxiv-2612-06150 -->\n#### Do the Hardest Fermi-LAT Photons from Flat Spectrum Radio Quasars Follow Their GeV Flares?\n\n**Sikandar Akbar, Zahir Shah, Naseer Iqbal.** Preprint. Submitted 3 December 2026 at 17:42 UTC. First announced 4 December 2026 in astro-ph.HE. [arXiv:2612.06150v1](https://arxiv.org/abs/2612.06150v1) · [Full text](https://arxiv.org/pdf/2612.06150v1)\n\nDoes a quasar produce disproportionately more hard photons in a GeV flare, even after allowing for the increased brightness? The authors associated 2,191 Fermi-LAT photons of at least 20 GeV with 27 flat-spectrum radio quasars at source probability ≥0.9, using observations from 4 August 2008 to 27 October 2026. Weekly or monthly 0.1–100 GeV light curves define the flare state. A Bayesian block must exceed twice the median flux and lie more than three standard errors above it. For each source the reference model allocates hard photons to bins in proportion to exposure times GeV photon flux.\n\nThe flare bins contain 1,421 photons against 1,276 expected. The ratio is 1.11 with a 95% interval of 1.01–1.19 from resampling sources. In 500 simulations with no intrinsic spectral hardening, the measurement and treatment of faint bins alone give a mean ratio of 1.030. Correcting for that bias leaves a ratio of 1.08 (95% interval 0.98–1.16), about 1.6σ evidence for a population excess. Changing the reference to the surrounding year changes the effect size. Above 100 GeV only 41 photons survive and 20 arrive in flares, consistent with the predicted 53%. A downturn near 50 GeV emerged in a subsequent energy scan and weakens in the source frame. The timing data alone cannot locate the emitting plasma relative to the broad-line region or distinguish absorption from a changing particle spectrum.\n\n##### History\n\nMAGIC detected PKS 1510−089 in its low state and recovered a 63–430 GeV spectrum, establishing that GeV outbursts are unnecessary for hard emission from this quasar. Later optical and gamma-ray monitoring found a sharp change after July 2021 in its optical and GeV emission while its very-high-energy flux remained steady within the measurements. Naseef Mohammed and colleagues subsequently found photons above 100 GeV in both active and quiet states of Compton-dominated blazars. A count of photons in each state mixes flare duty cycle, exposure and source brightness. The present analysis supplies that missing reference expectation and quantifies the bias from faint bins. The data allow a modest flare enhancement at tens of GeV alongside persistent higher-energy emission. [MAGIC low-state spectrum](https://arxiv.org/abs/1806.05367) · [State change in PKS 1510−089](https://arxiv.org/abs/2309.07229) · [Earlier LAT population study](https://arxiv.org/abs/2607.10407)\n\n<!-- paper:arxiv-2612-05249 -->\n#### Millimeter Synchrotron Emission from Radially Structured AGN Coronae: a Magnetic-Field Profile for IC 4329A\n\n**Momoka Hamamoto, Yoshiyuki Inoue, Akihiro Doi.** Preprint submitted to The Astrophysical Journal. Submitted 3 December 2026 at 08:35 UTC. First announced 4 December 2026 in astro-ph.HE. [arXiv:2612.05249v1](https://arxiv.org/abs/2612.05249v1) · [Full text](https://arxiv.org/pdf/2612.05249v1)\n\nWhat magnetic field does an unresolved millimetre spectrum measure? Hamamoto, Inoue and Doi propagate synchrotron emission from hybrid thermal and nonthermal electrons through annuli in cylindrical, sandwich and spherical coronae. Different radii become transparent at different frequencies. Their superposed turnovers can produce a broad spectrum whose slope depends on the field and density profiles as well as the electron spectrum. The authors fit archival VLA, ATCA and ALMA measurements of IC 4329A, including separate jet and host contributions.\n\nIn the cylindrical fit, the field declines from 67 (+46/−36) G at six gravitational radii to 5.3 ± 2.5 G at an outer radius of 258 (+76/−64) gravitational radii. These are posterior medians and 16th–84th percentile intervals. The fit varies the magnetic normalization, radial structure, outer radius, electron index and contaminating components, with uniform priors on the fitted coronal parameters. The black hole mass is fixed at 1.2 × 10⁸ solar masses, the nonthermal energy fraction at 0.04 and the cylindrical inner optical depth and electron temperature at 0.68 and 61 keV. The model puts much of the emission below 100 GHz outside 70 gravitational radii. All three geometries fit comparably well.\n\nFor virial-temperature ions the inferred plasma pressure exceeds the magnetic pressure by a factor of order 500. That comparison concerns the assumed volume-averaged plasma. It leaves room for strongly magnetized local regions. The observations do not resolve the field profile, and the innermost field depends on the assumed radial form, electron distribution and geometry. No accelerated-proton population or neutrino flux is measured.\n\n##### History\n\nInoue and Doi identified an excess over radio components and fitted a single homogeneous synchrotron source in IC 4329A. Their field was 9.42 ± 6.16 G at a characteristic radius of about 39 Schwarzschild radii, equivalent to 78 gravitational radii. An independent ALMA/X-ray monitoring campaign found millimetre variations by a factor of three within four days, with no significant short-timescale millimetre–X-ray correlation in the sampled interval. Those data support compact emission while leaving its radial structure open. In the new calculation a uniform-source refit with revised emissivity and absorption normalization gives about 4.6 G. Allowing radial variation instead puts a similar field in the outer emitting region and a stronger field inside. The chief change is the physical radius to which a broadband field estimate can be assigned. [Original coronal fit](https://arxiv.org/abs/1810.10732) · [Joint millimetre and X-ray monitoring](https://arxiv.org/abs/2403.19524)\n\n<!-- paper:arxiv-2612-04490 -->\n#### Nonlocal Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae\n\n**Damiano F. G. Fiorillo, Georg G. Raffelt.** Preprint. Submitted 2 December 2026 at 19:00 UTC. First announced 4 December 2026 in hep-ph. [arXiv:2612.04490v1](https://arxiv.org/abs/2612.04490v1) · [Full text](https://arxiv.org/pdf/2612.04490v1)\n\nCan ordinary matter drive slow collective flavor instabilities near a supernova neutrinosphere even if neutrino masses vanish? In a frame that removes the common matter precession, the finite range of charged-current scattering adds a splitting proportional to neutrino energy times the sum of the electron and positron energy densities. The vacuum contribution instead falls as inverse energy. The authors insert both terms into the linearized two-flavor dispersion relation and maximize the local growth rate over propagation directions and modes for snapshots of a 13.8-solar-mass supernova at 22 and 62 ms after core bounce.\n\nFor 20 MeV neutrinos at density 5 × 10¹¹ g cm⁻³, electron fraction 0.1 and temperature 6 MeV, the nonlocal splitting is 3.65 km⁻¹, against 0.32 km⁻¹ from the atmospheric mass splitting of 2.5 × 10⁻³ eV². It is only about two parts in ten million of the leading matter potential. In the normal-ordering calculation the fastest inner growth rates can increase by more than an order of magnitude. With collisional damping included, some modes at 50–60 km survive only when the correction is retained. Conversely, a weak instability at 40 km in the 22-ms profile disappears as higher-energy antineutrinos contribute more strongly to absorption. In inverted ordering the two terms can partially cancel.\n\nThe calculation identifies local exponential growth about a specified flavor distribution. Matter gradients limit the distance over which a growing mode persists. Nonlinear flavor conversion, the emergent neutrino spectra and any change to the explosion require transport and feedback beyond this calculation.\n\n##### History\n\nNötzold and Raffelt derived the finite-gauge-boson contribution to refraction in a thermal plasma in 1988. They found it important when particle and antiparticle backgrounds cancel the local potential, but small relative to leading-order refraction in stellar matter. Later dispersion analyses established how a spectral crossing can destabilize a neutrino gas even before it develops the angular crossing associated with fast conversion. Fiorillo, Janka and Raffelt then identified early slow instabilities by post-processing supernova profiles with vacuum mass splitting as the driver. The new calculation revisits that interpretation on the same physical background. For collective slow modes, the relevant comparison is with the much smaller energy-dependent vacuum splitting. The original refractive calculation stands, while the inferred driver of early growth changes. [Thermal refraction calculation](https://wwwth.mpp.mpg.de/members/raffelt/mypapers/198803.pdf) · [Homogeneous dispersion analysis](https://arxiv.org/abs/2412.02747) · [Earlier supernova calculation](https://arxiv.org/abs/2507.22985)\n\n<!-- paper:arxiv-2612-05376 -->\n#### Heavy charm quark production in deep-inelastic scattering of atmospheric neutrinos\n\n**Frank Krauss, Daniel Reichelt.** Preprint. Submitted 3 December 2026 at 09:56 UTC. First announced 4 December 2026 in hep-ph. [arXiv:2612.05376v1](https://arxiv.org/abs/2612.05376v1) · [Full text](https://arxiv.org/pdf/2612.05376v1)\n\nHow well do inclusive neutrino–nucleon predictions determine what a telescope actually sees? Krauss and Reichelt connect atmospheric fluxes to SHERPA and generate charged-current scattering in water with massive charm in a three-light-flavor calculation. They match next-to-leading-order matrix elements to a parton shower and merge one- and two-parton final states. Neutral-current charm-meson data from HERA test the generation and fragmentation setup before its application to neutrinos. The illustrated atmospheric spectra use zenith cosine −0.1, neutrino energies of 100 GeV–50 TeV and squared momentum transfer above 2 GeV². The steep flux gives greatest weight to energies below a few TeV.\n\nMerging raises small-Bjorken-x yields by over 10% below x = 0.01 relative to the unmerged next-to-leading-order calculation. Replacing free-nucleon parton densities with oxygen nuclear densities shifts the light-parton inelasticity spectra by only a few percent. Charm is more sensitive, with opposite low-inelasticity shifts for neutrinos and antineutrinos. The comparison mixes nuclear effects with differences in the fitted strange and antistrange distributions. Hadronization makes an even larger difference to which particles carry the energy. Relative to SHERPA clusters, Lund strings give similar neutral-D yields, about half as many Λc and Ds hadrons, and roughly twice as many charged D mesons. Different decay products then change the visible energy split between showers and tracks.\n\nThese are event-generator predictions at particle level. Intranuclear rescattering, detailed nuclear remnants, Cherenkov-light production and detector reconstruction would all be needed to convert the differences into an uncertainty on a measured telescope observable.\n\n##### History\n\nIceCube already used the joint track and cascade inelasticity distribution to fit a charged-current charm normalization of 0.93 (+0.73/−0.59) at 68% confidence relative to its leading-order HERAPDF prediction. The central 90% of energies contributing to that test was 1.5–340 TeV. Its sensitivity came from the energy sharing, with substantial uncertainty on the inclusive charm rate. Zhou and Beacom separately examined dimuons from neutrino interactions, showing why secondary muons from charm decays carry information beyond the total cross section. The new work changes the modeling of the intermediate hadrons that connect either observable to the primary interaction. HERA validates one part of that chain on protons. The transfer to oxygen, fragmentation and detector response remains a separate test. [IceCube inelasticity measurement](https://arxiv.org/abs/1808.07629) · [Neutrino-induced dimuons](https://arxiv.org/abs/2110.02974)\n\nA complementary empirical check is the ZEUS measurement of individual fragmentation fractions in 372 pb⁻¹ of electron–proton photoproduction. It reconstructed charm hadrons with transverse momentum above 3.8 GeV and absolute pseudorapidity below 1.6. Those data constrain relative meson and baryon production separately. Their different interaction channel, target and acceptance matter when applying them to a generator for charged-current neutrino interactions in ice. [ZEUS fragmentation fractions](https://arxiv.org/abs/1306.4862)\n\n<!-- paper:arxiv-2612-04861 -->\n#### Search for galactic ²³Na axions via resonant absorption in the NEON NaI(Tl) detector\n\n**Seo Hyun Lee, Sungjin Cho, Eunju Jeon, Jinyu Kim, Kyungwon Kim, Sung Hyun Kim, Sun Kee Kim, Yeongduk Kim, Young Ju Ko, Byoung-Cheol Koh, Chang Hyon Ha, In Soo Lee, Hyun Su Lee, Jaison Lee, Yoomin Oh, Kihong Park, Héloïse Pimbert, Gyun Ho Yu, Kyu Jung Bae, Sedong Shin, Seokhoon Yun.** Preprint. Submitted 3 December 2026 at 02:43 UTC. First announced 4 December 2026 in hep-ex. [arXiv:2612.04861v1](https://arxiv.org/abs/2612.04861v1) · [Full text](https://arxiv.org/pdf/2612.04861v1)\n\nThe first excited state of sodium-23 can emit a 440 keV axion in a massive carbon-burning star. The same transition can resonantly absorb it in a terrestrial sodium crystal. NEON used six NaI(Tl) crystals as both target and detector from 11 April 2022 to 13 January 2025, accumulating 11,494 kg days. A simultaneous Poisson fit in 1 keV bins from 400 to 500 keV finds no excess at the de-excitation line. The 90% credible upper limit on the absorption rate is 0.87 counts kg⁻¹ day⁻¹. The collaboration profiles Gaussian-constrained detector and background nuisance parameters and integrates the resulting rate density with a prior uniform in nonnegative signal rate. A separate local polynomial background gives 0.83 counts kg⁻¹ day⁻¹.\n\nFor light axions relative to the transition energy, production and absorption each depend quadratically on the dimensionless effective coupling, approximately the axion–proton coupling minus 0.062 times the axion–neutron coupling. Marginalizing over the modeled Galactic stellar-flux distribution with a prior flat in the fourth power of the coupling gives an excluded band of 2.26 × 10⁻⁶ < |g_eff| < 1.26 × 10⁻² at 90% credibility. Fixing the flux at its median shifts the lower edge to 2.17 × 10⁻⁶. The upper edge comes from stellar opacity, including resonant reabsorption and electromagnetic processes with benchmark DFSZ couplings at sin²β = 0.5. Resonant reabsorption alone gives 1.36 × 10⁻².\n\nWith KSVZ nucleon couplings and two-photon decay over an effective 10 kpc, the corresponding mass exclusion is 29 eV–1.3 keV at 90% credibility. Adopting 1 kpc raises the upper edge to 1.9 keV. These mass edges require a QCD-axion model and propagation assumptions. The detector rate limit can also be used with other source models.\n\n##### History\n\nHaxton and colleagues calculated how carbon burning both synthesizes sodium and thermally populates its 440 keV level. Their stellar evolution and Galactic population model predicted a line flux with appreciable source-population scatter, providing the source term for this experimental test. Earlier resonant searches used solar lines. A 14.4 keV iron-57 search constrained the magnitude of the neutron coupling plus 0.087 times the proton coupling to below 2.74 × 10⁻⁶ at 95% confidence under the nuclear-matrix-element convention used for this comparison. A 9.4 keV krypton-83 search constrained the magnitude of the neutron coupling to below 1.29 × 10⁻⁶ at 95% confidence in its single-particle nuclear model. Sodium’s unpaired proton gives NEON sensitivity along a nearly orthogonal direction. Its astrophysical source, nuclear matrix element and credible-level construction also differ, so a ratio of those coupling limits would have no common physical meaning. [Galactic sodium-line prediction](https://arxiv.org/abs/2505.03038) · [Early iron experiment](https://arxiv.org/abs/0906.0256) · [Improved iron limit](https://doi.org/10.1134/S1063778811040041) · [Krypton limit](https://doi.org/10.1134/S0021364015100069)"
+  }
+}
