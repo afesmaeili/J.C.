@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-04",
+  "part": "news",
+  "start_exclusive": "2026-12-03T08:07:39+01:00",
+  "cutoff": "2026-12-04T08:07:39+01:00",
+  "timezone": "Europe/Berlin",
+  "status": "partial",
+  "coverage_by_field": [
+    {
+      "field": "Particle, accelerator and astroparticle physics",
+      "checked": [
+        "https://indico.cern.ch/event/1687237/timetable/?print=1",
+        "https://atlas.cern/",
+        "https://www.bnl.gov/newsroom/news.php?a=123247",
+        "https://icecube.wisc.edu/news/life-at-the-pole/2026/12/week-48-at-the-pole-6/",
+        "https://npc.fnal.gov/neutrino-seminar-series/"
+      ],
+      "evidence": "The full TWOCRYST and ALADDIN workshop slides were retrieved from CERN Indico. TWOCRYST slide 20 supplies long-crystal efficiencies and simulations; slides 12–16 and 22–25 distinguish the 2025/26 measurements from the proposed baryon experiment. ALADDIN slides describe the February 2027 proposal timetable. Brookhaven and Science Tokyo give measured peak currents and simulations. Science Tokyo dates the online paper to 3 December US Eastern. Crossref supplies December with no day. Publisher routes returned HTTP 403; the iScience full text and individual beam-pulse dates were not verified."
+    },
+    {
+      "field": "Astrophysics, missions and observatories",
+      "checked": [
+        "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+        "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+        "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/community/xrism-key-program-call-for-proposals/",
+        "https://www.eso.org/public/announcements/viewall/list/1/",
+        "https://heasarc.gsfc.nasa.gov/docs/whatsnew.html",
+        "https://www.sarao.ac.za/news/breakthrough-listen-searches-for-alien-technology-among-trillions-of-stars/"
+      ],
+      "evidence": "ESA’s 3 December Hera image shows the same DART crater reported 26 November; interior feature ambiguous. The Roman first images were scheduled for 7 December in an announcement dated 1 December. The XRISM item is a proposal deadline. Euclid quasar and Gaia black-hole release are prior coverage. Targeted mission searches also included NOIRLab and NRAO; not an exhaustive observatory survey."
+    },
+    {
+      "field": "Condensed matter, quantum optics and scientific community",
+      "checked": [
+        "https://www.nature.com/articles/s41567-026-03481-3",
+        "https://actu.epfl.ch/news/epfl-engineers-giant-atom-that-reshapes-how-light/",
+        "https://desy.de/desy_latest_news/2026/wiik_prize_heyl/index_eng.html",
+        "https://www.nature.com/articles/s41566-023-01304-y",
+        "https://www.aps.org/funding-recognition/winners?af=false&y=2026",
+        "https://www.iop.org/about/awards/2026-iop-award-winners",
+        "https://physicstoday.aip.org/obituaries"
+      ],
+      "evidence": "Reviewed the full Nature Physics results, method for measuring directional emission and losses. DESY’s institutional prize citation and presentation photograph distinguish the 2 December ceremony from the 3 December account. The 2023 Nature Photonics gigawatt experiment describes the beam-power and diffraction measurements. Society award and obituary lists were searched."
+    },
+    {
+      "field": "Mathematics",
+      "checked": [
+        "https://www.claymath.org/news/",
+        "https://www.ias.edu/math",
+        "https://math.mit.edu/~drew/grh/index.html",
+        "https://lean-lang.org/eval/formalization-evaluation/?sort=total",
+        "https://github.com/leanprover/lean-eval-leaderboard"
+      ],
+      "evidence": "Clay’s 2 December interview, the MIT Riemann verification history and the current LeanEval site/results repository were checked. No in-window new proof was substantiated by these checks. All eleven 1 December Axiom releases have not been independently built in this review. A passing result was not inferred from the public benchmark snapshot."
+    },
+    {
+      "field": "AI-assisted science and chemistry",
+      "checked": [
+        "https://research.google/conferences-and-events/google-at-neurips-2026-paris/",
+        "https://www.simonsfoundation.org/news/david-roe-on-ai-proofs-and-shared-math-infrastructure/",
+        "https://news.rub.de/wissenschaft/2026-12-03-materialforschung-roboter-messsystem-beschleunigt-die-suche-nach-neuen-katalysatoren",
+        "https://doi.org/10.1002/anie.6024376",
+        "https://arxiv.org/abs/2606.00779",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43065216&format=json&resultType=core"
+      ],
+      "evidence": "Looked for experimental and mathematical AI results separately from general AI releases. Retrieved the complete Thelen et al. author PDF (including supplementary material), checked sections 2.3–2.4 and Figure 6 against the publisher-deposited abstract. Full physical measurement vs retrospective selection distinguished. Peer-reviewed text behind Wiley HTTP 403. Crossref and Europe PMC give 20 November electronic publication, Ruhr University names 4 November, and the dated press article appeared 3 December. Nature Catalysis electrolyte-impurity and Lund chetomin leads also surfaced in the release index."
+    },
+    {
+      "field": "Geology and paleontology/archaeology",
+      "checked": [
+        "https://doi.org/10.1126/science.aeg9760",
+        "https://press.uni-mainz.de/amount-of-magma-beneath-indonesias-toba-supervolcano-determined/",
+        "https://phys.org/news/2026-12-ambient-noise-reveals-toba-supervolcano.html",
+        "https://doi.org/10.1126/science.aeh5214",
+        "https://doi.org/10.1126/science.aen0404",
+        "https://www.abc.net.au/news/science/2026-12-04/humans-move-wallabies-islands-hunting-42000-years-ago/107446552",
+        "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
+        "https://www.nature.com/subjects/paleontology"
+      ],
+      "evidence": "Crossref publisher abstracts and dates checked for both Science papers. Toba: Mainz and Bologna team reports distinguish total, northern sill and its high-melt fraction. Acquisition dates and full sensitivity analysis unverified. Fordata: original author account, ABC dating/excavation interview, Brumm perspective and independent Bradshaw criticism. No boat or directly dated voyage. Science full articles and supplements returned 403; no usable open repository copy found. Paleontology subject/news index carried older announcements."
+    },
+    {
+      "field": "Biology/genetics and neuroscience",
+      "checked": [
+        "https://www.nature.com/articles/s41588-026-02860-z",
+        "https://pubmed.ncbi.nlm.nih.gov/40060455/",
+        "https://www.nature.com/articles/s41588-026-02850-1",
+        "https://doi.org/10.1126/science.aee8374",
+        "https://current.fas.harvard.edu/stories/how-did-squid-and-octopuses-get-so-smart-answer-found-outside-their-brains",
+        "https://phys.org/news/2026-12-squid-brains-neurons.html",
+        "https://newsnetwork.mayoclinic.org/discussion/age-linked-to-molecular-brain-changes-in-preclinical-model/"
+      ],
+      "evidence": "Nature Genetics full article, Table 1, Figures 5–6 and discussion: distinguished shared-coordinate SNP discordance, imputation and variations by ancestry and genomic region. Historical preprint date checked. For the squid paper, read Crossref’s original abstract plus author reports of cell tracing, ablation and transplantation. Journal full text and supplement inaccessible via publisher. Mayo mouse aging release was also reviewed."
+    },
+    {
+      "field": "Medicine",
+      "checked": [
+        "https://jamanetwork.com/journals/jama/newonline/2026/12",
+        "https://jamanetwork.com/journals/jamaoncology/article-abstract/2857478",
+        "https://clinicaltrials.gov/study/NCT04815876",
+        "https://clinicaltrials.gov/api/v2/studies/NCT04815876",
+        "https://jamanetwork.com/journals/jamaoncology/article-abstract/2857479",
+        "https://cdn.clinicaltrials.gov/large-docs/83/NCT02283983/Prot_SAP_000.pdf",
+        "https://www.nejm.org/doi/full/10.1056/NEJMclde2600661"
+      ],
+      "evidence": "Separate search of medical trial journals. PREVENT-2 journal structured abstract plus posted registry record/results reviewed. Full JAMA Oncology article returned 403. Primary infection endpoint is for repeat biopsy alone, distinct from the pooled PREVENT/PREVENT-2 endpoint. Detection of grade groups was secondary. Also examined the BANQUISE trial abstract and retrieved its archived protocol. No clinical advice inferred."
+    }
+  ],
+  "recovery": {
+    "prior_editions": "All sets of three saved parts through 3 December had an assembled report with matching input fingerprints. Earlier reports and 1–3 December selections were checked for duplicates.",
+    "closed_or_narrowed": [
+      "Retrieved the full author manuscript of the 18-cluster MeerKAT search and read its observing methods, UHF/L target tables and July–December 2023 observing span. A complete per-scan observing log was not established. https://arxiv.org/abs/2612.01554",
+      "Retrieved the full Gaia DR4 dormant-black-hole author manuscript and inspected the catalogue selection and orbital/spectroscopic follow-up. It preserves the earlier report’s date and count distinctions. https://arxiv.org/abs/2612.04279"
+    ],
+    "still_open": [
+      "Corral Bluffs paper: DOI URL returned 404; previous report used Emory’s illustrated account. https://doi.org/10.24872/rmgjournal.61.2.85",
+      "Full independent verification of all eleven Lean files is still open. https://lean-lang.org/eval/",
+      "Nature’s polymer-network article remained subscription-preview only. The previous edition reviewed the full supplement. https://doi.org/10.1038/s41586-026-11343-4"
+    ]
+  },
+  "duplicate_check": {
+    "head": "6ecf23a9bf71f1ca19c1bcefca9b9c787ed0ae38",
+    "parts": [
+      "arxiv",
+      "alerts"
+    ],
+    "result": "Compared all seven ArXiv Highlights headings and both Astrophysical Alerts headings with the selections. The TWOCRYST workshop concerns bent-crystal performance for a proposed baryon spin measurement; the selected neutrino deep-inelastic charm paper concerns a different process. No repeated stories."
+  }
+}
