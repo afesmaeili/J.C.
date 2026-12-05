@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-05",
+  "part": "news",
+  "start_exclusive": "2026-12-04T08:07:39+01:00",
+  "cutoff": "2026-12-05T08:10:48+01:00",
+  "timezone": "Europe/Berlin",
+  "status": "partial",
+  "coverage_by_field": [
+    {
+      "field": "Astrophysics and space missions",
+      "checked": [
+        "https://www.lunduniversity.lu.se/article/gaia-observes-movements-galaxies-millions-light-years-away",
+        "https://doi.org/10.1051/0004-6361/202662982",
+        "https://arxiv.org/pdf/2612.04025",
+        "https://doi.org/10.3847/1538-4357/ab001b",
+        "https://gea.esac.esa.int/archive/documentation/GDR4/",
+        "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+        "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+        "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge"
+      ],
+      "evidence": "Lund dates its release to 4 December. Publisher metadata and the public manuscript date the Gaia paper to 2 December. ESA documents the observing interval. Recovered the author paper after the journal route returned HTTP 403. Table 2, Table 4 and Section 4 distinguish selected samples, uncertain bin-wise velocities and correlations with inclination. NASA’s structured publication time is 3 December 19:28:26 EST, i.e. 4 December 00:28:26 UTC. The actual encounter was at 20:14 UTC on 3 December. ESA’s 23 November BepiColombo insertion statement predates the new window and that mission was covered on 28 November."
+    },
+    {
+      "field": "Quantum, particle and accelerator physics; scientific community, society awards, meetings and deaths",
+      "checked": [
+        "https://doi.org/10.1126/sciadv.aeh0530",
+        "https://arxiv.org/abs/2503.21133",
+        "https://arxiv.org/pdf/2503.21133",
+        "https://doi.org/10.1103/PhysRevA.106.062603",
+        "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
+        "https://news.fnal.gov/",
+        "https://www.dpg-physik.de/veroeffentlichungen/aktuell/2026/dpg-pm-24-26_dpg-binationale-preise_en.pdf",
+        "https://alice-collaboration.web.cern.ch/node/36822"
+      ],
+      "evidence": "Read Ghafari et al. through methods, discussion and Fig. 3, compared with publisher abstract, DOI date and Griffith release. The 100 km equivalent is calibrated loss, with a specific direct benchmark. The laboratory dates are unspecified. Searches included CERN/ATLAS, Fermilab, Brookhaven, DPG and AAS/APS community and meeting notices. DPG’s official award release is dated 1 December. ALICE newsletter issue 436 redirected to CERN sign-in on retry."
+    },
+    {
+      "field": "Mathematics and independent scrutiny",
+      "checked": [
+        "https://www.claymath.org/news/millennium-prize-problems-update/",
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://alpo.ge/remark.pdf",
+        "https://math.mit.edu/~drew/grh/index.html"
+      ],
+      "evidence": "Read the new CMI statement, award rules, author’s 20 November note and independent checks of both theorem correspondence and the exported proof. The archive had already covered validation on 25 November. The new development is Clay’s position. This audit of the Riemann hypothesis is independent of the earlier eleven-item LeanEval announcement."
+    },
+    {
+      "field": "AI-assisted science and clinical screening",
+      "checked": [
+        "https://www.nature.com/articles/s44360-026-00223-w",
+        "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+        "https://www.isrctn.com/pdf/ISRCTN18055040",
+        "https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts",
+        "https://forum.ecmwf.int/t/experimental-aifs-subs-v0-1-ecmwfs-first-machine-learning-model-for-sub-seasonal-forecasts/15734"
+      ],
+      "evidence": "Read the Nature Health external-testing section, methods, reader endpoints, simulation assumptions and registry dates. The endpoint included 12 histologically confirmed renal-cell cancers and one upper-tract cancer involving the kidney. The cohort had 3,999 participants, 4,001 scans, eight masses without confirmed histology and limited case numbers. Graded thresholds have different specificities. ECMWF’s experimental system was publicly released on 1 December."
+    },
+    {
+      "field": "Chemistry and materials",
+      "checked": [
+        "https://api.crossref.org/journals/0002-7863/works?filter=from-online-pub-date:2026-12-04,until-online-pub-date:2026-12-05",
+        "https://api.crossref.org/works/10.1021/jacs.6c18680",
+        "https://doi.org/10.1021/jacs.6c18680.s001",
+        "https://ndownloader.figshare.com/files/72255988",
+        "https://api.crossref.org/works/10.1021/jacs.6c20883",
+        "https://www.uni-goettingen.de/de/3240.html?id=8394",
+        "https://www.nature.com/articles/s41893-026-01989-3"
+      ],
+      "evidence": "Queried JACS online dates and reviewed published abstracts including organic crystal actuation and zirconium molecular sieving. ACS registered the selected paper on 5 December at 06:01:14 UTC. After publisher access failed, retrieved the full ACS supporting PDF from Figshare. Compared dry and humid measurements in Figs. S37, S43, S44 and Table S7, including feed, temperature, flow, cycling, purity and productivity. Main-text access was limited to the deposited abstract. Göttingen’s cellulose announcement dates to 3 December."
+    },
+    {
+      "field": "Genetics, molecular biology and medicine",
+      "checked": [
+        "https://www.nature.com/articles/s41467-026-79144-x",
+        "https://clinicaltrials.gov/study/NCT05224661",
+        "https://www.nature.com/articles/s41594-026-01906-4",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275098"
+      ],
+      "evidence": "Read the leukaemia journal article, especially selection from the MEASURE cohort, enrolment interval, concordance, variant-detection limits and risk reclassification in Fig. 2 and Methods. The comparator depended on assays ordered locally and on the specimens available. Also checked the published report and data record on spliceosome assembly."
+    },
+    {
+      "field": "Ecology and polar biology",
+      "checked": [
+        "https://www.nature.com/articles/s41559-026-03220-0",
+        "https://www.nature.com/articles/s41559-026-03234-8",
+        "https://www.awi.de/ueber-uns/service/presse/presse-detailansicht/zooplankton-in-der-arktis-ueberleben-in-der-polarnacht.html"
+      ],
+      "evidence": "Read both journal articles including under-ice sampling, seasonal clustering, carbon budget, pigments, photophysiology and transcription. One shared expedition and two distinct data sets support a single story. Neither direct organic-carbon flux into phytoplankton nor an individual overwinter survival rate was established."
+    },
+    {
+      "field": "Geoscience, climate and palaeontology",
+      "checked": [
+        "https://news.agu.org/press-release/the-worlds-worst-droughts-are-syncing-up/",
+        "https://api.crossref.org/works/10.1029/2026EF009015",
+        "https://doi.org/10.1029/2026EF009015",
+        "https://www.nature.com/articles/s41558-026-02819-2",
+        "https://eos.org/articles/hadean-earth-illuminated-by-lunar-zircons",
+        "https://doi.org/10.24872/rmgjournal.61.2.85"
+      ],
+      "evidence": "For drought read the deposited primary abstract and AGU’s explanation of the region classification, dates and event share. The paper and the release are dated 4 December. Wiley HTML and PDF returned 403, and OSTI lookup yielded no author copy. Exact sensitivity to clustering criteria could not be checked. Reviewed the soil-moisture paper’s abstract, the Eos zircon report and palaeontology leads. The previously reported Corral Bluffs DOI again returned 404."
+    },
+    {
+      "field": "Neuroscience",
+      "checked": [
+        "https://doi.org/10.1126/sciadv.ady5506",
+        "https://api.crossref.org/works/10.1126/sciadv.ady5506",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2023.03.30.534775",
+        "https://www.cuimc.columbia.edu/news/brain-switch-controls-cognitive-flexibility"
+      ],
+      "evidence": "Publisher abstract from Crossref, author university description and original preprint record agree on preparation, manipulations and scope. The final abstract provides the timing of the signal; the public record dates v1 to 30 March 2023. Final article 403, older archive blocked or timed out. No sample-specific numerical or human-efficacy claim included."
+    }
+  ],
+  "catch_up": [
+    {
+      "story": "Europa Clipper completes its Earth gravity assist",
+      "previous_cutoff": "2026-12-04T08:07:39+01:00",
+      "announcement_utc": "2026-12-04T00:28:26Z",
+      "reason": "Previous archive contained no confirmation of the completed encounter."
+    }
+  ],
+  "deduplication": {
+    "head": "9cf33438a10b2a807a1c9c31c23d30f4ab37a9e8",
+    "previous": "content-parts/2026-12-04/news.json",
+    "checked": [
+      "content/ (all earlier assembled reports)",
+      "content-parts/2026-12-05/arxiv.json",
+      "content-parts/2026-12-05/alerts.json"
+    ],
+    "result": "Checked fingerprints of preceding completed sets against assembled editions through 4 December. No prior complete set awaited assembly. Current companion selections do not duplicate these news topics. Gaia manuscript occurred in a prior screening audit only."
+  },
+  "still_unverified": [
+    "ALICE newsletter 436 content behind institutional sign-in",
+    "Journal main text for NNM-73, drought synchrony and mouse serotonin; access levels documented by field",
+    "Earlier Corral Bluffs full text, soluble-polymer main text, complete MeerKAT scan log and independent all-eleven LeanEval acceptance"
+  ]
+}
