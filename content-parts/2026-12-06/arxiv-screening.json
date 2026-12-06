@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-06",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-06T08:04:10+01:00",
+  "coverage": "The dated arXiv listings for all seven tracked categories and all six astrophysics subcategories each report zero entries for 6 December 2026 UTC. The announcement schedule independently confirms the weekend gap.",
+  "counts": {
+    "unique_listing_ids": 0,
+    "screened_unique_title_abstract_records": 0,
+    "selected_unique": 0,
+    "full_text_read": 0,
+    "unresolved_high_priority": 0,
+    "independent_featured_results": 0,
+    "selected_by_primary_category": {}
+  },
+  "listing_statistics": {
+    "date": "2026-12-06",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 0,
+      "hep-ph": 0,
+      "hep-ex": 0,
+      "hep-th": 0,
+      "gr-qc": 0,
+      "nucl-ex": 0,
+      "nucl-th": 0
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 0,
+      "astro-ph.CO": 0,
+      "astro-ph.GA": 0,
+      "astro-ph.IM": 0,
+      "astro-ph.EP": 0,
+      "astro-ph.SR": 0
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-th/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-06?abs=%46alse&"
+    ],
+    "verified_at": "2026-12-06T08:04:10+01:00",
+    "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-06/arxiv-screening.json",
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "source_check_provenance": {
+      "cutoff": "2026-12-06T08:04:10+01:00",
+      "time_zone": "Europe/Berlin",
+      "screening_counts": {
+        "unique_listing_ids": 0,
+        "screened_unique_title_abstract_records": 0,
+        "selected_unique": 0,
+        "full_text_read": 0,
+        "unresolved_high_priority": 0,
+        "independent_featured_results": 0,
+        "selected_by_primary_category": {}
+      },
+      "batch_evidence": {
+        "schedule_url": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "preceding_part_date": "2026-12-05",
+        "preceding_part_cutoff": "2026-12-05T08:01:12+01:00",
+        "most_recent_listing_date": "2026-12-04",
+        "recent_astro_ph_heading": "Fri, 4 Dec 2026 (showing first 50 of 139 entries )",
+        "next_scheduled_announcement_utc": "2026-12-07T01:00:00+00:00",
+        "next_scheduled_announcement_berlin": "2026-12-07T02:00:00+01:00"
+      },
+      "access_gaps": [],
+      "revision_provenance": "Original 6 December 2026 edition. The preceding announcement batch belongs to the 4 December UTC listing. The 5 December edition records a separate weekend date.",
+      "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-06/arxiv-screening.json"
+    }
+  },
+  "listing_pages": [
+    {
+      "category": "astro-ph",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/astro-ph/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/astro-ph/2026-12-06?abs=%46alse&",
+          "bytes": 6744,
+          "sha256": "b6cd32f5b8535668a5a685fac1f5edecdc7340a675fe7d9078f68415f4f25607",
+          "heading": "Catchup results for Astrophysics on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:00+01:00"
+        }
+      ]
+    },
+    {
+      "category": "hep-ph",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/hep-ph/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/hep-ph/2026-12-06?abs=%46alse&",
+          "bytes": 6767,
+          "sha256": "feb897c581a4597c21b548f1ca516adc2d4bf30c3ae1266ffc934d2fa9423a56",
+          "heading": "Catchup results for High Energy Physics - Phenomenology on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:03:57+01:00"
+        }
+      ]
+    },
+    {
+      "category": "hep-ex",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/hep-ex/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/hep-ex/2026-12-06?abs=%46alse&",
+          "bytes": 6764,
+          "sha256": "e32f495a64b6dbbe4d769304a45a0786507637e6fc06fbc392c4dd96b8c24cc6",
+          "heading": "Catchup results for High Energy Physics - Experiment on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:03:56+01:00"
+        }
+      ]
+    },
+    {
+      "category": "hep-th",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/hep-th/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/hep-th/2026-12-06?abs=%46alse&",
+          "bytes": 6760,
+          "sha256": "f7bc016eb4e5d72b87460792a27be95a9a5f8a7a3c4d2d377d6fbb2e729aeb63",
+          "heading": "Catchup results for High Energy Physics - Theory on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:03:58+01:00"
+        }
+      ]
+    },
+    {
+      "category": "gr-qc",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/gr-qc/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/gr-qc/2026-12-06?abs=%46alse&",
+          "bytes": 6772,
+          "sha256": "961bb38810f6ffb564253192778670a2381cfedad72f9738c0f45f739c09131a",
+          "heading": "Catchup results for General Relativity and Quantum Cosmology on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:03:57+01:00"
+        }
+      ]
+    },
+    {
+      "category": "nucl-ex",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/nucl-ex/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/nucl-ex/2026-12-06?abs=%46alse&",
+          "bytes": 6750,
+          "sha256": "128970d849d66c9d4fde15daa7b21104073eccb28378f922f8fa5d0cdf124f82",
+          "heading": "Catchup results for Nuclear Experiment on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:03+01:00"
+        }
+      ]
+    },
+    {
+      "category": "nucl-th",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/nucl-th/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/nucl-th/2026-12-06?abs=%46alse&",
+          "bytes": 6746,
+          "sha256": "474172b06fcefa9116f9a1d7ba321d9c325e673d4b33f383dc5b59ceb28e8bf8",
+          "heading": "Catchup results for Nuclear Theory on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:03+01:00"
+        }
+      ]
+    },
+    {
+      "category": "astro-ph.HE",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-06?abs=%46alse&",
+          "bytes": 6767,
+          "sha256": "88d71fa6f8030a9e15b233e7da13b5302fe1727c8e5bca00b666bb928e76119d",
+          "heading": "Catchup results for High Energy Astrophysical Phenomena on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:04+01:00"
+        }
+      ]
+    },
+    {
+      "category": "astro-ph.CO",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/astro-ph.CO/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/astro-ph.CO/2026-12-06?abs=%46alse&",
+          "bytes": 6770,
+          "sha256": "32088a1711ce24e85e973dc3e0d1c20e1ffe886d4c5407e6cf09e7aa2df1dadd",
+          "heading": "Catchup results for Cosmology and Nongalactic Astrophysics on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:04+01:00"
+        }
+      ]
+    },
+    {
+      "category": "astro-ph.GA",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/astro-ph.GA/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/astro-ph.GA/2026-12-06?abs=%46alse&",
+          "bytes": 6756,
+          "sha256": "b73ce80ca34cb3b943e5359734a94489eca262606925fc00496bef70650a58f6",
+          "heading": "Catchup results for Astrophysics of Galaxies on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:04+01:00"
+        }
+      ]
+    },
+    {
+      "category": "astro-ph.IM",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/astro-ph.IM/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/astro-ph.IM/2026-12-06?abs=%46alse&",
+          "bytes": 6776,
+          "sha256": "8d86f45a20f1c389d30c6bc552ac54160499c0177cfb868e37690069a18fbd6f",
+          "heading": "Catchup results for Instrumentation and Methods for Astrophysics on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:09+01:00"
+        }
+      ]
+    },
+    {
+      "category": "astro-ph.EP",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/astro-ph.EP/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/astro-ph.EP/2026-12-06?abs=%46alse&",
+          "bytes": 6764,
+          "sha256": "b3113ac0a9dc7916b835ce6ed3b43c25a5b6d822ae7a9cd49a9f05cd17ec90b5",
+          "heading": "Catchup results for Earth and Planetary Astrophysics on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:09+01:00"
+        }
+      ]
+    },
+    {
+      "category": "astro-ph.SR",
+      "role": "dated",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/catchup/astro-ph.SR/2026-12-06?abs=%46alse&",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/catchup/astro-ph.SR/2026-12-06?abs=%46alse&",
+          "bytes": 6762,
+          "sha256": "6748f568132e50561af21e45dfe9c61bba59739682337f7fd6b6587debc69bb0",
+          "heading": "Catchup results for Solar and Stellar Astrophysics on Sun, 06 Dec 2026",
+          "listing_entries": 0,
+          "listed_ids": [],
+          "no_updates_text": "No updates for Sun, 06 Dec 2026.",
+          "checked_at": "2026-12-06T08:04:10+01:00"
+        }
+      ]
+    }
+  ],
+  "source_audit": {
+    "cutoff": "2026-12-06T08:04:10+01:00",
+    "time_zone": "Europe/Berlin",
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "batch_evidence": {
+      "schedule_url": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+      "preceding_part_date": "2026-12-05",
+      "preceding_part_cutoff": "2026-12-05T08:01:12+01:00",
+      "most_recent_listing_date": "2026-12-04",
+      "recent_astro_ph_heading": "Fri, 4 Dec 2026 (showing first 50 of 139 entries )",
+      "next_scheduled_announcement_utc": "2026-12-07T01:00:00+00:00",
+      "next_scheduled_announcement_berlin": "2026-12-07T02:00:00+01:00"
+    },
+    "access_gaps": [],
+    "revision_provenance": "Original 6 December 2026 edition. The preceding announcement batch belongs to the 4 December UTC listing. The 5 December edition records a separate weekend date.",
+    "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-06/arxiv-screening.json"
+  },
+  "corroborating_sources": [
+    {
+      "category": "arxiv",
+      "role": "schedule",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://info.arxiv.org/help/availability.html",
+          "http_status": 200,
+          "final_url": "https://info.arxiv.org/help/availability.html",
+          "bytes": 90929,
+          "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+          "weekend_schedule_verified": true,
+          "checked_at": "2026-12-06T08:04:07+01:00"
+        }
+      ]
+    },
+    {
+      "category": "astro-ph",
+      "role": "recent",
+      "verified": true,
+      "attempts": [
+        {
+          "url": "https://arxiv.org/list/astro-ph/recent",
+          "http_status": 200,
+          "final_url": "https://arxiv.org/list/astro-ph/recent",
+          "bytes": 163983,
+          "sha256": "3e981ccd195ef772db168133a99abbb8dcfb5ef2796b346a58202359dadcd30f",
+          "dated_headings": [
+            "Fri, 4 Dec 2026 (showing first 50 of 139 entries )"
+          ],
+          "checked_at": "2026-12-06T08:04:08+01:00"
+        }
+      ]
+    }
+  ],
+  "unique_candidate_ids": [],
+  "candidates": [],
+  "disposition_counts": {
+    "selected/full-text reviewed": 0,
+    "screened out": 0,
+    "lower ranked": 0,
+    "unresolved": 0
+  },
+  "second_topic_pass": "No titles or abstracts in the dated inventory for a further topic pass.",
+  "full_text_access_status": "No candidate records required version verification or full-text retrieval.",
+  "access_gaps": [],
+  "revision_provenance": "Original 6 December 2026 edition. The preceding announcement batch belongs to the 4 December UTC listing. The 5 December edition records a separate weekend date."
+}

@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-06",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-06T08:04:10+01:00",
+  "coverage": "The dated arXiv listings for all seven tracked categories and all six astrophysics subcategories each report zero entries for 6 December 2026 UTC. The announcement schedule independently confirms the weekend gap.",
+  "topics": [],
+  "papers": [],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "sections": {
+    "ArXiv Highlights": "There was no arXiv announcement batch for Sunday, 6 December 2026 UTC. The next batch is scheduled for Monday, 7 December at 01:00 UTC (02:00 in Berlin). [arXiv announcement schedule](https://info.arxiv.org/help/availability.html#announcement-schedule)"
+  },
+  "listing_statistics": {
+    "date": "2026-12-06",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 0,
+      "hep-ph": 0,
+      "hep-ex": 0,
+      "hep-th": 0,
+      "gr-qc": 0,
+      "nucl-ex": 0,
+      "nucl-th": 0
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 0,
+      "astro-ph.CO": 0,
+      "astro-ph.GA": 0,
+      "astro-ph.IM": 0,
+      "astro-ph.EP": 0,
+      "astro-ph.SR": 0
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-th/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-06?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-06?abs=%46alse&"
+    ],
+    "verified_at": "2026-12-06T08:04:10+01:00",
+    "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-06/arxiv-screening.json",
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "source_check_provenance": {
+      "cutoff": "2026-12-06T08:04:10+01:00",
+      "time_zone": "Europe/Berlin",
+      "screening_counts": {
+        "unique_listing_ids": 0,
+        "screened_unique_title_abstract_records": 0,
+        "selected_unique": 0,
+        "full_text_read": 0,
+        "unresolved_high_priority": 0,
+        "independent_featured_results": 0,
+        "selected_by_primary_category": {}
+      },
+      "batch_evidence": {
+        "schedule_url": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "preceding_part_date": "2026-12-05",
+        "preceding_part_cutoff": "2026-12-05T08:01:12+01:00",
+        "most_recent_listing_date": "2026-12-04",
+        "recent_astro_ph_heading": "Fri, 4 Dec 2026 (showing first 50 of 139 entries )",
+        "next_scheduled_announcement_utc": "2026-12-07T01:00:00+00:00",
+        "next_scheduled_announcement_berlin": "2026-12-07T02:00:00+01:00"
+      },
+      "access_gaps": [],
+      "revision_provenance": "Original 6 December 2026 edition. The preceding announcement batch belongs to the 4 December UTC listing. The 5 December edition records a separate weekend date.",
+      "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-06/arxiv-screening.json"
+    }
+  },
+  "source_audit": {
+    "cutoff": "2026-12-06T08:04:10+01:00",
+    "time_zone": "Europe/Berlin",
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "batch_evidence": {
+      "schedule_url": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+      "preceding_part_date": "2026-12-05",
+      "preceding_part_cutoff": "2026-12-05T08:01:12+01:00",
+      "most_recent_listing_date": "2026-12-04",
+      "recent_astro_ph_heading": "Fri, 4 Dec 2026 (showing first 50 of 139 entries )",
+      "next_scheduled_announcement_utc": "2026-12-07T01:00:00+00:00",
+      "next_scheduled_announcement_berlin": "2026-12-07T02:00:00+01:00"
+    },
+    "access_gaps": [],
+    "revision_provenance": "Original 6 December 2026 edition. The preceding announcement batch belongs to the 4 December UTC listing. The 5 December edition records a separate weekend date.",
+    "screening_audit": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-06/arxiv-screening.json"
+  }
+}
