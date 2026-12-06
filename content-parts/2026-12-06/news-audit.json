@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-06",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-05T08:10:48+01:00",
+  "cutoff": "2026-12-06T08:11:55+01:00",
+  "timezone": "Europe/Berlin",
+  "coverage_by_field": [
+    {
+      "field": "Non-alert space science and mission milestones",
+      "checked": [
+        "https://www.cnsa.gov.cn/n6758823/n6758838/c10820602/content.html",
+        "https://english.www.gov.cn/news/202612/05/content_WS6b13e000c6d00ca5f9a0ec50.html",
+        "https://finance.people.com.cn/n1/2026/1205/c1004-40846267.html",
+        "https://doi.org/10.1051/0004-6361/202558680",
+        "https://doi.org/10.1038/s41467-026-73284-w",
+        "https://science.nasa.gov/2026/12/05/",
+        "https://www.nasa.gov/news/recently-published/",
+        "https://www.esa.int/cs/articles/about-us/directorates/operations/bepicolombo-begins-mercury-arrival-with-mtm-separation-success"
+      ],
+      "evidence": "Retrieved the Chinese CNSA release on retry and the English State Council bulletin. The Chinese account gives 07:30 for the sequence from 30 m and does not specify a separate contact time. People’s Daily (16:26 Beijing) and Xinhua/State Council (17:57 Beijing) specifically identify touchdown as 11:59 local on 5 December, before the previous cutoff, with both reports later than the cutoff. CNSA reports acquisition based on camera data, no mass. July 1 rendezvous and April 2027 planned departure are explicit in the primary source. The NASA Saturday index led to archival MESSENGER imagery; ESA’s transfer-module milestone was in September."
+    },
+    {
+      "field": "Physics, laboratory and community developments, awards, meetings and obituaries",
+      "checked": [
+        "https://home.cern/cern-community",
+        "https://home.cern/tag/obituary/",
+        "https://atlas-public.web.cern.ch/Updates/News/Outstanding-Achievement-2026",
+        "https://news.fnal.gov/",
+        "https://news.mit.edu/clp/laboratory-nuclear-science",
+        "https://indico.ihep.ac.cn/event/31247/timetable/?view=standard",
+        "https://alice-collaboration.web.cern.ch/node/36822",
+        "https://www.nature.com/articles/s41467-026-79888-6_reference.pdf",
+        "https://doi.org/10.1038/s41586-025-09343-x",
+        "https://doi.org/10.1038/s41586-026-10212-4",
+        "https://arxiv.org/abs/2608.00138",
+        "https://doi.org/10.1038/d41586-026-00711-9"
+      ],
+      "evidence": "Read collaboration and society notices and checked event dates. ATLAS awards ceremony took place on 15 October. The IHEP CAP meeting is later in December. ALICE newsletter 436 still directs to a CERN sign-in. Read the full Li Zhu article on lattice-dynamics modelling, noisy Raman components and the two earlier samples, including the estimated propagated uncertainty and alternative local interpretations. Yang and Lai published online 30 July 2025 and 4 March 2026 respectively. Preprint versions 31 July and 16 September 2026. Data are from the earlier studies, no new sample preparation."
+    },
+    {
+      "field": "Mathematics, formal proofs and AI-assisted science",
+      "checked": [
+        "https://github.com/openai/math/pull/7",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/381.md",
+        "https://isitsolved.com/lean/receipts/d02985e9d68f",
+        "https://isitsolved.com/changelog",
+        "https://www.nature.com/articles/d41586-026-03994-0",
+        "https://djalil.chafai.net/aim/",
+        "https://github.com/google-deepmind/formal-papers-2026"
+      ],
+      "evidence": "Checked the lead manuscript’s main construction, official scope note, merged PR timestamp (5 December 01:03:55 UTC), external build receipt and editor’s timestamped acceptance announcement (03:30 UTC). The receipt predates the previous cutoff. Sources that asserted no external build had been reported were superseded by the dated primary receipt. Nature’s 5 December expert interviews report early examination. Statement equivalence and scope matter; this report did not run Lean, audit six proofs, or verify the entire claimed infinite family. Also checked leads on formalized planar first-passage percolation and the formal-papers collection."
+    },
+    {
+      "field": "Scientific community and cryptography",
+      "checked": [
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592"
+      ],
+      "evidence": "The joint statement is dated 5 December. The 2 December NSA notice corroborates receipt of disclosures, while AP’s 5 December report supplies independent reporting on the announcement. No public technical verification or exact discovery dates were available. The labs distinguish this from the earlier public lattice-cryptography work covered on 1 December. CISA returned 403; the direct NSA publication was available."
+    },
+    {
+      "field": "Chemistry and materials",
+      "checked": [
+        "https://api.crossref.org/journals/0002-7863/works?filter=from-online-pub-date:2026-12-05,until-online-pub-date:2026-12-06&rows=100",
+        "https://api.crossref.org/journals/2041-1723/works?filter=from-online-pub-date:2026-12-05,until-online-pub-date:2026-12-06&rows=100",
+        "https://www.nature.com/articles/s41467-026-79888-6",
+        "https://www.nature.com/articles/s41467-026-79864-0_reference.pdf",
+        "https://www.nature.com/articles/s41467-026-79589-0_reference.pdf"
+      ],
+      "evidence": "Recovered current JACS and Nature Communications date-filtered metadata via alternate query parameters. Considered channel hydration, thermocells, magnetism, catalysts and spectroscopy. The NNM-73 sieve was already covered on 5 December; an older oxide paper appeared on 1 December. The new diamond analysis links structure to measurable spectra and is covered once. A general chemistry-news lead with a December date could not be verified as new; omitted."
+    },
+    {
+      "field": "Geoscience, palaeontology and climate impacts",
+      "checked": [
+        "https://www.nature.com/articles/s41467-026-79180-7_reference.pdf",
+        "https://www.nature.com/articles/s41467-026-79786-x_reference.pdf",
+        "https://meetingorganizer.copernicus.org/EGU26/EGU26-4863.html",
+        "https://doi.org/10.24872/rmgjournal.61.2.85",
+        "https://time.news/smithsonian-acquires-rare-ankylosaurus-skull-found-in-montana/"
+      ],
+      "evidence": "Read the full aquatic-mammal Methods and limitations, specimen list and mechanical results; 17 modern specimens, no fossil animal tested. The crop paper uses historical county yield and climate records; original Fig. 3 compares transition versus single-extreme years. This differs from the earlier study of regional drought synchrony. Checked geological and fossil news, EGU abstracts and publisher listings; a weekend headline about an Ankylosaurus skull traces to an earlier museum announcement. Rechecked Corral Bluffs DOI (404); no new scientific result inferred."
+    },
+    {
+      "field": "Biology, genetics and neuroscience",
+      "checked": [
+        "https://www.nature.com/articles/s41467-026-80461-4_reference.pdf",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.12.731806",
+        "https://www.nature.com/articles/s41467-026-79948-x_reference.pdf",
+        "https://www.nature.com/articles/s41467-026-79829-3_reference.pdf",
+        "https://www.nature.com/articles/s41467-026-80284-3",
+        "https://www.gu.se/en/news/new-blood-test-to-better-measure-advanced-alzheimers-disease"
+      ],
+      "evidence": "For the chloroplast study, verified mutant time-course, microscopy, wild-type leaf-age and darkness conditions and PSII fluorescence in Results. Preprint v1 was 15 June, v2 was 23 June. Also checked primary studies of neuronal methylation and amyloid fold energetics; examined reported sample comparisons and scope. Gothenburg’s tau blood-test announcement was published 17 November and updated 4 December."
+    },
+    {
+      "field": "Medicine and AI-assisted pathology",
+      "checked": [
+        "https://www.nature.com/articles/s41467-026-79748-3_reference.pdf",
+        "https://www.hematology.org/News-and-Media/Press-Releases/2026/2026-ASH-Annual-Press-Program",
+        "https://www.sciencedirect.com/science/article/pii/S1474442226003571",
+        "https://academic.oup.com/brain/advance-articles"
+      ],
+      "evidence": "Read full breast-pathology paper. Six retrospective external datasets plus one prospective cohort, external total 1,563 patients. Checked the prospective whole-slide AUC, wide grading interval, the fixed five-week reader crossover, task definitions and reference panel. ASH press programme starts 12 December; future presentations were excluded. The Alzheimer trial lead did not yield an independently verified new in-window development."
+    }
+  ],
+  "date_recovery": {
+    "previous_news": "content-parts/2026-12-05/news.json",
+    "previous_cutoff": "2026-12-05T08:10:48+01:00",
+    "head": "2019978371133a5b1d5e55f9bb7251ff16f3cac2",
+    "earlier_editions": "Compared source_parts_sha256 with all earlier complete sets through 5 December. No complete set awaited assembly.",
+    "companion_check": "Checked the Sunday arxiv selection (empty) and all four Sunday alerts headings on the new main head before committing. No overlapping story.",
+    "catch_up": [
+      "Four-sphere manuscripts dated 4 December and external verification announced 5 December before the previous cutoff, contextualized with Nature’s 5 December report."
+    ],
+    "shared_counting": "Eight Science News headings. No arXiv listing screening or event-alert follow-up."
+  },
+  "retrieval_limits": [
+    "Several Crossref journal indexes (including geological and neuroscience titles) returned HTTP 429 or timed out after retry. Recovered Nature Communications and JACS, checked topic-specific publisher searches, OpenAlex and relevant institutions. Europe PMC date feed timed out.",
+    "The older complete MeerKAT scan log, polymer main text (publisher still shows a subscription preview), Corral Bluffs full text and all-eleven LeanEval independent checks remain open. The new four-sphere receipt concerns a different formalization."
+  ]
+}
