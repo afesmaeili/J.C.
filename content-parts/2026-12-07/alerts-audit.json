@@ -1,0 +1,569 @@
+{
+  "date": "2026-12-07",
+  "part": "alerts",
+  "status": "partial",
+  "cutoff": "2026-12-07T08:04:45+01:00",
+  "coverage": "Partial coverage from 2026-12-06T07:08:36Z (exclusive) to 2026-12-07T07:04:45Z (inclusive). Read GCN 46413–46419 and ATels 18182–18183 in full. Four event updates. Compared archived and live circulars for corrections, primary notices, optical discovery records and the Chandra Carina catalog. Full GCN edit export ends 6 Dec 19:38:12 UTC. Direct EP feeds, detailed GUANO queue, IceCube FRA/AMON TOM and several ground gamma-ray sites were restricted or unavailable. KM3NeT and UHE cosmic-ray public archives were not exhaustive. Exact archive bounds, revisions and unresolved triggers are in alerts-audit.json.",
+  "window_start_utc": "2026-12-06T07:08:36Z",
+  "window_end_utc": "2026-12-07T07:04:45Z",
+  "previous_part": "content-parts/2026-12-06/alerts.json",
+  "source_checklist": [
+    {
+      "source": "GCN Circulars, event threads and revision history",
+      "result": "Index and direct JSON: upper boundary 46412 was published on 6 Dec at 05:37:33 UTC, before the window. Read all seven new texts 46413–46419. Checked both group pages. 46420 returned 404 on repeat checks. Scanned all 46,293 JSON records in the bulk snapshot last modified 6 Dec 19:38:12 UTC (through 46414), including 1,410 records with explicit edits. It covers the gap since the preceding bulk snapshot at 5 Dec 19:38:12 UTC. Compared live individual records throughout 46150–46419 and 79 earlier GECAM-subject records in the prior year. After the bulk snapshot, GCN 46333 v2, posted 6 Dec 20:19:00 UTC, replaced two figure URLs; text, values and scientific classification are unchanged. Checked the replacement links. No in-window scientific retraction appeared in the inspected records. Older unrelated edits after the bulk cutoff remain unchecked.",
+      "records": [
+        {
+          "url": "https://gcn.nasa.gov/circulars?limit=50",
+          "checked_utc": "2026-12-07T07:04:50Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars?startDate=2026-12-06&endDate=2026-12-07&view=index",
+          "checked_utc": "2026-12-07T07:04:50Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/archive.json.tar.gz",
+          "checked_utc": "2026-12-07T07:04:55Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46150.json",
+          "checked_utc": "2026-12-07T07:04:17Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46333.json",
+          "checked_utc": "2026-12-07T06:59:21Z"
+        },
+        {
+          "url": "https://www.bursthub.cn//gcn/2026/gecambgrb261121A.png",
+          "checked_utc": "2026-12-07T07:04:54Z"
+        },
+        {
+          "url": "https://www.bursthub.cn//gcn/2026/gecambgrb261121A_amati.png",
+          "checked_utc": "2026-12-07T07:04:54Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46412.json",
+          "checked_utc": "2026-12-07T06:59:39Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46413.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46414.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46415.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46416.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46417.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46418.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46419.json",
+          "checked_utc": "2026-12-07T07:04:49Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46420.json",
+          "checked_utc": "2026-12-07T07:04:52Z",
+          "error": "HTTP Error 404: Not Found",
+          "attempts": 2
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/events/grb-261205a",
+          "checked_utc": "2026-12-07T06:59:43Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/events/grb-261204c",
+          "checked_utc": "2026-12-07T06:59:44Z"
+        }
+      ]
+    },
+    {
+      "source": "Astronomer’s Telegram",
+      "result": "The 30-day index carried the contiguous range 18145–18183. The preceding boundary was 18181 at 6 Dec 02:47 UTC. Read original telegrams 18182 and 18183 in full. 18184 initially returned the publisher’s explicit Not Found page. The closing index still ended at 18183. Some repeated individual requests returned publisher confirmation screens; the alternate host returned 503. The initial publisher originals and indexed copies were available. ATel does not expose a complete historical edit ledger here.",
+      "records": [
+        {
+          "url": "https://www.astronomerstelegram.org/",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18181",
+          "checked_utc": "2026-12-07T06:59:42Z"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18182",
+          "checked_utc": "2026-12-07T06:59:42Z"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18183",
+          "checked_utc": "2026-12-07T06:59:42Z"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18184",
+          "checked_utc": "2026-12-07T06:59:42Z"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18183&",
+          "checked_utc": "2026-12-07T07:04:55Z",
+          "error": "publisher confirmation or error page",
+          "attempts": 2
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18184&",
+          "checked_utc": "2026-12-07T07:04:55Z",
+          "error": "publisher confirmation or error page",
+          "attempts": 2
+        },
+        {
+          "url": "https://ww-w.astronomerstelegram.org/",
+          "checked_utc": "2026-12-07T06:58:57Z",
+          "error": "HTTP Error 503: Service Unavailable",
+          "attempts": 2
+        }
+      ]
+    },
+    {
+      "source": "GRB 261205A: GECAM, Fermi, optical imaging and spectroscopy",
+      "result": "Distinct 5 Dec trigger epochs and time ranges retained. GECAM integrated from −4.75 to +46.75 s about its 18:56:49.050 UTC trigger; GBM integrated from −5.9 to +5.8 s about its 18:57:23.20 UTC trigger. Both fluences are 10–1000 keV. GECAM used the independently reported LAT position. GRANDMA initially reported the candidate at 6 Dec 11:03:24 UTC and its fading at 20:10:01 UTC. COLIBRÍ reported at 21:28:48 UTC. Its r photometry was calibrated to Pan-STARRS in AB magnitudes without a Galactic extinction correction. GTC used two 1200 s exposures; preliminary cross-correlation gives an absorption redshift, with no separate host-emission redshift reported. The MASTER database added later observations near the LAT field; its heterogeneous unfiltered field limits are not measurements of the counterpart in the LCO filters.",
+      "records": [
+        {
+          "url": "https://gcn.nasa.gov/circulars/46413.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://www.bursthub.cn//gcn/2026/gecambgrb261205A.png",
+          "checked_utc": "2026-12-07T07:00:16Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46414.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46415.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46416.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46417.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46419.json",
+          "checked_utc": "2026-12-07T07:04:49Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/other/818189848.fermi",
+          "checked_utc": "2026-12-07T06:58:59Z"
+        },
+        {
+          "url": "https://master.sai.msu.ru/site/master2/observ.php?id=3533112",
+          "checked_utc": "2026-12-07T06:59:04Z"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/triggers/2026/bn261205790/current/",
+          "checked_utc": "2026-12-07T07:02:12Z"
+        }
+      ]
+    },
+    {
+      "source": "GRB 261204C: GECAM, Konus and IPN",
+      "result": "GECAM Circular 46418 reports a multipulse GRB on 4 Dec, with no FAR or numerical detection significance. Checked its posted light curve. The Konus S2 entry still lists 16:33:23.973 UTC, T90 13.937 s and no Type or sky position; the GRB name field on its year index is blank. The IPN_RAW notice is a timestamp only. The coincidence has no published joint triangulation or cross-identification in the sources checked. Legacy GECAM index ends 23 Jul 2024; collaboration GCN circulars and light curves were used for current events.",
+      "records": [
+        {
+          "url": "https://gcn.nasa.gov/circulars/46418.json",
+          "checked_utc": "2026-12-07T07:02:08Z"
+        },
+        {
+          "url": "https://www.bursthub.cn//gcn/2026/gecambgrb261204C.png",
+          "checked_utc": "2026-12-07T06:59:45Z"
+        },
+        {
+          "url": "http://www.ioffe.ru/LEA/kw/triggers/2026/index.html",
+          "checked_utc": "2026-12-07T07:04:52Z"
+        },
+        {
+          "url": "http://www.ioffe.ru/LEA/kw/triggers/2026/kw20261204_59603.html",
+          "checked_utc": "2026-12-07T07:02:12Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/ipn/gcn_ipn_raw.html",
+          "checked_utc": "2026-12-07T07:02:13Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/ipn/gcn_ipn_pos.html",
+          "checked_utc": "2026-12-07T06:59:13Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/gecam_events.html",
+          "checked_utc": "2026-12-07T06:59:13Z"
+        }
+      ]
+    },
+    {
+      "source": "XRISM/Xtend and Chandra Carina catalog",
+      "result": "ATel 18182 gives the observing times in TT. Its quoted 90% statistical intervals are separate from the ∼40 arcsec positional systematic and ∼20% flux systematic. The luminosity quoted in that telegram assumes 330 pc. Queried the published Chandra Carina catalog within 40 arcsec of the Xtend centroid at VizieR and independently at HEASARC. Three entries: CXOGNC J104444.84−593516.6 (29.83 arcsec), J104447.43−593508.3 (10.52 arcsec, proposed counterpart), and J104450.11−593429.3 (33.57 arcsec). The cone is a geometric selection, not a confidence contour. No further source identification in the closing in-window primary bulletins.",
+      "records": [
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18182",
+          "checked_utc": "2026-12-07T06:59:42Z"
+        },
+        {
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F194%2F2%2Fcatalog&-c=161.20+-59.583&-c.rs=40&-out=CXOGNC%2CRAJ2000%2CDEJ2000&-out.max=100",
+          "checked_utc": "2026-12-07T07:01:59Z"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+name%2Cra%2Cdec+FROM+carinacxo+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C161.200%2C-59.583%2C0.0111112%29%29",
+          "checked_utc": "2026-12-07T07:01:58Z"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/W3Browse/all/carinacxo.html",
+          "checked_utc": "2026-12-07T07:01:24Z"
+        }
+      ]
+    },
+    {
+      "source": "M31 possible nova AT 2026wjw / PNV J00430615+4122082 / Vend87",
+      "result": "Compared ATel 18183 with the TNS object and discovery certificate, discoverer’s original post and CBAT designation row. TNS records 19.4 ± 0.15 clear mag at 30 July 02:36:15.264 UTC. CBAT’s designation row and ATel use 30.0085 UT (00:12:14 UTC). CBAT’s free-text continuation also contains a conflicting year, “2027”; the dated row, TNS and ATel place the discovery in July 2026. Ondřejov R>19.8 at 30.032 UT is about 34 minutes after the first time, or 1 h 50 min before the TNS time. Different optical filters limit direct comparison. The TNS entry remains unclassified and shows no spectrum. ATel disfavors an M31 nova and suggests a possible variable; no formal withdrawal or spectroscopic reclassification.",
+      "records": [
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18183",
+          "checked_utc": "2026-12-07T06:59:42Z"
+        },
+        {
+          "url": "https://www.wis-tns.org/object/2026wjw",
+          "checked_utc": "2026-12-07T06:59:43Z"
+        },
+        {
+          "url": "https://www.wis-tns.org/object/2026wjw/discovery-cert",
+          "checked_utc": "2026-12-07T06:59:42Z"
+        },
+        {
+          "url": "http://www.cbat.eps.harvard.edu/unconf/followups/J00430615+4122082.html",
+          "checked_utc": "2026-12-07T07:00:17Z"
+        },
+        {
+          "url": "https://vendegcsillagkereso.blogspot.com/2026/07/vend87-another-possible-nova-in-m31.html",
+          "checked_utc": "2026-12-07T07:00:12Z"
+        }
+      ]
+    },
+    {
+      "source": "IceCube, KM3NeT, AMON, supernova neutrinos, TeV and cosmic rays",
+      "result": "IceCube’s public track list still begins with 261123A rev. 1 (23 Nov 06:54:16.99 UTC); checked raw notice and event follow-ups. Cascade list begins 24 Aug and IceCube–HAWC 17 Jan. SNEWS 1 Dec and Super-K 30 Nov entries are marked tests. No extension of the targeted 1ES 2344+514 neutrino window in the reviewed bulletins. Fermi-LAT’s latest daily 0.1–300 GeV bin for 5 Dec is flagged as a 90% upper limit, 4.14e-7 photons cm^-2 s^-1. H.E.S.S. public GRB follow-up log led with the already reported 261204A cancellation. HAWC AMON list led with 27 May 2023; HAWC, MAGIC, VERITAS direct views and IceCube FRA/AMON TOM returned 503 despite retries. Consulted KM3NeT, ACME and NASA GCN, LHAASO, CTAO, Auger, Telescope Array and Oulu. Latest dated numbered GLE was 77 (11 Nov 2025). Public sites did not expose a complete KM3NeT or UHE cosmic-ray event and correction history.",
+      "records": [
+        {
+          "url": "https://gcn.gsfc.nasa.gov/amon_icecube_gold_bronze_events.html",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/notices_amon_g_b/143530_34667334.amon",
+          "checked_utc": "2026-12-07T06:58:55Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/events/icecube-261123a",
+          "checked_utc": "2026-12-07T06:58:51Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/amon_icecube_cascade_events.html",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/amon_nu_em_coinc_events.html",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/snews_trans.html",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/sk_sn_events.html",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://www.km3net.org/",
+          "checked_utc": "2026-12-07T06:58:57Z"
+        },
+        {
+          "url": "https://www.acme-astro.eu/km3net-alerts/",
+          "checked_utc": "2026-12-07T06:58:56Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars?query=KM3NeT&limit=10",
+          "checked_utc": "2026-12-07T06:58:54Z"
+        },
+        {
+          "url": "https://fra.icecube.aq/",
+          "checked_utc": "2026-12-07T06:58:57Z",
+          "error": "HTTP Error 503: Service Unavailable",
+          "attempts": 2
+        },
+        {
+          "url": "https://amontom.science.psu.edu/",
+          "checked_utc": "2026-12-07T06:58:57Z",
+          "error": "HTTP Error 503: Service Unavailable",
+          "attempts": 2
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18179",
+          "checked_utc": "2026-12-07T06:58:54Z"
+        },
+        {
+          "url": "https://fermi.gsfc.nasa.gov/FTP/glast/data/lat/catalogs/asp/current/lightcurves/1ES2344+514_86400.lc",
+          "checked_utc": "2026-12-07T06:58:58Z"
+        },
+        {
+          "url": "https://hess-experiment.eu/science/hess-grb-obs/",
+          "checked_utc": "2026-12-07T07:04:49Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/amon_hawc_events.html",
+          "checked_utc": "2026-12-07T06:58:54Z"
+        },
+        {
+          "url": "https://www.hawc-observatory.org/",
+          "checked_utc": "2026-12-07T06:59:00Z",
+          "error": "HTTP Error 503: Service Unavailable",
+          "attempts": 2
+        },
+        {
+          "url": "https://magic.mpp.mpg.de/outsiders/",
+          "checked_utc": "2026-12-07T06:59:10Z",
+          "error": "HTTP Error 503: Service Unavailable",
+          "attempts": 2
+        },
+        {
+          "url": "https://veritas.sao.arizona.edu/the-science-of-veritas/veritas-results",
+          "checked_utc": "2026-12-07T06:59:11Z",
+          "error": "HTTP Error 503: Service Unavailable",
+          "attempts": 2
+        },
+        {
+          "url": "https://english.ihep.cas.cn/lhaaso/",
+          "checked_utc": "2026-12-07T06:59:00Z"
+        },
+        {
+          "url": "https://www.ctao.org/",
+          "checked_utc": "2026-12-07T06:59:01Z"
+        },
+        {
+          "url": "https://www.auger.org/",
+          "checked_utc": "2026-12-07T06:59:20Z"
+        },
+        {
+          "url": "https://opendata.auger.org/",
+          "checked_utc": "2026-12-07T06:59:18Z"
+        },
+        {
+          "url": "https://www.telescopearray.org/",
+          "checked_utc": "2026-12-07T06:59:23Z"
+        },
+        {
+          "url": "https://gle.oulu.fi/grid.php",
+          "checked_utc": "2026-12-07T07:02:17Z"
+        }
+      ]
+    },
+    {
+      "source": "LVK and GraceDB",
+      "result": "The 65 most recently created public superevents bracketed the full window. All 24 created in-window were mock-data challenges, MS261206h through MS261207g. Separate production query: latest creation S251118cm on 18 Nov 2025 at 12:41:31 UTC. Checked the public logs of 20 most recently created production objects, through S251117bc (424 returned entries, latest entry 18 Nov 2025 13:36:14 UTC). No public production creation in the window or update/retraction in those logs. Older production logs beyond this sample are not exhaustively covered.",
+      "records": [
+        {
+          "url": "https://gracedb.ligo.org/api/superevents/?count=65&sort=-created",
+          "checked_utc": "2026-12-07T07:04:53Z"
+        },
+        {
+          "url": "https://gracedb.ligo.org/api/superevents/?query=category%3A+Production&count=20&sort=-created",
+          "checked_utc": "2026-12-07T07:04:51Z"
+        },
+        {
+          "url": "https://gracedb.ligo.org/api/superevents/?query=category%3A+MDC&count=40&sort=-created",
+          "checked_utc": "2026-12-07T06:59:17Z"
+        },
+        {
+          "url": "https://gracedb.ligo.org/api/v2/superevents/S251118cm/logs/",
+          "checked_utc": "2026-12-07T07:00:10Z"
+        },
+        {
+          "url": "https://gracedb.ligo.org/api/v2/superevents/S251117bc/logs/",
+          "checked_utc": "2026-12-07T07:00:12Z"
+        }
+      ]
+    },
+    {
+      "source": "Fermi-GBM catalogs, SVOM, Swift, Einstein Probe, NuSTAR, CALET and open candidates",
+      "result": "Inspected 129 October–December GBM current-product directories for new catalog files and rechecked open triggers. Of the two new GBM triggers on 6 Dec, 818250583 at 11:49:38.26 UTC (bn261206493) is classified terrestrial gamma-ray flash in TCAT v00. 818278001 at 19:26:36.58 (bn261206810) had an unreliable flight position; TCAT v01 classifies it UNCERT and lists 50° uncertainty. Earlier bn261206073 remains UNCERT. NuSTAR’s shield list newly showed N261205A at 5 Dec 18:40:49 UTC, with discovery/summary products last modified 6 Dec 16:42:12/33 UTC. Read both diagnostic PDFs. Its automated “Long GRB” label has no listed localization; no cross-identification with the later Fermi/GECAM burst was established. N261204A also remains on the list. CALET/CGBM latest flight entry 1480440461, 4 Dec 17:30:22.45 UTC. SVOM: 80 latest observation notices and 80 all-role notices, both led by 2 Dec GRM trigger sb26120201 (authored 15:03:45 UTC). Swift legacy trigger list and public GUANO status page checked; detailed queue requires sign-in. Direct Einstein Probe BeiDou, VHF and FXT feeds returned 403; public candidate and observation pages redirected to login. GCN supplied partial coverage. HEASARC TACH gave zero results despite actual GBM notices in-window; it cannot certify absence. Rechecked TNS for SN 2026alij and AT 2026alhu, still SN Ib with the prior conflicting spectrum year and unclassified, respectively.",
+      "records": [
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/triggers/2026/",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/fermi_grbs.html",
+          "checked_utc": "2026-12-07T07:04:51Z"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+name%2Clast_modified%2Ct90%2Ct90_error%2Cfluence%2Cfluence_error+FROM+fermigbrst+WHERE+last_modified+%3E%3D+61379+ORDER+BY+last_modified+DESC",
+          "checked_utc": "2026-12-07T07:02:13Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/other/818250583.fermi",
+          "checked_utc": "2026-12-07T07:00:13Z"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/triggers/2026/bn261206493/current/glg_tcat_all_bn261206493_v00.fit",
+          "checked_utc": "2026-12-07T07:00:36Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/other/818278001.fermi",
+          "checked_utc": "2026-12-07T07:00:13Z"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/triggers/2026/bn261206810/current/glg_tcat_all_bn261206810_v01.fit",
+          "checked_utc": "2026-12-07T07:00:36Z"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/triggers/2026/bn261206073/current/glg_tcat_all_bn261206073_v01.fit",
+          "checked_utc": "2026-12-07T07:00:36Z"
+        },
+        {
+          "url": "https://fsc.svom.org/alerts/manager/export/public?size=80&page=1&outputs=notice_broadcast.id%2Cburst_id%2Cnotice_type%2Cauthor_datetime%2Civorn%2Crole%2Cra%2Cdec%2Cerror%2Cevent_time&role=observation&order=author_datetime%3Adesc",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://fsc.svom.org/alerts/manager/export/public?size=80&page=1&outputs=notice_broadcast.id%2Cburst_id%2Cnotice_type%2Cauthor_datetime%2Civorn%2Crole%2Cra%2Cdec%2Cerror%2Cevent_time&order=author_datetime%3Adesc",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://ep.bao.ac.cn/ep/data_center/beidou_detection_list",
+          "checked_utc": "2026-12-07T06:59:15Z",
+          "error": "HTTP Error 403: Forbidden",
+          "attempts": 2
+        },
+        {
+          "url": "https://ep.bao.ac.cn/ep/data_center/fxt_alert",
+          "checked_utc": "2026-12-07T06:59:15Z",
+          "error": "HTTP Error 403: Forbidden",
+          "attempts": 2
+        },
+        {
+          "url": "https://ep.bao.ac.cn/ep/data_center/vhf_detection_list",
+          "checked_utc": "2026-12-07T06:59:15Z",
+          "error": "HTTP Error 403: Forbidden",
+          "attempts": 2
+        },
+        {
+          "url": "https://ep.bao.ac.cn/ep/data_center/source_candidate_list",
+          "checked_utc": "2026-12-07T06:59:20Z"
+        },
+        {
+          "url": "https://ep.bao.ac.cn/ep/data_center/fxt_obs/",
+          "checked_utc": "2026-12-07T06:59:20Z"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars?query=Einstein+Probe&limit=20",
+          "checked_utc": "2026-12-07T07:01:25Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/swift_grbs.html",
+          "checked_utc": "2026-12-07T06:59:03Z"
+        },
+        {
+          "url": "https://guano.swift.psu.edu/",
+          "checked_utc": "2026-12-07T07:02:12Z"
+        },
+        {
+          "url": "https://guano.swift.psu.edu/queue",
+          "checked_utc": "2026-12-07T06:59:09Z"
+        },
+        {
+          "url": "https://nustarsoc.caltech.edu/NuSTAR_Public/grbs/automated_search/nustar_grbs.html",
+          "checked_utc": "2026-12-07T07:04:48Z"
+        },
+        {
+          "url": "https://nustarsoc.caltech.edu/NuSTAR_Public/grbs/automated_search/N261205A/N261205A_long_discovery.pdf",
+          "checked_utc": "2026-12-07T07:00:14Z"
+        },
+        {
+          "url": "https://nustarsoc.caltech.edu/NuSTAR_Public/grbs/automated_search/N261205A/grb_report.pdf",
+          "checked_utc": "2026-12-07T07:00:14Z"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/calet_triggers.html",
+          "checked_utc": "2026-12-07T07:02:13Z"
+        },
+        {
+          "url": "https://cgbm.calet.jp/cgbm_trigger/flight/",
+          "checked_utc": "2026-12-07T06:59:15Z"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/wsgi-scripts/tach/gcn_v2/tach.wsgi/graphql_fast?query=%7BallEventNoticeDetails%28first%3A8+date1%3A%222026-12-06%22+date2%3A%222026-12-07%22%29%7BtotalCount+edges%7Bnode%7Bid_+date+event+trigger+mission+subject%7D%7D%7D%7D",
+          "checked_utc": "2026-12-07T06:59:16Z"
+        },
+        {
+          "url": "https://www.wis-tns.org/object/2026alij",
+          "checked_utc": "2026-12-07T06:59:04Z"
+        },
+        {
+          "url": "https://www.wis-tns.org/object/2026alij/classification-cert",
+          "checked_utc": "2026-12-07T07:01:57Z"
+        },
+        {
+          "url": "https://www.wis-tns.org/object/2026alhu",
+          "checked_utc": "2026-12-07T06:59:04Z"
+        }
+      ]
+    },
+    {
+      "source": "MAXI/GSC field of H 1145−619",
+      "result": "Original telegram and local trigger page still disagree by 1.000° in right ascension. No new resolving observation in the reviewed telegrams/circulars. Light curve processed through 7 Dec 03:59:59 UTC. The latest full UTC day (6 Dec) continued the already reported fading to 0.045950 ± 0.007075 photons cm^-2 s^-1 in 4–10 keV (1σ statistical); the incomplete 7 Dec bin is excluded. No new source attribution.",
+      "records": [
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18181",
+          "checked_utc": "2026-12-07T06:59:42Z"
+        },
+        {
+          "url": "https://maxi.riken.jp/alert/novae/",
+          "checked_utc": "2026-12-07T07:04:50Z"
+        },
+        {
+          "url": "https://maxi.riken.jp/alert/novae/1376474658/1376474658.htm",
+          "checked_utc": "2026-12-07T06:59:10Z"
+        },
+        {
+          "url": "https://maxi.riken.jp/v7l3h/J1148-622/top.html",
+          "checked_utc": "2026-12-07T06:59:10Z"
+        },
+        {
+          "url": "https://maxi.riken.jp/v7l3h/J1148-622/glcbin24.0h_regbg_v1.csv",
+          "checked_utc": "2026-12-07T06:59:10Z"
+        },
+        {
+          "url": "https://maxi.riken.jp/v7l3h/J1148-622/glcbin24.0h_regbg_v1.qdp",
+          "checked_utc": "2026-12-07T06:59:10Z"
+        },
+        {
+          "url": "https://maxi.riken.jp/alert/novae/json_notices/",
+          "checked_utc": "2026-12-07T06:59:46Z"
+        }
+      ]
+    }
+  ],
+  "carry_forward": [
+    "Recheck whole-archive edits after 6 Dec 19:38:12 UTC and restricted direct alert services when available.",
+    "Track spectroscopic refinements for GRB 261205A, any explicit IPN/Konus association for GRB 261204C, independent NuSTAR N261205A/N261204A confirmations and classification of GBM bn261206810/bn261206073.",
+    "Check XRISM counterpart identification, the Vend87 discovery-time discrepancy, MAXI field attribution and coordinate discrepancy, and the second GRB 261201A optical candidate."
+  ]
+}
