@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-07",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-06T08:11:55+01:00",
+  "cutoff": "2026-12-07T08:09:28+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Verified all earlier sets of three saved parts against the assembled report fingerprints. Read the prior news part and its open checks. Compared archive text and identifiers with the 7 December arxiv and alerts handoffs on main c7b98095a90c2908f7bd8edee9e01eeaef3e266c. No duplicate selections or pending earlier assemblies. No retrospective story or substantive revision this edition.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics, institutions and missions",
+      "sources": [
+        "https://home.cern/tag/news/",
+        "https://atlas.cern/Updates?page=0",
+        "https://icecube.wisc.edu/category/news/",
+        "https://www.eso.org/public/news/",
+        "https://www.jpl.nasa.gov/news/",
+        "https://www.esa.int/news-media/news",
+        "https://subarutelescope.org/en/results/",
+        "https://www.csiro.au/en/Newsletters/ATNF/2026-Dec",
+        "https://noirlab.edu/public/news/",
+        "https://rubinobservatory.org/news",
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+        "https://english.scio.gov.cn/chinavoices/2026-12/06/content_118802434.html",
+        "https://doi.org/10.1038/s41467-026-79759-0",
+        "https://doi.org/10.1103/PhysRevB.100.125161",
+        "https://arxiv.org/abs/2411.10579"
+      ],
+      "evidence": "Read the full published spin-wave paper (Figs. 2–4, pump-probe methods, discussion of wavelength coverage), the 2019 theory and the earlier preprint date. News searches for KEK, IHEP and Fermilab also attempted. ATLAS instantons were already reported on 28 November. Gaia’s 2 December data release, its subsequent galaxy results and Tianwen-2 sampling were checked against earlier editions. BepiColombo separation is scheduled for 9–10 December. The Delft rarefaction-shock press release dates to 27 November. Rubin and NOIRLab offered little item-level text even after direct retrieval. PRL’s date-filtered Crossref catalogue was also checked."
+    },
+    {
+      "field": "Scientific community, awards, meetings and deaths",
+      "sources": [
+        "https://baas.aas.org/obituaries",
+        "https://aas.org/posts/news/2026/12/congratulations-2026-beth-brown-memorial-award-winners",
+        "https://www.kva.se/en/news/press-conference-with-laureates-in-physics-chemistry-and-economic-sciences-4/",
+        "https://www.agu.org/annual-meeting",
+        "https://news.agu.org/agu26-press-event-schedule/",
+        "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+        "https://www.aip.org.au/Congress",
+        "https://aip.org.au/congress/focus-sessions",
+        "https://www.aip.org.au/News/13685065",
+        "https://indico.global/event/16926/sessions/24721/"
+      ],
+      "evidence": "Roman first-image event in San Francisco and Nobel-week press conference in Stockholm were still ahead of the cutoff. The Australian congress opened on 7 December, but its schedule alone does not establish a new result. The Australian Institute of Physics announced Fruth’s Ruby Payne-Scott award in September. The congress schedule puts the SABRE South commissioning talk on 8 December. Checked AAS obituaries and award notices."
+    },
+    {
+      "field": "Mathematics and AI-assisted science",
+      "sources": [
+        "https://annals.math.princeton.edu/",
+        "https://link.springer.com/journal/222",
+        "https://www.simonsfoundation.org/all-events/",
+        "https://github.com/nitromannitol/FPP-Geodesics",
+        "https://djalil.chafai.net/aim/archives/20261206T053101Z-91148a24.html",
+        "https://neurips.cc/",
+        "https://doi.org/10.1038/s41467-026-79714-z",
+        "https://doi.org/10.1038/s41467-026-79924-5",
+        "https://doi.org/10.1101/2025.07.17.665375"
+      ],
+      "evidence": "Dated Crossref Annals search and Springer Inventiones searches, primary author repository/history for planar first-passage percolation, and NeurIPS programme checked. Last percolation repository commit was 3 December; a 4 December announcement already appears in the weekend digest. No independent proof check was established. Prior four-sphere and cryptography announcements already appeared in Sunday’s edition. Read the de Jong neural-network paper and the Edgar–Sahakyan protein-search paper. Inspected Fig. 8 and the latter’s fitted TM-score example, alternative classifications and manual tail fits. bioRxiv API gives v1 on 19 July 2025 and v2 on 17 August."
+    },
+    {
+      "field": "Biology, genetics and structural methods",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79772-3",
+        "https://doi.org/10.64898/2026.03.17.712260",
+        "https://doi.org/10.7554/eLife.42747",
+        "https://doi.org/10.1038/s42003-026-11411-5",
+        "https://doi.org/10.1038/s41418-026-01907-2"
+      ],
+      "evidence": "Compared full SurfACT paper (Figs. 2–4 and cryotomography) with the 18 March preprint. Four preparations represent three protein systems. The near-identical nominal resolutions are from the same aldolase comparison, not a pooled result. Also inspected the ELF3 plant-genetics paper and the hippocampal autophagy study."
+    },
+    {
+      "field": "Chemistry",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80128-0",
+        "https://doi.org/10.21203/rs.3.rs-6722143/v1",
+        "https://doi.org/10.1021/jacs.6c21646",
+        "https://www.fhi.mpg.de/2347612/2026-12-02-Timoshenko"
+      ],
+      "evidence": "Full Fe–NO publisher paper, including diffraction series, trapping in solution and crystal confinement, and preprint title page. The 75-minute series is not an ultrafast trajectory. JACS online-publication catalogue checked. A weekend pickup of the nickel electrode study led to a 2 December FHI announcement."
+    },
+    {
+      "field": "Geology, Earth science, environment and paleontology",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80030-9",
+        "https://doi.org/10.1038/s41467-026-80412-z",
+        "https://www.mbari.org/news/new-research-reveals-how-mega-earthquakes-alter-the-seafloor-in-the-pacific-northwest/",
+        "https://doi.org/10.1002/spp2.70140",
+        "https://showme.missouri.edu/2026/mizzou-researchers-gain-rare-access-near-area-51-to-search-for-earths-earliest-animals/"
+      ],
+      "evidence": "Read the marine-carbon paper, including MOSAIC v2.0 sample consolidation, spatial block validation, maps and limitations. Read mine-water paper Fig. 2 and the dual-chamber, single-chamber and environmental water experiments. The 42% and 27% comparison used lactate in both groups. Checked GRL and Papers in Palaeontology online-publication catalogues, MBARI, and the Missouri Nevada fieldwork announcement dated 1 December. The Crato report led to the DOI and OpenAlex metadata for an earlier paper; Wiley denied full-text access."
+    },
+    {
+      "field": "Neuroscience and medicine",
+      "sources": [
+        "https://doi.org/10.1038/s41531-026-01632-0",
+        "https://clinicaltrials.gov/study/NCT05348837",
+        "https://clinicaltrials.gov/api/v2/studies/NCT05348837",
+        "https://doi.org/10.1038/s41418-026-01907-2",
+        "https://aesnet.org/",
+        "https://www.sec.gov/Archives/edgar/data/1827401/000106299326006401/exhibit99-1.htm",
+        "https://www.hematology.org/News-and-Media/Press-Releases/2026/2026-ASH-Annual-Press-Program"
+      ],
+      "evidence": "Read the DBS paper’s patient flow, device, outcomes, drug strata, Table 4 and limitations. ClinicalTrials.gov lists first submission on 21 April and first posting on 27 April 2022, study start 1 May 2022, primary completion 12 September 2025 and completion 1 December 2025. On-medication contrast is the paired-state model estimate, not the combined main effect. Checked AES official programme against sponsor announcement, ASH embargo dates, the Lancet online-publication catalogue and dated JAMA/NEJM searches. No meeting poster treated as a clinical trial outcome from a press notice alone."
+    }
+  ],
+  "publication_checks": [
+    {
+      "story": "Infrared light reverses the phase of a spin wave",
+      "publisher": "https://doi.org/10.1038/s41467-026-79759-0",
+      "crossref_record_created_utc": "2026-12-06T13:23:32Z",
+      "access": "Read publisher full text, figures or tables and relevant methods, including accepted in-press PDFs."
+    },
+    {
+      "story": "A cryo-EM map can recover a missing protein segment at almost the same nominal resolution",
+      "publisher": "https://doi.org/10.1038/s41467-026-79772-3",
+      "crossref_record_created_utc": "2026-12-07T02:36:35Z",
+      "access": "Read publisher full text, figures or tables and relevant methods, including accepted in-press PDFs."
+    },
+    {
+      "story": "A convincing protein-shape match becomes easier to find by chance in a large database",
+      "publisher": "https://doi.org/10.1038/s41467-026-79924-5",
+      "crossref_record_created_utc": "2026-12-06T08:24:30Z",
+      "access": "Read publisher full text, figures or tables and relevant methods, including accepted in-press PDFs."
+    },
+    {
+      "story": "X-rays track an iron–nitric oxide bond as light stretches it",
+      "publisher": "https://doi.org/10.1038/s41467-026-80128-0",
+      "crossref_record_created_utc": "2026-12-06T11:45:29Z",
+      "access": "Read publisher full text, figures or tables and relevant methods, including accepted in-press PDFs."
+    },
+    {
+      "story": "Sediment cores show where organic carbon accumulates along continental margins",
+      "publisher": "https://doi.org/10.1038/s41467-026-80030-9",
+      "crossref_record_created_utc": "2026-12-06T10:54:27Z",
+      "access": "Read publisher full text, figures or tables and relevant methods, including accepted in-press PDFs."
+    },
+    {
+      "story": "Light supplies electrons for sulfate reduction in mine-water experiments",
+      "publisher": "https://doi.org/10.1038/s41467-026-80412-z",
+      "crossref_record_created_utc": "2026-12-07T03:42:31Z",
+      "access": "Read publisher full text, figures or tables and relevant methods, including accepted in-press PDFs."
+    },
+    {
+      "story": "Home recordings show how sleep changed after deep brain stimulation for Parkinson’s disease",
+      "publisher": "https://doi.org/10.1038/s41531-026-01632-0",
+      "crossref_record_created_utc": "2026-12-06T11:23:26Z",
+      "access": "Read publisher full text, figures or tables and relevant methods, including accepted in-press PDFs."
+    }
+  ],
+  "date_qualification": "Publisher pages provide online dates at day precision. Crossref creation times record DOI deposits and are not release or observation times. Laboratory acquisition dates were not established. The sediment study reanalyses previously collected material.",
+  "retrieval_limits": [
+    "Repeated Crossref HTTP 429 responses were addressed with direct journal pages, PDF or DOI filters where possible. Uniform coverage of Inventiones and of clinical and regional society releases was not established. No independent check of every December epilepsy poster was possible from the programme.",
+    "Earlier gaps carried forward: Corral Bluffs DOI again returned HTTP 404, although the Emory institutional account was available. Nature’s polymer article still shows a subscription preview. The full MeerKAT per-scan log and independent verification of all eleven LeanEval entries remain unresolved."
+  ]
+}
