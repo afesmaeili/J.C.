@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-08",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-07T08:09:28+01:00",
+  "cutoff": "2026-12-08T08:10:11+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "All earlier available triplets matched their assembled Markdown’s stored hashes. Read previous news part and compared topic/identifier matches in the archive. No older triplets pending. On refreshed main 9c305c764ddf7579a11e958b83472cd6a5bf1afc, compared all five 8 December alert headings with the selections. No overlap. The arxiv handoff was still pending.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics and the scientific community",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "https://www.stsci.edu/contents/media/images/01M8PM9JKER78TDVV13JWZ9ATC",
+        "https://www.nao.ac.jp/en/news/science/2026/20261208-subaru.html",
+        "https://indico.cern.ch/event/1748587/",
+        "https://desy.de/desy_latest_news/index_eng.html?year=2026",
+        "https://www.bnl.gov/newsroom/results.php?y=2026",
+        "https://www.kva.se/en/event/the-nobel-lectures-2026-2/",
+        "https://news.agu.org/agu26-press-event-schedule/",
+        "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
+      ],
+      "checked": "Screened collaboration and institutional news, mission images, publications, meetings, awards/lectures and personnel notices. NASA/STScI, Subaru/NAOJ, MIT, CERN/Indico, Brookhaven, Royal Swedish Academy and AGU supplied dated records. Also searched ESO, ESA, IceCube, DESY, AAS and observatory news. DESY’s accessible news index was stale and direct retry returned HTTP 403. No result or award inferred from a meeting agenda. The Brookhaven timer item traced to a 24 November Fermilab release. The May Subaru release concerned a different group and study."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://math.mit.edu/~drew/exotic4sphere/",
+        "https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2",
+        "https://github.com/openai/math/tree/231fff3d/lean",
+        "https://alpo.ge/statements_only.tar.gz",
+        "https://x.com/__alpoge__/status/2130080183470411888",
+        "https://djalil.chafai.net/aim/"
+      ],
+      "checked": "Primary code revisions, verification logs and the topologists’ README checked. Independently counted all 41 Lean source files in the separate number-theory statements archive and checked their final theorem placeholders. Archive SHA-256 8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796. Four-sphere kernel reruns are Sutherland’s, and no new abc proof or independent validation was available. Mathematical journal/announcement searches do not establish exhaustive coverage."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+        "https://math.mit.edu/~drew/exotic4sphere/",
+        "https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2"
+      ],
+      "checked": "Separately checked NeurIPS announcements and AI-assisted science/model releases, University of Washington’s protein-design group news, and proof-assistant reporting. Selected the independently checked four-sphere development and the separately documented unverified abc claim. No new performance claims inferred from product announcements."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02870-x"
+      ],
+      "checked": "Checked Nature Genetics and genetics research leads. Read the Huntington’s paper including repeat-length measurements, protocol, controls, blinded behavioral assays and limitations. Model ended at ten weeks of age."
+    },
+    {
+      "field": "Chemistry",
+      "sources": [
+        "https://www.nature.com/nchem/articles?type=article&year=2026",
+        "https://doi.org/10.1038/s41557-026-02278-4",
+        "https://doi.org/10.1038/s41557-026-02279-3",
+        "https://pubmed.ncbi.nlm.nih.gov/42856226/"
+      ],
+      "checked": "Reviewed the dated Nature Chemistry listings and article pages. For the selected study, the publisher main text was a preview. Read the experimental supplement, including the combinatorial array and liquid chromatography–mass spectrometry assay. Checked preprint metadata separately."
+    },
+    {
+      "field": "Geology, geoscience and palaeontology",
+      "sources": [
+        "https://news.agu.org/agu26-press-event-schedule/",
+        "https://doi.org/10.1029/2026JF009275",
+        "https://doi.org/10.1038/s41561-026-02146-3",
+        "https://doi.org/10.1038/s41467-026-80197-1",
+        "https://doi.org/10.1038/s41559-026-03248-2"
+      ],
+      "checked": "Checked AGU research coverage, Nature Geoscience, Nature Communications and Nature Ecology & Evolution. Read the full Alaskan catchment-modelling and dinosaur-enamel articles, including methods, figure captions and limitations. A rock-fracture lead and other journal articles were also considered."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02870-x",
+        "https://doi.org/10.1038/s41592-026-03358-6",
+        "https://doi.org/10.1038/s41592-026-03294-5"
+      ],
+      "checked": "Checked neural disease, microscopy and neuroscience-method leads. The STED item had a 2 December journal date. Distinguished commentary from a new primary study. Selected the Huntington’s mouse study once across genetics and neuroscience."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://clinicaltrials.gov/api/v2/studies/NCT06662383",
+        "https://investor.lilly.com/node/55396/pdf",
+        "https://www.reuters.com/legal/litigation/lillys-next-generation-obesity-drug-tops-its-current-best-seller-head-to-head-2026-12-07/",
+        "https://jamanetwork.com/journals/jamainternalmedicine/newonline/2026/12"
+      ],
+      "checked": "Compared the sponsor’s full topline release and efficacy definition with the ClinicalTrials.gov structured record. Checked independent reporting, JAMA Internal Medicine’s online-first listing and conference-related leads. No peer-reviewed full report or all-discontinuations efficacy estimate was available for TRIUMPH-5. The registry’s completion dates were estimates."
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "Roman’s first views resolve millions of stars and test starlight suppression",
+      "sources": [
+        "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "https://www.stsci.edu/contents/media/images/01M8PM9JKER78TDVV13JWZ9ATC",
+        "https://www.stsci.edu/contents/media/images/01M8PR7VW15VN734N59F9GHHET",
+        "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
+      ],
+      "basis": "Instrument release at AGU on 7 December, following the scheduled 15:30 EST (20:30 UTC) briefing. Per-image exposure logs separate collection from release. The mission and image summaries give different LMC data volumes; no volume selected."
+    },
+    {
+      "title": "A 50-nanogram mirror approaches the quantum squeezing threshold",
+      "sources": [
+        "https://doi.org/10.1038/s41567-026-03537-4",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs41567-026-03537-4/MediaObjects/41567_2026_3537_MOESM1_ESM.pdf",
+        "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+        "https://doi.org/10.1103/PhysRevLett.125.043604",
+        "https://arxiv.org/abs/2410.09208"
+      ],
+      "basis": "Publisher preview and original manuscript, including optical estimator and covariance/noise analysis; published supplemental methods and uncertainty propagation checked. Preprint v1 11 October 2024, v2 8 July 2025, v3 26 October 2026, v4 28 October. Calendar observation date unverified."
+    },
+    {
+      "title": "Subaru places a nearly quiescent galaxy in a compact group at redshift 4.53",
+      "sources": [
+        "https://www.nao.ac.jp/en/news/science/2026/20261208-subaru.html",
+        "https://doi.org/10.3847/1538-4357/aeaadf",
+        "https://arxiv.org/html/2604.11942v2",
+        "https://scixplorer.org/abs/2024ApJ...963...49K/abstract"
+      ],
+      "basis": "NAOJ December 8 release; previous Keck target, Subaru/FOCAS March 2024 spectra. Author manuscript full text, v1 13 April 2026 and v2 27 September. IOP gateway returned 403; Crossref publisher deposit and University of Copenhagen record confirm 4 November journal publication."
+    },
+    {
+      "title": "Independent checks connect two formal proofs about the smooth four-sphere",
+      "sources": [
+        "https://math.mit.edu/~drew/exotic4sphere/",
+        "https://github.com/openai/math/tree/231fff3d/lean",
+        "https://github.com/manolesc/ExoticFourSphere/tree/5845c7a2"
+      ],
+      "basis": "Substantive follow-up to 6 December coverage, verified 8 December. Two pinned independent projects, checks and a bridge between their target statements. Sutherland describes a duplicate-declaration compatibility fix for one secondary checker on 47 modules. Code review by others and a settled human exposition are distinct."
+    },
+    {
+      "title": "An abc conjecture announcement comes with statements and no public proof",
+      "sources": [
+        "https://x.com/__alpoge__/status/2130080183470411888",
+        "https://alpo.ge/statements_only.tar.gz",
+        "https://vibemathlab.com/news/levent-alpoge-abc-conjecture-vojta-zilber-pink-claude-claim-2026-12"
+      ],
+      "basis": "Claim timestamp checked in original author post as served by an alternate X metadata endpoint. Archive read directly in memory. Examined type of evidence, alongside independent accounts. No public proof for the announced claims examined."
+    },
+    {
+      "title": "Shortening Huntington’s repeats improves motor performance in a mouse model",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02870-x"
+      ],
+      "basis": "Full peer-reviewed article including Figure 1, behavioral tests and methods. Study received in 2025. Actual calendar dosing dates were not given in the evidence used."
+    },
+    {
+      "title": "Retatrutide produced greater estimated weight loss than tirzepatide, with more treatment stops",
+      "sources": [
+        "https://investor.lilly.com/node/55396/pdf",
+        "https://www.reuters.com/legal/litigation/lillys-next-generation-obesity-drug-tops-its-current-best-seller-head-to-head-2026-12-07/",
+        "https://clinicaltrials.gov/study/NCT06662383"
+      ],
+      "basis": "Study registration submitted 25 October 2024, posted 28 October, actual start 1 November. Sponsor release 7 December 2026, 80-week endpoint. Exact final data-collection date unverified. Full press-release tables read, with comparison defined in endnote 1."
+    },
+    {
+      "title": "Dinosaur tooth enamel preserves nitrogen from ancient food webs",
+      "sources": [
+        "https://doi.org/10.1038/s41559-026-03248-2"
+      ],
+      "basis": "Full peer-reviewed paper, Figure 3 and preservation/control analyses. Formation specific offsets 5.2, 3.8, 3.8 per mille. The modern comparator in the figure is 4.0 per mille. Fossil ages relate to deposits and not to the analysis date."
+    },
+    {
+      "title": "Light and an enzyme join three building blocks while setting neighbouring stereocentres",
+      "sources": [
+        "https://doi.org/10.1038/s41557-026-02279-3",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs41557-026-02279-3/MediaObjects/41557_2026_2279_MOESM1_ESM.pdf",
+        "https://doi.org/10.64898/2026.09.25.754468"
+      ],
+      "basis": "Publisher abstract and full published supplement, including combinatorial experiment and measurement procedure. Public preprint date is distinct from receipt, acceptance and journal release."
+    },
+    {
+      "title": "Thawing ice wedges can drain tundra even as precipitation rises",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80197-1"
+      ],
+      "basis": "Full peer-reviewed paper, catchment definitions, model contrasts, projected annual ponded water, sensitivity and uncertainties. Future simulations are distinct from observations."
+    }
+  ],
+  "carried_forward": "The previous audit’s incomplete Rubin/NOIRLab and Inventiones listings, the Crato and Corral Bluffs fossil evidence, polymer and MeerKAT paper access, and all-problem LeanEval validation remain unresolved where no new primary evidence was obtained. No absence of news inferred. No arXiv listing or event-alert screening performed."
+}
