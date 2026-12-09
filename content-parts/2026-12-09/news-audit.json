@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-09",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-08T08:10:11+01:00",
+  "cutoff": "2026-12-09T08:06:25+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "All earlier sets of three parts matched fingerprints in assembled Markdown. The 8 December dated page was reachable and contained the previous section. Compared archive and the 8 December parts. On refreshed main 8f1b256dacf969e2420b90752c22de34ae270333 neither 9 December companion part was yet available.",
+  "coverage_by_field": [
+    {
+      "field": "Non-alert physics, astrophysics and the scientific community",
+      "sources": [
+        "https://atlas.cern/Updates/News/Higgs-dimuon-Run3",
+        "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/",
+        "https://home.cern/peter-kalmus-1933-2026/",
+        "https://www.nobelprize.org/prizes/physics/2026/halzen/lecture/",
+        "https://news.fnal.gov/",
+        "https://www.bnl.gov/newsroom/results.php?y=2026",
+        "https://desy.de/desy_latest_news/index_eng.html?year=2026",
+        "https://noirlab.edu/public/news/",
+        "https://rubinobservatory.org/news",
+        "https://www.eso.org/public/news/",
+        "https://www.jpl.nasa.gov/news/",
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "https://baas.aas.org/obituaries",
+        "https://www.nins.jp/en/press/"
+      ],
+      "checked": "Checked facility and collaboration results and community/award/obituary leads including CERN, IceCube, the Nobel Foundation and Royal Swedish Academy, Brookhaven, Fermilab, DESY, NASA, ESA, ESO, NOIRLab, Rubin, NAOJ/NINS and APS/AAS. The original BepiColombo separation notice is dated 4 December: the scheduled separation and its telemetry confirmation were still ahead of the cutoff. The Euclid quasar release is dated 24 November and the Roman release was already covered. DESY’s accessible English news archive ended in August; alternate German retrieval was denied. NOIRLab native listing was reachable, with a 1 December entry. The Rubin page responded, but a complete dated feed could not be established."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "https://www.math.ias.edu/~bhatt/resolutions/res-semistable-reduction-2026-12-08.pdf",
+        "https://github.com/CBirkbeck/resolutionOfSingularities/tree/31c5631b817735908d72adef5215744094d0782a",
+        "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+        "https://math.mit.edu/~drew/exotic4sphere/",
+        "https://djalil.chafai.net/aim/",
+        "https://www.ias.edu/math/csdm"
+      ],
+      "checked": "Deliberate mathematics search of IAS, mathematicians’ verification records and reports, including later discussion of abc/four-sphere. Checked December 8 semistable-reduction PDF, its hypotheses, the hosts’ cautions and the verification repository/Comparator targets. Did not run the proofs. No comparable new technical evidence selected for yesterday’s abc/four-sphere stories. AMS domain was blocked in search; previous Inventiones indexing gap remains open."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://labs.scale.com/blog/ai4sci",
+        "https://labs.scale.com/ai4science/tasks",
+        "https://openai.com/index/introducing-life-sci-bench/",
+        "https://www.nature.com/articles/s44488-026-00036-6",
+        "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+      ],
+      "checked": "Searched NeurIPS, scientific-workflow benchmark releases, model-assisted mathematics and AI applications in medical science. Checked Scale’s task tiers and scoring versus independent scientific validation. Selected the epilepsy application and the independently compared formalization. Benchmark claims were not treated as verified discoveries."
+    },
+    {
+      "field": "Biology/genetics",
+      "sources": [
+        "https://www.nature.com/articles/s41588-026-02869-4",
+        "https://www.nature.com/articles/s41467-026-79804-y",
+        "https://www.nature.com/articles/s41586-025-09960-6",
+        "https://www.nature.com/articles/s41586-026-11261-5",
+        "https://www.nature.com/articles/s41586-026-11260-6",
+        "https://idw-online.de/en/news882298"
+      ],
+      "checked": "Read full tumour study and stalagmite metagenomic results. Considered the Düsseldorf 8 December release on Asgard gene ancestry and checked the 14 January original, 2 December comment and 2 December reply. Both December publisher main texts were previews. Did not adopt the press release’s claim of ancestral gene parity or present it as a new 8 December journal paper."
+    },
+    {
+      "field": "Chemistry",
+      "sources": [
+        "https://doi.org/10.1126/science.aei5400",
+        "https://api.crossref.org/works/10.1126/science.aei5400",
+        "https://news.osu.edu/a-simple-method-to-enable-more-complex-chemistry/",
+        "https://pubmed.ncbi.nlm.nih.gov/43131091/",
+        "https://doi.org/10.1021/jacs.6c13483"
+      ],
+      "checked": "Followed dated catalysis, uranium arenocene, and photochemistry leads. Checked Ohio State’s release, Science publisher-deposited abstract, bibliographic record and dates. Direct Science main article, PDF and supplement returned HTTP 403. No specific yield, substrate count or claimed environmental gain selected. Uranium work first published 3 December; a later independent news report was located."
+    },
+    {
+      "field": "Geoscience and palaeontology",
+      "sources": [
+        "https://arcticreportcard.org/executive-summary",
+        "https://arcticreportcard.org/topics",
+        "https://news.agu.org/press-release/agu26-press-event-schedule/",
+        "https://www.nature.com/articles/s41467-026-79804-y",
+        "https://doi.org/10.1073/pnas.2614968123",
+        "https://api.crossref.org/works/10.1073/pnas.2614968123",
+        "https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis"
+      ],
+      "checked": "Read Arctic temperature and sea-ice chapter methods/results including actual sea-ice date, apparent ranking versus effective tie, and baseline. Checked regional results against executive summary and CIRES. Followed fossil classification to the primary abstract and museum account, and independent interviews with Brusatte and Barrett. Direct PNAS article/PDF and supplement returned 403."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.nature.com/articles/s44488-026-00036-6",
+        "https://newsnetwork.mayoclinic.org/discussion/new-ai-model-creates-shared-map-of-brain-states-across-patients/",
+        "https://www.nature.com/articles/s41467-026-79815-9"
+      ],
+      "checked": "Separate search of neuroscience, human intracranial recordings, epilepsy, neurodegeneration and memory leads. Read the full shared brain-state paper and examined patient-level holdout, pre-seizure enrichment and examples without a seizure in the following four hours."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://jamanetwork.com/journals/jama/issue/336/22",
+        "https://sabcs.org/program-print/?sabcs_year=2026",
+        "https://www.nature.com/articles/s41591-026-04642-w",
+        "https://www.nature.com/articles/s41588-026-02869-4",
+        "https://pubmed.ncbi.nlm.nih.gov/41415462/"
+      ],
+      "checked": "Checked JAMA, oncology meeting schedules and releases, myeloma primary research and the earlier preprint. The teclistamab ImmunoPRISM paper was published on 11 September. Separately considered December ASH late-breaking leads whose formal presentations were still scheduled. Selected the primary human genomic study with explicit observational and preclinical limits."
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "ATLAS strengthens the evidence that the Higgs boson decays to muons",
+      "sources": [
+        "https://atlas.cern/Updates/News/Higgs-dimuon-Run3",
+        "https://arxiv.org/html/2612.11444v1",
+        "https://doi.org/10.1007/JHEP01%282021%29148",
+        "https://arxiv.org/abs/2507.03595"
+      ],
+      "basis": "ATLAS 8 December announcement. Original manuscript v1 posted 7 December 16:40:55 UTC, submitted to Reports on Progress in Physics. Full manuscript including data samples, categories and signal extraction checked. Run periods distinguish data acquisition from release. The v1 landing-page energy units disagree with the full text; the full analysis and collaboration announcement give TeV. Prior ATLAS and CMS datasets were not added together here."
+    },
+    {
+      "title": "Francis Halzen delivers his Nobel lecture on opening the neutrino sky",
+      "sources": [
+        "https://www.nobelprize.org/prizes/physics/2026/halzen/lecture/",
+        "https://icecube.wisc.edu/news/awards/2026/10/francis-halzen-icecube-principal-investigator-wins-2026-physics-nobel-prize/",
+        "https://doi.org/10.1126/science.1242856"
+      ],
+      "basis": "8 December delivered lecture confirmed by Nobel Foundation page and Academy programme. The 6 October award and 2013 flux paper are historical context. No alert follow-up."
+    },
+    {
+      "title": "CERN remembers Peter Kalmus and the calorimeter behind the W and Z discoveries",
+      "sources": [
+        "https://home.cern/peter-kalmus-1933-2026/",
+        "https://www.iop.org/about/awards/honorary-fellowship/our-honorary-fellows/professor-peter-i-p-kalmus",
+        "https://doi.org/10.1016/0370-2693%2883%2991177-2"
+      ],
+      "basis": "Date of death and date of obituary are distinct. Read CERN obituary and the Institute of Physics record, linked UA1 paper for measurement context."
+    },
+    {
+      "title": "An electric field reveals a hidden exciton orbital in bilayer molybdenum disulfide",
+      "sources": [
+        "https://doi.org/10.1038/s41567-026-03536-5",
+        "https://news.ucr.edu/articles/2026/12/08/hidden-quantum-state-identified-2d-materials",
+        "https://doi.org/10.1038/s41565-020-0750-1",
+        "https://doi.org/10.21203/rs.3.rs-6734783/v1"
+      ],
+      "basis": "Publisher abstract/preview, full 20 June 2025 Research Square manuscript (optical spectra, angular-momentum selection and field dependence) and 8 December UCR announcement checked. No device performance inferred."
+    },
+    {
+      "title": "A formal resolution-of-singularities claim passes a check against an independently stated theorem",
+      "sources": [
+        "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "https://www.math.ias.edu/~bhatt/resolutions/res-semistable-reduction-2026-12-08.pdf",
+        "https://github.com/CBirkbeck/resolutionOfSingularities/tree/31c5631b817735908d72adef5215744094d0782a",
+        "https://github.com/google-deepmind/formal-conjectures/blob/e1528c85e79cbeb98f16943eeef9079c068c79e7/FormalConjectures/Wikipedia/ResolutionOfSingularities.lean"
+      ],
+      "basis": "The 6 December initial posting is earlier than the window. Selected after 8 December dated semistable-reduction manuscript and updated independent check repository. Pinned mirror commit was current by 09:31:58 UTC on 8 December. Checked proof adapter/axiom reporting, association with earlier challenge, and stated limits of LLM-generated PDFs. Numbers describe hosting teams’ verification; no local Lean build or independent expert assessment of the whole code undertaken."
+    },
+    {
+      "title": "Arctic winter sea ice effectively ties its record low as regional conditions diverge",
+      "sources": [
+        "https://arcticreportcard.org/-/media/ARC/Files/ARC_2026-Surface-Air-Temperature.pdf",
+        "https://arcticreportcard.org/-/media/ARC/Files/ARC_2026-Sea-Ice.pdf",
+        "https://arcticreportcard.org/executive-summary",
+        "https://cires.colorado.edu/news/arctic-becoming-greener-and-more-fire-prone-while-its-ocean-waters-are-increasingly-acidic"
+      ],
+      "basis": "Peer-reviewed annual assessment released on 8 December at AGU. Surface temperature and sea ice are separately documented. GISTEMP v4, October–September mean, baseline 1991–2020. Sea ice based on passive microwave observations and the extent definition. Authors describe 15 March maximum as effectively tied. Greenland result comes from independent land-ice chapter/summary."
+    },
+    {
+      "title": "A shared brain-state map captures a pre-seizure pattern in patients outside the training group",
+      "sources": [
+        "https://doi.org/10.1038/s44488-026-00036-6",
+        "https://newsnetwork.mayoclinic.org/discussion/new-ai-model-creates-shared-map-of-brain-states-across-patients/"
+      ],
+      "basis": "Published 3 December; 8 December dated Mayo announcement in scope. Read full paper including held-out 13-subject cohort, recordings and figure 4; no prospective patient-specific warning test."
+    },
+    {
+      "title": "Myeloma cells that lose plasma-cell traits are less likely to respond to BCMA therapy",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02869-4",
+        "https://doi.org/10.64898/2025.12.08.692978"
+      ],
+      "basis": "Peer-reviewed 8 December primary cohort analysis. Full methods/results, timing of scRNA measurements, response definitions and mouse data checked. The 11 December 2025 preprint used stronger causal wording than the published version."
+    },
+    {
+      "title": "DNA damage in a Laotian stalagmite tracks the age of its layers",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79804-y"
+      ],
+      "basis": "Read full peer-reviewed paper, U/Th age model, 61 layers, six core genera, test set from same specimen, non-saturation at about 27,000 years and unusual microfabrics in the oldest layers."
+    },
+    {
+      "title": "A skull comparison splits Gobi fossils assigned to Velociraptor into four proposed species",
+      "sources": [
+        "https://doi.org/10.1073/pnas.2614968123",
+        "https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis",
+        "https://www.livescience.com/animals/dinosaurs/fearsome-velociraptor-may-actually-be-4-different-dinosaur-species-study-suggests"
+      ],
+      "basis": "Catch-up, reviewed 9 December for the 7 December PNAS publication and 7 December AMNH announcement, missed by the preceding edition. The journal deposit was made 7 December at 20:01:50 UTC. Secondary 8 December coverage led to primary bibliographic record, author accounts and critical interviews. Crossref primary abstract, not full-text access."
+    },
+    {
+      "title": "Two nickel catalysts broaden the range of carbon fragments that can be joined",
+      "sources": [
+        "https://doi.org/10.1126/science.aei5400",
+        "https://news.osu.edu/a-simple-method-to-enable-more-complex-chemistry/"
+      ],
+      "basis": "The 8 December Ohio State announcement concerns a 3 December online Science paper. Primary abstract read via Crossref and indexed record; no full-text or supplement review."
+    }
+  ],
+  "carried_forward": "Earlier incompletely verified Crato/Corral Bluffs, polymer, MeerKAT and LeanEval evidence stays open. Prior abc argument and full TRIUMPH-5 discontinuation-inclusive result remain unverified. No earlier missing report was replaced. Scientific-community coverage is based on the named institutional notices; a stale index cannot establish absence."
+}
