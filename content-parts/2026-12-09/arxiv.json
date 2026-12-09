@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-09",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-09T08:15:19+01:00",
+  "coverage": "All seven dated listings and six astro-ph subcategories reconciled across both views. Of 256 unique new or cross-listed titles and abstracts screened in two passes, 251 were first announced in this batch. Six papers selected and read in full, with no unresolved high-priority candidates. https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-09/arxiv-screening.json",
+  "topics": [
+    "Cosmic rays",
+    "Astrophysical neutrinos",
+    "Hadronic interactions",
+    "Galaxy clusters",
+    "Multimessenger astrophysics",
+    "Active galaxies",
+    "Lepton transport",
+    "Particle acceleration",
+    "Blazars",
+    "X-ray timing",
+    "Gamma rays",
+    "Lorentz invariance",
+    "Dark matter",
+    "Particle detection",
+    "Solar neutrinos"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-13571",
+      "arxiv": "2612.13571",
+      "title": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+      "authors": "S. Adduci Faria, R. Alves Batista, E. M. de Gouveia Dal Pino",
+      "primary_category": "astro-ph.HE",
+      "label": "Proton transport in cluster gas",
+      "teaser": "The same proton power produces different PeV neutrino fluxes when the injection sites move out of the cluster core.",
+      "tags": [
+        "Cosmic rays",
+        "Astrophysical neutrinos",
+        "Hadronic interactions",
+        "Galaxy clusters"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-09",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-09?abs=%46alse&",
+        "listing_section": "New submissions",
+        "version_url": "https://arxiv.org/abs/2612.13571v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-08T17:36:32+00:00"
+          }
+        ],
+        "version_record_sha256": "cc9765f1ba8fa3611dec99ca5b3f894711f4cfdf2430dad4b1bb5bbab25023a1",
+        "v1_record_sha256": "3b0a09c80c291f26b25532c589141f875cf8792005481cfc8a37c004b6310104",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.13571v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.13571v1",
+          "sha256": "d80cb9dd887e0c398292a30a28fc3ab9c7dd1f7a3a1a943dc37f350e7cbed59d",
+          "checked_at": "2026-12-09T08:04:30+01:00",
+          "pages": 18,
+          "version": "v1",
+          "reviewed_in_full": true
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/1607.00380",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/1607.00380",
+            "sha256": "a03ab653fce623a61a5ac5adf140c94b0e553dd9e2507b340dd986c778eee595",
+            "checked_at": "2026-12-09T08:05:44+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2101.07702",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2101.07702",
+            "sha256": "e29080991e1b1b4c18b898ce895a3ec9f90512646366c7f9d6f6336e6cdd2995",
+            "checked_at": "2026-12-09T08:05:44+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2206.02054",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2206.02054",
+            "sha256": "10a3ed8275d862ae6e453a2eea696e9b77460b8228a639f85388d537f9070dea",
+            "checked_at": "2026-12-09T08:05:43+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-13414",
+      "arxiv": "2612.13414",
+      "title": "A radio-quiet Seyfert 2 galaxy as a possible counterpart to IceCube-220303A",
+      "authors": "Nur Schettino, Felicia McBride, Ava Biasotti, Alexis Coleiro, Alessandra Corsi, Derek B. Fox, Wilder Harwood, Kohta Murase, Thomas D. Russell",
+      "primary_category": "astro-ph.HE",
+      "label": "A candidate Seyfert neutrino counterpart",
+      "teaser": "Optical spectroscopy identifies the galaxy in the Swift field while its X-ray flux tests the neutrino yield.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Multimessenger astrophysics",
+        "Active galaxies"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-09",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-09?abs=%46alse&",
+        "listing_section": "New submissions",
+        "version_url": "https://arxiv.org/abs/2612.13414v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-08T15:56:24+00:00"
+          }
+        ],
+        "version_record_sha256": "b39f66ce8c35470d6c26ca3949538949ff81ebb2a97bbe0eea5e061a9d3a92f1",
+        "v1_record_sha256": "4b99eae01617c7d71d386a19b82ac215f0dff85e8de980d0fe1fc9962e45e219",
+        "publication_status": "Accepted for publication in Monthly Notices of the Royal Astronomical Society.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.13414v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.13414v1",
+          "sha256": "a574532e83cff31dc44a58974bc92792ead90403f4534dbca49e4abe76159c1e",
+          "checked_at": "2026-12-09T08:04:30+01:00",
+          "pages": 18,
+          "version": "v1",
+          "reviewed_in_full": true
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2211.09972",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2211.09972",
+            "sha256": "723c31b8b10bdb2c4460ae7f96d548b9eb2d76e07077303953bd2eef5d752293",
+            "checked_at": "2026-12-09T08:05:44+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2102.04475",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2102.04475",
+            "sha256": "963d56223ce7566ed02d29ba3dd225d73eba56a39cbd66f9920f85e24f65e466",
+            "checked_at": "2026-12-09T08:05:43+01:00"
+          },
+          {
+            "url": "https://gcn.nasa.gov/circulars/31670.txt",
+            "status": 200,
+            "final_url": "https://gcn.nasa.gov/circulars/31670.txt",
+            "sha256": "8cbb4de6a7c9553185e9acb2e22af75a372977ff32b69a04d06f2fbf5579a3ab",
+            "checked_at": "2026-12-09T08:06:10+01:00"
+          },
+          {
+            "url": "https://gcn.nasa.gov/circulars/31680.txt",
+            "status": 200,
+            "final_url": "https://gcn.nasa.gov/circulars/31680.txt",
+            "sha256": "f91bf6024787305333c525a17a52aa1b92092d0a3a11c47c7ae92f30646f445b",
+            "checked_at": "2026-12-09T08:06:10+01:00"
+          },
+          {
+            "url": "https://gcn.nasa.gov/circulars/31721.txt",
+            "status": 200,
+            "final_url": "https://gcn.nasa.gov/circulars/31721.txt",
+            "sha256": "b7544d154a9b11446d4711c776d590de2565127e307487691426c746273adc5f",
+            "checked_at": "2026-12-09T08:06:10+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-12048",
+      "arxiv": "2612.12048",
+      "title": "Multi-Phase Gas Emission in Cool Core Clusters: Evidence for Cosmic Ray-Dominated Cool Cores",
+      "authors": "Philip F. Hopkins, Emily M. Silich, Jack Sayers, Sam B. Ponnada, Isabel S. Sands",
+      "primary_category": "astro-ph.HE",
+      "label": "Particle heating in Perseus filaments",
+      "teaser": "Ionization deep in molecular clouds tests a cosmic-ray electron population inferred from radio and X-ray emission.",
+      "tags": [
+        "Cosmic rays",
+        "Lepton transport",
+        "Galaxy clusters"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-09",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-09?abs=%46alse&",
+        "listing_section": "New submissions",
+        "version_url": "https://arxiv.org/abs/2612.12048v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-07T20:31:00+00:00"
+          }
+        ],
+        "version_record_sha256": "f59166f600762bb4c9aca79dc7695212dfaa75491d722b55a2f2dad319ad183a",
+        "v1_record_sha256": "99a709ca134228c7da111f091f601b3de29a8af4df89dd6ad693bb8c4205516d",
+        "publication_status": "Submitted to the Open Journal of Astrophysics.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.12048v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.12048v1",
+          "sha256": "866a8cc63ab9c735a59b1516fde80f0eb49b71adb6e84766d35b0b38d182bb1a",
+          "checked_at": "2026-12-09T08:04:30+01:00",
+          "pages": 15,
+          "version": "v1",
+          "reviewed_in_full": true
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/0810.5372",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/0810.5372",
+            "sha256": "1b86359a24148754e7d96dd29e11d1e8f6124753a15d92b4bc67c4a4aeed2aee",
+            "checked_at": "2026-12-09T08:05:49+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1105.1735",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/1105.1735",
+            "sha256": "269a656e2157dbfea94da4915699a4c068878355d0f32c6f6a5ba0b472c57a5e",
+            "checked_at": "2026-12-09T08:05:49+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2605.08349",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2605.08349",
+            "sha256": "dca55517b55e3007644fa8dfb33b6f3b9f11ad8233d1340bf8260dfc1c197dc8",
+            "checked_at": "2026-12-09T08:05:45+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-11845",
+      "arxiv": "2612.11845",
+      "title": "Fourier Frequency-Dependent Inter-Band X-ray Time Lags in the Blazar Mrk 421 Using AstroSat",
+      "authors": "Agniva Roychowdhury, Susmita Das, Ritaban Chatterjee, Gulab C. Dewangan",
+      "primary_category": "astro-ph.HE",
+      "label": "X-ray delays in Mrk 421",
+      "teaser": "The delay between soft and hard X-rays depends on the observing epoch and the timescale of the variability.",
+      "tags": [
+        "Particle acceleration",
+        "Blazars",
+        "X-ray timing"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-09",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-09?abs=%46alse&",
+        "listing_section": "New submissions",
+        "version_url": "https://arxiv.org/abs/2612.11845v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-06T22:25:41+00:00"
+          }
+        ],
+        "version_record_sha256": "06f3baa9ace72a1c1b6decaf28ec2e61d5fcdb92444ec02db0865a0054159e95",
+        "v1_record_sha256": "9b562e94ef0fa8aa41b9f2e502849cb56957318da525e605b47bc59673d57303",
+        "publication_status": "Accepted for publication in The Astrophysical Journal.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.11845v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.11845v1",
+          "sha256": "7e2f1937c5605014f35311ae84815e35347fb689ae8291f846c3cb8499f19907",
+          "checked_at": "2026-12-09T08:04:30+01:00",
+          "pages": 12,
+          "version": "v1",
+          "reviewed_in_full": true
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/astro-ph/0209063",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/astro-ph/0209063",
+            "sha256": "d0629de6155be684638147fe5b62745a5da93a5e7b8dcd60b09b11cbf67e4ae5",
+            "checked_at": "2026-12-09T08:05:48+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2307.09336",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2307.09336",
+            "sha256": "76f7f6f46ef73f8ca34adef12b44be95ea0d875b3e83dd93950f82affd8a84d0",
+            "checked_at": "2026-12-09T08:05:48+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1603.07386",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/1603.07386",
+            "sha256": "f6b757918233543c01957550313ca5c4daa28b4662270c08f798f6d77d7da945",
+            "checked_at": "2026-12-09T08:05:48+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-13063",
+      "arxiv": "2612.13063",
+      "title": "Lorentz invariance violation search with flaring active galactic nuclei observations of the first Large-Sized Telescope of CTAO",
+      "authors": "Cyann Plard, Sami Caroff for the CTAO-LST Collaboration",
+      "primary_category": "astro-ph.HE",
+      "label": "Photon propagation from BL Lacertae",
+      "teaser": "Five flaring nights test both systematic delays and stochastic broadening of high-energy gamma-ray pulses.",
+      "tags": [
+        "Gamma rays",
+        "Blazars",
+        "Lorentz invariance"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-09",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-09?abs=%46alse&",
+        "listing_section": "New submissions",
+        "version_url": "https://arxiv.org/abs/2612.13063v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-08T12:24:49+00:00"
+          }
+        ],
+        "version_record_sha256": "e99c4b577368250664ba84cfb453e677c917810d6e1274d6bd91e89bb21e692f",
+        "v1_record_sha256": "13daf63f432f3869ea8d295a17c78e9397dc187660b8aaa28ee3c55e074f43d9",
+        "publication_status": "Conference contribution to the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (31 August–4 September 2026). Preliminary results.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.13063v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.13063v1",
+          "sha256": "b75e98be32649b86841e9ccac580f2cefcd77b5fb7a7811ecfe4f5a9f1bf9efe",
+          "checked_at": "2026-12-09T08:04:30+01:00",
+          "pages": 7,
+          "version": "v1",
+          "reviewed_in_full": true
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/1901.05209",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/1901.05209",
+            "sha256": "f2fcf3ca165f8ff02b5527155349a7372160a8a98f77c5ff9add55c70591639c",
+            "checked_at": "2026-12-09T08:06:17+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2402.06009",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2402.06009",
+            "sha256": "fea2278e68201df7e29bdd1e1222cc80446f31dc80c258cde1484d0c85d97ea6",
+            "checked_at": "2026-12-09T08:05:43+01:00"
+          },
+          {
+            "url": "https://www.openu.ac.il/personal_sites/yoni-granot/papers/LIV_NaturePhysics2015.pdf",
+            "status": 200,
+            "final_url": "https://www.openu.ac.il/personal_sites/yoni-granot/papers/LIV_NaturePhysics2015.pdf",
+            "sha256": "7983e050e5840e506ff7a0aa6d26e708d533d2d709c56c5adf0da68ad4f04a96",
+            "checked_at": "2026-12-09T08:06:11+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-11993",
+      "arxiv": "2612.11993",
+      "title": "Modeling the accidental coincidence background for low-energy nuclear-recoil searches with the LUX-ZEPLIN experiment",
+      "authors": "D. S. Akerib et al. (LUX-ZEPLIN Collaboration)",
+      "primary_category": "hep-ex",
+      "label": "Accidental coincidences in liquid xenon",
+      "teaser": "Matching pulses by noise conditions changes the predicted rate of near-threshold nuclear-recoil backgrounds.",
+      "tags": [
+        "Dark matter",
+        "Particle detection",
+        "Solar neutrinos"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-09",
+        "primary_listing_url": "https://arxiv.org/catchup/hep-ex/2026-12-09?abs=%46alse&",
+        "listing_section": "New submissions",
+        "version_url": "https://arxiv.org/abs/2612.11993v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-07T19:45:43+00:00"
+          }
+        ],
+        "version_record_sha256": "3c3ef7b05a6486c7296a31bf1cbe2433970243dea323f9f6ca94e9744ab2b026",
+        "v1_record_sha256": "053cbdc31c6149cadf7a5e7e95edf13f7f4c88503f54d1815cb63a326383afb8",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.11993v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.11993v1",
+          "sha256": "b314ad99e92475eafcfe5dfbfd509b9c5948327681413452ef6388917f90a83c",
+          "checked_at": "2026-12-09T08:04:30+01:00",
+          "pages": 15,
+          "version": "v1",
+          "reviewed_in_full": true
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2407.10892",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2407.10892",
+            "sha256": "fc5e460404919cd82debece761b724576093f8b01539b566e9acd281e9102026",
+            "checked_at": "2026-12-09T08:07:12+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2408.02877",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2408.02877",
+            "sha256": "d63e3f8ca5c868c47a0a6ffe3acc5f33ce8d3faf86de449c4c812a0c3f700776",
+            "checked_at": "2026-12-09T08:05:48+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2512.08065",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2512.08065",
+            "sha256": "3d2093d9f6e84c05814084f6e66381e5287a83b4f9d834586675f57543836dd2",
+            "checked_at": "2026-12-09T08:07:12+01:00"
+          }
+        ],
+        "byline_note": "The PDF gives the LZ Collaboration author list, beginning with D. S. Akerib. The arXiv author index lists Ruben Coronel, Isabelle Darlington and Emily Perry."
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-09",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 109,
+      "hep-ph": 38,
+      "hep-ex": 3,
+      "hep-th": 33,
+      "gr-qc": 29,
+      "nucl-ex": 4,
+      "nucl-th": 7
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 20,
+      "astro-ph.CO": 14,
+      "astro-ph.GA": 27,
+      "astro-ph.SR": 35,
+      "astro-ph.IM": 5,
+      "astro-ph.EP": 8
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-th/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-09?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-09?abs=%46alse&"
+    ],
+    "verified_at": "2026-12-09T08:15:19+01:00",
+    "source_audit": {
+      "edition_date": "2026-12-09",
+      "source_check_cutoff": "2026-12-09T08:15:19+01:00",
+      "time_zone": "Europe/Berlin",
+      "screening_counts": {
+        "unique_listing_ids": 372,
+        "unique_titles_and_abstracts_screened": 256,
+        "eligible_new_unique_ids": 251,
+        "replacement_only_ids": 116,
+        "older_cross_lists_excluded": 5,
+        "selected": 6,
+        "selected_full_texts_read": 6,
+        "unresolved_high_priority": 0,
+        "distinct_highlighted_studies": 6,
+        "selected_by_verified_primary_category": {
+          "astro-ph.HE": 5,
+          "hep-ex": 1
+        }
+      },
+      "coverage_gaps": [],
+      "coverage_scope": "All seven requested dated listings and all six astro-ph subcategories, with matching complete compact and abstract views. Auxiliary compact primary-category listings checked for announcement eligibility of cross-lists. All five older cross-lists located on their original dated primary listings.",
+      "revision_provenance": {
+        "edition_type": "original dated edition",
+        "listing_date": "2026-12-09",
+        "source_checked_at": "2026-12-09T08:15:19+01:00",
+        "retrospective_batches": []
+      },
+      "audit_url": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-09/arxiv-screening.json",
+      "dependence": "Six distinct highlighted studies. The two cluster calculations concern different particles and observables. The Seyfert analysis follows up one 2022 IceCube alert. The LST-1 result combines five nights from one blazar. The Mrk 421 timing analysis shares observing epochs with an earlier AstroSat paper. The LZ methods study uses the previously published WS2025 exposure."
+    }
+  },
+  "source_audit": {
+    "edition_date": "2026-12-09",
+    "source_check_cutoff": "2026-12-09T08:15:19+01:00",
+    "time_zone": "Europe/Berlin",
+    "screening_counts": {
+      "unique_listing_ids": 372,
+      "unique_titles_and_abstracts_screened": 256,
+      "eligible_new_unique_ids": 251,
+      "replacement_only_ids": 116,
+      "older_cross_lists_excluded": 5,
+      "selected": 6,
+      "selected_full_texts_read": 6,
+      "unresolved_high_priority": 0,
+      "distinct_highlighted_studies": 6,
+      "selected_by_verified_primary_category": {
+        "astro-ph.HE": 5,
+        "hep-ex": 1
+      }
+    },
+    "coverage_gaps": [],
+    "coverage_scope": "All seven requested dated listings and all six astro-ph subcategories, with matching complete compact and abstract views. Auxiliary compact primary-category listings checked for announcement eligibility of cross-lists. All five older cross-lists located on their original dated primary listings.",
+    "revision_provenance": {
+      "edition_type": "original dated edition",
+      "listing_date": "2026-12-09",
+      "source_checked_at": "2026-12-09T08:15:19+01:00",
+      "retrospective_batches": []
+    },
+    "audit_url": "https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-09/arxiv-screening.json",
+    "dependence": "Six distinct highlighted studies. The two cluster calculations concern different particles and observables. The Seyfert analysis follows up one 2022 IceCube alert. The LST-1 result combines five nights from one blazar. The Mrk 421 timing analysis shares observing epochs with an earlier AstroSat paper. The LZ methods study uses the previously published WS2025 exposure."
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-13571 -->\n#### High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters\n\n**S. Adduci Faria, R. Alves Batista, E. M. de Gouveia Dal Pino.** arXiv preprint. Submitted to arXiv on 8 December 2026 at 17:36 UTC. First announced 9 December 2026 in astro-ph.HE. [arXiv:2612.13571v1](https://arxiv.org/abs/2612.13571v1) · [Full text](https://arxiv.org/pdf/2612.13571v1)\n\nMoving the same proton power from the centre of a galaxy cluster into sources distributed through its gas reduces its modelled 1 PeV neutrino flux by a factor of 3.5. Protons injected into the dense core spend more of their residence time near targets for proton–proton collisions. The spatial correlation between protons and gas matters even when their volume-integrated energy budgets are identical at injection.\n\nAdduci Faria and colleagues propagate protons with CRPropa through three static, non-radiative magnetohydrodynamic cluster simulations at redshift 0.02. In the relaxed cluster they compare a central source with injection proportional to gas density. They repeat the distributed case in merging and post-merger clusters. Continuous injection is reconstructed from eight propagation times spanning 3.3 Myr to 9.8 Gyr. The parallel diffusion coefficient is 6.1 × 10²⁴ (E/4 GeV)¹ᐟ³ m² s⁻¹, and transverse diffusion is ten times slower. Gas collisions, photopion losses and pair production affect the proton distribution. The authors then fold that distribution with the local hydrogen density and AAfrag collision yields to calculate the neutrinos from proton–proton interactions within 2 Mpc.\n\nFor an E⁻² proton spectrum with a 10 PeV exponential cutoff, the injected power is 8.08 × 10⁴² erg s⁻¹, set to 2% of Coma’s reference X-ray luminosity. At a luminosity distance of 102.6 Mpc, the all-flavor neutrino plus antineutrino energy flux E²Φ at 1 PeV is 1.234 × 10⁻¹¹ GeV cm⁻² s⁻¹ for central injection and 3.515 × 10⁻¹² for distributed injection in the relaxed cluster. The corresponding distributed-source values in the merging and post-merger simulations are 2.577 × 10⁻¹² and 2.702 × 10⁻¹² GeV cm⁻² s⁻¹. Geometry also changes where the neutrinos leave the cluster. Across the simulated sphere the 0.1–10 PeV dipole amplitude rises from 6.29% to 18.12% when injection is distributed. This dipole describes the outward flux at the cluster boundary.\n\nThe three cluster states each have one realization. The comparisons hold the diffusion law and luminosity fixed, neglect bulk advection, streaming and the time evolution of the gas, and use proton primaries and hydrogen targets. Coma supplies the distance and power scale. Converting these results into a prediction for an identified cluster would require its gas, fields and source history.\n\n##### History\n\nFang and Olinto calculated how energy-dependent escape from a cluster reservoir steepens the neutrino spectrum from embedded accelerators. Hussain and colleagues propagated particles in three-dimensional cosmological cluster fields and found that source location changes target exposure and the diffuse population flux. The present calculation isolates source location from source power in one relaxed environment and compares that effect with the scatter among three environments. Its maps connect a change in total yield to the spatial overlap that causes it. [Fang & Olinto](https://arxiv.org/abs/1607.00380) · [Hussain et al.](https://arxiv.org/abs/2101.07702)\n\nIceCube’s 9.5-year stack of 1,094 Planck-selected clusters found no significant muon-track excess. With a common unbroken index of 2.5 and a completeness correction for clusters of 10¹⁴–10¹⁵ solar masses at redshifts 0.01–2, the 90% confidence upper limits on their share of the diffuse muon-neutrino flux at 100 TeV were 67%, 6.2% and 4.6% for equal, inverse-distance-squared and mass-over-distance-squared weights. The single-cluster all-flavor flux calculated here cannot be tested against those fractions without a population model, flavor conversion and the selection weights. [IceCube cluster search](https://arxiv.org/abs/2206.02054)\n\n<!-- paper:arxiv-2612-13414 -->\n#### A radio-quiet Seyfert 2 galaxy as a possible counterpart to IceCube-220303A\n\n**Nur Schettino, Felicia McBride, Ava Biasotti, Alexis Coleiro, Alessandra Corsi, Derek B. Fox, Wilder Harwood, Kohta Murase, Thomas D. Russell.** Accepted for publication in Monthly Notices of the Royal Astronomical Society. Submitted to arXiv on 8 December 2026 at 15:56 UTC. First announced 9 December 2026 in astro-ph.HE. [arXiv:2612.13414v1](https://arxiv.org/abs/2612.13414v1) · [Full text](https://arxiv.org/pdf/2612.13414v1)\n\nThe track that triggered IceCube-220303A on 3 March 2022 at 18:00:07.62 UTC had an estimated energy of 398 TeV and an astrophysical signalness of 76%. Swift found a bright X-ray source, WISEA J175051.31+105645.3, during follow-up. The signalness applies to the neutrino event. Identifying its host requires a separate test, especially since the Swift tiling covered about 25% of the 90% localization region and 73% of the 50% region. [IceCube discovery notice](https://gcn.nasa.gov/circulars/31670)\n\nVLT/X-shooter spectroscopy identifies the galaxy as a Seyfert 2 at z = 0.078435. Its radio-to-optical flux-density ratio is about 0.79. VLA images suggest extended emission on a projected scale of about 8 kpc and a frequency-dependent core position. The radio evidence permits an outflow, although testing the compact jet interpretation requires higher angular resolution. The observations establish the nature of the X-ray source much more firmly than its connection to the track.\n\nThe authors use two empirical fits to the high-energy spectral energy distribution, including Swift and NuSTAR measurements. They assign a fraction of its bolometric photon flux to a proton–photon pion-production component, normalize a neutrino power law and integrate over the IceCube muon-neutrino effective area. For fixed spectral indices of 1.9 or 2.89, attributing the entire high-energy component to hadrons gives 0.157–0.309 expected events in 4,110 days. A 10% hadronic fraction gives 0.016–0.031. These are expected counts under an assumed long-term flux and spectrum. Neither the X-ray spectrum nor the single track measures the hadronic fraction.\n\nThe eROSITA catalog contains about 0.39 sources per square degree above 10⁻¹² erg cm⁻² s⁻¹. The paper estimates roughly a 28% chance of finding one comparably bright object in the Swift footprint. The reference population includes all X-ray source classes. It provides only a rough chance-coincidence estimate, and the untiled region could contain other counterparts.\n\n##### History\n\nIceCube’s evidence for emission from the nearby Seyfert NGC 1068 came from an accumulated excess of tracks with 4.2σ global significance. It established a physical reason to examine radio-quiet nuclei as a population. Coronal acceleration calculations by Kheirandish, Murase and Kimura showed how proton interactions in a dense nuclear environment could generate neutrinos while high-energy photons are absorbed and reprocessed. A broadband X-ray luminosity alone does not determine the proton power or identify an individual source. [IceCube on NGC 1068](https://arxiv.org/abs/2211.09972) · [Seyfert-corona calculations](https://arxiv.org/abs/2102.04475)\n\nFor this particular 2022 track, the contemporaneous Fermi-LAT and HAWC searches reported no significant gamma-ray counterpart. An opaque nucleus can accommodate that outcome, as can an unrelated X-ray source. The new spectroscopy, radio morphology and count estimate narrow the physical interpretation of one candidate in the field. The follow-up adds no independent neutrino excess. [Fermi-LAT follow-up](https://gcn.nasa.gov/circulars/31680) · [HAWC follow-up](https://gcn.nasa.gov/circulars/31721)\n\n<!-- paper:arxiv-2612-12048 -->\n#### Multi-Phase Gas Emission in Cool Core Clusters: Evidence for Cosmic Ray-Dominated Cool Cores\n\n**Philip F. Hopkins, Emily M. Silich, Jack Sayers, Sam B. Ponnada, Isabel S. Sands.** Submitted to the Open Journal of Astrophysics. Submitted to arXiv on 7 December 2026 at 20:31 UTC. First announced 9 December 2026 in astro-ph.HE. [arXiv:2612.12048v1](https://arxiv.org/abs/2612.12048v1) · [Full text](https://arxiv.org/pdf/2612.12048v1)\n\nCold molecular filaments survive tens of kiloparsecs from the centre of Perseus, surrounded by gas hot enough to emit X-rays. Their line ratios require particles that can excite gas well inside a cloud. Hopkins and colleagues ask whether the same electrons invoked to explain the cluster’s diffuse radio and X-ray continuum can also supply that energy and pressure. The filament measurements give their model a test independent of the continuum fit.\n\nThey adopt a spherically averaged Perseus model with leptonic injection from NGC 1275 at about 10⁴⁵ erg s⁻¹. Advection, diffusion and radiative and collisional losses shape the aged electron spectrum. Sub-GeV electrons scatter microwave-background photons into the soft X-ray band, reducing the thermal emission measure required by the continuum. For each radius, the authors propagate the incident electron spectrum into a neutral column, including secondary ionizations, then compare ionization, recombination and total pressure with densities and temperatures inferred from atomic and molecular lines. They also run the calculation with a thermally dominated X-ray core and a weak cosmic-ray component.\n\nIn the halo model the inferred particle density at 20–50 kpc corresponds to an ionization rate at least roughly 100 times the local interstellar value. At a representative radius of 25 kpc, the contrast is in penetration depth. Cosmic rays can reach hydrogen columns of order 10²⁴ cm⁻² or more, while keV thermal electrons deposit their energy in a skin of order 10¹⁸ cm⁻². The former can excite molecular material and allow warm neutral gas to recombine at its observed density. In the thermal comparison, a continuously renewed emitting skin would require replenishment on timescales of order 100 years or less and mass exchange of order 10³ solar masses per year.\n\nThose times and mass flows characterize a proposed thermal alternative. The data do not measure them. The cosmic-ray solution also depends on the injected low-energy spectrum, transport over the age of the halo, and how the different gas phases share pressure. Thermal X-ray lines still require hot gas. A measurement of the thermal electron pressure independent of the X-ray continuum, for example through the thermal Sunyaev–Zel’dovich signal, would directly test the proposed division of pressure.\n\n##### History\n\nFerland and colleagues used optical and infrared lines in cluster filaments to show that collisional excitation by penetrating particles can sustain molecular hydrogen emission that ordinary stellar photoionization struggles to reproduce. The line calculations left the energy supply open. Fabian and colleagues examined heat transfer from the surrounding hot plasma, including entry of hot particles through reconnection at filament interfaces. The available external power and the column through which it can be deposited are distinct constraints. [Filament excitation calculations](https://arxiv.org/abs/0810.5372) · [Hot-gas energy transfer in Perseus](https://arxiv.org/abs/1105.1735)\n\nThe same authors’ earlier Perseus continuum study developed the aged-electron model using radio and X-ray profiles. The present work carries that spectrum into a new observable: the variation of ionization with depth in cold gas. Agreement across the emitting phases strengthens the case for a penetrating particle component. Inferring that it dominates the central pressure still depends on the continuum decomposition and cloud geometry. These sub-GeV electrons probe a different population from the high-energy protons responsible for cluster neutrinos. [Earlier Perseus continuum model](https://arxiv.org/abs/2605.08349)\n\n<!-- paper:arxiv-2612-11845 -->\n#### Fourier Frequency-Dependent Inter-Band X-ray Time Lags in the Blazar Mrk 421 Using AstroSat\n\n**Agniva Roychowdhury, Susmita Das, Ritaban Chatterjee, Gulab C. Dewangan.** Accepted for publication in The Astrophysical Journal. Submitted to arXiv on 6 December 2026 at 22:25 UTC. First announced 9 December 2026 in astro-ph.HE. [arXiv:2612.11845v1](https://arxiv.org/abs/2612.11845v1) · [Full text](https://arxiv.org/pdf/2612.11845v1)\n\nIn April 2019, variations in the 7–20 keV emission of the blazar Mrk 421 followed variations at 0.7–2 keV by about 3½ hours. During a January 2017 observation, the same analysis found lags consistent with zero. The difference matters for interpreting a jet’s X-ray spectrum. Electron acceleration and synchrotron losses can act on comparable timescales, and a single delay averaged over an entire observation can hide changes with variability timescale.\n\nUsing roughly 500 ks observing windows in each epoch, the authors combine AstroSat’s Soft X-ray Telescope and Large Area X-ray Proportional Counter. They construct 1,800 s light curves in three energy bands and measure the centroid around the top 80% of each cross-correlation peak. In April, the hard band lagged 0.7–2 keV by 3.46 h (+1.03/−1.40 h) and 2–7 keV by 2.95 h (+1.44/−1.54 h). Between the two softer bands the centroid was 0.07 h (+1.38/−1.09 h). The errors come from flux randomization and resampling the light curves. The authors also simulated 10,000 unlagged light curves to assess the correlation.\n\nThe cross spectrum gives a lag at Fourier frequency f from its phase divided by 2πf. In April the hard lag is largest on long variability timescales and decreases toward higher frequencies. A possible reversal occurs where the bands lose coherence and cannot establish a soft lag. The choice to interpolate gaps changes correlation-lag magnitudes by about 10–20%. For fixed magnetic field, Doppler factor and acceleration efficiency, the characteristic acceleration time grows as the square root of synchrotron photon energy, while the cooling time falls with the inverse square root. Gradual energization is therefore a plausible source of the April delay. Source geometry, overlapping variations and cooling leave the acceleration rate underdetermined.\n\n##### History\n\nZhang’s BeppoSAX cross-spectral study of Mrk 421 already found evidence for a sub-hour hard lag and a dependence on photon-energy separation. Its frequency dependence was poorly constrained. Das and Chatterjee previously used AstroSat’s 0.7–7 and 7–20 keV bands on these same observing dates. Their April 2019 centroid was 2.86 h (+0.58/−0.44 h). In January 2017 their peak was near zero but their centroid was 7.35 h (+0.95/−0.76 h). Splitting the soft band and changing the correlation analysis gives a consistent April ordering but does not reproduce that January centroid. The April agreement comes from the same photons. [BeppoSAX cross spectra](https://arxiv.org/abs/astro-ph/0209063) · [Earlier AstroSat analysis, Table 3](https://arxiv.org/abs/2307.09336)\n\nLewis, Becker and Finke solved a time-dependent electron transport model with shock and stochastic acceleration, synchrotron cooling and escape. It already allowed the sign of a Fourier lag to change with the timescale examined. The new observational leverage is the combination of three bands with frequency-resolved lags from two long observations. The low coherence at short timescales limits how strongly this particular data set can test a predicted change of sign. [Electron-transport calculation](https://arxiv.org/abs/1603.07386)\n\n<!-- paper:arxiv-2612-13063 -->\n#### Lorentz invariance violation search with flaring active galactic nuclei observations of the first Large-Sized Telescope of CTAO\n\n**Cyann Plard, Sami Caroff for the CTAO-LST Collaboration.** Conference contribution to the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (31 August–4 September 2026). Preliminary results. Submitted to arXiv on 8 December 2026 at 12:24 UTC. First announced 9 December 2026 in astro-ph.HE. [arXiv:2612.13063v1](https://arxiv.org/abs/2612.13063v1) · [Full text](https://arxiv.org/pdf/2612.13063v1)\n\nA search for an energy dependence of the speed of light began with 507 hours of LST-1 observations of 32 active galaxies on 502 nights between January 2021 and May 2025. Of 161 nights with a source detection above 5σ, the five that met the strongest rapid-variability criterion all came from BL Lacertae: 2, 3, 8 and 9 August 2021 and 20 October 2022. The five flares give repeated tests along one line of sight.\n\nThe authors fit a low-energy pulse profile for each night. Four require one Gaussian component and the 8 August profile requires three. The template bands span 119–196, 153–263 or 251–436 GeV according to the night. Individual photon times and reconstructed energies enter a joint likelihood with a common propagation parameter and a Jacob–Piran cosmological distance factor. The paper does not tabulate the complete high-energy fit range for each night. Separate fits test a systematic arrival-time shift and a Gaussian spread about the expected arrival time, each linear or quadratic in energy. They calibrate the likelihood with 1,000 simulated data sets, assuming a power-law source spectrum and the fitted intrinsic light curves. A population of energy-dependent intrinsic source lags is not marginalized over.\n\nThe preliminary 95% confidence lower limits on the deterministic Lorentz-violation energy scale are 2 × 10¹⁷ GeV (subluminal) and 1 × 10¹⁷ GeV (superluminal) for the linear term. For the quadratic term both signs give 1 × 10¹⁰ GeV. The stochastic lower limits are 5 × 10¹⁶ GeV for linear broadening and 6 × 10⁹ GeV for quadratic broadening. Each result varies one propagation law at a time. Intrinsic pulse evolution and the modest propagation distance of BL Lacertae limit the interpretation of the null result.\n\n##### History\n\nH.E.S.S. used the June 2014 flare of Mrk 501, constructing a 1.3–3.25 TeV light-curve template and fitting delays above 3.25 TeV. Its 95% timing limits for subluminal and superluminal propagation were respectively 3.6 × 10¹⁷ and 2.6 × 10¹⁷ GeV for a linear term, and 8.5 × 10¹⁰ and 7.3 × 10¹⁰ GeV for a quadratic term. LHAASO’s 0.2–7 TeV observations of the much brighter GRB 221009A at z = 0.151 give stronger timing constraints. Its calibrated likelihood, with a burst-specific evolving emission model, gives respective 95% limits of 1.1 × 10²⁰ and 1.0 × 10²⁰ GeV for linear dispersion and 7.2 × 10¹¹ and 7.0 × 10¹¹ GeV for quadratic dispersion. These comparisons use timing alone. Absorption-based constraints require a different physical model. [H.E.S.S. Mrk 501 analysis](https://arxiv.org/abs/1901.05209) · [LHAASO GRB analysis, Table I](https://arxiv.org/abs/2402.06009)\n\nFor stochastic linear dispersion, Vasileiou and colleagues tested Gaussian broadening against the millisecond structure of GRB 090510 at z = 0.903 with Fermi-LAT. Assuming negligible intrinsic energy-dependent broadening, their confidence-belt construction gave a 95% lower limit of 2.8 Planck energies. LST-1 adds an independent source and instrument, an explicitly quadratic stochastic test, and a repeatable flare-selection procedure. The burst and AGN limits depend on different assumptions about pulse shapes. [Fermi stochastic-dispersion analysis](https://doi.org/10.1038/nphys3270)\n\n<!-- paper:arxiv-2612-11993 -->\n#### Modeling the accidental coincidence background for low-energy nuclear-recoil searches with the LUX-ZEPLIN experiment\n\n**D. S. Akerib et al. (LUX-ZEPLIN Collaboration).** arXiv preprint. Submitted to arXiv on 7 December 2026 at 19:45 UTC. First announced 9 December 2026 in hep-ex. [arXiv:2612.11993v1](https://arxiv.org/abs/2612.11993v1) · [Full text](https://arxiv.org/pdf/2612.11993v1)\n\nIn a two-phase xenon detector, prompt scintillation (S1) followed by delayed electroluminescence from drifted electrons (S2) normally identifies one energy deposition. An isolated flash followed by an unrelated small charge pulse can imitate a nuclear recoil. The pulses arise from different interactions, but large preceding deposits raise the ambient rates of both single photoelectrons and single electrons. Independently sampling pulses from the whole run loses this correlation precisely where a low-mass dark-matter search is most sensitive.\n\nLZ pairs isolated pulses from matching noise environments and processes the stitched waveforms through its normal event selection. It normalizes the model with pairs separated by more than the maximum physical drift time, for which a shared interaction is impossible. Pulse-quality cuts and independent high-rate calibration data test the extrapolation to the physical drift-time region. In the 5.7 tonne-year WS2025 search, the predicted residual background is 6.55 ± 0.29 accidental events. Its 4.4% relative uncertainty combines 1.9% from normalization and 3.9% from the cut-survival fraction. The unphysical-drift-time sample contains nine events after the final cuts, compared with a prediction of 6.8 ± 0.32. That uncertainty describes the model prediction, with additional Poisson variability in the nine-event observation.\n\nWith the two methods normalized at the same control point, environment matching predicts 31% more accidentals in the search region than random pairing. The spectral difference develops below about seven extracted electrons, corresponding to apparent recoil energies below about 5 keV in this analysis. The model describes a background whose rate depends on detector conditions. Its present form omits spatial variations in isolated pulse rates, and another detector or run needs its own calibration.\n\n##### History\n\nPandaX-4T and XENONnT previously showed that solar boron-8 neutrinos can be studied through coherent scattering in liquid xenon. Their low-threshold analyses identified accidental combinations as an important background and used isolated signals and control samples to test it. Those independent experiments establish why near-threshold pulse pairing matters, but their different noise environments and selection cuts preclude transferring an event count from one instrument to another. [PandaX-4T solar-neutrino analysis](https://arxiv.org/abs/2407.10892) · [XENONnT solar-neutrino analysis](https://arxiv.org/abs/2408.02877)\n\nLZ’s earlier WS2025 science analysis already used environment-matched waveforms in the same 5.7 tonne-year exposure and reported 4.5σ evidence for solar boron-8 coherent scattering. The December methods paper shows why random pairing biases the reconstructed spectrum, measures the size of that bias, and documents how the rate uncertainty propagates from control data. The solar-neutrino significance and dark-matter limits in the earlier search belong to that single exposure. [LZ WS2025 results and supplement](https://arxiv.org/abs/2512.08065)"
+  }
+}
