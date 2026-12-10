@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-10",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-09T08:06:25+01:00",
+  "cutoff": "2026-12-10T08:06:48+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Previous cutoff from 9 December news.json. Checked earlier three-part fingerprints against assembled sources, found no pending complete set, and verified the 9 December live page. Compared previous reports and saved parts. Neither 10 December companion part was present on main c44435291fb72d5d7a2ee6f24a702e448771ddaf. No alert follow-up or listing work undertaken.",
+  "coverage_by_field": [
+    {
+      "field": "Non-alert physics, astrophysics and the scientific community",
+      "checked": "Read the ESA separation timeline, operational plan and JAXA arrival record. Scanned CERN, BNL, IceCube, KEK QUP, NASA’s 9 December index, Chandra, ESO announcements, Rubin news, AAS obituaries and award notices, and the Max Planck institute release. Read both Nature Physics papers, including methods and the no-background-subtraction check. The NASA release on MG B2016+112 overlaps the 1 October Chandra highlight, so the 175 pc result was not counted again. Compared the cited MUSE and Chandra reports. The DESY index served an older snapshot, completeness of the Rubin listing was not established, and the Nobel ceremony was still ahead of the cutoff.",
+      "sources": [
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "https://doi.org/10.1038/s41567-026-03508-9",
+        "https://doi.org/10.1038/s41567-026-03506-x",
+        "https://doi.org/10.1103/PhysRevA.111.012610",
+        "https://arxiv.org/abs/2504.13047",
+        "https://arxiv.org/abs/2504.13163",
+        "https://mio.isas.jaxa.jp/en/topics/news/000079.html",
+        "https://home.cern/news",
+        "https://www.bnl.gov/newsroom/results.php?y=2026",
+        "https://icecube.wisc.edu/category/news/",
+        "https://www2.kek.jp/qup/en/news/detail20261209.html",
+        "https://science.nasa.gov/2026/12/09/",
+        "https://chandra.si.edu/photo/2026/doubleagn/",
+        "https://www.eso.org/public/announcements/viewall/",
+        "https://rubinobservatory.org/news",
+        "https://baas.aas.org/obituaries",
+        "https://aas.org/posts/news/2026/12/congratulations-2026-beth-brown-memorial-award-winners",
+        "https://desy.de/desy_latest_news/index_eng.html?year=2026",
+        "https://afesmaeili.github.io/J.C./2026/10/01/"
+      ]
+    },
+    {
+      "field": "Mathematics",
+      "checked": "Searched institute and society news, mathematician Djalil Chafaï’s dated digest, independent discussion and the relevant original sources. Read the immutable PaperLib commit, actual theorem declarations, author submission, maintainer reply, manuscript release and the independent Best–Peres repository on its external inputs. The 9 December 02:19:20 UTC integration preceded the preceding news cutoff and is a dated catch-up. Independent specialist review of equivalence to the intended classical statement remains open. No local kernel replay was performed. The AMS news archive could not be fully enumerated via search or direct access.",
+      "sources": [
+        "https://github.com/google-deepmind/formal-papers/commit/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e",
+        "https://github.com/google-deepmind/formal-papers-2026/pull/25",
+        "https://github.com/slakov/pisot",
+        "https://djalil.chafai.net/aim/",
+        "https://github.com/smilexiaoyu/pisot-substitution-paper/commit/df590834239dcfa8c9e170946674a1c7f51c48e6",
+        "https://www.ams.org/news"
+      ]
+    },
+    {
+      "field": "AI-assisted science",
+      "checked": "Searched AI laboratory and NeurIPS announcements and followed the MIT report to the peer-reviewed Nature Methods paper. Read data splits, MassSpecGym retrieval metrics, candidate generation and limitations. The related NeurIPS model is distinct and was not counted.",
+      "sources": [
+        "https://doi.org/10.1038/s41592-026-03376-4",
+        "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+        "https://ai.stanford.edu/blog/"
+      ]
+    },
+    {
+      "field": "Biology and genetics",
+      "checked": "Searched developmental genomics and genetics announcements. Read the Nature Genetics paper, methods, developmental series, accessibility comparison and Shox2 example. The intervals refer to embryonic stages across samples.",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02818-1"
+      ]
+    },
+    {
+      "field": "Chemistry and chemical physics",
+      "checked": "Checked Nature chemistry and physical sciences pages, and the primary work on high-harmonic spectroscopy, including methods, the meaning of the phase scan and Fig. 2 fit uncertainties. An azetidine paper in the journal preview carried 8 December as its online date. It was not counted. Mass-spectrometric chemical identification is also covered.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11387-6",
+        "https://doi.org/10.1103/PhysRevResearch.5.043030",
+        "https://www.nature.com/articles/s41586-026-11516-1",
+        "https://www.nature.com/subjects/chemistry/nature",
+        "https://doi.org/10.1038/s41592-026-03376-4"
+      ]
+    },
+    {
+      "field": "Geology, palaeontology and archaeology",
+      "checked": "Read the Nature article and methods, age control, refitting, bone-surface assessment and excavation dates for Ali Toyta 2. Compared MPI and Yale accounts with external coverage. Also followed the Ellsworth–Coats Land geology announcement dated 9 December to the 4 November research record. Geosphere full-text access returned 403; checked publisher-deposited abstract through Crossref and its supplementary deposit. That announcement was not counted as a new paper.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11386-7",
+        "https://www.mpg.de/27108397/the-oldest-known-elephant-butchery-event",
+        "https://news.yale.edu/2026/12/09/stone-tools-and-10-ton-carcass-ancient-butchering-offers-clues-early-hominin-cooperation",
+        "https://www.nature.com/articles/d41586-026-03698-5",
+        "https://news.utexas.edu/2026/12/09/antarcticas-highest-mountains-traced-to-texas/",
+        "https://doi.org/10.1130/GES02971.1",
+        "https://doi.org/10.1130/GEOS.S.33936829.v1"
+      ]
+    },
+    {
+      "field": "Neuroscience",
+      "checked": "Read the Nature Materials journal preview, supplementary PDF (including spinal-cord histology and controls in Figs. 28–30), and the investigators’ announcement. Main article body was behind the subscription preview. Also inspected the MIT McGovern synaptic-proteomics announcement; the Cell/Neuron full-text endpoint returned 403.",
+      "sources": [
+        "https://doi.org/10.1038/s41563-026-02812-2",
+        "https://news.northwestern.edu/stories/2026/12/ion-clouds-give-neurons-a-powerful-boost",
+        "https://static-content.springer.com/esm/art%3A10.1038%2Fs41563-026-02812-2/MediaObjects/41563_2026_2812_MOESM1_ESM.pdf",
+        "https://mcgovern.mit.edu/2026/12/09/surfacing-the-hidden-architecture-of-synapses/"
+      ]
+    },
+    {
+      "field": "Medicine",
+      "checked": "Searched San Antonio Breast Cancer Symposium research announcements, opened AACR’s 9 December conference report and checked the registry API, PubMed XML abstract and Crossref. The NEJM full-text route returned HTTP 403. Used the authors’ abstract for design, primary endpoints, interim estimates and harms; the exact clinical data-lock date and journal manuscript receipt date were not verified.",
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa2611997",
+        "https://clinicaltrials.gov/study/NCT06279364",
+        "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/",
+        "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+        "https://clinicaltrials.gov/api/v2/studies/NCT06279364"
+      ]
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "BepiColombo’s two orbiters separate at Mercury and both radio Earth",
+      "sources": [
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
+      ],
+      "basis": "ESA log records command sequence on 9 December and first signals spanning 9–10 December UTC. Local times in the text are CET. The 01:36 CET update confirms separation and communication. ESA planned its full health update after 10:00 CET, after cutoff."
+    },
+    {
+      "title": "Two electron microscopes establish entanglement between a free electron and its emitted photon",
+      "sources": [
+        "https://doi.org/10.1038/s41567-026-03508-9",
+        "https://doi.org/10.1038/s41567-026-03506-x",
+        "https://doi.org/10.1103/PhysRevA.111.012610",
+        "https://arxiv.org/abs/2504.13047",
+        "https://arxiv.org/abs/2504.13163"
+      ],
+      "basis": "Both full journal papers, methods and original preprint records accessed. Both first preprint submissions 17 April 2025, journal receipt 27 October 2025, acceptance 23 September 2026, publication 9 December 2026. Data-acquisition days not verified. Different entanglement witnesses use different significance measures."
+    },
+    {
+      "title": "Two-colour light resolves electron return timing in water and ethanol",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11387-6",
+        "https://doi.org/10.1103/PhysRevResearch.5.043030"
+      ],
+      "basis": "Full primary article and methods read. Received 15 September 2025, accepted 2 November 2026, published 9 December 2026. Experimental slopes and 95% fit intervals from figure and results. Exact acquisition dates not verified."
+    },
+    {
+      "title": "PaperLib incorporates a machine-checked proof of a Pisot substitution theorem",
+      "sources": [
+        "https://github.com/google-deepmind/formal-papers/commit/c563da3cfb34c6d5f92a43ef54308b0029b3ff4e",
+        "https://github.com/google-deepmind/formal-papers-2026/pull/25",
+        "https://github.com/slakov/pisot"
+      ],
+      "basis": "Catch-up. PaperLib commit c563da3cfb34c6d5f92a43ef54308b0029b3ff4e was committed 9 December 2026 at 02:19:20 UTC, before the previous cutoff. The final English manuscript was posted on 8 December. Repository integration and maintainer verification constitute the dated news. No journal publication or independent semantic sign-off verified."
+    },
+    {
+      "title": "An Ethiopian lakeshore preserves stone-tool use on an elephant 2.6 million years ago",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11386-7",
+        "https://www.mpg.de/27108397/the-oldest-known-elephant-butchery-event"
+      ],
+      "basis": "Peer-reviewed open-access article. Excavations February 2018 and February–March 2020; deposit about 2.6 Ma. Received 29 May, accepted 2 November and published 9 December 2026. Refits are evidence of toolmaking and spatial association, and the rib is direct evidence of butchery. Species and simultaneous group size unresolved."
+    },
+    {
+      "title": "Genes move away from the nuclear rim days before some switch on in the developing limb",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02818-1"
+      ],
+      "basis": "Peer-reviewed full text. Journal received 26 July 2025, accepted 29 September 2026, published 9 December 2026. Sampling stages E8.5–E13.5 describe developmental rather than calendar time."
+    },
+    {
+      "title": "Simulated fragmentation helps identify molecules from tandem mass spectra",
+      "sources": [
+        "https://doi.org/10.1038/s41592-026-03376-4",
+        "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+      ],
+      "basis": "Peer-reviewed full text and MIT release. Journal received 1 February, accepted 28 October and published 9 December 2026. The 42% and 81% correspond to MassSpecGym retrieval, conditional on candidate sets, and are not interchangeable with NIST’20."
+    },
+    {
+      "title": "Ion-rich nanofibres alter neuronal branching and firing in preclinical experiments",
+      "sources": [
+        "https://doi.org/10.1038/s41563-026-02812-2",
+        "https://news.northwestern.edu/stories/2026/12/ion-clouds-give-neurons-a-powerful-boost"
+      ],
+      "basis": "Received 6 May 2025, accepted 22 October 2026, published 9 December 2026. Journal abstract/preview, full supplementary experiments and institutional release. The functional recovery statement is reported by Northwestern. Human-cell and animal evidence only."
+    },
+    {
+      "title": "Sacituzumab tirumotecan delays progression in first-line advanced triple-negative breast cancer",
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa2611997",
+        "https://clinicaltrials.gov/study/NCT06279364",
+        "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/"
+      ],
+      "basis": "Trial registry submitted 19 February 2024, first posted and actual trial start 28 February 2024. Peer-reviewed publication and conference presentation 9 December 2026. Authors’ abstract via PMID 43158512, registry and conference release. Journal body unavailable. Primary progression-free survival analysis used a hypothetical strategy for subsequent anticancer treatments; a treatment-policy analysis gave the same HR and CI. Trial funded by Sichuan Kelun-Biotech."
+    }
+  ],
+  "carried_forward": "Check the forthcoming ESA/JAXA health assessment separately from the already confirmed separation. Unverified prior leads remain open on the Crato/Corral Bluffs, polymer, MeerKAT and LeanEval sources, the abc argument and discontinuation-inclusive TRIUMPH-5 results. Current DESY December, complete Rubin and AMS coverage, and specialist review of the Pisot definitions remain incomplete."
+}
