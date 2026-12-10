@@ -1,0 +1,664 @@
+{
+  "date": "2026-12-10",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-10T08:17:05+01:00",
+  "coverage": "All seven dated listings and all six astro-ph subdivisions were reconciled using compact and abstract views. Both screening passes covered 208 unique new or cross-listed titles and abstracts. First primary announcement was verified for 202 eligible papers. Nine selected v1 papers were reviewed in full. No high-priority assessment is pending.",
+  "topics": [
+    "Astrophysical neutrinos",
+    "X-ray binaries",
+    "Multimessenger astrophysics",
+    "Gamma rays",
+    "Particle acceleration",
+    "Pulsar wind nebulae",
+    "Dark matter",
+    "Neutrino oscillations",
+    "Supernovae",
+    "Neutrino interactions",
+    "Nuclear recoils",
+    "Detector response",
+    "Statistical methods",
+    "Axion-like particles",
+    "Cosmic microwave background",
+    "Magnetic fields",
+    "DUNE",
+    "Reactor neutrinos",
+    "Cosmic birefringence",
+    "Instrument calibration"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-14052",
+      "arxiv": "2612.14052",
+      "title": "Searches for Neutrino Emission from Galactic X-Ray Binaries with Twelve Years of IceCube Track and Cascade Data",
+      "authors": "R. Abbasi et al. (IceCube Collaboration)",
+      "primary_category": "astro-ph.HE",
+      "label": "Neutrinos from Galactic X-ray binaries",
+      "teaser": "An X-ray-timed IceCube search limits the contribution of 75 known binaries to diffuse Galactic neutrino emission.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "X-ray binaries",
+        "Multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.14052v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-08T22:29:18+00:00"
+          }
+        ],
+        "version_record_sha256": "97d53ebdbca66489a51e1cf8306725136d739eb607c210f0748201d88cac01a5",
+        "v1_record_sha256": "a3a0ce0ee3bba07feb434d4e13d51b9df5b7b5d6b022fa5fcbb2fac4935cf3fb",
+        "publication_status": "Preprint submitted to The Astrophysical Journal.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.14052v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.14052v1",
+          "sha256": "30485ce117719d9cbe0ce7d7ab475abfdddb8991bc7125fbe9501dc9fb3eb00d",
+          "checked_at": "2026-12-10T08:04:13+01:00",
+          "pages": 25,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/1609.07372",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/1609.07372",
+            "sha256": "c285df142e31490706a519da8f8afbcffb6d04257c6c6f34309f11e1fe0b98b2",
+            "checked_at": "2026-12-10T08:05:54+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2202.11722",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2202.11722",
+            "sha256": "642334e9a49fa24fd13e24c569c45fb4322bf68a598c81d7fbebb31c6b33b045",
+            "checked_at": "2026-12-10T08:07:49+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2307.04427",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2307.04427",
+            "sha256": "4293e509f60cbe406f150de84e767122785a20302d35aca939e753c0433bd91a",
+            "checked_at": "2026-12-10T08:05:21+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-15056",
+      "arxiv": "2612.15056",
+      "title": "Pulsars associated with LHAASO sources",
+      "authors": "Barbara Olmi, Rino Bandiera, Elena Amato, Giada Peron",
+      "primary_category": "astro-ph.HE",
+      "label": "Pulsar counterparts of ultrahigh-energy sources",
+      "teaser": "Pulsar voltage and the local density of possible counterparts both matter when assigning a source above 25 TeV.",
+      "tags": [
+        "Gamma rays",
+        "Particle acceleration",
+        "Pulsar wind nebulae"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.15056v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-09T14:24:19+00:00"
+          }
+        ],
+        "version_record_sha256": "53015c642873fb11452fa9798cadd9c5583528e94be0d4c285973ddcbb923b57",
+        "v1_record_sha256": "e1aa7398ab13ebc5128159b5553ed2e3caa322325e2ede85777b303e2e9b402e",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.15056v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.15056v1",
+          "sha256": "aec24c2f11a11ae505811ec50b25c17a824e65dfb20e02c701cde5fcc27e8c6c",
+          "checked_at": "2026-12-10T08:04:13+01:00",
+          "pages": 17,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2305.17030",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2305.17030",
+            "sha256": "95875e25f5ce8cd1de299223ee44d7b6fc764741e92e0e50f0acca04c6ab9829",
+            "checked_at": "2026-12-10T08:07:49+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2204.09440",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2204.09440",
+            "sha256": "4d03ea5025fe6c822f2ef2548de077dc45980db8ace0984dd9a45165cae59885",
+            "checked_at": "2026-12-10T08:05:53+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1711.06223",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/1711.06223",
+            "sha256": "c624ce4932c7b78fb2a6368b53eee22dbc88feea57c42a997ac1de1d09f087a7",
+            "checked_at": "2026-12-10T08:11:03+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-15108",
+      "arxiv": "2612.15108",
+      "title": "Superheavy Dark Matter Decaying through Clockwork-Suppressed Portal - Probing \"ν-Nightmare Dark Matter\" with KM3-230213A?",
+      "authors": "O. Deligny",
+      "primary_category": "hep-ph",
+      "label": "Invisible decays and an extreme-energy neutrino",
+      "teaser": "Long-baseline oscillations can reveal an invisible decay, but IceCube constrains a decay rate large enough to explain KM3-230213A.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Dark matter",
+        "Neutrino oscillations"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/hep-ph/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.15108v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-09T15:03:29+00:00"
+          }
+        ],
+        "version_record_sha256": "67a29aa88961ef26f238a2658f226f8d2b993b3ddb12098930ff1ba113e2c569",
+        "v1_record_sha256": "01ae751dd44f896be055efae0227ab0468c506bd9ef699a1493b5a7faa8eb6b1",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.15108v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.15108v1",
+          "sha256": "96a2df6939edd376c445e1c031937d508672e21c9fbb0fe3e362edff7206108f",
+          "checked_at": "2026-12-10T08:04:36+01:00",
+          "pages": 17,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://doi.org/10.1038/s41586-024-08543-1",
+            "role": "Original event measurement"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2508.08779",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2508.08779",
+            "sha256": "acd423b8c108fb4d5d03a6848171607758c56ac33302d09ebfdce555571fb634",
+            "checked_at": "2026-12-10T08:05:25+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2502.01963",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2502.01963",
+            "sha256": "501d6d67b8289c608fbe3c66ac7b5875897522bda4631dae9e2813b45b051055",
+            "checked_at": "2026-12-10T08:05:25+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1908.03286",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/1908.03286",
+            "sha256": "6aa002576e8eecb5c96a775bc33c8d46f0ea7e29d3263ebef404e17e573b90a0",
+            "checked_at": "2026-12-10T08:05:25+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-15469",
+      "arxiv": "2612.15469",
+      "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
+      "authors": "David Cerdeño, Marina Cermeño, Karen Macías Cárdenas",
+      "primary_category": "hep-ph",
+      "label": "Dark-fermion transport in supernovae",
+      "teaser": "Particles scattered back into the escaping radiation field change where a supernova cooling constraint ends.",
+      "tags": [
+        "Supernovae",
+        "Neutrino interactions",
+        "Dark matter"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/hep-ph/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.15469v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-09T18:51:44+00:00"
+          }
+        ],
+        "version_record_sha256": "f96e073ae082bba26b1c32816c01acd474e5f7c144f6a4a4563c5165e5f4170d",
+        "v1_record_sha256": "c27908658b6f32b0f37a09ab656b4c7bf86aa617a4f0890532ca97244581e661",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.15469v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.15469v1",
+          "sha256": "3704de9b0e66d135efc2d0002dd28d644f959da01a1df2c4f9f3802f8ac91d8f",
+          "checked_at": "2026-12-10T08:04:13+01:00",
+          "pages": 31,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2204.11862",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2204.11862",
+            "sha256": "6bbe6c135bed2ff1a4658f7597b8714b40d4c2d5d433e75f68ec1c7fb9b94bf3",
+            "checked_at": "2026-12-10T08:05:54+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2503.09691",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2503.09691",
+            "sha256": "5ff13570966d5491f063bc7c61c8b9a0ac9818d0d574ff035757cdfe7eb9ba7c",
+            "checked_at": "2026-12-10T08:05:20+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-14006",
+      "arxiv": "2612.14006",
+      "title": "Was the MARVEL Experiment Sensitive to the Migdal Effect?",
+      "authors": "Peter Cox, Matthew J. Dolan, Christopher McCabe, Harry M. Quiney",
+      "primary_category": "hep-ph",
+      "label": "Neutron-induced Migdal ionization",
+      "teaser": "A hydrogen-specific ionization calculation changes the expected yield in the MARVEL gas chamber.",
+      "tags": [
+        "Dark matter",
+        "Nuclear recoils",
+        "Detector response"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/hep-ph/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.14006v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-08T21:35:32+00:00"
+          }
+        ],
+        "version_record_sha256": "b83a7057abc4720bbf57cd49fe8a9c1f63dad7b1c7a93da40118c56e6f3b5fc8",
+        "v1_record_sha256": "eaf65382a3242f539e03ffd42c737b4b9b76fa5b56450148da2c55a5b53ed2c0",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.14006v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.14006v1",
+          "sha256": "42a38a54c72eb2610545b7f9b1ad30ece62715f4a2812e99aa8316a1809227c3",
+          "checked_at": "2026-12-10T08:04:49+01:00",
+          "pages": 8,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12804083/fullTextXML",
+            "status": 200,
+            "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12804083/fullTextXML",
+            "sha256": "ab626b7de68cfa37c5b00cd9195277e7cf69deaa47f418ee3e9899f81291d14f",
+            "checked_at": "2026-12-10T08:10:59+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2609.23330",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2609.23330",
+            "sha256": "5de613e49c65755fdbb19d5f5ab18cbd4b811ea6b6b483cbc1c934dd0255b9ca",
+            "checked_at": "2026-12-10T08:05:29+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-14067",
+      "arxiv": "2612.14067",
+      "title": "Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS",
+      "authors": "Ian DSouza, Katharena Christy, Eric J. Baxter, Chris Gordon, Jason Kumar",
+      "primary_category": "astro-ph.HE",
+      "label": "Fluctuations in the diffuse gamma-ray sky",
+      "teaser": "Pixel counts and photon energies separate simulated subhalos from a diffuse component when their spectra differ.",
+      "tags": [
+        "Gamma rays",
+        "Dark matter",
+        "Statistical methods"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.14067v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-08T22:51:19+00:00"
+          }
+        ],
+        "version_record_sha256": "a2629b42a2eb3c2fce1cdbad8b77b49bcefa0a16f1aa194c491806f2a2e5b807",
+        "v1_record_sha256": "ef8f2273f9dde329babccf005ffce9efea9b0cfe41b1d5760021580eabc5597a",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.14067v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.14067v1",
+          "sha256": "78ac0be0753bd25523cebafbf8a6831367523d3959306e1ce1dc7a77eff982f0",
+          "checked_at": "2026-12-10T08:04:13+01:00",
+          "pages": 19,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/1512.07190",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/1512.07190",
+            "sha256": "180b2db91d1edfabd455f13c71be86f09c5234bddd8e517c5c5356cee34cc3f1",
+            "checked_at": "2026-12-10T08:05:30+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2112.00255",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2112.00255",
+            "sha256": "070b48652937f084dcba3f76450044cd1434eda6e25ad3ffcc9dfdde5836d35b",
+            "checked_at": "2026-12-10T08:05:29+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-14868",
+      "arxiv": "2612.14868",
+      "title": "First evidence for a light axion-like particle in the CMB",
+      "authors": "Amogh Srivastav, Rishi Khatri, Subhabrata Majumdar",
+      "primary_category": "astro-ph.CO",
+      "label": "Photon conversion in cosmic filaments",
+      "teaser": "A filament-temperature fit constrains a coupling–field product conditional on the plasma model and an approximate covariance.",
+      "tags": [
+        "Axion-like particles",
+        "Cosmic microwave background",
+        "Magnetic fields"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.CO/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.14868v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-09T12:13:41+00:00"
+          }
+        ],
+        "version_record_sha256": "3c5409eb70ae26020db5bd928e6276336ddbd68a49480946d7092f8d59f00d2e",
+        "v1_record_sha256": "37990efbaaceab33bc572565a9eb63aec32d40286c2595040a96a13d22a813f9",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.14868v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.14868v1",
+          "sha256": "aed6ebbcac0541faa33afaada987162ff7b563659272e0cb227f06269690cb39",
+          "checked_at": "2026-12-10T08:04:36+01:00",
+          "pages": 24,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2506.08833",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2506.08833",
+            "sha256": "25acec22040dd72cc30a5506681ce989c7a5a37ee44d524342c284ae304b836c",
+            "checked_at": "2026-12-10T08:05:25+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2109.03261",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2109.03261",
+            "sha256": "e7025f19f15f13fcb8c92e04e16a8acdfb3fd9083a10e2066d302711a0af8dad",
+            "checked_at": "2026-12-10T08:07:49+01:00"
+          },
+          {
+            "url": "https://doi.org/10.1103/PhysRevLett.134.171003",
+            "role": "Published limit checked against journal record and full paper; published abstract gives 7.8e-13 GeV^-1."
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-15304",
+      "arxiv": "2612.15304",
+      "title": "Long-Wavelength Oscillations in Muon-Neutrino Disappearance at DUNE",
+      "authors": "Olivia M. Bitter, André de Gouvêa, Samuel Tello",
+      "primary_category": "hep-ph",
+      "label": "Solar-frequency effects at DUNE",
+      "teaser": "A forecast isolates the mixing information that muon-neutrino disappearance can recover with projected reactor priors.",
+      "tags": [
+        "Neutrino oscillations",
+        "DUNE",
+        "Reactor neutrinos"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/hep-ph/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.15304v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-09T17:01:32+00:00"
+          }
+        ],
+        "version_record_sha256": "9312da22e19260556817a837e3979a2f3cb0d729e58b8e7ae0d0e3ee0039cdcd",
+        "v1_record_sha256": "60bac9a3c800d73f08263af36d654369a60e360901f011fbddcfab3e699533d0",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.15304v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.15304v1",
+          "sha256": "38cbb58a3b57757d7b6ba72fb1e47b11776505fe8f829fc47557a63d9e60cc0c",
+          "checked_at": "2026-12-10T08:04:36+01:00",
+          "pages": 10,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/hep-ph/0503283",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/hep-ph/0503283",
+            "sha256": "9402b0fd0f9de57b9a7f3518e0d4359a5139d5ff69705caa6aa710a9bbb767f6",
+            "checked_at": "2026-12-10T08:05:32+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2309.03262",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2309.03262",
+            "sha256": "a77c90d7de2d66030e3a5f6ef17e118848a0ba2e796791256ee2db5f45219b01",
+            "checked_at": "2026-12-10T08:07:49+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-13768",
+      "arxiv": "2612.13768",
+      "title": "Polarization Calibration Tensions in Cosmic Birefringence Measurements Using the CMB",
+      "authors": "Anto I. Lonappan, Brian Keating, Kam Arnold",
+      "primary_category": "astro-ph.CO",
+      "label": "Polarization calibration and cosmic rotation",
+      "teaser": "Relative polarization angles agree across the map network, while the inferred cosmic rotation depends on the absolute reference.",
+      "tags": [
+        "Cosmic microwave background",
+        "Cosmic birefringence",
+        "Instrument calibration"
+      ],
+      "source_audit": {
+        "listing_date": "2026-12-10",
+        "listing_section": "New submissions",
+        "primary_listing_url": "https://arxiv.org/catchup/astro-ph.CO/2026-12-10?abs=%46alse&",
+        "version_url": "https://arxiv.org/abs/2612.13768v1",
+        "versions_checked": [
+          {
+            "version": "v1",
+            "submitted_utc": "2026-12-02T00:41:37+00:00"
+          }
+        ],
+        "version_record_sha256": "3ec7175cba051b00ffdd4f9521747b58e286cf0a4b20a7fa0265e702175f35cf",
+        "v1_record_sha256": "2f89fda3f3d2a2658f52747a77ea94e9b066e05305c1b3c71be67f4bc7997f6c",
+        "publication_status": "arXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.13768v1",
+          "status": 200,
+          "final_url": "https://arxiv.org/pdf/2612.13768v1",
+          "sha256": "bd67541f7170196cf688bb5814a3287523f2e36e80bb93ee8c843be483d6dec2",
+          "checked_at": "2026-12-10T08:04:36+01:00",
+          "pages": 5,
+          "reviewed_in_full": true,
+          "version": "v1"
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2608.06480",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2608.06480",
+            "sha256": "4d757d1773a8c1db9584be4b67c4b79099113642c411ef8fe0c715485797f38a",
+            "checked_at": "2026-12-10T08:05:29+01:00"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2609.09149",
+            "status": 200,
+            "final_url": "https://arxiv.org/pdf/2609.09149",
+            "sha256": "8fb144f72837aa84b2ac27c7f051f2dd97668125f637b5568264b8f63b90eea1",
+            "checked_at": "2026-12-10T08:05:54+01:00"
+          }
+        ]
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-10",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 77,
+      "hep-ph": 38,
+      "hep-ex": 8,
+      "hep-th": 25,
+      "gr-qc": 25,
+      "nucl-ex": 3,
+      "nucl-th": 8
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 16,
+      "astro-ph.CO": 11,
+      "astro-ph.GA": 22,
+      "astro-ph.SR": 11,
+      "astro-ph.IM": 3,
+      "astro-ph.EP": 14
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-th/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-10?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-10?abs=%46alse&"
+    ],
+    "verified_at": "2026-12-10T08:17:05+01:00",
+    "source_audit": {
+      "edition_date": "2026-12-10",
+      "source_check_cutoff": "2026-12-10T08:17:05+01:00",
+      "time_zone": "Europe/Berlin",
+      "screening_counts": {
+        "unique_listing_ids": 349,
+        "unique_titles_and_abstracts_screened": 208,
+        "eligible_new_unique_ids": 202,
+        "replacement_only_ids": 141,
+        "older_cross_listed_ids": 6,
+        "unique_selected": 9,
+        "unique_full_text_read": 9,
+        "unresolved_high_priority": 0,
+        "unresolved_inventory": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 3,
+          "hep-ph": 4,
+          "astro-ph.CO": 2
+        }
+      },
+      "coverage": "All seven dated listings and all six astro-ph subdivisions were reconciled using compact and abstract views. Both screening passes covered 208 unique new or cross-listed titles and abstracts. First primary announcement was verified for 202 eligible papers. Nine selected v1 papers were reviewed in full. No high-priority assessment is pending.",
+      "coverage_gaps": [
+        "The July daily catch-up pages for 2607.16932 were unavailable. Its July primary monthly listing and v1 record verify that it predates the edition."
+      ],
+      "revision_provenance": "Original 10 December edition. Selected v1 texts are associated with the UTC announcement batch on the dated primary listings. Earlier papers appear only as history.",
+      "independent_results": {
+        "unique_highlighted_papers": 9,
+        "distinct_highlight_analyses": 9,
+        "grouped_companion_papers": 0,
+        "correlated_evidence": "The KM3 event interpretation and X-ray binary search concern different data selections; the former uses previously published diffuse limits. The ALP filament analysis reuses published temperature profiles. The birefringence analysis recalibrates previously analyzed polarization spectra. Neither is independent confirmation of the older result."
+      },
+      "screening_audit": "content-parts/2026-12-10/arxiv-screening.json"
+    }
+  },
+  "source_audit": {
+    "edition_date": "2026-12-10",
+    "source_check_cutoff": "2026-12-10T08:17:05+01:00",
+    "time_zone": "Europe/Berlin",
+    "screening_counts": {
+      "unique_listing_ids": 349,
+      "unique_titles_and_abstracts_screened": 208,
+      "eligible_new_unique_ids": 202,
+      "replacement_only_ids": 141,
+      "older_cross_listed_ids": 6,
+      "unique_selected": 9,
+      "unique_full_text_read": 9,
+      "unresolved_high_priority": 0,
+      "unresolved_inventory": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 3,
+        "hep-ph": 4,
+        "astro-ph.CO": 2
+      }
+    },
+    "coverage": "All seven dated listings and all six astro-ph subdivisions were reconciled using compact and abstract views. Both screening passes covered 208 unique new or cross-listed titles and abstracts. First primary announcement was verified for 202 eligible papers. Nine selected v1 papers were reviewed in full. No high-priority assessment is pending.",
+    "coverage_gaps": [
+      "The July daily catch-up pages for 2607.16932 were unavailable. Its July primary monthly listing and v1 record verify that it predates the edition."
+    ],
+    "revision_provenance": "Original 10 December edition. Selected v1 texts are associated with the UTC announcement batch on the dated primary listings. Earlier papers appear only as history.",
+    "independent_results": {
+      "unique_highlighted_papers": 9,
+      "distinct_highlight_analyses": 9,
+      "grouped_companion_papers": 0,
+      "correlated_evidence": "The KM3 event interpretation and X-ray binary search concern different data selections; the former uses previously published diffuse limits. The ALP filament analysis reuses published temperature profiles. The birefringence analysis recalibrates previously analyzed polarization spectra. Neither is independent confirmation of the older result."
+    },
+    "screening_audit": "content-parts/2026-12-10/arxiv-screening.json"
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-14052 -->\n#### Searches for Neutrino Emission from Galactic X-Ray Binaries with Twelve Years of IceCube Track and Cascade Data\n\n**R. Abbasi et al. (IceCube Collaboration).** Preprint submitted to The Astrophysical Journal. Submitted to arXiv on 8 December 2026 at 22:29 UTC. First announced 10 December 2026 in astro-ph.HE. [arXiv:2612.14052v1](https://arxiv.org/abs/2612.14052v1) · [Full text](https://arxiv.org/pdf/2612.14052v1)\n\nHow much of the Galactic neutrino emission can be produced during the X-ray activity of known binaries? A jet that accelerates protons can make pions in the companion wind or radiation field. IceCube tested the predicted timing with tracks and cascades recorded from 2011 to 2023. The unbinned likelihood combines reconstructed direction, energy and time, with background trials that include emission from the Galactic plane. One analysis tests five binaries with source-specific light curves or orbital templates. A second uses 75 binaries selected for variability in Swift/BAT's 15–50 keV band and tests the sources individually and in combination.\n\nMAXI J1836−194 gives the smallest local probability in the targeted search (0.04, best-fit lag −80 days), rising to 0.63 after trials. IGR J19140+0951 leads the 75-source search (local 0.009, global 0.503). The equal-weight stack gives a global probability of 0.438 after testing both weighting schemes. For the stack the lag and light-curve threshold are fixed at zero. Table 3 gives 90% confidence upper limits on the summed per-flavor neutrino-plus-antineutrino fluence, expressed as E² dN/dE at 1 TeV. With weights proportional to average X-ray flux these are 1.26 × 10⁻⁴ and 1.99 × 10⁻³ TeV cm⁻² for fixed power-law indices 2 and 3. Equal weights give 4.39 × 10⁻⁴ and 1.33 × 10⁻² TeV cm⁻², respectively. The discovery fit allows the spectral index to vary.\n\nComparing fluences over the same exposure, Figure 4 places this catalog's X-ray-correlated component at at most about 3% of the fitted Galactic π⁰-template neutrino intensity at 10 TeV. A steady component, delayed interactions far from the binary, or a population missing from the X-ray selection can have a different time profile.\n\n##### History\n\nANTARES tested flare or state-transition windows in 2008–2012 data. An earlier 7.5-year IceCube track analysis tested 55 northern periodic binaries, 102 X-ray light curves and four time-integrated microquasars. Neither established an individual source. IceCube subsequently measured diffuse emission from the Galactic plane with cascades, giving the population comparison an observed normalization. The new result adds cascade acceptance, a longer exposure and a population fluence limit against that normalization. The older 102-source search and the present 75-source stack use different selections and signal hypotheses, so their limits do not scale simply with livetime. [ANTARES](https://arxiv.org/abs/1609.07372) · [Earlier IceCube binary search](https://arxiv.org/abs/2202.11722) · [Galactic-plane measurement](https://arxiv.org/abs/2307.04427)\n\n<!-- paper:arxiv-2612-15056 -->\n#### Pulsars associated with LHAASO sources\n\n**Barbara Olmi, Rino Bandiera, Elena Amato, Giada Peron.** arXiv preprint. Submitted to arXiv on 9 December 2026 at 14:24 UTC. First announced 10 December 2026 in astro-ph.HE. [arXiv:2612.15056v1](https://arxiv.org/abs/2612.15056v1) · [Full text](https://arxiv.org/pdf/2612.15056v1)\n\nWhich pulsars have both the energy and the proximity to power a LHAASO source above 25 TeV? In the authors' inverse-Compton model, a 25 TeV photon from scattering on the microwave background requires an electron of about 125 TeV. Even with the full available pulsar potential, that implies a spin-down luminosity of at least 5.3 × 10³³ erg s⁻¹. For photons above 100 TeV the corresponding requirements rise to about 365 TeV and 4.4 × 10³⁴ erg s⁻¹. The positional test therefore counts only pulsars capable of supplying the requisite energy. For each of 75 KM2A sources the authors estimate the local density of possible counterparts, combining counts in a 20° × 5° sky region with the spin-down luminosity distribution. This reduces the weight given to chance alignments in crowded stretches of the plane.\n\nThe authors report 38 pulsar associations using a nominal chance-probability threshold of 0.01. Some fields contain two candidates, and three identifications just outside the nominal search radius are included explicitly. They recover 30 of 32 previously proposed associations. A separate calculation draws 400 mock Galactic pulsar populations. After imposing a distance selection matched to the observed associations it yields 171 ± 18 possible observable associations (mean and realization-to-realization standard deviation). That number describes a synthetic population and its selection, rather than a count of individually identified emitters.\n\nAn energetic pulsar inside an extended gamma-ray source supports a nebula or halo interpretation. It cannot alone determine whether the particular photons came from inverse-Compton scattering or from hadronic interactions elsewhere in the field. Distance errors, pulsar beam orientation, source extension and the assumed acceleration efficiency all affect the census.\n\n##### History\n\nThe first LHAASO catalog measured 90 sources with the combined water-Cherenkov and KM2A arrays. Its pulsar comparisons established candidates, but the arrays have different thresholds and positional uncertainties. De Oña Wilhelmi and colleagues had already used the available pulsar voltage and radiative efficiency to test individual ultrahigh-energy sources. HAWC's resolved TeV emission around Geminga and PSR B0656+14 supplied a complementary physical test through the surface-brightness profile. This paper propagates the energetic requirement through the chance-coincidence calculation for the KM2A catalog and quantifies the effects of pulsars missing from existing surveys. Morphology and spectra still carry information that positional statistics cannot recover. [First LHAASO catalog](https://arxiv.org/abs/2305.17030) · [Pulsar energetics](https://arxiv.org/abs/2204.09440) · [HAWC halo measurements](https://arxiv.org/abs/1711.06223)\n\n<!-- paper:arxiv-2612-15108 -->\n#### Superheavy Dark Matter Decaying through Clockwork-Suppressed Portal - Probing \"ν-Nightmare Dark Matter\" with KM3-230213A?\n\n**O. Deligny.** arXiv preprint. Submitted to arXiv on 9 December 2026 at 15:03 UTC. First announced 10 December 2026 in hep-ph. [arXiv:2612.15108v1](https://arxiv.org/abs/2612.15108v1) · [Full text](https://arxiv.org/pdf/2612.15108v1)\n\nAn invisible decay channel can suppress the usual gamma-ray signature of superheavy dark matter. Deligny asks whether it can also reconcile the KM3-230213A event with the neutrino limits. A very massive particle decays through a suppressed coupling into a sterile neutrino and a light scalar. Tiny pseudo-Dirac mass splittings allow the sterile state to convert into an active neutrino over extragalactic baselines while largely suppressing the Galactic contribution. For a two-body line, the observed energy selects the decay redshift through 1 + z = Mχ/(2E). The cutoff at Mχ/2 and the rise towards it give the model less freedom than a general diffuse power law.\n\nThe author compares the predicted tau-neutrino intensity with Auger's single-flavor 90% differential limits across 10¹⁷–10¹⁹·⁵ eV and the all-flavor intensity with IceCube's 12.6-year extremely-high-energy limits. IceCube quotes a 90% differential limit assuming an E⁻¹ flux within one energy decade. The recast matches event counts per decade with an effective area proportional to Eᵖ, varying p from 0 to 1 without a full directional likelihood refit. The mass scan covers 2 × 10⁸ to 10¹⁰ GeV. For all dark matter in this species, Mχ = 10⁹ GeV, equal branches to the two sterile partners and fixed splittings of 4 × 10⁻¹³ and 4 × 10⁻¹² eV², Table 4 gives a lifetime lower bound of 3.1 × 10²⁰ years from IceCube. Matching the central event-derived flux at 220 PeV takes 1.4 × 10¹⁹ years. Matching the mean energy-weighted flux over 72 PeV–2.6 EeV takes 9 × 10¹⁸ years. The resulting ratios of 22 and 34 compare two lifetime scales and have no Gaussian significance interpretation.\n\nThe tension weakens at Mχ = 6 × 10⁸ GeV when decay is exclusively to the partner of the third active mass eigenstate and the event normalization is set to the bottom of its 90% interval. The corresponding ratios are 2.0 and 8.7. These are fixed benchmarks without marginalization over the splittings, abundance or branching fractions. The energy reconstruction of a single through-going muon, its conversion to a diffuse intensity and the detector's assumed intra-bin spectrum all affect the comparison.\n\n##### History\n\nKM3NeT inferred a neutrino energy near 220 PeV from a muon observed on 13 February 2023. Earlier dark-matter analyses by Aloisio, Ambrosone and Evoli combined Galactic and extragalactic neutrino data with gamma-ray upper limits, deriving 95% lifetime curves from 10⁷ to 10¹⁷ GeV separately for decays to active neutrinos or bottom quarks with an assumed Galactic density profile. Neither curve applies directly to a sterile primary. IceCube's separate 12.6-year analysis provided an all-flavor diffuse limit, while Auger's Earth-skimming acceptance gives an especially direct test of the tau component. Deligny's sterile final state removes the usual prompt electromagnetic shower from the leading channel and shifts active-neutrino production to long baselines. Even under those conditions, normalizing the decay rate to the central event intensity conflicts with the neutrino data alone. The conclusion depends on the specified propagation and matching prescription. [KM3NeT event](https://doi.org/10.1038/s41586-024-08543-1) · [Earlier multimessenger decay analysis](https://arxiv.org/abs/2508.08779) · [IceCube](https://arxiv.org/abs/2502.01963) · [Auger](https://arxiv.org/abs/1908.03286)\n\n<!-- paper:arxiv-2612-15469 -->\n#### Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping\n\n**David Cerdeño, Marina Cermeño, Karen Macías Cárdenas.** arXiv preprint. Submitted to arXiv on 9 December 2026 at 18:51 UTC. First announced 10 December 2026 in hep-ph. [arXiv:2612.15469v1](https://arxiv.org/abs/2612.15469v1) · [Full text](https://arxiv.org/pdf/2612.15469v1)\n\nDark particles can cool a proto-neutron star if they escape faster than ordinary neutrinos. At larger couplings, the same interactions that produce them also impede their escape. The authors solve stationary transport equations for the angular moments of the dark-fermion distribution and iterate the angular closure. Pair production and absorption through νν̄ ↔ χχ̄ use the computed distribution of the partner particle. Elastic χν scattering redirects particles, including those scattered into the line of sight. A scattering event need not remove their energy from the escaping luminosity.\n\nThe calculation uses a 20-solar-mass SFHo core-collapse profile with muons about one second after bounce. A vector mediator has equal dimensionless couplings g to dark fermions and all three neutrino flavors. For mχ = 1 MeV the exclusion criterion compares escaping power with a reference neutrino luminosity of about 10⁵³ erg s⁻¹. At mZ′ = 75 MeV the trapping boundary lies near g = 1.3 × 10⁻⁶. Replacing the computed partner distributions with equilibrium ones shifts that boundary by about 28%. For a 10 GeV mediator and a 400 MeV fermion, including scattering lowers the trapping coupling by as much as a factor of 2.6 relative to the calculation with annihilation alone. Scattering treated simply as absorption would instead suppress the escaping flux too strongly. At small coupling the escaping on-shell mediator itself can transport energy beyond the neutrinosphere before it decays.\n\nThese are cooling criteria for fixed stellar profiles and masses. They carry no assigned statistical confidence level. The calculation neglects energy transfer in elastic scattering and feedback on the stellar evolution. The paper also varies the reference luminosity in its fixed mass-ratio and 10 GeV mediator comparisons, showing explicitly how the edge responds to the assumed cooling budget.\n\n##### History\n\nCaputo, Raffelt and Vitagliano derived radiative-transfer solutions connecting free emission and diffusion for weakly interacting bosons. Cappiello, Dev and Patwardhan then computed production and trapping for a vector-mediated neutrinophilic dark sector. Their one-flavor calculations and stellar input differ from the flavor-universal benchmark here. After the flavor and production normalizations are reconciled, the free-streaming fermion emissivities agree closely. The difference on the trapped branch is physical: annihilation depends on a second particle that can also fall out of equilibrium, and angular scattering changes the transport mean free path without destroying a fermion. An energy-dependent decoupling region can replace the single radiating surface assumed in simpler estimates. [Radiative transfer](https://arxiv.org/abs/2204.11862) · [Earlier vector-mediated calculation](https://arxiv.org/abs/2503.09691)\n\n<!-- paper:arxiv-2612-14006 -->\n#### Was the MARVEL Experiment Sensitive to the Migdal Effect?\n\n**Peter Cox, Matthew J. Dolan, Christopher McCabe, Harry M. Quiney.** arXiv preprint. Submitted to arXiv on 8 December 2026 at 21:35 UTC. First announced 10 December 2026 in hep-ph. [arXiv:2612.14006v1](https://arxiv.org/abs/2612.14006v1) · [Full text](https://arxiv.org/pdf/2612.14006v1)\n\nA neutron can knock a nucleus out from under its electron cloud and leave an ionized atom. Whether this Migdal process accounts for the six neutron-beam candidates reported by MARVEL matters for dark-matter detectors that use the accompanying electron to see otherwise invisible recoils. Cox and colleagues recalculate the signal with hydrogen bound and continuum wave functions and species-specific calculations for helium, carbon and oxygen. They fold the ionization probabilities through the neutron recoil spectrum and the acceptance of the original helium–dimethyl ether chamber.\n\nMARVEL selected nuclear recoils above 35 keV electron-equivalent energy with an accompanying 5–10 keV electron. For 8.17 × 10⁵ qualifying recoils, the electron reconstruction efficiency of 14.4% and the 40% helium, 60% dimethyl ether gas mixture, the new predicted probability is 3.6 × 10⁻⁶ per qualifying recoil. It gives 0.42 accepted events, compared with MARVEL's prediction of 4.6 in the same selection. Using helium as a proxy for hydrogen overpredicts the hydrogen contribution by about two orders of magnitude in this electron band. Hydrogen's share of the expected signal falls from about 92% to 12%, leaving carbon (57%) and oxygen (29%) dominant.\n\nSix candidates were observed against an estimated background of 0.23 events. With the new signal and central background held fixed, the Poisson probability of six or more is about 6 × 10⁻⁵. This challenges the quantitative attribution of the excess. It neither identifies the cause of the six events nor supplies a new background measurement. Molecular binding, recoil-energy calibration and the detailed detection efficiency remain experimental and theoretical checks on the comparison.\n\n##### History\n\nYi and colleagues imaged tracks with a common vertex and used control data and simulations to estimate accidental or misidentified topologies. Their quoted five-standard-deviation excess concerned the background hypothesis. Agreement with the then-predicted signal yield supplied a separate argument for the Migdal interpretation. Li and colleagues subsequently studied the energy and angular-momentum distribution of ionized hydrogen under a recoil boost, independently showing why a hydrogen-specific continuum response matters. The new calculation takes the extra step of predicting the accepted yield for the actual gas mixture and electron window. Its change to the expected species composition is directly testable by varying the target or the electron-energy selection. [Original MARVEL measurement](https://doi.org/10.1038/s41586-025-09918-8) · [Earlier hydrogen calculation](https://arxiv.org/abs/2609.23330)\n\n<!-- paper:arxiv-2612-14067 -->\n#### Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS\n\n**Ian DSouza, Katharena Christy, Eric J. Baxter, Chris Gordon, Jason Kumar.** arXiv preprint. Submitted to arXiv on 8 December 2026 at 22:51 UTC. First announced 10 December 2026 in astro-ph.HE. [arXiv:2612.14067v1](https://arxiv.org/abs/2612.14067v1) · [Full text](https://arxiv.org/pdf/2612.14067v1)\n\nA faint population of gamma-ray sources can give the same average intensity as truly diffuse emission while producing more pixels with several photons. DSouza and colleagues ask how much additional information lies in the photon energies. Their AEGIS simulations combine annihilating dark matter in Milky Way subhalos with a Poisson background. A neural density estimator learns the posterior from simulated histograms of counts per pixel and energy between 1 and 100 GeV. The comparison with counts alone uses the same simulated populations.\n\nIn the two-amplitude test with a 200 GeV particle annihilating to tau pairs, retaining energy narrows marginal posterior widths by about a factor of three. At 50 GeV with a bottom-quark final state, the two spectra are more alike and the widths shrink by about 25% for the dark-matter amplitude and 22% for the background. In the three-parameter tau example, uniform priors span 0–500 for the model's dark-matter normalization, 0.990–1.020 for the relative background normalization and 175–300 GeV for the mass. After marginalization the typical mass uncertainty is 3.8 GeV. In a separate two-parameter tau check, 71 and 96 of 100 independent mock skies contain the input point in their nominal 68% and 95% joint regions.\n\nThe coverage tests use repeated realizations at specified parameter values. Real diffuse foregrounds, competing populations of unresolved sources, spatial variation in exposure and uncertainty in the subhalo population need their own validation before a Galactic measurement or an annihilation cross-section limit can follow. The mass precision quoted here is a property of the simulation.\n\n##### History\n\nZechlin and colleagues used the one-point photon-count distribution in actual Fermi data to infer source counts below the catalog threshold. That established that pixel fluctuations distinguish unresolved sources from smooth emission, without making those sources dark-matter subhalos. Baxter, Christy and Kumar later used approximate Bayesian computation to incorporate spectra and a stochastic subhalo population in mock skies. AEGIS retains this physical signal and replaces the comparison with accepted simulations by a reusable posterior estimator. Repeated-sky tests now check whether the reported intervals contain the truth at the stated frequencies. The contrast between the tau and bottom-quark cases shows how much of the gain comes from spectral separation. [Fermi photon statistics](https://arxiv.org/abs/1512.07190) · [Earlier simulation-based analysis](https://arxiv.org/abs/2112.00255)\n\n<!-- paper:arxiv-2612-14868 -->\n#### First evidence for a light axion-like particle in the CMB\n\n**Amogh Srivastav, Rishi Khatri, Subhabrata Majumdar.** arXiv preprint. Submitted to arXiv on 9 December 2026 at 12:13 UTC. First announced 10 December 2026 in astro-ph.CO. [arXiv:2612.14868v1](https://arxiv.org/abs/2612.14868v1) · [Full text](https://arxiv.org/pdf/2612.14868v1)\n\nCould conversion of microwave photons to axion-like particles (ALPs) account for a temperature deficit around nearby filaments? In a magnetized plasma, the conversion probability increases where the plasma frequency matches the ALP mass. In the model this condition selects a surface within each filament. The location of the surface affects the angular profile, while the coupling multiplied by the transverse magnetic field controls the depth. The dependence on viewing angle provides a second observable.\n\nThe authors fit previously published Planck SMICA profiles for dense filaments in two orientation bins, below and above 60° to the line of sight. They use 12 impact-parameter bins per orientation and fix the filament population and electron-density structure using IllustrisTNG100 simulations. The only fitted parameters are the mass and the product of the photon coupling and the rms field. The best fit gives mₐ = 3.07 × 10⁻¹⁴ eV and gₐγ Bᵣₘₛ = 3.33 × 10⁻¹⁰ GeV⁻¹ nG. The formal one-standard-deviation ranges are (2.8–3.5) × 10⁻¹⁴ eV and (2.7–4.2) × 10⁻¹⁰ GeV⁻¹ nG. The input points were digitized and their substantial inter-bin correlations omitted. These ranges therefore do not establish the significance of an ALP signal.\n\nThe coupling is exactly degenerate with the field strength in this fit. Fixing Bᵣₘₛ at 86.7 nG gives a best-fit gₐγ of 3.84 × 10⁻¹² GeV⁻¹. Fixing it at 500 nG gives 6.66 × 10⁻¹³ GeV⁻¹. No independent filament-field determination or marginalization over field, foreground and density uncertainties breaks that degeneracy. A frequency-dependent profile measured with the full map covariance would test the conversion model more directly.\n\n##### History\n\nDomínguez Feldman and colleagues measured the temperature decrement and dependence on orientation by stacking filaments in two redshift ranges. The present analysis reuses those measurements and supplies a conditional particle interpretation. Independent X-ray searches already test this mass range. In the H1821+643 Chandra spectrum, Sisk-Reynés and colleagues excluded gₐγ above 6.3 × 10⁻¹³ GeV⁻¹ at 99.7% credibility for most masses below 10⁻¹² eV, marginalizing over 500 turbulent field realizations with a fixed thermal-to-magnetic pressure ratio of 100 and flat priors in log mass and log coupling. Ning and Safdi's published NuSTAR analysis of M82 and M87 gives a 95% upper limit near 7.8 × 10⁻¹³ GeV⁻¹ for mₐ below about 10⁻¹⁰ eV, conditional on stellar production and magnetic fields from simulated galaxy analogs. The low-field filament interpretation lies above both benchmark bounds. Stronger filament fields reduce the required coupling, while uncertainty in the X-ray targets' fields also affects the comparison. [Original filament measurement](https://arxiv.org/abs/2506.08833) · [Chandra](https://arxiv.org/abs/2109.03261) · [Published NuSTAR analysis](https://doi.org/10.1103/PhysRevLett.134.171003)\n\n<!-- paper:arxiv-2612-15304 -->\n#### Long-Wavelength Oscillations in Muon-Neutrino Disappearance at DUNE\n\n**Olivia M. Bitter, André de Gouvêa, Samuel Tello.** arXiv preprint. Submitted to arXiv on 9 December 2026 at 17:01 UTC. First announced 10 December 2026 in hep-ph. [arXiv:2612.15304v1](https://arxiv.org/abs/2612.15304v1) · [Full text](https://arxiv.org/pdf/2612.15304v1)\n\nCan the small solar oscillation frequency be distinguished from a shift of the dominant atmospheric frequency in a muon-neutrino disappearance spectrum? Let x = |Uμ3|² and y = |Uμ2|²/(1 − x). To first order in the solar splitting the spectrum primarily measures Δm²μμ = Δm²31 − y Δm²21, along with an amplitude proportional to x(1 − x). Varying the atmospheric splitting can therefore hide much of the effect of y. Independent sensitivity in a single spectrum enters at higher order.\n\nThe forecast uses a DUNE-like 1,300 km baseline and 240 kt MW years in forward-horn-current mode. It fits reconstructed energies from 0.5 to 8 GeV, with assumed energy resolutions of 20% below 1 GeV and 10% above. The disappearance calculation uses vacuum probabilities and assumes normal ordering. To break the frequency degeneracy the authors add independent projected Gaussian reactor priors, Δm²31 = (2.511 ± 0.005) × 10⁻³ eV² and Δm²21 = (7.537 ± 0.023) × 10⁻⁵ eV². In the four-parameter fit, varying x and the splittings, the projected 68% interval for y is 0.44–0.68 at the nominal CP-conserving input. Setting the simulated phase to −π/2 moves it to 0.57–0.81. Both intervals depend on the assumed exposure, reconstructed spectrum and external precision.\n\n##### History\n\nNunokawa, Parke and Zukanovich Funchal derived how electron- and muon-flavor disappearance determine different weighted averages of the atmospheric splittings. Denton later quantified potential sensitivity to the cosine of the CP phase from disappearance with external mixing information. Bitter and colleagues instead isolate what the muon spectrum supplies about its own row of the mixing matrix. With only the disappearance spectrum much of the solar-frequency signature can be absorbed into the effective splitting. With precise reactor information the residual is large enough in these simulations to constrain y at roughly the 20% level. This is a forecast of the combination, distinct from a direct observation of solar-frequency oscillations at DUNE. [Effective atmospheric splittings](https://arxiv.org/abs/hep-ph/0503283) · [Earlier disappearance forecasts](https://arxiv.org/abs/2309.03262)\n\n<!-- paper:arxiv-2612-13768 -->\n#### Polarization Calibration Tensions in Cosmic Birefringence Measurements Using the CMB\n\n**Anto I. Lonappan, Brian Keating, Kam Arnold.** arXiv preprint. Submitted to arXiv on 2 December 2026 at 00:41 UTC. First announced 10 December 2026 in astro-ph.CO. [arXiv:2612.13768v1](https://arxiv.org/abs/2612.13768v1) · [Full text](https://arxiv.org/pdf/2612.13768v1)\n\nA common rotation of CMB polarization and a common error in detector orientation both mix E and B modes. Cross-spectra between instruments can determine relative angles while canceling an isotropic cosmic rotation. Lonappan and colleagues form these differences for five ACT bands and fourteen Planck detector-split maps. Of 171 pairs, 137 provide usable relative-angle measurements. Their joint consistency statistic is χ² = 19.1 for 18 identifiable relative-angle modes. The overall angle still needs an external reference.\n\nThe authors transfer the ACT optics calibration to Planck using the shared sky, allowing a correlation of 0.9 between ACT optics priors within a tube. Without using Galactic dust to set the Planck zero point, Planck gives a rotation β = 0.048° ± 0.123°. Relative to the earlier joint solution, the shared-data difference is −0.230° ± 0.111° (2.1 standard deviations). Calibrations anchored to different ACT bands also differ by −0.458° ± 0.176° for the paper's 90- versus 150-GHz comparison with the common 220-GHz channel. That is a local consistency test.\n\nCombining the two telescopes with the ACT optics model as the absolute reference gives β = 0.200° ± 0.036° (statistical) ± 0.064° (calibration), a 2.7-standard-deviation preference concentrated in ACT. The shared absolute calibration uncertainty survives the combination. Frequency-dependent instrument effects, dust polarization and the accuracy of the optical reference remain relevant. The data support a direct calibration comparison but do not select a unique absolute reference.\n\n##### History\n\nEskilt's joint ACT–Planck analysis combined polarized Galactic dust information with instrumental priors and obtained β = 0.277° ± 0.057°, a 4.8-standard-deviation preference. Lonappan and colleagues' earlier differential-calibration study showed how inter-map angle differences can be tested without assuming a cosmic angle, leaving a common offset undetermined. The present work connects the experiment networks with rotation-insensitive bandpower differences, then asks what follows if only the ACT optics determines that offset. Reusing the same sky makes the change in calibration testable with a correlated difference. It does not supply independent evidence against birefringence. [Original joint fit](https://arxiv.org/abs/2608.06480) · [Differential-calibration test](https://arxiv.org/abs/2609.09149)"
+  }
+}
