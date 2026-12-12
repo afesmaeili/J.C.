@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-12",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-12T08:00:54+01:00",
+  "coverage": "Verified the seven requested UTC listings and all six astro-ph subcategories for 12 December 2026. Each reported zero entries, including cross-lists and replacements. There were no titles, abstracts or versions to assess.",
+  "topics": [],
+  "papers": [],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-12",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 0,
+      "hep-ph": 0,
+      "hep-ex": 0,
+      "hep-th": 0,
+      "gr-qc": 0,
+      "nucl-ex": 0,
+      "nucl-th": 0
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 0,
+      "astro-ph.CO": 0,
+      "astro-ph.GA": 0,
+      "astro-ph.IM": 0,
+      "astro-ph.EP": 0,
+      "astro-ph.SR": 0
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-th/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-12?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-12?abs=%46alse&"
+    ],
+    "verified_at": "2026-12-12T08:00:50+01:00",
+    "screening_audit": "content-parts/2026-12-12/arxiv-screening.json",
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "source_audit": {
+      "cutoff": "2026-12-12T08:00:54+01:00",
+      "time_zone": "Europe/Berlin",
+      "screening_counts": {
+        "unique_listing_ids": 0,
+        "screened_unique_title_abstract_records": 0,
+        "selected_unique": 0,
+        "full_text_read": 0,
+        "unresolved_high_priority": 0,
+        "independent_featured_results": 0,
+        "selected_by_primary_category": {}
+      },
+      "batch_evidence": {
+        "schedule_url": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "previous_scheduled_announcement_utc": "2026-12-11T01:00:00+00:00",
+        "next_scheduled_announcement_utc": "2026-12-14T01:00:00+00:00",
+        "dated_listing_evidence": "All 13 dated catchup pages explicitly report zero total entries for Saturday, 12 December. The astro-ph and hep-ph pages for Friday, 11 December contain entries, and the astro-ph recent listing identifies Friday as its latest date."
+      },
+      "access_gaps": [],
+      "revision_provenance": {
+        "edition_date": "2026-12-12",
+        "edition_time_zone": "Europe/Berlin",
+        "repository_head_checked": "81482e6608d5f820548b291b95a632e9ed9d7728",
+        "preceding_listing_date": "2026-12-11",
+        "preceding_listing_urls": [
+          "https://arxiv.org/catchup/astro-ph/2026-12-11?abs=%46alse&",
+          "https://arxiv.org/catchup/hep-ph/2026-12-11?abs=%46alse&"
+        ],
+        "preceding_part_files_at_checked_head": [],
+        "note": "The 11 December listings establish the preceding batch date. Their papers are outside this edition. No earlier complete set of parts awaited assembly at the checked head."
+      },
+      "screening_audit": "content-parts/2026-12-12/arxiv-screening.json"
+    }
+  },
+  "source_audit": {
+    "cutoff": "2026-12-12T08:00:54+01:00",
+    "time_zone": "Europe/Berlin",
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "batch_evidence": {
+      "schedule_url": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+      "previous_scheduled_announcement_utc": "2026-12-11T01:00:00+00:00",
+      "next_scheduled_announcement_utc": "2026-12-14T01:00:00+00:00",
+      "dated_listing_evidence": "All 13 dated catchup pages explicitly report zero total entries for Saturday, 12 December. The astro-ph and hep-ph pages for Friday, 11 December contain entries, and the astro-ph recent listing identifies Friday as its latest date."
+    },
+    "access_gaps": [],
+    "revision_provenance": {
+      "edition_date": "2026-12-12",
+      "edition_time_zone": "Europe/Berlin",
+      "repository_head_checked": "81482e6608d5f820548b291b95a632e9ed9d7728",
+      "preceding_listing_date": "2026-12-11",
+      "preceding_listing_urls": [
+        "https://arxiv.org/catchup/astro-ph/2026-12-11?abs=%46alse&",
+        "https://arxiv.org/catchup/hep-ph/2026-12-11?abs=%46alse&"
+      ],
+      "preceding_part_files_at_checked_head": [],
+      "note": "The 11 December listings establish the preceding batch date. Their papers are outside this edition. No earlier complete set of parts awaited assembly at the checked head."
+    },
+    "screening_audit": "content-parts/2026-12-12/arxiv-screening.json"
+  },
+  "sections": {
+    "ArXiv Highlights": "arXiv issued no announcement batch for Saturday, 12 December 2026. The next batch is scheduled for Monday, 14 December at 01:00 UTC (02:00 in Berlin). [arXiv announcement schedule](https://info.arxiv.org/help/availability.html#announcement-schedule)"
+  }
+}
