@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-12",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-10T08:06:48+01:00",
+  "cutoff": "2026-12-12T08:12:58+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Earlier sets of three handoffs were assembled. No 11 December part set or dated page was present. The coverage window continues from the 10 December news cutoff. Both 12 December companion sections were checked on main. The 8 December Subaru result concerns a different galaxy at redshift 4.53. The 10 December breast-cancer report concerns a different population and trial.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics and the scientific community",
+      "checks": "CERN news, ESO releases and APS newsroom for instruments, results, events and community developments. Followed Rubin, BepiColombo, ALMA and the two APS reaction papers to their primary records. The full DESY December feed and an exhaustive dated community listing were unavailable.",
+      "sources": [
+        "https://home.cern/news",
+        "https://www.eso.org/public/news/",
+        "https://www.aps.org/about/news",
+        "https://www.desy.de/news/index_eng.html"
+      ]
+    },
+    {
+      "field": "Mathematics",
+      "checks": "Checked dated formalization commits and corresponding declarations. AMS and Simons mathematics index retrievals did not establish complete coverage. Specialist review of earlier disputed leads remains unresolved.",
+      "sources": [
+        "https://www.ams.org/news",
+        "https://www.simonsfoundation.org/category/mathematics-physical-sciences/",
+        "https://github.com/google-deepmind/formal-papers-2026/commit/704d409a167f1834d9c4b31e8c03bba27373ed83"
+      ]
+    },
+    {
+      "field": "AI-assisted science",
+      "checks": "Reviewed MatterGen2 v1 and its electronic-properties experiment, distinguishing computation from synthesis. Compared the earlier MatterGen project; formal-mathematics search checked separately.",
+      "sources": [
+        "https://arxiv.org/abs/2612.17224",
+        "https://arxiv.org/html/2612.17224v1",
+        "https://www.microsoft.com/en-us/research/publication/a-generative-model-for-inorganic-materials-design/"
+      ]
+    },
+    {
+      "field": "Biology and genetics",
+      "checks": "Checked the Nature Genetics paper and Stanford account, including single-cell and treatment-selection evidence. Distinguished cell line, tumour and xenograft work from clinical outcomes.",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02879-2",
+        "https://med.stanford.edu/news/all-news/2026/12/cells-with-cancer-driving-dna-circles-adjust-copy-numbers-to-hom.html"
+      ]
+    },
+    {
+      "field": "Chemistry",
+      "checks": "Reviewed the Nature Communications materials-separation paper, including composition basis, adsorption/desorption and purity measurements.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80018-5"
+      ]
+    },
+    {
+      "field": "Geology and palaeontology",
+      "checks": "Checked geoscience and palaeontology sources and the core–mantle boundary study including methods and event table. GSA was accessible; complete Smithsonian palaeontology and AGU news listings could not be established. Earlier fossil leads remain open.",
+      "sources": [
+        "https://www.geosociety.org/",
+        "https://naturalhistory.si.edu/press/press-releases",
+        "https://www.agu.org/news",
+        "https://doi.org/10.1038/s41467-026-80254-9"
+      ]
+    },
+    {
+      "field": "Neuroscience",
+      "checks": "Reviewed the Nature Neuroscience mouse caregiving paper, including exposure timing, circuit manipulations and microglial depletion.",
+      "sources": [
+        "https://doi.org/10.1038/s41593-026-02522-7"
+      ]
+    },
+    {
+      "field": "Medicine",
+      "checks": "Checked San Antonio Breast Cancer Symposium general-session abstracts and tables, registry and independent meeting coverage. The ADAPT-HER2-IV result was presented at the meeting. Long-term outcomes were unavailable.",
+      "sources": [
+        "https://sabcs.org/events/2026/general-session-3-2/",
+        "https://clinicaltrials.gov/study/NCT05704829",
+        "https://ascopost.com/"
+      ]
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "Rubin Observatory marks its inauguration in Chile",
+      "evidence": "Agency inauguration notice and observatory survey-start announcement. December dates the ceremony.",
+      "sources": [
+        "https://www.nsf.gov/news/nsf-doe-mark-inauguration-vera-c-rubin-observatory-chile",
+        "https://rubinobservatory.org/news/action-rubin-lsst-begins"
+      ]
+    },
+    {
+      "title": "BepiColombo confirms both Mercury orbiters are healthy",
+      "evidence": "ESA and DLR mission accounts. New evidence is the post-separation health assessment and the science-camera image released on 10 December. The 10 December edition already covered the first separation signals.",
+      "sources": [
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+        "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury"
+      ]
+    },
+    {
+      "title": "ALMA finds gas around a galaxy that had already stopped making stars",
+      "evidence": "Read the ESO-hosted accepted paper, observing/reduction sections, spatial fits and interpretation. Crossref confirms 10 December online publication. The 2024 discovery and the 19 June 2026 ALMA preprint are distinct.",
+      "sources": [
+        "https://doi.org/10.1051/0004-6361/202661551",
+        "https://www.eso.org/public/news/eso2615/",
+        "https://www.eso.org/public/archives/releases/sciencepapers/eso2615/eso2615a.pdf",
+        "https://arxiv.org/abs/2606.21361",
+        "https://api.crossref.org/works/10.1051/0004-6361/202661551",
+        "https://arxiv.org/abs/2409.03829"
+      ]
+    },
+    {
+      "title": "Copper-59 measurements narrow a bottleneck in X-ray burst models",
+      "evidence": "APS journal records, revised full author manuscript, cross-section table and rate discussion, with an earlier direct measurement for comparison.",
+      "sources": [
+        "https://doi.org/10.1103/3rxj-2hpp",
+        "https://doi.org/10.1103/j4tb-gb3x",
+        "https://arxiv.org/html/2601.22262v2",
+        "https://doi.org/10.1103/PhysRevC.104.L042801"
+      ]
+    },
+    {
+      "title": "A Lean formalization gives an explicit bound for extending maps",
+      "evidence": "Pinned repository, declaration map and actual Lean declarations in main and extension files inspected. No independent proof replay or journal referee report verified.",
+      "sources": [
+        "https://github.com/google-deepmind/formal-papers-2026/commit/704d409a167f1834d9c4b31e8c03bba27373ed83",
+        "https://raw.githubusercontent.com/google-deepmind/formal-papers-2026/704d409a167f1834d9c4b31e8c03bba27373ed83/other/openai-math-332-metric-markov-cotype/README.md"
+      ]
+    },
+    {
+      "title": "Seismic echoes resolve kilometre-scale relief at the core–mantle boundary",
+      "evidence": "Full journal PDF, including earthquake table, ray geometry, results and assumptions. Received 28 November 2025, accepted 9 November 2026, published 11 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80254-9",
+        "https://doi.org/10.1038/325678a0"
+      ]
+    },
+    {
+      "title": "A copper framework separates two solvents that boil together",
+      "evidence": "Full journal PDF, gas-column experiment and structural characterization. Received 6 September, accepted 3 November, published 11 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80018-5"
+      ]
+    },
+    {
+      "title": "MatterGen2 proposes 260 crystal structures that pass electronic-property calculations",
+      "evidence": "Full version-one author manuscript and targeted design benchmark, including sample counts and validation criteria. Preprint only. Followed a materials-science lead directly to its paper.",
+      "sources": [
+        "https://arxiv.org/abs/2612.17224",
+        "https://arxiv.org/html/2612.17224v1",
+        "https://www.microsoft.com/en-us/research/publication/a-generative-model-for-inorganic-materials-design/"
+      ]
+    },
+    {
+      "title": "A caregiving circuit switches on between two days of mouse development",
+      "evidence": "Full primary article and methods, including pup exposure, circuit manipulation and microglial depletion. Received 9 July, accepted 14 October, published 10 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41593-026-02522-7"
+      ]
+    },
+    {
+      "title": "Tumour cells with different numbers of circular DNA copies respond differently to selection",
+      "evidence": "Full peer-reviewed article including lineage, pharmacological and xenograft experiments. Received 2 February, accepted 29 October, published 10 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02879-2",
+        "https://med.stanford.edu/news/all-news/2026/12/cells-with-cancer-driving-dna-circles-adjust-copy-numbers-to-hom.html"
+      ]
+    },
+    {
+      "title": "A presurgical HER2 breast cancer trial reports fewer complete responses overall with T-DXd",
+      "evidence": "Conference abstract and complete accompanying tables, trial registry and meeting coverage. The modified intention-to-treat population comprised 401 participants. Response percentages use evaluable denominators. No full peer-reviewed outcome paper verified.",
+      "sources": [
+        "https://sabcs.org/events/2026/general-session-3-2/",
+        "https://clinicaltrials.gov/study/NCT05704829"
+      ]
+    }
+  ],
+  "carried_forward": "The post-separation Mercury health assessment is now available. Outstanding older leads include Crato/Corral Bluffs, the polymer, MeerKAT and LeanEval sources, independent assessment of the abc argument, specialist review of the Pisot definitions and discontinuation-inclusive TRIUMPH-5 results. No inference of inactivity is made from incomplete feeds."
+}
