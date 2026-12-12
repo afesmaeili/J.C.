@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-11",
+  "part": "alerts",
+  "status": "partial",
+  "cutoff": "2026-12-11T08:01:26+01:00",
+  "window_start_utc": "2026-12-10T08:26:37Z",
+  "window_end_utc": "2026-12-11T07:01:26Z",
+  "previous_part": "content-parts/2026-12-10/alerts.json",
+  "coverage": "Partial coverage from 10 December 08:26:37 UTC (exclusive) to 11 December 07:01:26 UTC (inclusive). GCN 46432–46433 and ATels 18190–18192 were read in full. Historical GCN edit scan through the 10 December 19:38:13 UTC archive. Restricted mission feeds and non-exhaustive ground and cosmic-ray records remain open. See alerts-audit.json.",
+  "source_checklist": [
+    {
+      "source": "GCN Circulars and ATels",
+      "result": "The dated indexes and individual records bracket GCN 46431 to 46433 and ATel 18189 to 18192. The 11 December checks found no subsequent circular or telegram at this boundary. In the 10 December nightly GCN archive, 46,312 records were screened for creation and editedOn timestamps, including late reports on earlier observations. No editedOn crossed the preceding archive watermark of 9 December 19:38:12 UTC. The Dec 12 recovery also searched the next nightly archive for backdated edits. The nova spectroscopy and subsequent 11 December GBM and Konus reports belong to the next edition.",
+      "records": [
+        {
+          "url": "https://gcn.nasa.gov/circulars?limit=50"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/archive.json.tar.gz"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46432.json"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46433.json"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18190"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18191"
+        },
+        {
+          "url": "https://www.astronomerstelegram.org/?read=18192"
+        },
+        {
+          "url": "https://xjltp.china-vo.org/next26x001.html"
+        }
+      ]
+    },
+    {
+      "source": "Fermi, SVOM, Swift, Einstein Probe and other photon monitors",
+      "result": "Rechecked GBM directory, notices, catalog, SVOM public exports, Swift, Konus, IPN, CALET, NuSTAR and GCN event threads. Fermi bn261210644 was marked TGF in the trigger catalog. CALET 1480941891 was a flight count-rate trigger without a verified source. The 10 December 06:36 Konus timestamp lacked its later burst analysis. Neither an unclassified count-rate trigger nor a terrestrial flash is selected. GRB 261201A optical associations remain unconfirmed.",
+      "records": [
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/triggers/2026/"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/fermi_grbs.html"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+name%2Clast_modified%2Ct90%2Ct90_error%2Cfluence%2Cfluence_error+FROM+fermigbrst+WHERE+last_modified+%3E%3D+61381+ORDER+BY+last_modified+DESC"
+        },
+        {
+          "url": "https://heasarc.gsfc.nasa.gov/FTP/fermi/data/gbm/triggers/2026/bn261210644/current/glg_tcat_all_bn261210644_v00.fit"
+        },
+        {
+          "url": "https://cgbm.calet.jp/cgbm_trigger/flight/1480941891/index.html"
+        },
+        {
+          "url": "http://www.ioffe.ru/LEA/kw/triggers/2026/index.html"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/ipn/gcn_ipn_raw.html"
+        },
+        {
+          "url": "https://fsc.svom.org/alerts/manager/export/public?size=80&page=1&outputs=notice_broadcast.id%2Cburst_id%2Cnotice_type%2Cauthor_datetime%2Civorn%2Crole%2Cra%2Cdec%2Cerror%2Cevent_time&role=observation&order=author_datetime%3Adesc"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/swift_grbs.html"
+        },
+        {
+          "url": "https://www.swift.ac.uk/xrt_curves/allcurves.php"
+        },
+        {
+          "url": "https://nustarsoc.caltech.edu/NuSTAR_Public/grbs/automated_search/nustar_grbs.html"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars?query=Einstein+Probe&limit=10"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/events/grb-261201a"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46409.json"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/46425.json"
+        }
+      ]
+    },
+    {
+      "source": "Neutrinos, ground gamma rays and cosmic rays",
+      "result": "The public IceCube track listing still ended at 23 November and cascade listing at 7 December. Checked both event threads, SNEWS/Super-K notice listings, KM3NeT public pages, the H.E.S.S. observing log, HAWC/AMON, public ground-array and UHECR facility pages. These pages give incomplete event histories. No additional event-specific development verified.",
+      "records": [
+        {
+          "url": "https://gcn.gsfc.nasa.gov/amon_icecube_gold_bronze_events.html"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/events/icecube-261123a"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/amon_icecube_cascade_events.html"
+        },
+        {
+          "url": "https://gcn.nasa.gov/circulars/events/icecube-cascade-261207a"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/amon_nu_em_coinc_events.html"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/snews_trans.html"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/sk_sn_events.html"
+        },
+        {
+          "url": "https://www.km3net.org/"
+        },
+        {
+          "url": "https://www.acme-astro.eu/km3net-alerts/"
+        },
+        {
+          "url": "https://hess-experiment.eu/science/hess-grb-obs/"
+        },
+        {
+          "url": "https://gcn.gsfc.nasa.gov/amon_hawc_events.html"
+        },
+        {
+          "url": "https://english.ihep.cas.cn/lhaaso/"
+        },
+        {
+          "url": "https://www.auger.org/"
+        },
+        {
+          "url": "https://opendata.auger.org/"
+        },
+        {
+          "url": "https://www.telescopearray.org/"
+        },
+        {
+          "url": "https://gle.oulu.fi/grid.php"
+        }
+      ]
+    },
+    {
+      "source": "LVK/GraceDB",
+      "result": "The newest 65 public superevents were mock-data challenges. The latest public Production entry was S251118cm. Logs of the 20 most recently created Production events showed no dated update in the window. Older production logs were not exhaustively examined.",
+      "records": [
+        {
+          "url": "https://gracedb.ligo.org/api/superevents/?count=65&sort=-created"
+        },
+        {
+          "url": "https://gracedb.ligo.org/api/superevents/?query=category%3A+Production&count=20&sort=-created"
+        },
+        {
+          "url": "https://gracedb.ligo.org/api/superevents/?query=category%3A+MDC&count=40&sort=-created"
+        },
+        {
+          "url": "https://gracedb.ligo.org/superevents/public/O4/"
+        }
+      ]
+    }
+  ],
+  "carry_forward": [
+    "IceCube FRA and AMON direct portals, Swift-GUANO, the MAXI live archive and HAWC, MAGIC and VERITAS direct pages returned HTTP 503. Some Einstein Probe streams returned 403 or served sign-in pages. Public mission circulars, notices and facility results were checked as alternatives. KM3NeT and cosmic-ray facility pages do not provide a complete time-filtered alert log.",
+    "Records posted after the last nightly GCN archive, older GraceDB log updates, and telegram edits without a revision feed cannot be exhaustively verified by the archive snapshots."
+  ],
+  "recovery": {
+    "review_date": "2026-12-12",
+    "basis": "Recovered the interrupted 11 December work, using the recorded 07:01:26 UTC GCN archive retrieval as a conservative handoff cutoff. Dated source records were rechecked on 12 December. Both adjoining windows include the intervening records exactly once."
+  }
+}
