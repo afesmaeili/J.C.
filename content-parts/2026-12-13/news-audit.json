@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-13",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-12T08:12:58+01:00",
+  "cutoff": "2026-12-13T08:22:46+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Verified the 12 December saved news cutoff and all existing complete triplet fingerprints. No earlier complete triplet awaiting assembly. 11 December has only alerts. Read both companion parts at main 696df039874064c7bf39b63a017d5c0b7a4b8425. No duplicated stories. The new ERH and abc preprints are distinct from the November and early December announcements.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics and the scientific community",
+      "checks": "Checked CERN, ESO, SLAC, NASA, ESA, DESY and APS news and searched laboratory, observatory, awards and meeting announcements. Rubin was covered on 12 December. The IHEP workshop programme gives dates but did not establish a new result. DESY index reachable but full December chronology not established. The optical device and lunar architecture were newly published/announced on 12 December.",
+      "sources": [
+        "https://home.cern/news",
+        "https://www.eso.org/public/news/",
+        "https://www6.slac.stanford.edu/news",
+        "https://www.nasa.gov/news/all-news/",
+        "https://www.esa.int/Science_Exploration/Space_Science",
+        "https://www.aps.org/about/news",
+        "https://www.desy.de/news/index_eng.html",
+        "https://indico.ihep.ac.cn/event/30088/timetable/?view=indico_weeks_view"
+      ]
+    },
+    {
+      "field": "Mathematics",
+      "checks": "Checked the release commit for 12 manuscripts (history commit 2c4c41bc28c6b9ea621a8ca587988cfff55c269c at 16:59:06 UTC, checked merge 0a7d702ba75db81ba09de7600adeefcd637588c1), read theorem statements and selected methods from the three primary manuscripts, the formal ERH target and independent reports and dated logs. Distinguish machine verification, statement review and paper refereeing. AMS general listing unavailable on retry. The full set of twelve was not independently audited here.",
+      "sources": [
+        "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md",
+        "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+        "https://math.mit.edu/~drew/erh/logs/timeline.txt",
+        "https://math.mit.edu/~drew/abc/logs/timeline.txt",
+        "https://math.mit.edu/~drew/schanuel/logs/timeline.txt",
+        "https://www.ams.org/news"
+      ]
+    },
+    {
+      "field": "AI-assisted science",
+      "checks": "Examined the experimental validation and human selection process for disordered perovskites. The CuHf electrocatalyst paper is dated 7 December. The 12 December archive already covers MatterGen2; it was a different, computational study.",
+      "sources": [
+        "https://doi.org/10.1038/s43246-026-01437-x",
+        "https://doi.org/10.1038/s41467-026-79906-7"
+      ]
+    },
+    {
+      "field": "Biology/genetics",
+      "checks": "Reviewed original live-cell chromatin tracking, loop perturbations, genetic background, interaction threshold, and the deposited data link.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81095-2",
+        "https://doi.org/10.5281/zenodo.22715868"
+      ]
+    },
+    {
+      "field": "Chemistry",
+      "checks": "Checked enzyme cofactor regeneration, comparative rates, normalized activity and reuse measurements in the published PDF. Also checked experimental crystal synthesis separately.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80267-4",
+        "https://doi.org/10.1038/s43246-026-01437-x"
+      ]
+    },
+    {
+      "field": "Geology/palaeontology",
+      "checks": "Checked GSA, Nature Earth Sciences, a new Scientific Data geochemistry compilation, Oxford Palaeontological Association meeting dates (8–11 December), and Smithsonian leads. A Texas fossil was recovered from the earlier incomplete museum coverage. Journal and Crossref agree on 9 December online publication. Complete Smithsonian listing and full fossil paper unavailable.",
+      "sources": [
+        "https://www.geosociety.org/",
+        "https://www.nature.com/subjects/earth-sciences",
+        "https://doi.org/10.1038/s41597-026-08543-y",
+        "https://palass.org/annual-meeting-2026-oxford-uk-overview",
+        "https://api.crossref.org/works/10.1111/pala.70100",
+        "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among"
+      ]
+    },
+    {
+      "field": "Neuroscience",
+      "checks": "Reviewed original neural/temperature recording and intervention results and the authors’ two-phase interpretation. Study concerns mice.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80277-2"
+      ]
+    },
+    {
+      "field": "Medicine",
+      "checks": "Checked JAMA online dates, AACR press programme and the San Antonio Breast Cancer Symposium late-breaking abstract session, dated 11 December; also searched Lancet and trial publication leads. No new clinical outcome verified from those leads during the interval. No human efficacy claim follows from the KNDy study.",
+      "sources": [
+        "https://jamanetwork.com/journals/jama/newonline/2026/12",
+        "https://sabcs.org/events/2026/poster-spotlight-14-late-breaking-abstracts/",
+        "https://www.aacr.org/about-the-aacr/newsroom/scientific-meetings/official-press-programs-from-aacr-scientific-meetings-and-conferences/san-antonio-breast-cancer-symposium-2026-press-program/"
+      ]
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "Independent checks reproduce a formal proof for Dedekind zeta functions",
+      "evidence": "Read Theorem 1.1 and the proof sketch, the formal statement, Rubinstein’s logs and statement review and Sutherland’s report and dated timeline. No independent proof replay performed for this edition. The November announcements and the 4 December Clay statement precede this distinct release.",
+      "sources": [
+        "https://raw.githubusercontent.com/openai/math/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+        "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExtendedRiemannHypothesis.lean",
+        "https://mrubinst.github.io/openai-erh-lean-check/",
+        "https://math.mit.edu/~drew/erh/"
+      ]
+    },
+    {
+      "title": "The classical and effective abc statements pass an independent formal check",
+      "evidence": "Read paper abstract, introduction and theorem, independent check table, failure analysis and timeline. ClassicalABC and EffectiveABC passed. MinimalFourTermException failed two Comparator checks. Separate author group and proof from the 7 December announcement. Preprint.",
+      "sources": [
+        "https://raw.githubusercontent.com/openai/math/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "https://math.mit.edu/~drew/abc/",
+        "https://alpo.ge/statements_only.tar.gz"
+      ]
+    },
+    {
+      "title": "Schanuel preprint links exponentiation to algebraic independence",
+      "evidence": "Read manuscript title page, abstract and main theorem and MIT audit table, outstanding replays and timing. Audit separates checks of complete theorem exports from incomplete module replays. No journal peer review verified.",
+      "sources": [
+        "https://raw.githubusercontent.com/openai/math/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "https://math.mit.edu/~drew/schanuel/"
+      ]
+    },
+    {
+      "title": "NASA proposes putting Orion into a lower lunar orbit for lander rendezvous",
+      "evidence": "Official mission announcement and proposed operational benefit. Prospective development and tests only.",
+      "sources": [
+        "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+      ]
+    },
+    {
+      "title": "Two optical planes let a chip steer light more finely than its wiring pitch",
+      "evidence": "Read full publisher PDF including device layout, optical characterization, beam steering and scaling discussion. Journal received 2 July, accepted 30 October and published 12 December 2026. Author preprint first submitted 14 May.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79949-w",
+        "https://arxiv.org/abs/2605.14468"
+      ]
+    },
+    {
+      "title": "Live tracking shows how distant antibody-gene segments find each other",
+      "evidence": "Read full article, perturbation experiments, single-cell distance distributions and encounter threshold. Received 5 September 2025, accepted 2 December 2026, published 12 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81095-2",
+        "https://doi.org/10.5281/zenodo.22715868"
+      ]
+    },
+    {
+      "title": "A platinum–rhodium catalyst recycles the cofactors used by enzymes",
+      "evidence": "Read full publisher PDF including controls, cofactor assay, rate normalization and Fig. 5c reuse test. Received 18 October 2025, accepted 6 November 2026, published 12 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80267-4"
+      ]
+    },
+    {
+      "title": "Four disordered perovskites emerge from a machine-learning shortlist",
+      "evidence": "Read full publisher PDF including selection, sample preparation, diffraction results and expert variability. Journal received 23 February, accepted 27 October and published 12 December 2026. Distinct from Saturday's computation-only MatterGen2 benchmark.",
+      "sources": [
+        "https://doi.org/10.1038/s43246-026-01437-x"
+      ]
+    },
+    {
+      "title": "Bursts in a mouse brain circuit precede a two-stage skin-temperature response",
+      "evidence": "Read full publisher PDF including photometry, temperature telemetry, perturbations and the discussion separating temporal coupling from causation. Received 4 December 2025, accepted 6 November 2026, published 12 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80277-2"
+      ]
+    },
+    {
+      "title": "A Permian skull preserves clues to an early eardrum",
+      "evidence": "Catch-up on the 12 December edition’s Smithsonian coverage gap. Verified 9 December online date in Wiley and Crossref. The notice appeared on 10 December and describes the 1989 collection. Used publisher abstract and museum account; full paper unavailable.",
+      "sources": [
+        "https://doi.org/10.1111/pala.70100",
+        "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among",
+        "https://phys.org/news/2026-12-million-year-skull-earliest-fossil.html"
+      ]
+    }
+  ],
+  "carried_forward": "The previously open abc lead now has independent evidence for a distinct OpenAI manuscript. No equivalence to earlier arguments is inferred. The earlier Crato/Corral Bluffs, polymer, MeerKAT, LeanEval, Pisot and discontinuation-inclusive TRIUMPH-5 leads remain unresolved. The 11 December archive gap remains visible."
+}
