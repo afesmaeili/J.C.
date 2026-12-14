@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-14",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-13T08:22:46+01:00",
+  "cutoff": "2026-12-14T08:11:27+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Verified Sunday cutoff in the committed 13 December news part. Checked existing report sources and parts for duplicate titles, instruments and candidate identifiers. All earlier available trios already have assembled editions. 11 December still has only alerts. At main 5eceb4496ca3826099d5ad5ba876b4ff0bf6a3bc the 14 December alerts part contains seven different transient stories. The current arxiv part was pending. No arXiv listings or transient notices screened.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astronomy and scientific community",
+      "checks": "Checked CERN news, Council decisions and obituaries, DESY, ESO, NASA news and EXCITE, ESA science, APS, IOP awards, Fermilab, IceCube and SARAO. DESY’s latest dated item was 11 December. EXCITE flight readiness preceded this window. Checked NuDM programme, without treating scheduled talks as confirmed results. Recovered the 3 December MeerKAT+ release across the three partners. Read the Mg₄SiO₃ and Kerr-comb studies.",
+      "sources": [
+        "https://home.cern/news",
+        "https://home.cern/tag/obituary/",
+        "https://council.web.cern.ch/en/content/resolutions/",
+        "https://desy.de/desy_latest_news/index_eng.html?year=2026",
+        "https://www.eso.org/public/news/",
+        "https://www.nasa.gov/news/all-news/",
+        "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+        "https://www.esa.int/Science_Exploration/Space_Science",
+        "https://www.aps.org/about/news",
+        "https://www.iop.org/about/awards/2026-iop-award-winners",
+        "https://icecube.wisc.edu/news/",
+        "https://news.fnal.gov/",
+        "https://www.sarao.ac.za/news/"
+      ]
+    },
+    {
+      "field": "Mathematics",
+      "checks": "Followed the dated Chafaï-hosted research feed to both probability projects and pinned their public sources to commits available before cutoff. Checked statements, the scope of the Lean checks and the companion FPP manuscript. Searched for external scrutiny. The project issue lists returned no entries at check. The feed labels itself automated. Rechecked the earlier Dedekind zeta, abc and Schanuel verification pages. The AMS news index was unavailable; independent mathematical acceptance of the new FPP claims remains unresolved.",
+      "sources": [
+        "https://djalil.chafai.net/aim/archives/20261214T053101Z-6d7ace46.html",
+        "https://github.com/scottnarmstrong/FPP-fluctuations/tree/9514e81f4f90e602fcacd33f4261686bb332323f",
+        "https://github.com/nitromannitol/KPZ-universality/blob/9aca1be050057736c12b6775428fd49283b73e7e/fpp/paper.pdf",
+        "https://math.mit.edu/~drew/erh/",
+        "https://math.mit.edu/~drew/abc/",
+        "https://math.mit.edu/~drew/schanuel/",
+        "https://www.ams.org/news"
+      ]
+    },
+    {
+      "field": "AI-assisted science",
+      "checks": "Checked the time-stamped AI-for-science digest, author repositories, and a 13 December Nature Communications report on interpretable symbolic models of transmission-line noise. The probability manuscripts provide the selected AI-assisted result. The project records distinguish AI-generated proof text, project-run kernel checks and still-unformalised claims.",
+      "sources": [
+        "https://juanli.me/ai4science/en/daily/2026-12-13/",
+        "https://doi.org/10.1038/s41467-026-80133-3",
+        "https://github.com/scottnarmstrong/FPP-fluctuations/tree/9514e81f4f90e602fcacd33f4261686bb332323f",
+        "https://github.com/nitromannitol/KPZ-universality/blob/9aca1be050057736c12b6775428fd49283b73e7e/fpp/paper.pdf"
+      ]
+    },
+    {
+      "field": "Biology and genetics",
+      "checks": "Screened the current Nature Communications biology results, including the sundew gland atlas, the telomere-to-telomere okra genome and mouse studies. Checked the sundew full paper and Fig. 1d assay against the chemical and expression evidence.",
+      "sources": [
+        "https://www.nature.com/subjects/biological-sciences/ncomms",
+        "https://doi.org/10.1038/s41467-026-80771-7",
+        "https://doi.org/10.1038/s41467-026-80146-y"
+      ]
+    },
+    {
+      "field": "Chemistry and materials",
+      "checks": "Checked journal chemistry, electrochemistry and materials results, including the impact-adaptive electrolyte, a multimetal water-treatment catalyst and the high-pressure silicate experiment. Read battery impact and cycling methods separately.",
+      "sources": [
+        "https://www.nature.com/subjects/electrochemistry/ncomms",
+        "https://www.nature.com/subjects/materials-chemistry/ncomms",
+        "https://doi.org/10.1038/s41467-026-80567-9",
+        "https://doi.org/10.1038/s41467-026-80963-1",
+        "https://doi.org/10.1038/s41467-026-80164-w"
+      ]
+    },
+    {
+      "field": "Earth science and palaeontology",
+      "checks": "Checked AGU26 press programme (meeting 7–11 December), studies on coastal reclamation and orthopyroxene–carbonate melt conductivity, and fossil leads from museum/search records. The Karnataka turtle was already public earlier in December. The Araeoscelis hearing result was covered on 13 December. Direct Smithsonian listings could not be verified after retry and alternate searches.",
+      "sources": [
+        "https://news.agu.org/press-release/agu26-press-event-schedule/",
+        "https://www.si.edu/newsdesk/natural-history-museum",
+        "https://www.si.edu/newsdesk/releases",
+        "https://doi.org/10.1038/s41467-026-80560-2",
+        "https://doi.org/10.1038/s41467-026-81134-y"
+      ]
+    },
+    {
+      "field": "Neuroscience",
+      "checks": "Checked the current neuroscience listings, full human scene-network paper and the mouse Shank2 study. Separated the human resting-state MRI analysis from behaviour and causal development claims.",
+      "sources": [
+        "https://www.nature.com/subjects/neuroscience/ncomms",
+        "https://doi.org/10.1038/s41467-026-80553-1",
+        "https://doi.org/10.1038/s41467-026-79715-y"
+      ]
+    },
+    {
+      "field": "Medicine",
+      "checks": "Checked ASH programme, plenary and embargoed dates, ASH announcement and original trial abstract, ClinicalTrials.gov, Crossref and JAMA online-first. NEJM HTML and PDF both returned HTTP 403; the ASH abstract supplied the interim results. The sickle-cell exchange and mantle-cell lymphoma papers were published on 12 December. The upcoming 15 December ASH late-breaking session was outside the cutoff. The earlier sponsor release still did not establish the TRIUMPH-5 discontinuation-inclusive result.",
+      "sources": [
+        "https://onlineprogram.hematology.org/session-details.aspx?sid=119285",
+        "https://onlineprogram.hematology.org/paper-details.aspx?pid=695078",
+        "https://doi.org/10.1056/NEJMoa2612594",
+        "https://www.hematology.org/News-and-Media/Press-Releases/2026/Adding-Ivosidenib-to-Acute-Myeloid-Leukemia-Treatment-Markedly-Improves-Outcomes",
+        "https://clinicaltrials.gov/study/NCT03839771",
+        "https://api.crossref.org/works/10.1056/NEJMoa2612594",
+        "https://jamanetwork.com/journals/jama/newonline/2026/12",
+        "https://doi.org/10.1056/NEJMoa2606549",
+        "https://lilly.gcs-web.com/node/55396"
+      ]
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "A magnesium-rich silicate survives pressures expected inside super-Earths",
+      "evidence": "Read the publisher PDF, Figure 3, Rietveld refinement, thermometry and mantle models. Received 2 December 2025, accepted 6 November 2026, published 13 December 2026. Experiment dates unspecified.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80164-w"
+      ]
+    },
+    {
+      "title": "Thermal feedback keeps a chip-scale optical frequency comb running for days",
+      "evidence": "Read the full publisher PDF, thermal model, Fig. 3 measurement and Table 1. Received 1 June, accepted 8 October and published 13 December 2026. Crossref confirms the 2013 online date for Herr et al.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-78956-1"
+      ]
+    },
+    {
+      "title": "MeerKAT+ releases its first images with a 17-kilometre baseline",
+      "evidence": "Catch-up verified 14 December. The 2 December audit logged a preview. The subsequent archive has no first-images story. Three partner releases dated 3 December and MPIfR’s earlier September integration were checked. Distinct from the outstanding scan-by-scan log for the unrelated 18-cluster survey.",
+      "sources": [
+        "https://www.sarao.ac.za/news/meerkat-extension-delivers-first-light-images-as-international-partnership-advances-south-africas-radio-astronomy-leadership/",
+        "https://www.skao.int/en/news/737/first-meerkat-extension-images",
+        "https://www.mpifr-bonn.mpg.de/pressreleases/2026/meerkat-plus-officially-inaugurated"
+      ]
+    },
+    {
+      "title": "Two AI-assisted projects claim a fluctuation law for the fastest route across a random grid",
+      "evidence": "Read the pinned project’s hypotheses, formalisation status, verification method, and the abstract and opening definitions of the 129-page planar paper. Read the opening theorem and model of the 247-page companion FPP manuscript. Did not check either proof line by line or rebuild Lean. The Chafaï-hosted AI digest is automated. It was a lead and does not certify the proofs. No external reproduction was verified.",
+      "sources": [
+        "https://github.com/scottnarmstrong/FPP-fluctuations/tree/9514e81f4f90e602fcacd33f4261686bb332323f",
+        "https://github.com/nitromannitol/KPZ-universality/blob/9aca1be050057736c12b6775428fd49283b73e7e/fpp/paper.pdf"
+      ]
+    },
+    {
+      "title": "Adding ivosidenib to intensive chemotherapy improves event-free survival in IDH1-mutant leukaemia",
+      "evidence": "Read investigators’ full ASH abstract, including randomisation, induction, continuation/maintenance, endpoint and event/safety data. Confirmed NEJM title, DOI and publication date via Crossref and ASH; NEJM HTML and PDF HTTP 403. No journal full-text claim. Distinguish the December 2025 interim EFS snapshot from updated ASH publicity. Trial registration NCT03839771. Manuscript submission date unverified.",
+      "sources": [
+        "https://onlineprogram.hematology.org/paper-details.aspx?pid=695078",
+        "https://doi.org/10.1056/NEJMoa2612594",
+        "https://www.hematology.org/News-and-Media/Press-Releases/2026/Adding-Ivosidenib-to-Acute-Myeloid-Leukemia-Treatment-Markedly-Improves-Outcomes"
+      ]
+    },
+    {
+      "title": "Satellite records trace nearly 15,000 square kilometres of coastal reclamation",
+      "evidence": "Read main PDF including Landsat classification, validation/area correction, habitat and carbon-stock models, spatial and temporal mismatch. Received 12 May 2025, accepted 8 December 2026, published 13 December. Abstract gives 33% for ports whereas the results give 35% for transportation and port-related infrastructure; no exact share assigned to this ambiguous category here.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81134-y"
+      ]
+    },
+    {
+      "title": "Newborn brain scans already distinguish three networks used to process scenes",
+      "evidence": "Read full publisher PDF, alternative-grouping tests, resting-state design, developmental model and limitations. The developmental sample includes neonatal participants. Received 4 June, accepted 13 November, published 13 December 2026. Individual scan dates not specified here.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80553-1"
+      ]
+    },
+    {
+      "title": "A sundew’s sticky trap depends on more than sugar",
+      "evidence": "Read the publisher PDF including Fig. 1d fruit-fly comparison, Fig. 2 NMR, single-nucleus RNA profiles, reporter work and discussion. Received 8 September 2025, accepted 30 October 2026, published 13 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80146-y"
+      ]
+    },
+    {
+      "title": "An electrolyte that thickens under stress protects a laboratory battery cell",
+      "evidence": "Read the full PDF, rheology, impact monitoring and comparator data (Fig. 2) separately from the Li/LiFePO4 half-cell cycling data (Fig. 4). Received 13 March, accepted 25 November and published 13 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80963-1"
+      ]
+    }
+  ],
+  "carried_forward": "3 December MeerKAT+ first images recovered and dated separately from their September integration. Still open from earlier editions: the MeerKAT 18-cluster survey per-scan log, Crato and Corral Bluffs fossil evidence, polymer full text, external LeanEval and Pisot checks, and discontinuation-inclusive TRIUMPH-5 analysis. The 11 December edition still lacks the news and arxiv parts. No later story substitutes for a missing edition."
+}
