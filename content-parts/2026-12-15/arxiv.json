@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-15",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-15T08:14:31+01:00",
+  "coverage": "Dated abstract and compact listings covered all seven archives and all six astro-ph subdivisions. All 354 distinct new or cross-listed titles and abstracts received topic screening; 348 first announcements were verified. Six papers received full-text review. No high-priority assessment is pending.",
+  "topics": [
+    "Astrophysical neutrinos",
+    "Photohadronic interactions",
+    "Electromagnetic cascades",
+    "Cosmic rays",
+    "Galactic propagation",
+    "Source composition",
+    "Cosmic-ray composition",
+    "Nuclear fragmentation",
+    "Instrumentation",
+    "Neutrino decay",
+    "Cosmology",
+    "Cosmic microwave background",
+    "Dark matter",
+    "Primordial black holes",
+    "Indirect detection",
+    "Solar magnetic fields",
+    "Particle propagation"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-22344",
+      "arxiv": "2612.22344",
+      "title": "Coupled Nucleon Transport and Normalization-Dependent Multimessenger Emission in Compact Seyfert Coronae",
+      "authors": "Peng-Fei Yin",
+      "primary_category": "astro-ph.HE",
+      "label": "Neutron escape from Seyfert coronae",
+      "teaser": "Holding injection or pressure fixed changes the predicted neutrino and MeV fluxes in NGC 1068.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Photohadronic interactions",
+        "Electromagnetic cascades"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-15",
+        "submission_utc": "2026-12-14T14:29:08Z",
+        "version": "v1",
+        "status": "ArXiv preprint.",
+        "new_primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-15?abs=%46alse&",
+        "listing_heading": "Catchup results for High Energy Astrophysical Phenomena on Tue, 15 Dec 2026",
+        "listing_sha256": "9162cdd910fd4b6a3c95c5cb10d0a85d1130c19e909796567127e5422e31e05e",
+        "category_section": "New submissions",
+        "submission_history": "[v1] Mon, 14 Dec 2026 14:29:08 UTC (230 KB)",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.22344v1",
+          "checked_at": "2026-12-15T08:07:12+01:00",
+          "sha256": "ee25c3ac6e659c733fd17b4b8b45ef5e380eb865940bea633a0a09e093de610a",
+          "comments": [
+            "21 pages, 7 figures, 4 tables"
+          ],
+          "jref": [],
+          "doi": [],
+          "subjects": [
+            "High Energy Astrophysical Phenomena (astro-ph.HE)"
+          ],
+          "ref": []
+        },
+        "history_record": {
+          "url": "https://arxiv.org/abs/2612.22344",
+          "checked_at": "2026-12-15T08:01:04+01:00",
+          "sha256": "aae8234aad0463afeec0913374e5ee3d702575ceeb571dae0770f59d1e2a055e"
+        },
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.22344v1",
+          "checked_at": "2026-12-15T08:01:04+01:00",
+          "sha256": "cb0a32921197f1336e680472a895a4812f506711c2b9f277e03994ea4264d792",
+          "access": "full versioned PDF reviewed"
+        },
+        "history_reading": [
+          {
+            "url": "https://arxiv.org/pdf/2211.09972v1",
+            "checked_at": "2026-12-15T08:04:15+01:00",
+            "sha256": "80e774201da4c8e78e0f27b9fcdffd88455953d30fe710047ea277d276df31ba"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2606.23812v1",
+            "checked_at": "2026-12-15T08:02:57+01:00",
+            "sha256": "80ddbbb1f30b984d3d04c73f206df645e8584a26b9401c811684fdb07219a390"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.21047v1",
+            "checked_at": "2026-12-15T08:02:53+01:00",
+            "sha256": "1f3d79accfbc3a8772faf182f6dae4fec3272a0a93654d485f8531c4ae53e78e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-22566",
+      "arxiv": "2612.22566",
+      "title": "Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays",
+      "authors": "Ankit Hariram Yadav, Satyendra Thoudam",
+      "primary_category": "astro-ph.HE",
+      "label": "Boron, helium and Galactic diffusion",
+      "teaser": "A burst-like source can fit the primary spectra and predicts a high-energy change in boron/carbon.",
+      "tags": [
+        "Cosmic rays",
+        "Galactic propagation",
+        "Source composition"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-15",
+        "submission_utc": "2026-12-14T15:57:18Z",
+        "version": "v1",
+        "status": "Accepted for publication in The Astrophysical Journal.",
+        "new_primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-15?abs=%46alse&",
+        "listing_heading": "Catchup results for High Energy Astrophysical Phenomena on Tue, 15 Dec 2026",
+        "listing_sha256": "9162cdd910fd4b6a3c95c5cb10d0a85d1130c19e909796567127e5422e31e05e",
+        "category_section": "New submissions",
+        "submission_history": "[v1] Mon, 14 Dec 2026 15:57:18 UTC (1,855 KB)",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.22566v1",
+          "checked_at": "2026-12-15T08:07:12+01:00",
+          "sha256": "41a23784a0de88c03371a3b6b15eeac301d0c36e3ae967bda6f907819c7dc8a2",
+          "comments": [
+            "13 pages, 7 figures, 5 tables. Accepted for publication in The Astrophysical Journal"
+          ],
+          "jref": [],
+          "doi": [],
+          "subjects": [
+            "High Energy Astrophysical Phenomena (astro-ph.HE)"
+          ],
+          "ref": []
+        },
+        "history_record": {
+          "url": "https://arxiv.org/abs/2612.22566",
+          "checked_at": "2026-12-15T08:01:04+01:00",
+          "sha256": "27eb842afcef1e3b7ac7a650bb18164320402dc643f74b760d2a0498f9f5b3c5"
+        },
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.22566v1",
+          "checked_at": "2026-12-15T08:01:06+01:00",
+          "sha256": "475df3cc4b819042af2ce348e3faf4622ce35c0fa26b995c1274851eb8da4d51",
+          "access": "full versioned PDF reviewed"
+        },
+        "history_reading": [
+          {
+            "url": "https://arxiv.org/pdf/2210.08833v1",
+            "checked_at": "2026-12-15T08:02:58+01:00",
+            "sha256": "37e056978a08c193e737b975df127cb105223d7c161997efa2c87980d4b34798"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1112.3020v1",
+            "checked_at": "2026-12-15T08:04:07+01:00",
+            "sha256": "fa76947f79b63e391e4b6a0260083482896f26d955342298e2b7f9a779aa2f78"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2506.18681v1",
+            "checked_at": "2026-12-15T08:04:06+01:00",
+            "sha256": "633573021ca64c482d4c871149e9f3cd77f56c3bde8babe7ce512221bb3bee8e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-19825",
+      "arxiv": "2612.19825",
+      "title": "Prospects for isotope spectroscopy of ultra-heavy cosmic rays with a segmented silicon telescope: the SuperTIGER excess near the second r-process peak",
+      "authors": "Andrei Azhakin, Ilya Kudryashov",
+      "primary_category": "astro-ph.IM",
+      "label": "Isotope tests of ultra-heavy cosmic-ray sources",
+      "teaser": "Tellurium distinguishes reference and ejecta mixtures in a simulated mission, while radioactive tin tests the acceleration delay.",
+      "tags": [
+        "Cosmic-ray composition",
+        "Nuclear fragmentation",
+        "Instrumentation"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-15",
+        "submission_utc": "2026-12-12T10:16:37Z",
+        "version": "v1",
+        "status": "Submitted to Advances in Space Research.",
+        "new_primary_listing": "https://arxiv.org/catchup/astro-ph.IM/2026-12-15?abs=%46alse&",
+        "listing_heading": "Catchup results for Instrumentation and Methods for Astrophysics on Tue, 15 Dec 2026",
+        "listing_sha256": "8383179d48efd073c7faa5de47a10ad6848aff21d7affc1b6272db7252836366",
+        "category_section": "New submissions",
+        "submission_history": "[v1] Sat, 12 Dec 2026 10:16:37 UTC (350 KB)",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.19825v1",
+          "checked_at": "2026-12-15T08:07:12+01:00",
+          "sha256": "6ae5a574136178494eb4e39243a0b51656422f18de58eb39b8fb63a885876838",
+          "comments": [
+            "35 pages, 13 figures, 6 tables. Submitted to Advances in Space Research"
+          ],
+          "jref": [],
+          "doi": [],
+          "subjects": [
+            "Instrumentation and Methods for Astrophysics (astro-ph.IM); High Energy Astrophysical Phenomena (astro-ph.HE)"
+          ],
+          "ref": []
+        },
+        "history_record": {
+          "url": "https://arxiv.org/abs/2612.19825",
+          "checked_at": "2026-12-15T08:01:04+01:00",
+          "sha256": "e32691e331c23ddd1ae272cb90c6f518399b9d985cc9bfd596cba922240a06b7"
+        },
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.19825v1",
+          "checked_at": "2026-12-15T08:01:09+01:00",
+          "sha256": "3511446ae86ddcdd54a0eae8316d6d03c7aed63d155aeb062a96279dd2dde155",
+          "access": "full versioned PDF reviewed"
+        },
+        "history_reading": [
+          {
+            "url": "https://arxiv.org/pdf/1608.08183v1",
+            "checked_at": "2026-12-15T08:04:01+01:00",
+            "sha256": "90967ea708b9cc98209fdd35578a23f452fb602c58cdc691f4d26d5a0b18ec74"
+          },
+          {
+            "url": "https://pos.sissa.it/444/053/pdf",
+            "sha256": "cb842fef4db4c66a1086957f000bf33f8f2f0b057274a4473eee43685178d2e7",
+            "checked_at": "2026-12-15T08:07:54+01:00"
+          },
+          {
+            "url": "https://inspirehep.net/files/7b97d13e7d39d689baa6550efc9879e0",
+            "sha256": "e353e0d94add0fdb6f2a9ec19b9585e540738c4c009bb60cccefac1dfc77410f",
+            "checked_at": "2026-12-15T08:04:02+01:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-22228",
+      "arxiv": "2612.22228",
+      "title": "Neutrino decay in cosmology: full solution and constraints",
+      "authors": "Steen Hannestad, Thomas Tram",
+      "primary_category": "astro-ph.CO",
+      "label": "Cosmological limits on invisible neutrino decay",
+      "teaser": "A momentum-dependent transport calculation tests lifetime bounds and their sensitivity to the decay-rate prior.",
+      "tags": [
+        "Neutrino decay",
+        "Cosmology",
+        "Cosmic microwave background"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-15",
+        "submission_utc": "2026-12-14T13:20:58Z",
+        "version": "v1",
+        "status": "ArXiv preprint prepared for submission to JCAP.",
+        "new_primary_listing": "https://arxiv.org/catchup/astro-ph.CO/2026-12-15?abs=%46alse&",
+        "listing_heading": "Catchup results for Cosmology and Nongalactic Astrophysics on Tue, 15 Dec 2026",
+        "listing_sha256": "2c3d8912e7a153acff2b67fc01276dfc37b59df5098c69f595677e902dbb665e",
+        "category_section": "New submissions",
+        "submission_history": "[v1] Mon, 14 Dec 2026 13:20:58 UTC (5,612 KB)",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.22228v1",
+          "checked_at": "2026-12-15T08:07:12+01:00",
+          "sha256": "6189d90febe4a59adacad155ab40c73460bdd17181855788515908374ca891ab",
+          "comments": [
+            "23 pages, 9 figures. Code and scripts available at this https URL"
+          ],
+          "jref": [],
+          "doi": [],
+          "subjects": [
+            "Cosmology and Nongalactic Astrophysics (astro-ph.CO); High Energy Physics - Phenomenology (hep-ph)"
+          ],
+          "ref": []
+        },
+        "history_record": {
+          "url": "https://arxiv.org/abs/2612.22228",
+          "checked_at": "2026-12-15T08:01:09+01:00",
+          "sha256": "7b4ba66f5c6882dc999ff5cac3781a0137876751ee721f2ba5133fcfe2516fcd"
+        },
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.22228v1",
+          "checked_at": "2026-12-15T08:01:09+01:00",
+          "sha256": "4667682b52a130df5105167401b08ac2624f6ae250c940920bec73436e8fa4a7",
+          "access": "full versioned PDF reviewed"
+        },
+        "history_reading": [
+          {
+            "url": "https://arxiv.org/pdf/2011.01502v1",
+            "checked_at": "2026-12-15T08:03:01+01:00",
+            "sha256": "714c7fd57efaf241c8a8a094ad11f9afdeb225645919bfe9136bd6cff1897193"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2203.09075v1",
+            "checked_at": "2026-12-15T08:04:10+01:00",
+            "sha256": "b201a576bc27fa19656c09fa472f84d2538f0e2c9d71e18ad0f76cddf84afd38"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-19331",
+      "arxiv": "2612.19331",
+      "title": "Strong Constraints on Evaporating Primordial Black Holes and Sub-GeV Dark Matter with Interstellar Hα Emission",
+      "authors": "Rebecca K. Leane, Gowri Sundaresan",
+      "primary_category": "hep-ph",
+      "label": "Dark matter limits from hydrogen emission in Leo T",
+      "teaser": "A measured line-flux upper limit tests energy deposition by Hawking electrons and photons.",
+      "tags": [
+        "Dark matter",
+        "Primordial black holes",
+        "Indirect detection"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-15",
+        "submission_utc": "2026-12-11T19:59:57Z",
+        "version": "v1",
+        "status": "ArXiv preprint.",
+        "new_primary_listing": "https://arxiv.org/catchup/hep-ph/2026-12-15?abs=%46alse&",
+        "listing_heading": "Catchup results for High Energy Physics - Phenomenology on Tue, 15 Dec 2026",
+        "listing_sha256": "8fedf803946a8946649cf9d8c2a72402553cc7cc0ebec29e0c1e163b301604cd",
+        "category_section": "New submissions",
+        "submission_history": "[v1] Fri, 11 Dec 2026 19:59:57 UTC (1,556 KB)",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.19331v1",
+          "checked_at": "2026-12-15T08:07:17+01:00",
+          "sha256": "42620d7e104bb1135ffc4b45eb20b99a87f687fd7048b7f3bd558d5d5e9f10e6",
+          "comments": [
+            "10+5 pages, 11 figures, and a red line with season's greetings from the dark side!"
+          ],
+          "jref": [],
+          "doi": [],
+          "subjects": [
+            "High Energy Physics - Phenomenology (hep-ph); Astrophysics of Galaxies (astro-ph.GA); High Energy Astrophysical Phenomena (astro-ph.HE)"
+          ],
+          "ref": []
+        },
+        "history_record": {
+          "url": "https://arxiv.org/abs/2612.19331",
+          "checked_at": "2026-12-15T08:01:09+01:00",
+          "sha256": "9ed0d9d1f86ddb6d93e2bd641eee1254e3a36a4919e2ecd7f1577d4c1d0f5200"
+        },
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.19331v1",
+          "checked_at": "2026-12-15T08:01:09+01:00",
+          "sha256": "05e41050279a63f6d87f1ccf94eba008d049c9ded3bc771114a3c3baaa7ca2ed",
+          "access": "full versioned PDF reviewed"
+        },
+        "history_reading": [
+          {
+            "url": "https://arxiv.org/pdf/2308.16263v1",
+            "checked_at": "2026-12-15T08:07:04+01:00",
+            "sha256": "3b2e2c4df3fa58ce07c8f7460008e111d69a785336e6c4d468786f2e396c4a2a"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2512.09019v1",
+            "checked_at": "2026-12-15T08:05:45+01:00",
+            "sha256": "f299cab2d134702eb9a67880405f7880f9ed4769a1ad810413c3bc961661aae7"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.23385v1",
+            "checked_at": "2026-12-15T08:05:45+01:00",
+            "sha256": "d16aa2fdf80608c448604f993b758679d17dfb998b94ef196b5427ea8950bd70"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2104.03145v1",
+            "checked_at": "2026-12-15T08:04:14+01:00",
+            "sha256": "14265869aac44afdd759be298d4b2ae0e46c078fe527b1ead6dedb267d7f67cb"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2404.17119v1",
+            "checked_at": "2026-12-15T08:05:49+01:00",
+            "sha256": "3edb3f4b9eb16e98b1d51c5872c7f4df00cd9cd4c65bb9662d9417ef24539701"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-22776",
+      "arxiv": "2612.22776",
+      "title": "Towards a new probe of solar coronal fields via the daily cosmic-ray shadow",
+      "authors": "Dylan M. H. Leung, John F. Beacom, Jung-Tsung Li, Annika H. G. Peter",
+      "primary_category": "astro-ph.HE",
+      "label": "Mapping solar magnetic deflection with cosmic rays",
+      "teaser": "Backtracked protons localize the formation of the daily shadow and quantify the resolution needed to image it.",
+      "tags": [
+        "Cosmic rays",
+        "Solar magnetic fields",
+        "Particle propagation"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-15",
+        "submission_utc": "2026-12-14T17:45:18Z",
+        "version": "v1",
+        "status": "ArXiv preprint.",
+        "new_primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-15?abs=%46alse&",
+        "listing_heading": "Catchup results for High Energy Astrophysical Phenomena on Tue, 15 Dec 2026",
+        "listing_sha256": "9162cdd910fd4b6a3c95c5cb10d0a85d1130c19e909796567127e5422e31e05e",
+        "category_section": "New submissions",
+        "submission_history": "[v1] Mon, 14 Dec 2026 17:45:18 UTC (21,473 KB)",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.22776v1",
+          "checked_at": "2026-12-15T08:07:18+01:00",
+          "sha256": "90eca2e3911655b8422889059d66aae95f13c885487698524602f674cc4db607",
+          "comments": [
+            "21 pages, 15 figures. Comments are welcome"
+          ],
+          "jref": [],
+          "doi": [],
+          "subjects": [
+            "High Energy Astrophysical Phenomena (astro-ph.HE); Solar and Stellar Astrophysics (astro-ph.SR)"
+          ],
+          "ref": []
+        },
+        "history_record": {
+          "url": "https://arxiv.org/abs/2612.22776",
+          "checked_at": "2026-12-15T08:02:53+01:00",
+          "sha256": "b29033f319b9f5b5de12e793171966f0bcab6fc18e6acc454e2bc67a7dc87a86"
+        },
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.22776v1",
+          "checked_at": "2026-12-15T08:03:06+01:00",
+          "sha256": "5bd38313f2dacd66708fb09761a893dad36fb3d2d48b60434608671d92dca54b",
+          "access": "full versioned PDF reviewed"
+        },
+        "history_reading": [
+          {
+            "url": "https://arxiv.org/pdf/1306.3009v1",
+            "checked_at": "2026-12-15T08:07:24+01:00",
+            "sha256": "e452bba0f07fb685e6d2f1515b0547edb69aa50038e154afab0351dc404d6b80"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1806.03387v1",
+            "checked_at": "2026-12-15T08:04:02+01:00",
+            "sha256": "378285328cbb0d8c8ddf19b59710609905a28da774fb857ea198e12adc36f457"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2410.09064v1",
+            "checked_at": "2026-12-15T08:04:05+01:00",
+            "sha256": "3543ac00c36194410d7c29ae211716befb61488333a3730efa1b50ab3db9e689"
+          }
+        ]
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-15",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 137,
+      "hep-ph": 50,
+      "hep-ex": 7,
+      "hep-th": 60,
+      "gr-qc": 42,
+      "nucl-ex": 3,
+      "nucl-th": 18
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 32,
+      "astro-ph.CO": 17,
+      "astro-ph.EP": 20,
+      "astro-ph.GA": 27,
+      "astro-ph.IM": 12,
+      "astro-ph.SR": 29
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/hep-th/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-15?abs=%46alse&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-15?abs=%46alse&"
+    ],
+    "verified_at": "2026-12-15T08:02:55+01:00",
+    "source_audit": {
+      "screening_audit": "content-parts/2026-12-15/arxiv-screening.json",
+      "cutoff": "2026-12-15T08:14:31+01:00",
+      "listing_date_utc": "2026-12-15",
+      "metrics": {
+        "unique_listing_ids": 579,
+        "replacement_only": 225,
+        "cross_only_unique": 37,
+        "new_in_tracked_primaries": 317,
+        "screened": 354,
+        "eligible_unique": 348,
+        "earlier_first_announcements": 6,
+        "same_day_external_primary": 31,
+        "selected": 6,
+        "full_text_read": 6,
+        "unresolved_high_priority": 0,
+        "independent_results": 6,
+        "excluded_by_numerical_cap": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 3,
+          "astro-ph.IM": 1,
+          "astro-ph.CO": 1,
+          "hep-ph": 1
+        }
+      },
+      "coverage": "Dated abstract and compact listings covered all seven archives and all six astro-ph subdivisions. All 354 distinct new or cross-listed titles and abstracts received topic screening; 348 first announcements were verified. Six papers received full-text review. No high-priority assessment is pending.",
+      "scope": "New primary announcements in the UTC 15 December batch, including same-day external primaries after deduplication. Replacements and earlier cross-lists are ineligible.",
+      "coverage_gaps": [
+        "Several initial dated responses returned shorter lists. The final abstract and compact renderings agreed on every new-primary ID in each category, and all earlier primary sets were subsets. The inventory includes cross-list and replacement IDs from all four dated retrievals.",
+        "The daily primary listing for the excluded August cross-list 2608.24054 could not be dated to the day. Its August primary archive listing and multi-version arXiv history establish prior announcement."
+      ],
+      "correlations": "Six distinct highlighted results. No highlighted companion papers. Shared experiments and source models are identified in the entries.",
+      "revision_provenance": {
+        "edition_timezone": "Europe/Berlin",
+        "action": "Initial 15 December arXiv part; v1 for all reviewed papers.",
+        "source_head": "7c85514f767318c26f05fb3a19b6a9f8c9efc31d",
+        "retrospective_additions": []
+      }
+    }
+  },
+  "source_audit": {
+    "screening_audit": "content-parts/2026-12-15/arxiv-screening.json",
+    "cutoff": "2026-12-15T08:14:31+01:00",
+    "listing_date_utc": "2026-12-15",
+    "metrics": {
+      "unique_listing_ids": 579,
+      "replacement_only": 225,
+      "cross_only_unique": 37,
+      "new_in_tracked_primaries": 317,
+      "screened": 354,
+      "eligible_unique": 348,
+      "earlier_first_announcements": 6,
+      "same_day_external_primary": 31,
+      "selected": 6,
+      "full_text_read": 6,
+      "unresolved_high_priority": 0,
+      "independent_results": 6,
+      "excluded_by_numerical_cap": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 3,
+        "astro-ph.IM": 1,
+        "astro-ph.CO": 1,
+        "hep-ph": 1
+      }
+    },
+    "coverage": "Dated abstract and compact listings covered all seven archives and all six astro-ph subdivisions. All 354 distinct new or cross-listed titles and abstracts received topic screening; 348 first announcements were verified. Six papers received full-text review. No high-priority assessment is pending.",
+    "scope": "New primary announcements in the UTC 15 December batch, including same-day external primaries after deduplication. Replacements and earlier cross-lists are ineligible.",
+    "coverage_gaps": [
+      "Several initial dated responses returned shorter lists. The final abstract and compact renderings agreed on every new-primary ID in each category, and all earlier primary sets were subsets. The inventory includes cross-list and replacement IDs from all four dated retrievals.",
+      "The daily primary listing for the excluded August cross-list 2608.24054 could not be dated to the day. Its August primary archive listing and multi-version arXiv history establish prior announcement."
+    ],
+    "correlations": "Six distinct highlighted results. No highlighted companion papers. Shared experiments and source models are identified in the entries.",
+    "revision_provenance": {
+      "edition_timezone": "Europe/Berlin",
+      "action": "Initial 15 December arXiv part; v1 for all reviewed papers.",
+      "source_head": "7c85514f767318c26f05fb3a19b6a9f8c9efc31d",
+      "retrospective_additions": []
+    }
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-22344 -->\n#### Coupled Nucleon Transport and Normalization-Dependent Multimessenger Emission in Compact Seyfert Coronae\n\n**Peng-Fei Yin.** ArXiv preprint. Submitted 14 December 2026 at 14:29:08 UTC. First announced 15 December 2026 in astro-ph.HE. [arXiv:2612.22344v1](https://arxiv.org/abs/2612.22344v1) · [Full text](https://arxiv.org/pdf/2612.22344v1)\n\nA proton in a Seyfert corona can convert into a neutron in a collision with gas or radiation. The neutron retains much of the energy but can leave the accelerator before another interaction. Yin follows protons, neutrons and their antiparticles through discrete collisions, stochastically accelerates the charged particles, and feeds the radiation from the electromagnetic cascade back into the target photon field. In the reference NGC 1068 model the field is 18.3 kG and a neutral particle crosses the emission region in 169 s, compared with a charged-particle advection time of 4,340 s. A fixed-photon-field control calculation that immediately returns outgoing neutrons to the charged population recovers the continuous-loss proton peak to within 7%.\n\nWhat one holds fixed changes even the sign of the predicted neutrino effect. For the same injection of 1 TeV seeds, the charged nucleon pressure falls from 1.54% to 0.14% of the thermal pressure. The muon-neutrino plus antineutrino energy flux at Earth from 1.5 to 15 TeV is 0.11 times the continuous-loss prediction, and the 0.1–100 MeV cascade energy flux is 0.09 times that prediction. Restoring the original **charged** pressure takes 10.8 times as much injection and gives flux ratios of 1.24 and 0.91. Matching the **total** nucleon pressure takes 7.09 times as much injection and gives 0.82 and 0.62. These alternatives in Table 2 describe the same source geometry with different energy budgets. None measures the injection power of NGC 1068.\n\nMuon cooling matters chiefly above the reference neutrino band. In the 54.8 kG model, synchrotron and decay times coincide at 108 TeV for muons and 2.0 PeV for charged pions. Including cooling reduces the 15–300 TeV neutrino flux by 17.7%, while the reduction stays at or below 0.51% in the lower band across all three models. The escape prescription, acceleration mechanism, target radiation and homogeneous geometry limit transfer of these factors to other coronae.\n\n##### History\n\nIceCube established a TeV neutrino excess from the direction of NGC 1068. Its directional and spectral data leave the size and particle content of the emitting region open. Esmaeili and collaborators followed the disintegration and interaction products of accelerated nuclei in a corona, showing how secondary nucleons enter the neutrino yield. Ambrosone and Fiorillo then isolated proton-to-neutron escape in a turbulent accelerator. At fixed nonthermal proton energy density they found a decrease of about 30% in integrated neutrino luminosity and, in some models, a fourfold downward shift in characteristic energy. Yin’s fixed-seed, fixed-charged-pressure and fixed-total-pressure runs explain why a band-limited flux can respond differently in otherwise similar calculations. Recomputing the cascade radiation also lets the escaping baryons change the photon field seen by the particles left behind. [IceCube observation](https://arxiv.org/abs/2211.09972) · [Nuclear cascades in coronae](https://arxiv.org/abs/2606.23812) · [Neutron escape at fixed proton energy density](https://arxiv.org/abs/2611.21047)\n\n<!-- paper:arxiv-2612-22566 -->\n#### Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays\n\n**Ankit Hariram Yadav, Satyendra Thoudam.** Accepted for publication in The Astrophysical Journal. Submitted 14 December 2026 at 15:57:18 UTC. First announced 15 December 2026 in astro-ph.HE. [arXiv:2612.22566v1](https://arxiv.org/abs/2612.22566v1) · [Full text](https://arxiv.org/pdf/2612.22566v1)\n\nBoron produced by fragmentation samples the column of gas traversed by Galactic cosmic rays. Yadav and Thoudam ask whether diffusion inferred from boron/carbon (B/C) also explains the measured primary nuclei. They fit a stationary thin-disk model with a 5 kpc halo half-height, two smooth breaks in the rigidity dependence of diffusion, nuclear fragmentation and solar modulation. The fits use uniform priors, including 0–1 for the two higher-rigidity slopes and 50–1,000 GV for the upper break, and treat different experiments as uncorrelated. A fit combining the B/C data gives diffusion slopes of 0.56 and 0.23 on either side of the upper break at 194.8 GV. Pairing AMS-02 with CALET gives an upper break at 136.5 GV and a slope above it of 0.37. Pairing AMS-02 with DAMPE instead gives 205.4 GV and 0.20. Rigidity in these fits is momentum per unit charge, whereas the primary spectra are displayed against kinetic energy per nucleon.\n\nWith those diffusion laws, the smooth background has difficulty fitting primaries above about 1 TeV per nucleon. A break and cutoff in the injected spectrum can fit protons while leaving structure in helium and heavier nuclei. Adding a burst-like source improves the helium reduced χ² from 4.95 to 0.56 for the AMS-02/CALET diffusion fit, and from 7.82 to 0.65 for AMS-02/DAMPE. The former gives a family of equally scaled solutions with distance 398α pc, age 7,220α² yr and helium injection energy 4.86 × 10⁴⁹ α³ erg, where α is free. The cutoff rigidity is about 687 TV. The fit therefore supplies neither a unique distance nor an identified remnant. If the nearby source makes negligible secondary boron, the same primary contribution predicts a downturn in B/C above roughly 4 TeV per nucleon. That is a test of the interpretation independent of fitting the helium bump.\n\n##### History\n\nDAMPE measured B/C from 10 GeV to 5.6 TeV per nucleon and found a hardening near 100 GeV per nucleon. Its significance for B/C was 5.6σ with the GEANT4 detector response and 4.4σ with FLUKA. That measurement directly motivates a break in propagation, although it does not determine the high-rigidity slope precisely. Nearby supernova remnants had already been shown to harden TeV primary spectra, and Bhadra and colleagues explicitly modeled their contribution to the proton and helium bump. The present analysis tests a single nearby component *after* constraining diffusion with competing B/C datasets, extends the comparison to heavier primaries, and predicts how a primary-rich local flux would dilute boron. The improvement in the helium fit reuses the measured primary spectra and has no independent source-detection significance. [DAMPE B/C and B/O](https://arxiv.org/abs/2210.08833) · [Nearby-remnant hardening](https://arxiv.org/abs/1112.3020) · [Local-remnant fits to the TeV bump](https://arxiv.org/abs/2506.18681)\n\n<!-- paper:arxiv-2612-19825 -->\n#### Prospects for isotope spectroscopy of ultra-heavy cosmic rays with a segmented silicon telescope: the SuperTIGER excess near the second r-process peak\n\n**Andrei Azhakin, Ilya Kudryashov.** Submitted to Advances in Space Research. Submitted 12 December 2026 at 10:16:37 UTC. First announced 15 December 2026 in astro-ph.IM. [arXiv:2612.19825v1](https://arxiv.org/abs/2612.19825v1) · [Full text](https://arxiv.org/pdf/2612.19825v1)\n\nSuperTIGER’s elemental abundances near the second rapid-neutron-capture peak admit two physically different explanations. Acceleration might favor heavy volatile elements, or newly synthesized material might contribute an unusual isotope mix. Azhakin and Kudryashov simulate a tonne-scale stopping telescope at the Sun–Earth L1 point. Thin silicon layers measure energy loss and range, and tracking constrains the path length. Their response includes charge-state fluctuations and energy carried away by secondary electrons. A simulated barium-138 nucleus at 500 MeV per nucleon and 30° incidence has a reconstructed mass width of about 0.58 atomic mass units for a 0.1° angular uncertainty.\n\nThe Galactic reference mixture contains 80% protosolar and 20% massive-star material by mass. The authors propagate fragments and unstable isotopes, apply solar modulation, then add a nearby ejecta component normalized to the elemental excess. Table 4 gives a particularly clean separation for a source kinetic-energy spectrum proportional to T⁻²·⁴. Over 10,000 simulated ten-year missions, the median reconstructed ¹³⁰Te/¹²²Te ratio is 2.33 (central 68% interval 2.12–2.57) for the background. With nearby ejecta it is 10.0 (8.76–12) if acceleration follows synthesis by ten years, and 9.78 (8.57–11) for a one-million-year delay. Both assume 0.15 Myr in flight. Tellurium tests the presence of the component. Radioactive ¹²⁶Sn supplies a different observable. Its ratio to ¹²⁴Sn falls from 1.53 to 0.059 between the two acceleration delays. These intervals describe simulated exposures. Uncertain nucleosynthetic yields, fragmentation, flight times and the ability to realize the proposed detector all affect the forecast.\n\n##### History\n\nSuperTIGER measured elemental abundances from iron through zirconium and found an ordering consistent with preferential injection of refractory material. The collaboration’s extension through barium revealed why extrapolating that injection pattern to higher charge is problematic. Elemental counts combine stable and radioactive nuclides with very different origins. ACE/CRIS previously resolved individual isotopes from copper to strontium and found no clear rapid-neutron-capture excess over that lower mass range, where the heaviest species had few counts. The new proposal asks what exposure and mass resolution would distinguish an injection bias from an ejecta component *within* one element near tellurium. The simulated tin ratio adds timing information that the measured elemental excess cannot supply. [SuperTIGER elemental measurements](https://arxiv.org/abs/1608.08183) · [SuperTIGER extension through barium](https://pos.sissa.it/444/053/pdf) · [ACE/CRIS isotope measurements](https://doi.org/10.3847/1538-4357/ac82e7)\n\n<!-- paper:arxiv-2612-22228 -->\n#### Neutrino decay in cosmology: full solution and constraints\n\n**Steen Hannestad, Thomas Tram.** ArXiv preprint prepared for submission to JCAP. Submitted 14 December 2026 at 13:20:58 UTC. First announced 15 December 2026 in astro-ph.CO. [arXiv:2612.22228v1](https://arxiv.org/abs/2612.22228v1) · [Full text](https://arxiv.org/pdf/2612.22228v1)\n\nInvisible decay can erase the angular anisotropy of the relic neutrino distribution and thereby alter the cosmic microwave background (CMB). Hannestad and Tram solve the momentum-dependent background and angular Boltzmann equations for a massive neutrino decaying into a lighter neutrino and a scalar, including inverse decays and quantum occupation factors. In equilibrium a cancellation suppresses angular relaxation by five powers of the relativistic Lorentz factor. Away from equilibrium the term suppressed by three powers can also contribute. They use the full hierarchy to calibrate a cheaper calculation for the cosmological fit, recovering CMB spectra to approximately 0.1% in their tests.\n\nWith Planck temperature, polarization and lensing, DESI DR2 baryon acoustic oscillations and the uncalibrated Pantheon+ supernova sample, the one-sided 95% Bayesian lower limit on the parent rest-frame lifetime is **3.8 × 10⁶ s**. For Majorana neutrinos this gives a coupling **g < 2.1 × 10⁻¹⁰**. The model fixes the normal-ordering masses at 0, 0.0087 and 0.05 eV, permits the heaviest state to decay into the massless state plus an initially unpopulated massless scalar, and marginalizes over the six ΛCDM parameters and the relevant likelihood nuisance parameters. The quoted bound uses a prior flat in the rest-frame decay rate Γ. Over the explored interval −2 to 14 in log₁₀[Γ/(km s⁻¹ Mpc⁻¹)], changing to a log-flat prior moves the 95% upper limit on that logarithm from 12.9 to 10.6. For a massless daughter the lifetime limit scales approximately as the parent mass to the power 4.3 between 0.03 and 0.1 eV.\n\nCombining small-scale data from SPT, Planck and ACT favors a finite-lifetime best fit near 4.8 × 10⁶ s. The χ² improves by 5.8 relative to a strictly stable model but by only 2.3 relative to a second minimum at low decay rate. The individual CMB datasets pull in different directions. The fit yields a model-dependent lifetime constraint and limited evidence for a finite decay rate.\n\n##### History\n\nEarlier kinetic work derived the cancellation in the relativistic limit and showed why treating every decay as an effective large-angle scattering event gives spuriously strong lifetime bounds. It estimated a scale of roughly 4 × 10⁵ to 4 × 10⁶ s for a 50 meV parent. Chen and collaborators subsequently used a transport-rate approximation with Planck data and showed explicitly how a nonzero daughter mass reduces anisotropy loss. Their one-channel, effectively massless-daughter case already reached the vicinity of 4 × 10⁶ s. The new full-hierarchy calculation validates the scale of that result and exposes its dependence on the rate prior using newer distance data. Values for two decay channels or nearly degenerate parent and daughter masses describe different collision rates and cannot be ranked by dividing the lifetime limits. [Relativistic decay collision operator](https://arxiv.org/abs/2011.01502) · [Planck constraints with physical mass splittings](https://arxiv.org/abs/2203.09075)\n\n<!-- paper:arxiv-2612-19331 -->\n#### Strong Constraints on Evaporating Primordial Black Holes and Sub-GeV Dark Matter with Interstellar Hα Emission\n\n**Rebecca K. Leane, Gowri Sundaresan.** ArXiv preprint. Submitted 11 December 2026 at 19:59:57 UTC. First announced 15 December 2026 in hep-ph. [arXiv:2612.19331v1](https://arxiv.org/abs/2612.19331v1) · [Full text](https://arxiv.org/pdf/2612.19331v1)\n\nHydrogen in the dwarf galaxy Leo T can convert energy injected by evaporating black holes or particle dark matter into Hα photons. Leane and Sundaresan calculate both direct excitation, including cascades after absorption in the Lyman series, and ionization followed by recombination. Electrons and positrons can deposit energy while slowing in the gas. Most MeV photons escape. The observational input is the existing 95% upper limit of 7.8 × 10⁻¹⁸ erg cm⁻² s⁻¹ on the integrated Hα flux in the central one-arcminute-square MUSE field. The calculation models a 350 pc gas sphere, adopts a 1% ionization fraction and evaluates fixed cored Burkert and cusped NFW dark-matter profiles separately. The limit assigns the whole allowed line flux to dark matter. It does not marginalize over gas or halo parameters.\n\nFor monochromatic, nonrotating primordial black holes (PBHs), the resulting 95% upper limit on the fraction of dark matter in PBHs falls below unity up to about **1.1 × 10¹⁷ g**. The line constrains smaller fractions at lower masses, particularly around 10¹⁵–10¹⁶ g. The shape reflects both the number of holes per unit halo mass and the changing ability of their Hawking products to excite or ionize hydrogen. For two-body particle decays to photons, the emitted photon energy is half the parent mass in natural units. Excitation therefore also probes narrow Lyman resonances below the 13.6 eV photon ionization threshold. A HARMONI scenario with ten Leo T-like dwarfs and fivefold better flux sensitivity reaching about 1.5 × 10¹⁷ g for all-PBH dark matter is a projection.\n\n##### History\n\nVaz and collaborators supplied the MUSE spectroscopy of Leo T. Previous analyses used this dwarf’s ionization and recombination light to constrain particle dark matter, and a subsequent axion calculation included atomic excitation. This paper applies both channels to continuous Hawking spectra as well as particle final states. The most competitive observable depends on mass. In the comparison in Figure 3, Galactic 511 keV positron limits overtake Hα around 7 × 10¹⁶ g and reach an all-PBH endpoint near 1.2 × 10¹⁷ g. A diffuse X-ray analysis reaches about 1.5 × 10¹⁷ g. Tan and Xia report an endpoint of about (2.5–3) × 10¹⁷ g with an active-galaxy double-power-law background, which Leane and Sundaresan say they could not reproduce from the published inputs. Leo T supplies an independent gas and halo systematic and improves subfraction sensitivity in part of the range. It does not set the highest all-PBH mass endpoint. [MUSE observations](https://arxiv.org/abs/2308.16263) · [Leo T ionization](https://arxiv.org/abs/2512.09019) · [Atomic excitation in the axion case](https://arxiv.org/abs/2611.23385) · [Diffuse X-ray comparison](https://arxiv.org/abs/2104.03145) · [Alternative X-ray background analysis](https://arxiv.org/abs/2404.17119)\n\n<!-- paper:arxiv-2612-22776 -->\n#### Towards a new probe of solar coronal fields via the daily cosmic-ray shadow\n\n**Dylan M. H. Leung, John F. Beacom, Jung-Tsung Li, Annika H. G. Peter.** ArXiv preprint. Submitted 14 December 2026 at 17:45:18 UTC. First announced 15 December 2026 in astro-ph.HE. [arXiv:2612.22776v1](https://arxiv.org/abs/2612.22776v1) · [Full text](https://arxiv.org/pdf/2612.22776v1)\n\nThe Sun blocks some charged cosmic rays, but magnetic deflection means that the missing arrival directions need not trace the optical disk. Leung and colleagues ask how much of the *shape* of the daily deficit records the low corona. They backtrace proton trajectories through idealized multipoles and magnetogram-based potential fields, with the latter becoming radial at a source surface of 2.5 solar radii. They compare the shadow accumulated at each propagation step with its final morphology. A fitted halfway point, mapped to the mean radius of the trajectories that form the final deficit, gives a characteristic formation radius for each energy and viewing direction.\n\nAcross the tested solar rotations, 1–100 TeV protons acquire their shadow morphology chiefly at characteristic radii of **1.05–1.35 solar radii from the solar center**. Higher-rigidity particles sample stronger fields closer to the surface. For 17.78 TeV during Carrington rotation 2145, the fitted 10–90% interval spans 1.08–1.31 solar radii with a midpoint near 1.11. This is a distribution of deflections along paths, with no sharp magnetic boundary. Tangential fields can focus trajectories on one side of the Sun and disperse them on the other. Different field strengths or orientations can nevertheless give similar deficits.\n\nDaily observations near 40 TeV have an angular response of about 0.5°. The simulations favor roughly 0.1° resolution for direct imaging of coronal structure. A response near 0.2° can preserve some information after deconvolution in an idealized test with a known point-spread function and negligible noise. Composition, limited event counts and departures from a current-free field make an actual inversion harder. The reported radii are simulation results.\n\n##### History\n\nThe Tibet air-shower array showed that the solar-cycle evolution of the roughly 10 TeV shadow discriminates between large-scale coronal field models. Its lower-energy measurements also connected changes in the deficit to coronal mass ejections. LHAASO subsequently detected daily motion of the shadow near 40 TeV and compared its displacement with the interplanetary magnetic field measured near Earth. Those tests primarily used the deficit’s depth or centroid. This study follows the development of the resolved pattern along particle paths, identifies a low-coronal radius range where its shape is set and quantifies the resolution needed to test that prediction. It supplies a way to compare future images to field extrapolations without assigning a unique magnetic field to a single observed shadow. [Tibet solar-cycle measurement](https://arxiv.org/abs/1306.3009) · [Tibet coronal-mass-ejection analysis](https://arxiv.org/abs/1806.03387) · [LHAASO daily shadow displacement](https://arxiv.org/abs/2410.09064)"
+  }
+}
