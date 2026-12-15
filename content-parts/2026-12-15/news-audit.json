@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-15",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-14T08:11:27+01:00",
+  "cutoff": "2026-12-15T08:22:22+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "14 December news part supplied the previous cutoff. Complete earlier part sets were checked against assembled reports. 11 December still has only the alerts part. No news from this edition is assigned to that gap. The six paper titles and six alert titles in the two 15 December sibling parts were compared at cf6917cd5c69438528d607f5f9448fc4008b0cce. No duplicate selected.",
+  "coverage_by_field": [
+    {
+      "field": "Particle physics, astronomy and missions",
+      "checked": [
+        "CERN and CMS official news and publication BPH-24-003",
+        "DESY news and Fermilab news searches",
+        "ESO release list, ESA Space Science and Hera mission material",
+        "NASA Science 14 December archive, ALMA and NRAO news, IceCube news",
+        "Nature Physics and Nature Astronomy"
+      ],
+      "links": [
+        "https://home.cern/news",
+        "https://cms.cern/news/",
+        "https://www.eso.org/public/news/",
+        "https://www.esa.int/Science_Exploration/Space_Science",
+        "https://science.nasa.gov/2026/12/14/",
+        "https://icecube.wisc.edu/news/"
+      ],
+      "notes": "CMS announcement date is distinct from preprint and collision dates. The Hera item predates this window. The Euclid quasar publicity overlaps prior coverage. The CERN cryomodule story has inconsistent index and event dating and was not selected."
+    },
+    {
+      "field": "Scientific community, awards, deaths and meetings",
+      "checked": [
+        "APS and CERN news, Fermilab and DESY institutional searches",
+        "CERN Indico searches and meeting notices, ICTP Ramanujan Prize and IMU news"
+      ],
+      "links": [
+        "https://www.aps.org/news",
+        "https://indico.cern.ch/",
+        "https://www.mathunion.org/organization/imu-news",
+        "https://2022.ictp.it/news/2026/12/2026-ramanujan-prize-ceremony-11-december"
+      ],
+      "notes": "ICTP ceremony was scheduled for 11 December. Full Indico index and Fermilab homepage access were incomplete. Searchable announcements were used as alternatives. No comprehensive death, award or conference roster is claimed."
+    },
+    {
+      "field": "Mathematics and AI-assisted science",
+      "checked": [
+        "Hexagon v1 and contributor disclosure",
+        "Targeted precursor and formalization repository, manifest, issue and revision history",
+        "AMS and IMU/ICTP news searches",
+        "Nature Machine Intelligence and prior accelerator experiment"
+      ],
+      "links": [
+        "https://hexagonmath.org/2612.01919v1",
+        "https://github.com/MatthewHT/Vaughts-conjecture/issues/1",
+        "https://doi.org/10.1038/s42256-026-01341-6",
+        "https://www.ams.org/news"
+      ],
+      "notes": "AMS news index was inaccessible. The formal proof’s unchanged dependency pin has a documented reproducibility problem. Human checking of the mathematical text remains incomplete."
+    },
+    {
+      "field": "Biology and genetics",
+      "checked": [
+        "Nature Genetics prenatal gonad study, cell-type analyses, sample details and mouse dataset comparisons"
+      ],
+      "links": [
+        "https://doi.org/10.1038/s41588-026-02866-7"
+      ],
+      "notes": "XXY observations are from one fetal testis. Cross-species expression and chromatin measurements do not measure clinical outcomes."
+    },
+    {
+      "field": "Chemistry",
+      "checked": [
+        "Nature Chemistry research index",
+        "Nature Communications full zeolite study, NMR site assignments and methane catalyst comparisons",
+        "Planetary atmospheric chemistry in the ALMA paper"
+      ],
+      "links": [
+        "https://www.nature.com/nchem/research-articles",
+        "https://doi.org/10.1038/s41467-026-80358-2",
+        "https://doi.org/10.3847/2041-8213/aec21c"
+      ],
+      "notes": "Laboratory catalytic selectivity depends on operating conditions, composition and framework."
+    },
+    {
+      "field": "Earth science and palaeontology",
+      "checked": [
+        "Communications Earth & Environment sediment transport field study",
+        "PNAS publisher metadata and abstract via Crossref",
+        "Johns Hopkins and its Newswise announcement"
+      ],
+      "links": [
+        "https://doi.org/10.1038/s43247-026-04259-4",
+        "https://doi.org/10.1073/pnas.2614965123",
+        "https://www.newswise.com/articles/scientists-discover-a-predatory-dinosaur"
+      ],
+      "notes": "PNAS full text and PDF gave HTTP 403. No detailed dinosaur phylogenetic sensitivity analysis verified."
+    },
+    {
+      "field": "Neuroscience",
+      "checked": [
+        "Nature Neuroscience research listings, publisher abstract and prior posted version record for Coordination of spike timing among the neurons of the cerebellum"
+      ],
+      "links": [
+        "https://www.nature.com/neuro/research-articles",
+        "https://doi.org/10.1038/s41593-026-02521-8",
+        "https://doi.org/10.64898/2025.12.03.692114"
+      ],
+      "notes": "The publisher restricted full-text access. Previous preprint metadata establishes a 2025 record, not full-text equivalence to the journal version."
+    },
+    {
+      "field": "Medicine",
+      "checked": [
+        "Nature Medicine full exa-cel sickle-cell and β-thalassemia trial reports",
+        "American Society of Hematology press program and selected meeting abstracts, including denecimig"
+      ],
+      "links": [
+        "https://doi.org/10.1038/s41591-026-04802-y",
+        "https://doi.org/10.1038/s41591-026-04801-z",
+        "https://www.hematology.org/meetings/annual-meeting"
+      ],
+      "notes": "CLIMB data cutoff is 8 June. The 15 December publications were retrievable by this cutoff. Later 15 December ASH late-breaking presentations lay beyond it. The exa-cel trials are distinct from earlier risto-cel coverage."
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "CMS resolves interference among three candidate all-charm tetraquarks",
+      "access_and_status": "Collaboration announcement, analysis portal, full author manuscript and previous measurements. Journal acceptance verified. No final journal publication date established.",
+      "sources": [
+        "https://cms.cern/news/cms-observes-a-new-family-of-exotic-particles-made-entirely-of-charm-quarks/",
+        "https://cms-results.web.cern.ch/cms-results/public-results/publications/BPH-24-003/",
+        "https://arxiv.org/abs/2602.02252",
+        "https://www.sciencedirect.com/science/article/pii/S2095927320305685",
+        "https://doi.org/10.1103/PhysRevLett.132.111901"
+      ]
+    },
+    {
+      "title": "ALMA identifies neutral methanimine in Titan’s atmosphere",
+      "access_and_status": "Full Astrophysical Journal Letters paper including observing log, spectra and profile comparison. Public preprint followed acceptance. December 20 is the issue date.",
+      "sources": [
+        "https://doi.org/10.3847/2041-8213/aec21c",
+        "https://arxiv.org/abs/2611.19063",
+        "https://public.nrao.edu/news/stepping-stone-to-amino-acids-discovered-on-titan/",
+        "https://www.sciencedirect.com/science/article/pii/S0019103507002709"
+      ]
+    },
+    {
+      "title": "A laser accelerator learns which electron spectra an experimenter prefers",
+      "access_and_status": "Full Nature Machine Intelligence text and author PDF, numerical beam comparisons, earlier APS paper and publication metadata.",
+      "sources": [
+        "https://doi.org/10.1038/s42256-026-01341-6",
+        "https://doi.org/10.1103/qvg7-ng8n"
+      ]
+    },
+    {
+      "title": "A proposed counterexample tests Vaught’s conjecture in first-order logic",
+      "access_and_status": "Read v1's construction, formulation and disclosure, and the original infinitary abstract. Read formalization README, pinned dependency manifest and external rebuild report. Preprint. The external rebuild used a different dependency revision. No local proof replay or completed independent mathematical review.",
+      "sources": [
+        "https://hexagonmath.org/2612.01919v1",
+        "https://arxiv.org/abs/2610.15217",
+        "https://github.com/MatthewHT/Vaughts-conjecture/tree/7caf260bfc27d6bbb0c4fdc7f3f4072913dc6357/lean",
+        "https://github.com/MatthewHT/Vaughts-conjecture/issues/1"
+      ]
+    },
+    {
+      "title": "Longer follow-up measures how often exa-cel met its sickle-cell and thalassemia endpoints",
+      "access_and_status": "Read both full peer-reviewed reports, including combined-study outcomes, post-endpoint crises, trial flow and parent-study adverse-event tables. Publisher date and pre-cutoff Crossref deposits checked. Outcomes apply to infused participants.",
+      "sources": [
+        "https://doi.org/10.1038/s41591-026-04802-y",
+        "https://doi.org/10.1038/s41591-026-04801-z"
+      ]
+    },
+    {
+      "title": "Sediment currents carry microplastics more than two kilometres down the Congo Canyon",
+      "access_and_status": "Full peer-reviewed text, flow and sediment tables, trap height and operational interval, modelling assumptions and limitations.",
+      "sources": [
+        "https://doi.org/10.1038/s43247-026-04259-4"
+      ]
+    },
+    {
+      "title": "A Mongolian dinosaur skeleton reveals a distinct route to shorter forelimbs",
+      "access_and_status": "Publisher-supplied abstract and online publication date recovered in Crossref. Institution announcement supplies discovery year. PNAS article and PDF returned HTTP 403. No full methods, tree sensitivity tests or supplement verified.",
+      "sources": [
+        "https://doi.org/10.1073/pnas.2614965123",
+        "https://hub.jhu.edu/2026/12/14/newly-identified-predatory-dinosaur/",
+        "https://www.newswise.com/articles/scientists-discover-a-predatory-dinosaur"
+      ]
+    },
+    {
+      "title": "Developing ovaries and testes show different patterns of regulatory evolution",
+      "access_and_status": "Full peer-reviewed article, results, comparative methods and prenatal XXY sample analysis. Molecular evolution refers to comparative proxies and regulatory changes, not a directly measured mutation rate.",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02866-7"
+      ]
+    },
+    {
+      "title": "Zeolite pore geometry steers the fate of methanol made from methane",
+      "access_and_status": "Full accepted article PDF, NMR site assignments and catalyst comparisons including the effect of silicon-to-aluminium ratio. Journal published the article in press.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80358-2"
+      ]
+    }
+  ],
+  "carried_forward": "Earlier unresolved items include the MeerKAT cluster per-scan log, Crato and Corral Bluffs fossil evidence, polymer full text, external LeanEval and Pisot checks and a discontinuation-inclusive TRIUMPH-5 analysis. The 11 December edition still lacks news and arxiv parts."
+}
