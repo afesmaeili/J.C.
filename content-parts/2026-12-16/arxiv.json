@@ -1,0 +1,627 @@
+{
+  "date": "2026-12-16",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-16T08:08:53+01:00",
+  "coverage": "The seven dated archive listings and all six astro-ph subdivisions were reconciled across abstract and compact views. All 294 unique new or cross-listed titles and abstracts received topic screening. Primary listings verified 287 first announcements in this batch. Eight selected papers were read in full.",
+  "topics": [
+    "Cosmic rays",
+    "Particle acceleration",
+    "Nuclear composition",
+    "Magnetic reconnection",
+    "Blazar polarization",
+    "Air showers",
+    "Radio detection",
+    "Astrophysical neutrinos",
+    "Core-collapse supernovae",
+    "Neutrino detection",
+    "Neutrino telescopes",
+    "Instrumentation",
+    "Neutrino oscillations",
+    "Mass ordering",
+    "Sterile neutrinos",
+    "Neutrino transport",
+    "Cosmology",
+    "Nucleosynthesis",
+    "Gravitational waves",
+    "Multimessenger astrophysics",
+    "Compact binaries"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-23772",
+      "arxiv": "2612.23772",
+      "title": "Charge-Dependent Cosmic-Ray Injection at the Knee: Constraints from LHAASO",
+      "authors": "Xu-Lin Dong, Pei-Pei Zhang, Qi-Ling Chen, Shu-Wang Cui, Yi-Qing Guo",
+      "primary_category": "astro-ph.HE",
+      "label": "Testing injection spectra with the cosmic-ray knee",
+      "teaser": "The all-particle flux hides a difference between two source prescriptions that the mean mass above 5 PeV can distinguish.",
+      "tags": [
+        "Cosmic rays",
+        "Particle acceleration",
+        "Nuclear composition"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-16",
+        "submission_utc": "2026-12-15T05:34:41Z",
+        "primary_category": "astro-ph.HE",
+        "first_announcement_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-16?abs=%54rue&",
+        "first_announcement_heading": "Catchup results for High Energy Astrophysical Phenomena on Wed, 16 Dec 2026",
+        "listing_sha256": "7843f3d0f3a551865365873ae5864773a38581ff3bee5dfadf218fcebcd92659",
+        "section": "New submissions",
+        "version": "v1",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.23772v1",
+          "sha256": "27d7035df1603bfa9886c20fb2a6e91bb7bcff6983c3c4783ad89b4e98732d3e",
+          "checked_at": "2026-12-16T08:00:06+01:00"
+        },
+        "submission_history": "[v1] Tue, 15 Dec 2026 05:34:41 UTC (90 KB)",
+        "current_record": {
+          "url": "https://arxiv.org/abs/2612.23772",
+          "sha256": "f08a6a1eedbee5336771731d7407bc436dace604b08afe2f197578ece8242d17",
+          "checked_at": "2026-12-16T08:00:09+01:00"
+        },
+        "publication_status": "ArXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.23772v1",
+          "checked_at": "2026-12-16T07:59:52+01:00",
+          "sha256": "b6c5a7f6a15eb2982d36544712ad7530fd09322a04e3ee610643bc88d5f4a521",
+          "access": "Full versioned PDF reviewed, including methods, results, figures and scientific appendices where present."
+        },
+        "historical_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2403.10010",
+            "checked_at": "2026-12-16T08:00:57+01:00",
+            "sha256": "725e2a7bb694c6760c9af265067d87f37e99cfbccaa4c0b063c902757c397074"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2505.14447",
+            "checked_at": "2026-12-16T08:01:00+01:00",
+            "sha256": "a6ab4bfdbbc8dd0c9ea32dd46edc1eb99d224fb1e14f4525359da342e8122aac"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2512.21676",
+            "checked_at": "2026-12-16T08:00:57+01:00",
+            "sha256": "d95858c9e9b815ca21749ae9ba8aa739496e7c33dcce02bfa1292735946539c3"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.22566",
+            "checked_at": "2026-12-16T08:00:58+01:00",
+            "sha256": "475df3cc4b819042af2ce348e3faf4622ce35c0fa26b995c1274851eb8da4d51"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-24930",
+      "arxiv": "2612.24930",
+      "title": "Probing Kink-Driven Nonthermal Emission in Jets Using 3D PIC Simulations",
+      "authors": "Mehrnoosh Rahbardar, Alexander Chen, Yajie Yuan",
+      "primary_category": "astro-ph.HE",
+      "label": "Kink-driven acceleration and blazar polarization",
+      "teaser": "Radiative cooling can produce a polarized X-ray flare around a current sheet while optical emission samples a larger part of the jet.",
+      "tags": [
+        "Particle acceleration",
+        "Magnetic reconnection",
+        "Blazar polarization"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-16",
+        "submission_utc": "2026-12-15T17:25:10Z",
+        "primary_category": "astro-ph.HE",
+        "first_announcement_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-16?abs=%54rue&",
+        "first_announcement_heading": "Catchup results for High Energy Astrophysical Phenomena on Wed, 16 Dec 2026",
+        "listing_sha256": "7843f3d0f3a551865365873ae5864773a38581ff3bee5dfadf218fcebcd92659",
+        "section": "New submissions",
+        "version": "v1",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.24930v1",
+          "sha256": "cb0f9f57ab3f8b48b391fea77debfecc8431bc3d943def7c35db0faebff2b1e0",
+          "checked_at": "2026-12-16T08:00:06+01:00"
+        },
+        "submission_history": "[v1] Tue, 15 Dec 2026 17:25:10 UTC (4,263 KB)",
+        "current_record": {
+          "url": "https://arxiv.org/abs/2612.24930",
+          "sha256": "cdaba9eab90bdfadb88cadb76c744f57cc814f82997662b2c8696baea304ad7d",
+          "checked_at": "2026-12-16T08:00:09+01:00"
+        },
+        "publication_status": "ArXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.24930v1",
+          "checked_at": "2026-12-16T07:59:53+01:00",
+          "sha256": "fffe00a9146be60b28794a423a49b6377edd2c1498c826a7ddca706a78469acb",
+          "access": "Full versioned PDF reviewed, including methods, results, figures and scientific appendices where present."
+        },
+        "historical_sources": [
+          {
+            "url": "https://arxiv.org/pdf/1910.13370",
+            "checked_at": "2026-12-16T08:01:40+01:00",
+            "sha256": "1dace94fdcdbaa6ff009684f16c6415570da8bbc2d9360029b389d2fccbb00ac"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2006.14976",
+            "checked_at": "2026-12-16T08:01:11+01:00",
+            "sha256": "d4092bb5db46ada5b8815f5644e2fb4db1e8b1d93aa9f8b0ecd4cdb332d41fc4"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2209.06227",
+            "checked_at": "2026-12-16T08:01:38+01:00",
+            "sha256": "d505fa34fbd4f625495c7637926f64d38f3102569254540a0a808207e1372162"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-24568",
+      "arxiv": "2612.24568",
+      "title": "Radio Reconstruction of Inclined Air Showers with Information Field Theory",
+      "authors": "Simon Strähnz, Tim Huege, Vincent Eberle, Torsten Enßlin, Philipp Frank, Anna Nelles, Karen Terveer",
+      "primary_category": "astro-ph.IM",
+      "label": "Radio reconstruction of inclined air showers",
+      "teaser": "A fit to antenna voltages separates energy, directional and composition sensitivity in a simulated sparse array.",
+      "tags": [
+        "Cosmic rays",
+        "Air showers",
+        "Radio detection"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-16",
+        "submission_utc": "2026-12-15T14:34:57Z",
+        "primary_category": "astro-ph.IM",
+        "first_announcement_url": "https://arxiv.org/catchup/astro-ph.IM/2026-12-16?abs=%54rue&",
+        "first_announcement_heading": "Catchup results for Instrumentation and Methods for Astrophysics on Wed, 16 Dec 2026",
+        "listing_sha256": "0a6750c9c0e364a1a06792464777cffdb2b5b3581576409b10a61229b15ee0f8",
+        "section": "New submissions",
+        "version": "v1",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.24568v1",
+          "sha256": "b9c625280ad668bb14bca41a276a69cafa2c07ed8e9e5f9bf400a6f7311772ba",
+          "checked_at": "2026-12-16T08:04:18+01:00"
+        },
+        "submission_history": "[v1] Tue, 15 Dec 2026 14:34:57 UTC (3,623 KB)",
+        "current_record": {
+          "url": "https://arxiv.org/abs/2612.24568",
+          "sha256": "5c32b346c13db96cb3c460abd122deb1f7cc6fd100783fcba5c0ca25ad36e717",
+          "checked_at": "2026-12-16T08:04:18+01:00"
+        },
+        "publication_status": "ArXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.24568v1",
+          "checked_at": "2026-12-16T08:04:18+01:00",
+          "sha256": "15fad3996b143761dfee0788d9a117479946abbc30b7870d2b2cef1d4fe7849d",
+          "access": "Full versioned PDF reviewed, including methods, results, figures and scientific appendices where present."
+        },
+        "historical_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2208.14258",
+            "checked_at": "2026-12-16T08:04:21+01:00",
+            "sha256": "7ce74be494ccbfc4aba93bdc33a20566f267b54445cb3c5b1c562b8169cbac7d"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2602.19864",
+            "checked_at": "2026-12-16T08:04:21+01:00",
+            "sha256": "e3bb1ac9fe0f72595731a2fc95c742fcb048ec6f20cb71b32e50a6f408b7a576"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-23154",
+      "arxiv": "2612.23154",
+      "title": "Why neutrino intensity interferometry does not work",
+      "authors": "Mauricio Bustamante",
+      "primary_category": "hep-th",
+      "label": "Pair statistics of supernova neutrinos",
+      "teaser": "The coherence time set by the ensemble energy spectrum changes the expected number of interfering pairs by many orders of magnitude.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Core-collapse supernovae",
+        "Neutrino detection"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-16",
+        "submission_utc": "2026-12-14T19:00:07Z",
+        "primary_category": "hep-th",
+        "first_announcement_url": "https://arxiv.org/catchup/hep-th/2026-12-16?abs=%54rue&",
+        "first_announcement_heading": "Catchup results for High Energy Physics - Theory on Wed, 16 Dec 2026",
+        "listing_sha256": "a632bb01b209d58ae42da4eec3bfdf2a0443996fc9a601e0a90a4a3029d1cc0c",
+        "section": "New submissions",
+        "version": "v1",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.23154v1",
+          "sha256": "aa4a762b832e64454d604c2c85273802d4169aa98764ba47970edbdc8ac8ab82",
+          "checked_at": "2026-12-16T08:00:05+01:00"
+        },
+        "submission_history": "[v1] Mon, 14 Dec 2026 19:00:07 UTC (1,548 KB)",
+        "current_record": {
+          "url": "https://arxiv.org/abs/2612.23154",
+          "sha256": "418df2c3a7a01d2877eee9f383d8f0a0f0ddfdec7f609c3668e57c0b7701b830",
+          "checked_at": "2026-12-16T08:00:09+01:00"
+        },
+        "publication_status": "ArXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.23154v1",
+          "checked_at": "2026-12-16T07:59:53+01:00",
+          "sha256": "3f7480854e7d39bdf9132a0dddfd0de6c6e995e546673488f5614f76eafdbef6",
+          "access": "Full versioned PDF reviewed, including methods, results, figures and scientific appendices where present."
+        },
+        "historical_sources": [
+          {
+            "url": "https://arxiv.org/pdf/1704.00010",
+            "checked_at": "2026-12-16T08:00:57+01:00",
+            "sha256": "e9b7e2a28b70beb8bb138baf397058fb8ed5bcadb964977ab9029f08f5e0b385"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1807.00510",
+            "checked_at": "2026-12-16T08:01:02+01:00",
+            "sha256": "47af7e494581fbee900e9ba742e9cf1a5dcbac3cdd7951d65705ca564f3e4a4d"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1512.09068",
+            "checked_at": "2026-12-16T08:01:38+01:00",
+            "sha256": "995ed3f7d1c09eab57a00516545d9f37cf43ed7ec1c614e74bb6fbbcfe18ba37"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-24327",
+      "arxiv": "2612.24327",
+      "title": "Relative position calibration of the KM3NeT detectors with acoustic data",
+      "authors": "O. Adriani et al. (KM3NeT Collaboration)",
+      "primary_category": "astro-ph.IM",
+      "label": "Following underwater neutrino-detector geometry",
+      "teaser": "Acoustic tracking resolves line motion and stretching in partial configurations of both KM3NeT detectors.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Neutrino telescopes",
+        "Instrumentation"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-16",
+        "submission_utc": "2026-12-15T12:05:50Z",
+        "primary_category": "astro-ph.IM",
+        "first_announcement_url": "https://arxiv.org/catchup/astro-ph.IM/2026-12-16?abs=%54rue&",
+        "first_announcement_heading": "Catchup results for Instrumentation and Methods for Astrophysics on Wed, 16 Dec 2026",
+        "listing_sha256": "0a6750c9c0e364a1a06792464777cffdb2b5b3581576409b10a61229b15ee0f8",
+        "section": "New submissions",
+        "version": "v1",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.24327v1",
+          "sha256": "9c498b7b913b96afc3b7173cf26e62e48c3c1a912851c75c5b11f9609e31e72e",
+          "checked_at": "2026-12-16T08:00:10+01:00"
+        },
+        "submission_history": "[v1] Tue, 15 Dec 2026 12:05:50 UTC (3,497 KB)",
+        "current_record": {
+          "url": "https://arxiv.org/abs/2612.24327",
+          "sha256": "2b347fdc4f9eb2f8b3ea2aa37fc53ed2d285e91e481122967cd0624f1144c642",
+          "checked_at": "2026-12-16T08:00:18+01:00"
+        },
+        "publication_status": "ArXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.24327v1",
+          "checked_at": "2026-12-16T08:00:01+01:00",
+          "sha256": "d5a68d3b0d539eb9dd4c3b2d4274d12a92b128a823c1db3cd44d431a05a4adbf",
+          "access": "Full versioned PDF reviewed, including methods, results, figures and scientific appendices where present."
+        },
+        "historical_sources": [
+          {
+            "url": "https://arxiv.org/pdf/1202.3894",
+            "checked_at": "2026-12-16T08:01:03+01:00",
+            "sha256": "2933da426b0a51cd5d9c32e4d3914a620760285013b2b71571dd7486e092696a"
+          },
+          {
+            "url": "https://pos.sissa.it/301/1031/pdf",
+            "checked_at": "2026-12-16T08:01:40+01:00",
+            "sha256": "60b03a00d28e00a31e6f3a5d9f36c19eb47c51652b38d88c362d4f89022501e3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-23152",
+      "arxiv": "2612.23152",
+      "title": "Impact of light sterile neutrinos in JUNO and the mass ordering determination",
+      "authors": "M. C. Gonzalez-Garcia, Michele Maltoni, João Paulo Pinheiro, Murilo Tibana",
+      "primary_category": "hep-ph",
+      "label": "Light sterile mixing and the JUNO ordering hint",
+      "teaser": "A fourth oscillation frequency weakens the joint reactor and accelerator preference for normal mass ordering.",
+      "tags": [
+        "Neutrino oscillations",
+        "Mass ordering",
+        "Sterile neutrinos"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-16",
+        "submission_utc": "2026-12-14T19:00:06Z",
+        "primary_category": "hep-ph",
+        "first_announcement_url": "https://arxiv.org/catchup/hep-ph/2026-12-16?abs=%54rue&",
+        "first_announcement_heading": "Catchup results for High Energy Physics - Phenomenology on Wed, 16 Dec 2026",
+        "listing_sha256": "023f7bae8be59083823251a18471ed3bd1a2588d64b29ae0a6234b68e2e264eb",
+        "section": "New submissions",
+        "version": "v1",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.23152v1",
+          "sha256": "a8ca737fcf81eb2eacf30d1e1a6051273fee5171f6790d5f229e096f41686f54",
+          "checked_at": "2026-12-16T08:00:05+01:00"
+        },
+        "submission_history": "[v1] Mon, 14 Dec 2026 19:00:06 UTC (1,296 KB)",
+        "current_record": {
+          "url": "https://arxiv.org/abs/2612.23152",
+          "sha256": "a4e92c3ef6c68435bbdfc233c5bd3a59a97f3939761124d924208462b852de20",
+          "checked_at": "2026-12-16T08:00:18+01:00"
+        },
+        "publication_status": "Preprint submitted to Physics Letters B.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.23152v1",
+          "checked_at": "2026-12-16T07:59:52+01:00",
+          "sha256": "8286eecbddff611e365af4c72f36a1d202b1623d131381cf0af8dc0e4bb44598",
+          "access": "Full versioned PDF reviewed, including methods, results, figures and scientific appendices where present."
+        },
+        "historical_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2609.37895",
+            "checked_at": "2026-12-16T08:01:02+01:00",
+            "sha256": "c28b456f608e2f439c31f02b2822a7779292a5aab6dea0fe8890d2794ae38c6d"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1405.6540",
+            "checked_at": "2026-12-16T08:01:02+01:00",
+            "sha256": "76f46a91f29cedcbb62fa3c7c69fcbab64ce9c1982e81eff0a3dab3f143a8086"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2603.17181",
+            "checked_at": "2026-12-16T08:01:02+01:00",
+            "sha256": "b1c10831d0ffec89f3af5309ce46dc814958e13fb3daf45a1a6df3e388b4c6c3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-23136",
+      "arxiv": "2612.23136",
+      "title": "Neutrino self-refraction erases flavor imbalances before big bang nucleosynthesis",
+      "authors": "Maksym Ovchynnikov",
+      "primary_category": "hep-ph",
+      "label": "Flavor exchange before nucleosynthesis",
+      "teaser": "Angular instabilities restrict how a nonthermal neutrino population can change light-element yields.",
+      "tags": [
+        "Neutrino transport",
+        "Cosmology",
+        "Nucleosynthesis"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-16",
+        "submission_utc": "2026-12-14T19:00:02Z",
+        "primary_category": "hep-ph",
+        "first_announcement_url": "https://arxiv.org/catchup/hep-ph/2026-12-16?abs=%54rue&",
+        "first_announcement_heading": "Catchup results for High Energy Physics - Phenomenology on Wed, 16 Dec 2026",
+        "listing_sha256": "023f7bae8be59083823251a18471ed3bd1a2588d64b29ae0a6234b68e2e264eb",
+        "section": "New submissions",
+        "version": "v1",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.23136v1",
+          "sha256": "e5a2ad9b5eb27046797f1bb669d13abd5f915b843509080e9bf13f4f3e0dab17",
+          "checked_at": "2026-12-16T08:00:06+01:00"
+        },
+        "submission_history": "[v1] Mon, 14 Dec 2026 19:00:02 UTC (1,256 KB)",
+        "current_record": {
+          "url": "https://arxiv.org/abs/2612.23136",
+          "sha256": "182c56cd082adf9b7db94d405d554e2bec8e3a31934695ce18638b5302b839cf",
+          "checked_at": "2026-12-16T08:00:18+01:00"
+        },
+        "publication_status": "ArXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.23136v1",
+          "checked_at": "2026-12-16T07:59:52+01:00",
+          "sha256": "3abaa4e12a67e43103587de6e79c9e56b63b6c9f22d522af893deb10abb814f8",
+          "access": "Full versioned PDF reviewed, including methods, results, figures and scientific appendices where present."
+        },
+        "historical_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2012.03948",
+            "checked_at": "2026-12-16T08:01:09+01:00",
+            "sha256": "56cfd15a0343e84c63d2a3bfb8d920217d72461f67d971cf7bcfc1b5b92cc907"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2610.36062",
+            "checked_at": "2026-12-16T08:01:09+01:00",
+            "sha256": "6c61de39a7f7c496f15f3ff481741d0d1aa2078b69703c400242bf99329b2ae7"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2402.10264",
+            "checked_at": "2026-12-16T08:03:07+01:00",
+            "sha256": "e78363d0f06090f146eae97a50a52b5e66a413cfede887d92fd562a650a72b4a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-23563",
+      "arxiv": "2612.23563",
+      "title": "GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run",
+      "authors": "LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration and additional authors",
+      "primary_category": "gr-qc",
+      "label": "Completing the fourth observing run",
+      "teaser": "The offline compact-binary catalog adds 100 candidates and distinguishes high-significance mergers from a possible matter-bearing system.",
+      "tags": [
+        "Gravitational waves",
+        "Multimessenger astrophysics",
+        "Compact binaries"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-16",
+        "submission_utc": "2026-12-15T01:54:18Z",
+        "primary_category": "gr-qc",
+        "first_announcement_url": "https://arxiv.org/catchup/gr-qc/2026-12-16?abs=%54rue&",
+        "first_announcement_heading": "Catchup results for General Relativity and Quantum Cosmology on Wed, 16 Dec 2026",
+        "listing_sha256": "2adb7a9aefec1910df8dd0152350e834cc2a809f06df08bc3f955222c2d3d264",
+        "section": "New submissions",
+        "version": "v1",
+        "version_record": {
+          "url": "https://arxiv.org/abs/2612.23563v1",
+          "sha256": "f8bcdfab010653c46185dc0e96ae09ae1fd0a9b1856158df72d2bbcb887963ff",
+          "checked_at": "2026-12-16T08:00:09+01:00"
+        },
+        "submission_history": "[v1] Tue, 15 Dec 2026 01:54:18 UTC (10,622 KB)",
+        "current_record": {
+          "url": "https://arxiv.org/abs/2612.23563",
+          "sha256": "6caf1d49da14e493feae30343eb1497688da165c69cd0eef1a9ea0754f845d9d",
+          "checked_at": "2026-12-16T08:00:18+01:00"
+        },
+        "publication_status": "ArXiv preprint.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.23563v1",
+          "checked_at": "2026-12-16T08:00:01+01:00",
+          "sha256": "3fc2b24c0a90b275cc96aad196b27c4efceead539fe9b3ec69e4be27bbf9b83d",
+          "access": "Full versioned PDF reviewed, including methods, results, figures and scientific appendices where present."
+        },
+        "historical_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2605.27225",
+            "checked_at": "2026-12-16T08:01:09+01:00",
+            "sha256": "cc625fa9fd29c997db76095613438a33e88b02627021c290d638b65c3500badd"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1710.05832",
+            "checked_at": "2026-12-16T08:01:38+01:00",
+            "sha256": "0fcadae9d35e72c6c903ce6466e105e6ea84358397384a88471080acfbd2d024"
+          }
+        ]
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-16",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 119,
+      "hep-ph": 49,
+      "hep-ex": 10,
+      "hep-th": 49,
+      "gr-qc": 33,
+      "nucl-ex": 2,
+      "nucl-th": 5
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 16,
+      "astro-ph.CO": 23,
+      "astro-ph.EP": 17,
+      "astro-ph.GA": 36,
+      "astro-ph.IM": 14,
+      "astro-ph.SR": 13
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-th/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-16?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-16?abs=%54rue&"
+    ],
+    "verified_at": "2026-12-16T07:59:02+01:00",
+    "source_audit": {
+      "screening_audit": "content-parts/2026-12-16/arxiv-screening.json",
+      "cutoff": "2026-12-16T08:08:53+01:00",
+      "listing_date_utc": "2026-12-16",
+      "metrics": {
+        "unique_listing_ids": 421,
+        "new_in_tracked_primaries": 267,
+        "cross_only_unique": 27,
+        "prior_first_announcements": 7,
+        "same_day_external_primary": 20,
+        "replacement_only": 127,
+        "screened": 294,
+        "eligible_unique": 287,
+        "selected": 8,
+        "full_text_read": 8,
+        "unresolved_high_priority": 0,
+        "independent_highlighted_results": 8,
+        "excluded_by_numerical_cap": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 2,
+          "astro-ph.IM": 2,
+          "hep-th": 1,
+          "hep-ph": 2,
+          "gr-qc": 1
+        }
+      },
+      "coverage": "The seven dated archive listings and all six astro-ph subdivisions were reconciled across abstract and compact views. All 294 unique new or cross-listed titles and abstracts received topic screening. Primary listings verified 287 first announcements in this batch. Eight selected papers were read in full.",
+      "scope": "First announcements in the 16 December UTC batch. All tracked new and cross-list entries were checked for eligibility and deduplicated by arXiv identifier.",
+      "coverage_gaps": [
+        "The daily February primary page for 2602.11809 was outside the catchup lookback. The February 2026 astro-ph.HE archive and the version history verify an earlier announcement. Its exact original listing day was not recovered.",
+        "The GWTC-6.0 population companion’s listing abstract is explicitly truncated by the authors. Its full PDF was retrieved for comparative screening."
+      ],
+      "correlations": "The population and standard-siren companions reuse events from GWTC-6.0. Only the observational catalog is highlighted. The air-shower reconstruction benchmark uses Auger-like simulations; it is independent of the LHAASO composition analysis.",
+      "revision_provenance": {
+        "action": "Initial 16 December arXiv part, all selected versions v1.",
+        "reviewed_archive_head": "09cc7fe472c56b127393b465e03a84c7975cfb3a",
+        "retrospective_additions": [],
+        "earlier_incomplete_parts": {
+          "2026-12-11": [
+            "arxiv",
+            "news"
+          ]
+        }
+      }
+    }
+  },
+  "source_audit": {
+    "screening_audit": "content-parts/2026-12-16/arxiv-screening.json",
+    "cutoff": "2026-12-16T08:08:53+01:00",
+    "listing_date_utc": "2026-12-16",
+    "metrics": {
+      "unique_listing_ids": 421,
+      "new_in_tracked_primaries": 267,
+      "cross_only_unique": 27,
+      "prior_first_announcements": 7,
+      "same_day_external_primary": 20,
+      "replacement_only": 127,
+      "screened": 294,
+      "eligible_unique": 287,
+      "selected": 8,
+      "full_text_read": 8,
+      "unresolved_high_priority": 0,
+      "independent_highlighted_results": 8,
+      "excluded_by_numerical_cap": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 2,
+        "astro-ph.IM": 2,
+        "hep-th": 1,
+        "hep-ph": 2,
+        "gr-qc": 1
+      }
+    },
+    "coverage": "The seven dated archive listings and all six astro-ph subdivisions were reconciled across abstract and compact views. All 294 unique new or cross-listed titles and abstracts received topic screening. Primary listings verified 287 first announcements in this batch. Eight selected papers were read in full.",
+    "scope": "First announcements in the 16 December UTC batch. All tracked new and cross-list entries were checked for eligibility and deduplicated by arXiv identifier.",
+    "coverage_gaps": [
+      "The daily February primary page for 2602.11809 was outside the catchup lookback. The February 2026 astro-ph.HE archive and the version history verify an earlier announcement. Its exact original listing day was not recovered.",
+      "The GWTC-6.0 population companion’s listing abstract is explicitly truncated by the authors. Its full PDF was retrieved for comparative screening."
+    ],
+    "correlations": "The population and standard-siren companions reuse events from GWTC-6.0. Only the observational catalog is highlighted. The air-shower reconstruction benchmark uses Auger-like simulations; it is independent of the LHAASO composition analysis.",
+    "revision_provenance": {
+      "action": "Initial 16 December arXiv part, all selected versions v1.",
+      "reviewed_archive_head": "09cc7fe472c56b127393b465e03a84c7975cfb3a",
+      "retrospective_additions": [],
+      "earlier_incomplete_parts": {
+        "2026-12-11": [
+          "arxiv",
+          "news"
+        ]
+      }
+    }
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-23772 -->\n#### Charge-Dependent Cosmic-Ray Injection at the Knee: Constraints from LHAASO\n\n**Xu-Lin Dong, Pei-Pei Zhang, Qi-Ling Chen, Shu-Wang Cui, Yi-Qing Guo.** ArXiv preprint. Submitted 15 December 2026 at 05:34:41 UTC. First announced 16 December 2026 in astro-ph.HE. [arXiv:2612.23772v1](https://arxiv.org/abs/2612.23772v1) · [Full text](https://arxiv.org/pdf/2612.23772v1)\n\nThe all-particle flux near the cosmic-ray knee can hide quite different mixtures of nuclei. Dong and colleagues test whether carbon through iron can share one source spectral index or whether progressively heavier nuclei require softer injection. They first constrain spatially varying Galactic diffusion and a lower-energy source population with AMS-02 and DAMPE elemental spectra and boron/carbon. LHAASO proton and helium data anchor a second source population. For this component the authors fit either one free heavy-element index or a slope *k* in γ(Z) = γ(He) + *k*(Z − 2). The LHAASO all-particle spectrum from 0.3 to 30 PeV sets the remaining index parameter. The measured mean logarithmic mass, ⟨ln A⟩, is withheld from the fit.\n\nAcross QGSJET-II-04, EPOS-LHC and SIBYLL 2.3d shower reconstructions, the two fits to the all-particle flux differ by only 0.8–2.6 in χ². Composition separates them above about 5 PeV. Increasing the injection index with charge reduces the predicted heavy flux and lowers the withheld ⟨ln A⟩ χ² by 83–128 for 20 degrees of freedom. Even the better prediction gives χ² per degree of freedom of 3.6–4.3. Forcing all heavy nuclei to follow *helium itself* costs at least 87 in all-particle χ², whereas a single *free* heavy index describes the flux well. Those are different tests.\n\nThe inferred dimensionless slope per unit charge is (2.7 ± 0.1 ± 0.2) × 10⁻³. The statistical errors in each shower model use Δχ² = 1 with other parameters fixed. The second error samples only the spread among the three hadronic models. Diffusion, source population and normalization uncertainties are not marginalized. A direct discriminator is the iron flux at 1.36 PeV per nucleon, where the prescriptions differ by 30–35%. This extrapolation tests a source interpretation of air-shower data rather than measuring an individual accelerator’s injection spectrum.\n\n##### History\n\nLHAASO’s KM2A measurement located the all-particle knee at 3.67 ± 0.05 (statistical) ± 0.15 (systematic) PeV and measured a change in mean mass using the muon and electromagnetic shower components. Its later proton measurement separated one element over 0.15–12 PeV. At lower energies, Dong and collaborators had already inferred slopes increasing with charge from direct elemental data, with *k* = (4.6 ± 0.9) × 10⁻³ for AMS-02 and (2.8 ± 0.5) × 10⁻³ for DAMPE. The new result extends that comparison into the knee using a held-out composition observable. A separate B/C-constrained study by Yadav and Thoudam illustrates the remaining ambiguity. A local, burst-like source can change primary spectra at TeV energies. Agreement of the two inferred slopes across energies therefore supports a charge trend within the specified transport model while leaving the source population open. [KM2A spectrum and composition](https://arxiv.org/abs/2403.10010) · [LHAASO proton spectrum](https://arxiv.org/abs/2505.14447) · [Earlier injection-index analysis](https://arxiv.org/abs/2512.21676) · [Alternative local-source interpretation](https://arxiv.org/abs/2612.22566)\n\n<!-- paper:arxiv-2612-24930 -->\n#### Probing Kink-Driven Nonthermal Emission in Jets Using 3D PIC Simulations\n\n**Mehrnoosh Rahbardar, Alexander Chen, Yajie Yuan.** ArXiv preprint. Submitted 15 December 2026 at 17:25:10 UTC. First announced 16 December 2026 in astro-ph.HE. [arXiv:2612.24930v1](https://arxiv.org/abs/2612.24930v1) · [Full text](https://arxiv.org/pdf/2612.24930v1)\n\nHigher X-ray than optical polarization in a blazar flare is often taken as evidence for energetic electrons confined close to a shock. Rahbardar, Chen and Yuan test another route. They follow a kink instability in a magnetically dominated electron–positron jet with three-dimensional particle-in-cell simulations, switching synchrotron losses on and off at fixed initial conditions. The force-free column has decreasing magnetic pitch, central magnetization 111 and a core radius of about 20 plasma skin depths. They sum the synchrotron Stokes parameters from the simulated particle trajectories and fields for observers at different angles to a jet moving with bulk Lorentz factor 10.\n\nThe kink grows at 0.19 c per core radius and dissipates about 35% of the magnetic energy in either run. Cooling instead changes *where* the radiation is produced. Energetic particles emit their X-rays near the current sheets before they can fill the jet. Optical emission samples a larger volume with fields pointing in different directions. In the cooled run viewed at approximately one inverse bulk Lorentz factor, the 1.82–8.18 keV polarization near the flare peak is 10–15%, about four to six times the 1.44–3.05 eV optical polarization. The corresponding position angles differ by roughly 50°. Without cooling the polarization ratio reaches only about two. A nearly axial view largely cancels the polarization.\n\nThe limited range of particle energies matters. The cooled particles reach Lorentz factors of order 16 in the simulation. The authors rescale radiation losses to approximate the ratio of cooling to dynamical time for blazar electrons at Lorentz factors of order 10⁵–10⁶. The initial thermal population still contributes to the simulated optical band. The single periodic column produces one flare and cannot establish how common such episodes are, or whether the polarization angles of any particular source are reproduced.\n\n##### History\n\nDavelaar and colleagues had already demonstrated particle acceleration at kink-generated current sheets in kinetic jet simulations. Bodo and colleagues used relativistic magnetohydrodynamics and prescribed emitting particles to predict polarization from a kink, finding similar time-averaged intrinsic optical and X-ray polarization in their setup. IXPE and contemporaneous optical data from Markarian 501 subsequently showed stronger polarization in X-rays, with the position angles approximately aligned with the jet, motivating a stratified shock interpretation. The new calculation couples particle acceleration and radiative cooling within the same kinetic model and reproduces the polarization *ratio* during a flare. Its substantial offset in polarization angle provides an observational way to distinguish geometries that give similar ratios. [Kinetic kink acceleration](https://arxiv.org/abs/1910.13370) · [Earlier kink polarimetry](https://arxiv.org/abs/2006.14976) · [Markarian 501 observations](https://arxiv.org/abs/2209.06227)\n\n<!-- paper:arxiv-2612-24568 -->\n#### Radio Reconstruction of Inclined Air Showers with Information Field Theory\n\n**Simon Strähnz, Tim Huege, Vincent Eberle, Torsten Enßlin, Philipp Frank, Anna Nelles, Karen Terveer.** ArXiv preprint. Submitted 15 December 2026 at 14:34:57 UTC. First announced 16 December 2026 in astro-ph.IM. [arXiv:2612.24568v1](https://arxiv.org/abs/2612.24568v1) · [Full text](https://arxiv.org/pdf/2612.24568v1)\n\nSträhnz and colleagues infer the direction, radio electric field and electromagnetic energy of an inclined air shower jointly from antenna voltage traces. Their forward model combines geomagnetic and charge-excess emission, the wavefront, antenna response and additive noise. Gaussian processes allow the field to depart from the parametric signal shape, and narrowband transmitters enter the likelihood explicitly. Metric Gaussian variational inference approximates the joint posterior. An external reconstruction supplies a starting geometry, modeled with a 0.5° directional uncertainty, 150 m core-position smearing and 10% energy resolution.\n\nThe performance sample begins with 7,972 CoREAS simulations above 3.16 × 10¹⁸ eV for an Auger-like sparse array. Measured noise traces are superimposed on the simulated signals. Only 4,967 showers illuminate at least five usable antennas, 3,135 fits finish, and 2,893 survive the plausibility and fit-quality cuts. On this last sample the electromagnetic-energy resolution is about 6%. The fitted central widths for zenith and azimuth are each 0.05°, compared with 0.08° for a timing-based comparison on the simulations. The angular-error tails are appreciable. Empirical bias-corrected 95% intervals are 0.26° in zenith and 0.29° in azimuth. Memory failures and the event cuts are material when interpreting those resolutions.\n\nGeometric distance to shower maximum has an 8% resolution and about a 5% upward bias. Its conversion to atmospheric depth gives a resolution of only about 90 g cm⁻² even with the simulation atmosphere known. The tight direction and energy resolutions therefore imply much less about event-by-event nuclear mass. Validation on observed showers must also address antenna-to-antenna response differences and the tails of the reconstruction errors.\n\n##### History\n\nSchlüter and Huege established that the geomagnetic footprint of an inclined shower becomes approximately rotationally symmetric after accounting for geometry and the charge-excess contribution. Their lateral-distribution fit already yielded electromagnetic energies with a resolution of a few percent in simulations. Terveer and colleagues subsequently used information field theory for a denser LOFAR geometry and reported about 25 g cm⁻² in shower-maximum depth and 12% in *radiation* energy on simulations. Those energy definitions, inclinations and antenna layouts differ. The present method’s contribution is the joint reconstruction of field, energy and direction on a sparse inclined-shower array in measured noise. Its same-sample timing comparison is more informative about directional gains than a comparison across the two arrays. [Inclined-shower footprint reconstruction](https://arxiv.org/abs/2208.14258) · [Bayesian reconstruction for LOFAR](https://arxiv.org/abs/2602.19864)\n\n<!-- paper:arxiv-2612-23154 -->\n#### Why neutrino intensity interferometry does not work\n\n**Mauricio Bustamante.** ArXiv preprint. Submitted 14 December 2026 at 19:00:07 UTC. First announced 16 December 2026 in hep-th. [arXiv:2612.23154v1](https://arxiv.org/abs/2612.23154v1) · [Full text](https://arxiv.org/pdf/2612.23154v1)\n\nCould the deficit of nearly coincident identical neutrinos reveal the radius of a proto-neutron star? Bustamante calculates the exchange term in the two-particle detection probability, integrates it over the source, detected energy spectrum and detector volume, and evaluates the number of observable interfering pairs. For incoherent emission, the effective time window follows from the detected spectral bandwidth, approximately Planck’s constant divided by the effective energy width. The transverse coherence area is set by the wavelength and the angular size of the source. The occupation of one fermion state cannot exceed unity, and only a minute fraction of the particles crossing a neutrino detector interact.\n\nFor supernova spectra tens of MeV wide the coherence time is of order 10⁻²² s. Inverse beta decay in Hyper-Kamiokande from a collapse at 10 kpc gives about **10⁻¹³ interfering pairs** over the burst, tested with emission models for 11, 15 and 18 solar-mass progenitors. This is an expected pair count, not the expected number of detected single neutrinos. Even at 0.2 kpc the expectation stays below 10⁻⁸ pairs because the transverse coherence area eventually becomes smaller than the detector. For an IceCube source with the event rate of NGC 1068 in the analyzed TeV band, even perfect transverse coherence gives only about 10⁻³² pairs in the sample. With 1 ns timing and 2 MeV energy resolution the benchmark supernova measurement would need roughly 2 × 10¹² interfering pairs for signal-to-noise one.\n\nThese are feasibility estimates for known sources and detection channels. They preserve ordinary flavor oscillations and the exchange correlation of an indistinguishable pair. Free propagation can stretch an individual wave packet while correlating its energy with its arrival time, leaving the detectable two-particle coherence volume unchanged. Narrow energy cuts lengthen the coherence time at the cost of events.\n\n##### History\n\nWright and Kneller proposed measuring a proto-neutron-star radius using differing path lengths for identical detected neutrinos. Their 2017 benchmark effectively counted pairs within a spread wave packet’s arrival duration and gave about 10⁴ pairs. Their subsequent calculation already recognized a severe timing requirement of order 10⁻²¹ s for a specified initial packet size. Independent wave-packet calculations by Kersten and Smirnov show that individual supernova-neutrino packets can spread to macroscopic lengths. The new result identifies the missing distinction between packet duration and the coherence time of an ensemble emitted at random times. Applying the spectral coherence integral reduces the comparable Hyper-Kamiokande estimate by about 17 orders of magnitude, even before a practical instrument must resolve a deficit against accidental pairs. [Original proposal](https://arxiv.org/abs/1704.00010) · [Timing feasibility calculation](https://arxiv.org/abs/1807.00510) · [Supernova wave-packet propagation](https://arxiv.org/abs/1512.09068)\n\n<!-- paper:arxiv-2612-24327 -->\n#### Relative position calibration of the KM3NeT detectors with acoustic data\n\n**O. Adriani et al. (KM3NeT Collaboration).** ArXiv preprint. Submitted 15 December 2026 at 12:05:50 UTC. First announced 16 December 2026 in astro-ph.IM. [arXiv:2612.24327v1](https://arxiv.org/abs/2612.24327v1) · [Full text](https://arxiv.org/pdf/2612.24327v1)\n\nSea currents move the optical modules of a deep-sea neutrino telescope. A fixed detector geometry would assign Cherenkov photons incorrect path lengths and hence incorrect timing residuals in a track fit. KM3NeT measures acoustic travel times between emitters and receivers and fits them to a mechanical model of each flexible detection line. The fit accounts for sound speed varying with depth, unknown emission times for autonomous beacons, and line tilt and stretching. Static fits locate the detector infrastructure; dynamic fits every ten minutes track its movement. Interpolation gives the geometry at the time of each physics event.\n\nThe 24-line ORCA configuration provided 249 days of data between 5 March and 12 December 2025. The 21-line ARCA configuration provided 308 days between 22 September 2022 and 11 September 2023. Gaussian cores of the fitted acoustic arrival-time residuals have widths of 34.0 μs in ORCA and 49.5 μs in ARCA, equivalent to path-length scatter of 5.1 and 7.4 cm. The fitted ARCA lines deployed in September 2022 stretched by about 0.12%, nearly a metre along a line. Tracking that slow change is consequential even when adjacent ten-minute fits differ little.\n\nThe collaboration finds that relative positioning satisfies the 20 cm requirement for nanosecond-scale photon timing. A path-length residual is a projection involving an emitter, a receiver and the sound-speed model. It is not a direct measurement of the three-dimensional error on each module. Known reference positions are needed to fix the absolute orientation, and the final pointing of a reconstructed neutrino also depends on optical timing and track reconstruction. This study measures calibration performance in the stated partial arrays.\n\n##### History\n\nANTARES had already combined acoustic triangulation with tilt and heading measurements and a mechanical line fit to locate its optical modules to better than 10 cm. Early KM3NeT commissioning work demonstrated acoustic reception in an incomplete ARCA positioning network, including arrival-time accuracy better than 50 μs in the tested setup. A receiver’s timing precision alone leaves open how well a changing network can be reconstructed over months. The present paper tests the end-to-end relative geometry at both sites, resolves long-term rope stretching, and measures the residuals and line motion used to set the calibration cadence. The ANTARES module-position accuracy and the KM3NeT path residuals characterize different quantities. [ANTARES positioning system](https://arxiv.org/abs/1202.3894) · [KM3NeT acoustic commissioning](https://pos.sissa.it/301/1031/pdf)\n\n<!-- paper:arxiv-2612-23152 -->\n#### Impact of light sterile neutrinos in JUNO and the mass ordering determination\n\n**M. C. Gonzalez-Garcia, Michele Maltoni, João Paulo Pinheiro, Murilo Tibana.** Preprint submitted to Physics Letters B. Submitted 14 December 2026 at 19:00:06 UTC. First announced 16 December 2026 in hep-ph. [arXiv:2612.23152v1](https://arxiv.org/abs/2612.23152v1) · [Full text](https://arxiv.org/pdf/2612.23152v1)\n\nReactor electron-antineutrino disappearance measures oscillation frequencies and their amplitudes. An additional light state can reproduce a measured frequency by exchanging the roles of mass eigenstates, leaving similar spectra with different interpretations. Gonzalez-Garcia and colleagues fit the 207.2-day JUNO spectrum in a four-neutrino model, first allowing the electron-sector angles and mass splittings to vary together, including both signs of Δm²₄₁. Daya Bay sharpens the fast oscillation frequency but cannot by itself label all four states. This matters when comparing that frequency, near a few × 10⁻³ eV², with the one measured in accelerator muon-neutrino disappearance.\n\nTo define the active ordering the authors choose a state with no muon or tau content, implemented as θ₂₄ = θ₃₄ = 0. They add the Borexino pp-neutrino rate with the solar luminosity constraint and a solar-matter prior fixing the electron-content ordering of the solar pair. They then combine the reactor likelihood with the long-baseline muon-disappearance information from NuFIT 6.1. Figure 4 profiles the ordering statistic over the remaining oscillation parameters, five undisplayed parameters in the four-state projection. The difference between inverted- and normal-ordering minima falls from **5.8 in the matched three-neutrino analysis to 3.6 with four states**, corresponding to 2.4σ and 1.9σ in the authors’ convention. Normal ordering remains preferred. The difference quantifies the ordering preference within each model and supplies no evidence by itself for a sterile neutrino.\n\n##### History\n\nJUNO’s report on this exposure reports 8,294 inverse beta-decay candidates at a mean reactor baseline of 52.5 km. The emerging ordering preference draws much of its power from comparing its reactor frequency with accelerator data. Earlier reactor studies forecast that very light sterile states could be confused with ordinary oscillation frequencies, and analyses of the reactor–accelerator combination have shown that its interpretation can also change in models with modified propagation. The present study makes the ambiguity concrete with the measured JUNO and Daya Bay spectra and quantifies how solar data constrain it. Fixing an atmospheric splitting to its three-flavor best fit from the outset would remove part of the freedom being tested. The 1.9σ result applies to the restricted mixing scheme and the stated external inputs. [JUNO measurement](https://arxiv.org/abs/2609.37895) · [Light sterile states at reactor baselines](https://arxiv.org/abs/1405.6540) · [Tests of reactor–accelerator complementarity](https://arxiv.org/abs/2603.17181)\n\n<!-- paper:arxiv-2612-23136 -->\n#### Neutrino self-refraction erases flavor imbalances before big bang nucleosynthesis\n\n**Maksym Ovchynnikov.** ArXiv preprint. Submitted 14 December 2026 at 19:00:02 UTC. First announced 16 December 2026 in hep-ph. [arXiv:2612.23136v1](https://arxiv.org/abs/2612.23136v1) · [Full text](https://arxiv.org/pdf/2612.23136v1)\n\nIn a dense neutrino gas, forward scattering off other neutrinos can amplify tiny direction-dependent flavor coherences. Ovchynnikov evolves three-flavor quantum kinetic equations with angular structure for nonstandard MeV-era spectra. Equal neutrino and antineutrino spectra can still have unequal *flavor* populations. Pair conversion then moves neutrinos and antineutrinos together between flavors while preserving total number and energy at each momentum. Enforcing exact isotropy would suppress the unstable dipole. This is important for primordial helium because the electron-flavor spectra set neutron–proton conversion rates.\n\nDefine the initial imbalance as *g* = max|nα/n − 1/3|, the self-refraction strength as μ = √2 G_F n and the vacuum frequency as ω = |Δm²₃₁|/(2⟨E⟩). The fitted surviving fraction is about 0.12 at *g*μ/ω = 10. The corresponding transition temperature is approximately 0.16 MeV divided by the fourth root of *g*, about 0.3 MeV for *g* = 0.1. Gradual injection can leave more imbalance than sudden injection. This transfers energy between flavors in a nonstandard spectrum; the already tiny standard-decoupling imbalance gives little change to standard nucleosynthesis.\n\nIn one example a dominant 7 MeV scalar reheats the plasma by decaying into electrons and neutrinos. With equalized flavors the fixed-mass lower limit on reheating temperature is 0.493 MeV, and a tested incomplete-conversion correction moves it to 0.485 MeV. The likelihood uses primordial helium, deuterium and CMB information and profiles over baryon density and electromagnetic branching fraction. The fixed-mass limit uses Δχ² = 4; the joint 95% region in mass and temperature uses 5.99. The allowed low-temperature strip near 0.5 MeV narrows by about fortyfold in *width* for this benchmark. In a separate model where only ν₃ couples to a cold dark sector, the BBN analysis gives approximately *q*ₑq ≲ 0.4 at a fixed equilibration temperature of 1 MeV (two-parameter 2σ contour, Δχ² = 6.18, baryon density profiled). Here *q*ₑq is the dark sector’s equilibrium fraction of its energy combined with ν₃. Neither result is a model-independent lower bound on the temperature of the early Universe. Injection spectra, lepton asymmetries and collisions during conversion limit the fitted prescription.\n\n##### History\n\nHansen, Shalgar and Tamborra had demonstrated that neutrino self-interactions can spontaneously break angular symmetry even in the early Universe. The nonstandard reheating analysis of Akita, Ihnatenko and Ovchynnikov subsequently found that varying decay fractions into individual flavors could reconcile temperatures near 0.4 MeV with helium, deuterium and the CMB. Giovanetti, Schmaltz and Weiner found that cooling ν₃ alone largely evades a helium constraint because this eigenstate carries little electron flavor. Resolving the growth of anisotropy now provides a physical way to redistribute both an injected excess and a deficit. The resulting bounds remove much of the compositional freedom that made those examples viable. They leave the standard thermal scenario almost unaffected. [Angular instability in the early Universe](https://arxiv.org/abs/2012.03948) · [Earlier mixed-decay reheating calculation](https://arxiv.org/abs/2610.36062) · [Dark-sector cooling and light-element abundances](https://arxiv.org/abs/2402.10264)\n\n<!-- paper:arxiv-2612-23563 -->\n#### GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run\n\n**LIGO Scientific Collaboration, Virgo Collaboration, KAGRA Collaboration and additional authors.** ArXiv preprint. Submitted 15 December 2026 at 01:54:18 UTC. First announced 16 December 2026 in gr-qc. [arXiv:2612.23563v1](https://arxiv.org/abs/2612.23563v1) · [Full text](https://arxiv.org/pdf/2612.23563v1)\n\nThe final segment of the fourth gravitational-wave observing run covered 28 January 2025 at 17:00 UTC through 18 November 2025 at 16:00 UTC. Four offline searches found 1,423 triggers with an estimated false-alarm rate below two per day in at least one search. After data-quality checks, 100 compact-binary candidates have probability of astrophysical origin at least 0.5 in at least one pipeline. This raises the cumulative catalog from 390 to **490 candidates**. False-alarm rate measures how often noise produces a trigger at least as highly ranked. The astrophysical probability also depends on the modeled signal and noise populations.\n\nThe 67 new candidates with false-alarm rate below one per year have component masses consistent with binary black holes. Their median inferred component masses span 7.2–81 solar masses. Seven have network signal-to-noise ratios above 20, including GW250207_115645 at 68.9. GW250830_102418 was localized to a 90% credible sky area of 3 square degrees, a particularly useful scale for counterpart searches. The default source fits use priors uniform in redshifted component masses and spin magnitudes, isotropic orientations and sky positions, and a distance prior corresponding to a constant merger rate per comoving volume and source time. Six of the 67 events warrant closer examination for differences between waveform models. None of these source fits establishes an electromagnetic counterpart.\n\nOne possible neutron-star–black-hole event, GW250206_212530, merits separate treatment. It met a high-significance online threshold, but only MBTA recovered it offline with astrophysical probability above 0.5, at a false-alarm rate of 2.7 per year. A data-quality veto left 525 s of contiguous Hanford data where another offline search required 528 s. The collaboration presents source estimates separately from the 67-event high-significance sample. The classification and selection matter for any attempt to count potential matter-bearing mergers.\n\n##### History\n\nGWTC-5.0 added 161 second-segment candidates and brought the cumulative census to 390 following a reassessment of the earlier runs. The 100 additions here extend that census with a distinct observing interval. The cumulative total therefore includes all 390 earlier candidates. The binary neutron-star inspiral GW170817 demonstrated what a precise localization can enable when matter participates in a merger and an independent counterpart is observed. In the new catalog, improved localization and loud strain measurements increase opportunities for follow-up, while selection effects favor detectable black-hole binaries. Counts alone give neither an intrinsic merger-rate measurement nor a counterpart identification. Population and standard-siren analyses of GWTC-6 share underlying events with this catalog. [Preceding GWTC-5.0 catalog](https://arxiv.org/abs/2605.27225) · [GW170817 discovery](https://arxiv.org/abs/1710.05832)"
+  }
+}
