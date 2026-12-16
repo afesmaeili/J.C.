@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-16",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-15T08:22:22+01:00",
+  "cutoff": "2026-12-16T08:11:57+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "15 December news cutoff read from main. All earlier three-part sets have matching assembled fingerprints. The 11 December set contains only alerts. Read the current handoffs on a8b119985fe8664059e0d886bdcdb9d6039804b4. Eight selected paper and three alert headings were compared. No selected Science News story overlaps. GWTC-6.0 is covered by the arxiv part.",
+  "coverage_by_field": [
+    {
+      "field": "Particle physics, observatories and community",
+      "checked": [
+        "Wissenschaftsrat statement 3648-26 and publication notice, DESY, KIT and IceCube NSF announcement",
+        "CERN and ATLAS briefings, LHCb, APS, DUNE, HAWC and national-laboratory/award searches",
+        "SLAC X-ray study release, Crossref journal record and author manuscript"
+      ],
+      "sources": [
+        "https://www.wissenschaftsrat.de/assets/Publikationen/2026/3648-26.pdf",
+        "https://desy.de/desy_latest_news/2026/icecube_gen2_science_council/index_eng.html",
+        "https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/",
+        "https://home.cern/atlas-sees-possible-hint-of-instantons/",
+        "https://atlas.cern/Updates",
+        "https://www6.slac.stanford.edu/news/2026-12-15-x-ray-method-reveals-hidden-defects-qubits",
+        "https://doi.org/10.1103/lvjh-dxr8"
+      ],
+      "notes": "15 December CERN instanton coverage repeats the archived 27 November measurement, reported here on 28 November. SLAC’s new article describes a 23 October journal paper. HAWC and DUNE index requests failed after retries, APS news direct access was restricted, and alternate searches were used. Institution searches did not establish comprehensive obituary or award coverage."
+    },
+    {
+      "field": "Astronomy, planetary missions, space policy and scientific meetings",
+      "checked": [
+        "NASA Science 15 December index, IMAP 8 December original and newly dated media collection",
+        "AGU press schedule and mission presentation information, ESA council resolution, ESA and Swiss official announcements",
+        "ESO release list, NASA/JPL, ESA, NRAO, NOIRLab, CfA/McDonald observatory and SKAO searches"
+      ],
+      "sources": [
+        "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+        "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+        "https://media.esa.int/global/public/document/official-documents-pdf-/2026/12/imm26-resolution.pdf",
+        "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+        "https://www.admin.ch/en/newnsb/U8NlZ4h1glA2",
+        "https://news.agu.org/agu26-press-event-schedule/",
+        "https://science.nasa.gov/2026/12/15/",
+        "https://www.eso.org/public/news/"
+      ],
+      "notes": "IMAP catch-up: AGU 7–8 December, science release 8 December, NASA page carrying multimedia stamped 15 December at 09:49:30 EST. NASA describes six months of observations. Original daily observation log and a refereed filament paper were not verified. Related STORM-58 material was traced to an earlier primary institutional announcement. BepiColombo, Roman and the Euclid quasar have prior coverage."
+    },
+    {
+      "field": "Mathematics and AI-assisted science",
+      "checked": [
+        "OpenAI repository merge record, Beal manuscript, pinned scope and Lean theorem source",
+        "Andrew Sutherland’s independent MIT verification and axiom log",
+        "Hexagon v1 from a different author, mathematical news/AI research indexes, Nature reporting",
+        "Vaught project issue and independent follow-up comment"
+      ],
+      "sources": [
+        "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md",
+        "https://math.mit.edu/~drew/beal/",
+        "https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676",
+        "https://hexagonmath.org/2612.02415v1",
+        "https://github.com/MatthewHT/Vaughts-conjecture/issues/1"
+      ],
+      "notes": "Beal preprint and formal proof use different arguments. External tests were read, not rerun. AMS prize page unavailable on direct access. The 15 December external comment on Vaught independently reproduced the already reported dependency workaround. It supplies no adjudication of the prose proof."
+    },
+    {
+      "field": "Genetics and biology",
+      "checked": [
+        "Nature Genetics and genomics indexes and searches of Sanger and Max Planck Institute for Molecular Genetics",
+        "Texas A&M Y-chromosome phylogeny announcement and linked journal metadata",
+        "MedUni Vienna immune-development atlas dates"
+      ],
+      "sources": [
+        "https://www.nature.com/subjects/genomics/ng",
+        "https://www.sanger.ac.uk/news/",
+        "https://www.molgen.mpg.de/institute-news",
+        "https://doi.org/10.1093/sysbio/syag055"
+      ],
+      "notes": "The Texas A&M story highlighted a 22 July Systematic Biology paper. No verified change to its result in this window. The MedUni Vienna atlas report also predates this window."
+    },
+    {
+      "field": "Chemistry, geoscience and palaeontology",
+      "checked": [
+        "Nature Communications rare-earth study and full PDF with methods",
+        "Nature Communications forsterite paper and full PDF with diffraction data and pressure calibration",
+        "Communications Biology Jiangzhousaurus primary report and full PDF, palaeontology and Earth science publication searches"
+      ],
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80669-4",
+        "https://doi.org/10.1038/s41467-026-80164-w",
+        "https://doi.org/10.1038/s41467-026-79536-z",
+        "https://doi.org/10.1038/s42003-026-11373-8"
+      ],
+      "notes": "Forsterite study distinct from Mg₄SiO₃. Original data identify a structural family with sparse pressure coverage. Lu/Yb partitioning and Nd purity come from different experiments."
+    },
+    {
+      "field": "Neuroscience",
+      "checked": [
+        "Nature Neuroscience research listings and Nature Communications primary articles on temporal context reinstatement in humans and Rab3-mediated presynaptic depression in Drosophila"
+      ],
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81121-3",
+        "https://doi.org/10.1038/s41467-026-79886-8"
+      ],
+      "notes": "For the selected human study, checked full methods, eight participants, recognition-dependent effects and correlational limits."
+    },
+    {
+      "field": "Medicine and scientific meetings",
+      "checked": [
+        "ASH late-breaking program, both full investigator abstracts and presentation dates",
+        "MagnetisMM-32 NLM NEJM journal abstract, publication metadata and Crossref",
+        "CIBMTR TransIT announcement and NCI trial record"
+      ],
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa2613294",
+        "https://onlineprogram.hematology.org/paper-details.aspx?pid=695635",
+        "https://onlineprogram.hematology.org/paper-details.aspx?pid=695636",
+        "https://cibmtr.org/CIBMTR/About/News/News/ASH-2026-Late-Breaking-Abstract",
+        "https://pubmed.ncbi.nlm.nih.gov/43190629/",
+        "https://www.hematology.org/Meetings/Annual-Meeting/Abstracts/Late-Breaking-Abstracts"
+      ],
+      "notes": "NEJM publisher full text and PDF unavailable after alternative attempts. ASH abstract access is distinct from full paper access. Program lists abstracts online on 7 December. TransIT’s phase 3 trial closed early. No peer-reviewed full report confirmed for TransIT."
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "IceCube-Gen2 clears a German scientific review and gains U.S. design funding",
+      "access_and_status": "Read the full council statement including decision chronology and funding and logistics dependencies, DESY’s design description, and IceCube’s NSF announcement. The U.S. announcement identifies the award week, not the exact award day.",
+      "sources": [
+        "https://www.wissenschaftsrat.de/assets/Publikationen/2026/3648-26.pdf",
+        "https://desy.de/desy_latest_news/2026/icecube_gen2_science_council/index_eng.html",
+        "https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/",
+        "https://arxiv.org/abs/2008.04323"
+      ]
+    },
+    {
+      "title": "IMAP resolves a filament at the heliosphere’s boundary",
+      "access_and_status": "Catch-up on the 7–8 December conference findings, tied to the dated 15 December NASA multimedia release. Read both primary agency releases. Exact first and last observing dates and a refereed filament paper were not verified.",
+      "sources": [
+        "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+        "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+        "https://pubmed.ncbi.nlm.nih.gov/19833923/"
+      ]
+    },
+    {
+      "title": "ESA redirects €260 million toward crew transport and lunar exploration",
+      "access_and_status": "Read the adopted resolution, allocations and conditions, the agency release and the Swiss government account. Existing subscriptions are being reallocated.",
+      "sources": [
+        "https://media.esa.int/global/public/document/official-documents-pdf-/2026/12/imm26-resolution.pdf",
+        "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+      ]
+    },
+    {
+      "title": "Independent checkers reproduce a formal proof of Beal’s conjecture",
+      "access_and_status": "Read the authors’ manuscript, pinned scope and theorem source and Sutherland’s completed independent audit including statement comparison and axiom checks. Manuscript is a preprint. The separate Hexagon submission is not the OpenAI manuscript. No prize ruling is inferred.",
+      "sources": [
+        "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md",
+        "https://math.mit.edu/~drew/beal/"
+      ]
+    },
+    {
+      "title": "Laser compression produces a silicate with eight oxygen neighbours around silicon",
+      "access_and_status": "Full accepted paper including pressure measurements, peak assignments, calibration and discussion of dynamic compression and phase boundaries. Checked distinct composition against the 14 December edition.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80669-4",
+        "https://doi.org/10.1038/s41467-026-80164-w"
+      ]
+    },
+    {
+      "title": "A protein-inspired ligand separates neighbouring rare-earth elements",
+      "access_and_status": "Read the full accepted PDF, methods for magnet feedstock, distribution ratios and repeat precipitation. The 2.60 factor is for Lu/Yb. The 99.37% product purity is for Nd in a different experiment.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79536-z"
+      ]
+    },
+    {
+      "title": "Recognizing a picture brings back traces of what came before and after it",
+      "access_and_status": "Read full methods, behavioural restriction, region-of-interest and hippocampal analyses, and limitations. The journal date refers to analysis of an existing dataset.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81121-3"
+      ]
+    },
+    {
+      "title": "Elranatamab delays progression in previously treated multiple myeloma",
+      "access_and_status": "Verified NEJM bibliographic record and journal abstract via NLM, and read the complete late-breaking conference abstract. NEJM full text and PDF gave HTTP 403. The ASH program lists 7 December for online abstract availability and 15 December for presentation.",
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa2613294",
+        "https://onlineprogram.hematology.org/paper-details.aspx?pid=695635"
+      ]
+    },
+    {
+      "title": "An unrelated-donor marrow transplant improved first-treatment success in severe aplastic anaemia",
+      "access_and_status": "Read the primary investigator conference abstract and study-group release. Failure-free survival is a clinician-directed second-treatment endpoint. Overall survival and graft complications are reported separately. Data reviewed one year after final enrolment.",
+      "sources": [
+        "https://onlineprogram.hematology.org/paper-details.aspx?pid=695636",
+        "https://cibmtr.org/CIBMTR/About/News/News/ASH-2026-Late-Breaking-Abstract"
+      ]
+    }
+  ],
+  "carried_forward": "Earlier unresolved material includes MeerKAT cluster per-scan dates, Crato and Corral Bluffs fossil evidence, polymer full text, external LeanEval and Pisot checks and a discontinuation-inclusive TRIUMPH-5 analysis. The 11 December news and arxiv parts remain missing. Today’s material is not assigned to that date."
+}
