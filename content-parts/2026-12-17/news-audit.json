@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-17",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-16T08:11:57+01:00",
+  "cutoff": "2026-12-17T08:13:07+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "The verified 16 December cutoff was read from the previous news handoff. All earlier completed sets match assembled source-part SHA-256 fingerprints. The 11 December set contains only alerts. At main 4feac4766df143652fc0a14cbaac9cc154cf4372 all seven current arxiv paper titles and three alert headings were read and compared. None of the nine selected stories overlaps. Earlier source reports and handoffs were searched for selected studies, identifiers, missions and milestones. A November screening-audit entry for 2611.08719 was not a published highlight.",
+  "coverage_by_field": [
+    {
+      "field": "Physics and astrophysics, missions, facilities and collaborations",
+      "sources": [
+        "https://science.nasa.gov/2026/12/16/",
+        "https://www.esa.int/Science_Exploration/Space_Science",
+        "https://global.jaxa.jp/press/2026/",
+        "https://www.eso.org/public/news/",
+        "https://news.fnal.gov/",
+        "https://desy.de/desy_latest_news/index_eng.html?year=2026",
+        "https://www.astron.nl/unexpected-radio-signal-from-one-of-our-nearest-planet-hosting-stars/",
+        "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/",
+        "https://cms.cern/news/how-we-pushed-a-6-ton-particle-detector-out-of-the-cms-experiment/",
+        "https://indico.cern.ch/event/1742595/contributions/7325319/attachments/3381903/6073897/zevi_CMS_LHCC_Nov2026.pdf",
+        "https://www.hawc-observatory.org/news/",
+        "https://www.dunescience.org/news/"
+      ],
+      "assessment": "Checked mission and institution indexes, targeted collaboration searches, source papers and their references. Selected the OSIRIS-APEX Earth-observing experiment, LOFAR survey result and three independent hydride experiments. The 16 December NICER update reported robotic stowing on 15 December, after the shutdown already covered. CMS described its 3 November tracker extraction. ESA Gaia DR4 was released on 2 December. HAWC returned HTTP 503 and DUNE HTTP 403, including on alternate host or institutional index. No comprehensive exclusion of collaboration news."
+    },
+    {
+      "field": "Scientific community, awards, meetings and deaths",
+      "sources": [
+        "https://www.iop.org/about/awards/2026-iop-award-winners",
+        "https://home.cern/events/",
+        "https://news.agu.org/press-release/agu26-press-event-schedule/",
+        "https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/",
+        "https://desy.de/desy_latest_news/2026/hafen_fusion_funding/index_eng.html",
+        "https://www.aps.org/about/news"
+      ],
+      "assessment": "Reviewed IOP awards, CERN events, DESY, IceCube, the AGU press programme and dated searches for appointments, prizes and obituaries. Rubin’s 11 December inauguration and IceCube-Gen2 funding were already covered. The XFEL HAFEN funding announcement was on 9 December. The APS direct news and press indexes returned HTTP 403. The obituary and meeting search was selective."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://math.mit.edu/~drew/",
+        "https://www.quantamagazine.org/updates/transformation/at-least-four-major-mathematical-results-fall-to-ai/",
+        "https://arxiv.org/abs/2612.24404",
+        "https://arxiv.org/abs/2612.14904",
+        "https://www.ias.edu/math/news",
+        "https://www.ams.org/news"
+      ],
+      "assessment": "Checked date-limited pure mathematics, combinatorics and geometry searches and individually identified author records of shorter 3-decomposition arguments. These follow an earlier proof announcement. The 16 December Beal check was covered in the previous edition. Quanta’s multi-result roundup was from 11 December. No new proof certification is claimed. IAS/AMS direct news and the attempted Annals advance-listing URL were unavailable."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "https://math.mit.edu/~drew/",
+        "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
+      ],
+      "assessment": "Dedicated searches for AI-assisted mathematics, simulation, materials discovery and AI-assisted experimental analysis. Opened both Google reports, dated 15 December, as well as independent formal-proof checks and BICCN tracing/model evidence. No new scientific result was inferred from promotional performance claims."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://www.nature.com/articles/s41586-026-11425-3",
+        "https://www.nature.com/articles/s41588-026-02880-9",
+        "https://www.nature.com/articles/s41586-026-11373-y",
+        "https://www.nature.com/articles/s41467-026-80065-y"
+      ],
+      "assessment": "Searched original molecular, evolutionary and genetic studies. Read priapulid long-read assembly, chromosome linkage, gene-family and developmental expression analyses, plus the TREX1 paper and preclinical model. Other results were considered at title/abstract discovery level."
+    },
+    {
+      "field": "Chemistry and chemical engineering",
+      "sources": [
+        "https://www.nature.com/articles/s41467-026-80174-8",
+        "https://www.nature.com/articles/s41467-026-80174-8.pdf",
+        "https://www.nature.com/articles/s44286-026-00469-x",
+        "https://www.nature.com/articles/s41557-026-02305-4",
+        "https://www.nature.com/articles/s41929-026-01638-0"
+      ],
+      "assessment": "Reviewed acidic nitrate electroreduction, tandem CO2 hydrogenation and organic synthesis results. Nitrate methods, isotope validation, electrolyte, stability protocol and efficiency metric checked in full accepted PDF. Catalyst-proximity paper was limited to the subscription preview. N-heterocycle desymmetrization item was commentary."
+    },
+    {
+      "field": "Geology and palaeontology",
+      "sources": [
+        "https://www.nature.com/articles/s41559-026-03242-8",
+        "https://doi.org/10.1098/rsbl.2020.0417",
+        "https://news.agu.org/press-release/agu26-press-event-schedule/",
+        "https://pubs.geoscienceworld.org/gsabulletin/early-publication"
+      ],
+      "assessment": "Checked fossil, geological, earth-science and AGU sources. Read the specimens, locality, field seasons, anatomy and phylogenetic methods for Lewisuchus, plus the contrasting primary silesaurid hypothesis via the author/institution-hosted PDF indexed by search. AGU schedule concerns the earlier meeting. Direct GSA Bulletin advance-publication page returned HTTP 403."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.nature.com/articles/s41586-026-11381-y",
+        "https://www.nature.com/articles/s41586-026-11366-x",
+        "https://www.nature.com/articles/d41586-026-03690-z",
+        "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
+      ],
+      "assessment": "Reviewed BICCN integrative study, figures 1–3 and regional circuit examples, NIH announcement, journal commentary and companion preview. Figure 2 cell totals refer to cells registered in the named analysis, not every cell imaged by the consortium."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://jamanetwork.com/journals/jamacardiology/fullarticle/2858071",
+        "https://clinicaltrials.gov/study/NCT02425345",
+        "https://media.jamanetwork.com/media-releases/10.1001/jamacardio.2026.5721",
+        "https://www.nature.com/articles/s41586-026-11373-y",
+        "https://jamanetwork.com/journals/jamacardiology/newonline/2026/12"
+      ],
+      "assessment": "Ran dedicated clinical-trial searches across JAMA, NEJM and The Lancet, and publisher searches for early clinical and preclinical results. Checked the full indexed JAMA PDF including design, baseline, follow-up, primary outcome, limitations and dates. Direct journal page gave 403. Journal abstract and overall subgroup figure differ by 0.01 in the upper confidence limit, so rates and the common point estimate are reported. Receipt date unavailable. No trial of TREX1 degrader efficacy in humans was reported."
+    }
+  ],
+  "story_evidence": [
+    {
+      "story": "Three groups see superconducting transitions near 270 K in compressed hydrides",
+      "evidence": "Three peer-reviewed publications on 16 December 2026. Full Du paper and full earlier Song author manuscript read. Final Song and Wu numerical claims verified against the publisher abstracts. Song extended-data captions checked. Independent Semenok et al. v2 full manuscript and Nature editorial assessment checked. No common lab acquisition dates verified.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-026-11438-y",
+        "https://www.nature.com/articles/s41586-026-11367-w",
+        "https://www.nature.com/articles/s41586-026-11437-z",
+        "https://arxiv.org/abs/2605.29985",
+        "https://www.nature.com/articles/d41586-026-03861-y",
+        "https://arxiv.org/abs/2510.01273",
+        "https://www.mpsd.mpg.de/1254099/2026-12-guo-moll-nature-superconductor"
+      ]
+    },
+    {
+      "story": "OSIRIS-APEX measures ocean glint in the light of an unresolved Earth",
+      "evidence": "Full peer-reviewed Nature paper, figures, observational methods and NASA release. Data dates include 21 August–18 September and 24 September 2025.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-026-11395-6",
+        "https://doi.org/10.5281/zenodo.20400716",
+        "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+      ]
+    },
+    {
+      "story": "LOFAR traces a 45 MHz signal to the system of the nearby star GJ 725A",
+      "evidence": "Full accepted author manuscript v2, survey selection, secondary epoch and discussion, Paris Observatory and ASTRON announcements. Crossref confirms publication 16 December, volume 716 A24. A&A full text and PDF gave 403.",
+      "sources": [
+        "https://doi.org/10.1051/0004-6361/202662585",
+        "https://arxiv.org/pdf/2611.08719",
+        "https://arxiv.org/abs/2611.08719",
+        "https://observatoiredeparis.psl.eu/a-previously-undetected-radio.html"
+      ]
+    },
+    {
+      "story": "A mouse brain atlas traces where individual neurons send their branches",
+      "evidence": "Full consortium primary synthesis, mouse brain figures and NIH release. Multi-year, multi-mouse compilation.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-026-11381-y",
+        "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
+      ]
+    },
+    {
+      "story": "A Triassic dinosaur relative already had the reduced outer fingers of early dinosaurs",
+      "evidence": "Full text, specimen inventory, CT and character-matrix analyses. Earlier alternative checked. Field seasons as reported.",
+      "sources": [
+        "https://www.nature.com/articles/s41559-026-03242-8",
+        "https://doi.org/10.1098/rsbl.2020.0417"
+      ]
+    },
+    {
+      "story": "Two marine worm genomes help date the reshuffling of animal chromosomes",
+      "evidence": "Full comparative-genomics study, assembly, synteny (shared gene order) and expression analyses. Ancient events inferred rather than observed.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-026-11425-3"
+      ]
+    },
+    {
+      "story": "An electrode sustains selective conversion of nitrate to ammonia in acid",
+      "evidence": "Full peer-reviewed accepted manuscript including isotope and flow-cell methods. Faradaic efficiency is a charge balance, not energy or process efficiency.",
+      "sources": [
+        "https://www.nature.com/articles/s41467-026-80174-8",
+        "https://www.nature.com/articles/s41467-026-80174-8.pdf"
+      ]
+    },
+    {
+      "story": "A drug candidate distinguishes a disease protein by where it sits in the cell",
+      "evidence": "Full peer-reviewed paper, Figure 5 and model limitations. Survival endpoint in animals, no treated human participants.",
+      "sources": [
+        "https://www.nature.com/articles/s41586-026-11373-y"
+      ]
+    },
+    {
+      "story": "Activity reminders produced little difference in cardiovascular events in a nine-year trial",
+      "evidence": "Peer-reviewed randomized trial. Full indexed journal PDF and publisher release, trial registration and design publication checked.",
+      "sources": [
+        "https://jamanetwork.com/journals/jamacardiology/fullarticle/2858071",
+        "https://clinicaltrials.gov/study/NCT02425345"
+      ]
+    }
+  ],
+  "carried_forward": "Earlier unresolved material includes MeerKAT cluster per-scan dates, Crato and Corral Bluffs fossil evidence, polymer full text, external LeanEval and Pisot checks, discontinuation-inclusive TRIUMPH-5 results, IMAP filament per-scan dates and a refereed filament publication, and elranatamab full journal access. The 11 December news and arxiv parts remain absent. No current material is assigned to that date."
+}
