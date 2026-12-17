@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-17",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-17T08:12:32+01:00",
+  "coverage": "All seven dated listings and all six astrophysics subdivisions were retrieved. New and cross-list titles and abstracts were deduplicated and screened in a broad pass and a targeted second pass. Primary listings outside the tracked set were checked for cross-lists. The shorter nucl-ex snapshots were reconciled against matching complete abstract and compact views.",
+  "topics": [
+    "Astrophysical neutrinos",
+    "Gamma rays",
+    "Particle acceleration",
+    "Microquasars",
+    "Supernovae",
+    "Multimessenger astrophysics",
+    "Dark matter",
+    "Neutrino telescopes",
+    "Cosmic rays",
+    "Particle transport",
+    "Solar energetic particles",
+    "Pulsar wind nebulae",
+    "Neutrino flavor conversion",
+    "Core-collapse supernovae",
+    "Neutrino transport",
+    "Gravitational waves",
+    "Kilonovae"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-26536",
+      "arxiv": "2612.26536",
+      "title": "A gamma-ray-informed time-dependent search for neutrino emission from Cygnus X-3",
+      "authors": "Rong-Lan Li, Hao-Ning He, Da-Ming Wei, Jian Li, Ruo-Yu Liu",
+      "primary_category": "astro-ph.HE",
+      "label": "PeV photons and neutrino emission from Cygnus X-3",
+      "teaser": "Gamma-ray-selected IceCube searches constrain coronal proton power while leaving a jet-core model viable.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Gamma rays",
+        "Particle acceleration",
+        "Microquasars"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_history": "https://arxiv.org/abs/2612.26536",
+        "version_record": "https://arxiv.org/abs/2612.26536v1",
+        "submission_history": "[v1] Wed, 16 Dec 2026 13:13:06 UTC (194 KB)",
+        "first_announcement_utc": "2026-12-17",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-17?abs=%54rue&",
+        "section": "New submissions",
+        "ordinal": 10,
+        "record_sha256": "1e95fb881833ed60f443163d9a19b2a368e331233c32c4003f19476b7d89c4dc",
+        "history_record_sha256": "85d5a3c8b3e7cc1aebd78fd3f52bbbccaa6d83719b0381bc8db22a280dc4fec4",
+        "full_text": "https://arxiv.org/pdf/2612.26536v1",
+        "full_text_sha256": "eecf75f290909d9aefd33a4ad0f214488e424f95bd03218b0249c31e643362dd",
+        "pdf_pages": 11,
+        "html_full_text": "https://arxiv.org/html/2612.26536v1",
+        "publication_status": "Preprint.",
+        "history_sources": [
+          "https://arxiv.org/abs/2512.16638",
+          "https://arxiv.org/abs/2306.11804",
+          "https://arxiv.org/abs/2612.14052",
+          "https://arxiv.org/abs/2612.06825"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-25802",
+      "arxiv": "2612.25802",
+      "title": "Searching for High-Energy Neutrinos in Stripped-Envelope Supernova Light-Curve Space",
+      "authors": "Sheng Yang",
+      "primary_category": "astro-ph.HE",
+      "label": "Searching across supernova subtypes",
+      "teaser": "Three tests of neutrino clustering in optical light-curve space and a separate standard-candle energy constraint.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Supernovae",
+        "Multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_history": "https://arxiv.org/abs/2612.25802",
+        "version_record": "https://arxiv.org/abs/2612.25802v1",
+        "submission_history": "[v1] Wed, 16 Dec 2026 03:07:30 UTC (235 KB)",
+        "first_announcement_utc": "2026-12-17",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-17?abs=%54rue&",
+        "section": "New submissions",
+        "ordinal": 6,
+        "record_sha256": "9068eb466b0e2f15219a8b115240512ac8e1c0053b6948ee1204b8ba02694a9e",
+        "history_record_sha256": "3705ab14a9956f737881dcb07e63579bc829fb0cdb39cce535713cf4d5c3103c",
+        "full_text": "https://arxiv.org/pdf/2612.25802v1",
+        "full_text_sha256": "d9b6cecac8576a207e49fda954067829b1dc0a95aa0aa40a35730ed671c9b72f",
+        "pdf_pages": 31,
+        "html_full_text": "https://arxiv.org/html/2612.25802v1",
+        "publication_status": "Preprint submitted to The Astrophysical Journal.",
+        "history_sources": [
+          "https://arxiv.org/abs/2303.03316",
+          "https://arxiv.org/abs/1706.02175",
+          "https://arxiv.org/abs/1512.08513"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-25343",
+      "arxiv": "2612.25343",
+      "title": "Super-heavy annihilating dark matter at present and upcoming neutrino telescopes",
+      "authors": "Marco Cirelli, Arpan Kar",
+      "primary_category": "astro-ph.HE",
+      "label": "Neutrino limits on super-heavy dark matter annihilation",
+      "teaser": "Neutrino and photon data constrain channel-dependent annihilation rates, with large halo-profile dependence.",
+      "tags": [
+        "Dark matter",
+        "Neutrino telescopes",
+        "Gamma rays"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_history": "https://arxiv.org/abs/2612.25343",
+        "version_record": "https://arxiv.org/abs/2612.25343v1",
+        "submission_history": "[v1] Tue, 15 Dec 2026 19:03:05 UTC (549 KB)",
+        "first_announcement_utc": "2026-12-17",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-17?abs=%54rue&",
+        "section": "New submissions",
+        "ordinal": 2,
+        "record_sha256": "a44c88f1b05f26c69a26b4612152620a0f134b5b2e1e673529fdeb2539ad9a4e",
+        "history_record_sha256": "9b8134190bee226816dfa84a3c3b835de22656f57838ea5cb32e87daacd16711",
+        "full_text": "https://arxiv.org/pdf/2612.25343v1",
+        "full_text_sha256": "8edf530b7b296dc5219dd8b410956945638e6d43df0a24a24c63c9a22a981363",
+        "pdf_pages": 27,
+        "html_full_text": "https://arxiv.org/html/2612.25343v1",
+        "publication_status": "Preprint.",
+        "history_sources": [
+          "https://arxiv.org/abs/1912.09486",
+          "https://arxiv.org/abs/2502.01963",
+          "https://arxiv.org/abs/2406.08698",
+          "https://arxiv.org/abs/2509.07982",
+          "https://arxiv.org/abs/2509.09609"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-25523",
+      "arxiv": "2612.25523",
+      "title": "Energy-Dependent Evolution of the 2025 November 11 Solar Energetic Particle Population in a Preconditioned Heliosphere",
+      "authors": "Alessandro Bruno, David Lario, Ian G. Richardson",
+      "primary_category": "astro-ph.SR",
+      "label": "The late phase of GLE 77",
+      "teaser": "Two interplanetary shocks reshaped an existing solar-proton population from a few MeV to relativistic energies.",
+      "tags": [
+        "Cosmic rays",
+        "Particle transport",
+        "Solar energetic particles"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_history": "https://arxiv.org/abs/2612.25523",
+        "version_record": "https://arxiv.org/abs/2612.25523v1",
+        "submission_history": "[v1] Tue, 15 Dec 2026 21:35:55 UTC (2,947 KB)",
+        "first_announcement_utc": "2026-12-17",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.SR/2026-12-17?abs=%54rue&",
+        "section": "New submissions",
+        "ordinal": 4,
+        "record_sha256": "0e625aba128545fe2a6926199f26cceb32ec03566fe4c92e746f6cefbd0a1d9b",
+        "history_record_sha256": "92db210162b6f84ec5829065feff07c739c6a1b6101650ebad8777d450144010",
+        "full_text": "https://arxiv.org/pdf/2612.25523v1",
+        "full_text_sha256": "1d43885f1f75c7050336237ba55e70d6a398e0f0d9956263a26e14e63357f0ef",
+        "pdf_pages": 12,
+        "html_full_text": "https://arxiv.org/html/2612.25523v1",
+        "publication_status": "Accepted for publication in Astronomy & Astrophysics, according to the arXiv record.",
+        "history_sources": [
+          "https://arxiv.org/abs/2601.22807",
+          "https://doi.org/10.1016/j.asr.2026.03.023"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-25858",
+      "arxiv": "2612.25858",
+      "title": "Comparing Evolutionary One-Zone and Stationary Multi-Zone Models of Broadband Emission from Pulsar Wind Nebulae",
+      "authors": "Hongjun An, Giulia Brunelli, Chanho Kim",
+      "primary_category": "astro-ph.HE",
+      "label": "Electron transport in pulsar wind nebulae",
+      "teaser": "Resolved X-rays retain a roughly 400 TeV electron cutoff for G54.1+0.3 while changing the inferred magnetic field.",
+      "tags": [
+        "Particle acceleration",
+        "Pulsar wind nebulae",
+        "Gamma rays",
+        "Particle transport"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_history": "https://arxiv.org/abs/2612.25858",
+        "version_record": "https://arxiv.org/abs/2612.25858v1",
+        "submission_history": "[v1] Wed, 16 Dec 2026 04:12:21 UTC (346 KB)",
+        "first_announcement_utc": "2026-12-17",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-17?abs=%54rue&",
+        "section": "New submissions",
+        "ordinal": 7,
+        "record_sha256": "42f5329aab91516e113bec3bd0d82898458555f984d7b55e6dad1c10ebd9e7b0",
+        "history_record_sha256": "6b38eb5a3cb40328ccb58a808821c76dec4f3a8caca508fa86e3bc547cd6dabf",
+        "full_text": "https://arxiv.org/pdf/2612.25858v1",
+        "full_text_sha256": "b67fb1a5117026c5084671bf091b8390c97379e3ca9d56f8a0ff8046b38f047d",
+        "pdf_pages": 6,
+        "html_full_text": "https://arxiv.org/html/2612.25858v1",
+        "publication_status": "Conference contribution to the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (Gamma 2026).",
+        "history_sources": [
+          "https://arxiv.org/abs/1005.0032",
+          "https://arxiv.org/abs/2506.22409",
+          "https://arxiv.org/abs/2610.28781"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-25791",
+      "arxiv": "2612.25791",
+      "title": "Collective neutrino flavor conversions in 2D supernova models: Reversed explosion outcomes, higher energies, and more neutron-rich ejecta",
+      "authors": "Jakob Ehring, Sajad Abbar, Hans-Thomas Janka, Georg Raffelt",
+      "primary_category": "astro-ph.HE",
+      "label": "Flavor conversion and shock revival",
+      "teaser": "A progenitor survey identifies when flavor exchange enhances or suppresses post-shock heating.",
+      "tags": [
+        "Neutrino flavor conversion",
+        "Core-collapse supernovae",
+        "Neutrino transport"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_history": "https://arxiv.org/abs/2612.25791",
+        "version_record": "https://arxiv.org/abs/2612.25791v1",
+        "submission_history": "[v1] Wed, 16 Dec 2026 02:57:13 UTC (4,058 KB)",
+        "first_announcement_utc": "2026-12-17",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-17?abs=%54rue&",
+        "section": "New submissions",
+        "ordinal": 5,
+        "record_sha256": "18f415d90a29e48912c68f847045d519792f05484a93bcb9bcd3c4db7c9affde",
+        "history_record_sha256": "63deb8fccb265ad546c49fac0e050800b0a8a83263d0206062a2c1cc807e1ca3",
+        "full_text": "https://arxiv.org/pdf/2612.25791v1",
+        "full_text_sha256": "707d2c967dfa79cefdad03fd0b1d60f809b28f543cf9e668337ce59280a9d8fa",
+        "pdf_pages": 29,
+        "html_full_text": "https://arxiv.org/html/2612.25791v1",
+        "publication_status": "Preprint submitted to Physical Review D.",
+        "history_sources": [
+          "https://arxiv.org/abs/2305.11207",
+          "https://arxiv.org/abs/2503.04896",
+          "https://arxiv.org/abs/2601.08269"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-27087",
+      "arxiv": "2612.27087",
+      "title": "NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm",
+      "authors": "Shreya Anand, Sean MacBride, Erin Howard, Eric Bellm, Tatiana Acero-Cuellar, Robert Armstrong, Alex Drlica-Wagner, Shenming Fu, Kenneth Herner, Lynne Jones, Kshitija Kelkar, Robert Lupton, Tiago Ribeiro, Bruno O. Sanchez, Ian Sullivan, Chin Yi Tan, Yousuke Utsumi, W. Michael Wood-Vasey, Peter Yoachim, Tomas Ahumada, Daniel Brethauer, Mattia Bulla, Xander Hall, Lei Hu, Natalya Johnson, Antonella Palmese, Anastasia Alexov, Erik Dennihy, Kevin Fanning, Narayan Khadka, Kate Napier, Alysha Shugart, Paulina Venegas, Danica Zilkova, Igor Andreoni, Keith Bechtol, Federica Bianco, Bob Blum, Michael Coughlin, Gautham Narayan, John Banovetz, Hsin-Fang Chiang, Johann Cohen-Tanugi, Anthony M. Englert, Minhee Hyun, Tim Jenness, Yijung Kang, Malhar Sonaniskar, Wouter van Reeven",
+      "primary_category": "astro-ph.HE",
+      "label": "Optical follow-up of a subsolar-mass merger candidate",
+      "teaser": "Deep Rubin imaging limits kilonova model grids within part of the S251112cm localization.",
+      "tags": [
+        "Multimessenger astrophysics",
+        "Gravitational waves",
+        "Kilonovae"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_history": "https://arxiv.org/abs/2612.27087",
+        "version_record": "https://arxiv.org/abs/2612.27087v1",
+        "submission_history": "[v1] Wed, 16 Dec 2026 18:05:42 UTC (11,020 KB)",
+        "first_announcement_utc": "2026-12-17",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-17?abs=%54rue&",
+        "section": "New submissions",
+        "ordinal": 16,
+        "record_sha256": "e40381b27aa67424803d708043a409a8ef5ccef2f8b5052850a67a3108047c12",
+        "history_record_sha256": "b451c2b9941374e42a43e4cbf6a54845cf7532b2c2629af24a54ffcd4efd8588",
+        "full_text": "https://arxiv.org/pdf/2612.27087v1",
+        "full_text_sha256": "8ec4621719c7b2a13a62382016c4ccf7e05ed9e9886ec47a9f80d0af8f5f7b36",
+        "pdf_pages": 36,
+        "html_full_text": "https://arxiv.org/html/2612.27087v1",
+        "publication_status": "Preprint submitted to The Astrophysical Journal.",
+        "history_sources": [
+          "https://arxiv.org/abs/2609.18523",
+          "https://arxiv.org/abs/2611.26222",
+          "https://gcn.nasa.gov/circulars/42650",
+          "https://gcn.nasa.gov/circulars/42690"
+        ],
+        "source_correction": "The year printed in Section 2 conflicts with the original 2025 LVK alert and the dated observing logs. The report uses the alert year. Model-grid percentages follow Section 7 and Figures 6–7."
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-17",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 111,
+      "hep-ph": 55,
+      "hep-ex": 3,
+      "hep-th": 38,
+      "gr-qc": 25,
+      "nucl-ex": 1,
+      "nucl-th": 10
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 16,
+      "astro-ph.CO": 16,
+      "astro-ph.EP": 14,
+      "astro-ph.GA": 37,
+      "astro-ph.IM": 8,
+      "astro-ph.SR": 20
+    },
+    "verified_at": "2026-12-17T08:01:59+01:00",
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-th/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-17?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-17?abs=%54rue&"
+    ],
+    "source_audit": {
+      "edition": "2026-12-17",
+      "listing_date_utc": "2026-12-17",
+      "cutoff": "2026-12-17T08:12:32+01:00",
+      "timezone": "Europe/Berlin",
+      "audit_file": "content-parts/2026-12-17/arxiv-screening.json",
+      "counts": {
+        "unique_listing_ids": 383,
+        "title_abstract_screened": 264,
+        "new_primary_within_seven_categories": 243,
+        "eligible_first_announcements": 261,
+        "previously_announced_cross_lists": 3,
+        "replacement_only": 119,
+        "selected_unique_papers": 7,
+        "full_text_read": 7,
+        "unresolved_high_priority": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 6,
+          "astro-ph.SR": 1
+        },
+        "distinct_scientific_analyses": 7,
+        "statistical_independence": "The Cygnus X-3 and supernova analyses use overlapping public IceCube track data for different hypotheses. The dark-matter recast uses the EHE event sample. The Rubin study reuses exposures discussed in an earlier report, and the pulsar-wind comparison reuses published fits. No combined significance or statistically independent event count is inferred."
+      },
+      "coverage": "All seven dated listings and all six astrophysics subdivisions were retrieved. New and cross-list titles and abstracts were deduplicated and screened in a broad pass and a targeted second pass. Primary listings outside the tracked set were checked for cross-lists. The shorter nucl-ex snapshots were reconciled against matching complete abstract and compact views.",
+      "gaps": [],
+      "revision_provenance": "Original 17 December 2026 selection. No additions from earlier or later batches.",
+      "scope_note": "Research cutoff is distinct from arXiv submission and announcement dates and from observation and publication dates."
+    }
+  },
+  "source_audit": {
+    "edition": "2026-12-17",
+    "listing_date_utc": "2026-12-17",
+    "cutoff": "2026-12-17T08:12:32+01:00",
+    "timezone": "Europe/Berlin",
+    "audit_file": "content-parts/2026-12-17/arxiv-screening.json",
+    "counts": {
+      "unique_listing_ids": 383,
+      "title_abstract_screened": 264,
+      "new_primary_within_seven_categories": 243,
+      "eligible_first_announcements": 261,
+      "previously_announced_cross_lists": 3,
+      "replacement_only": 119,
+      "selected_unique_papers": 7,
+      "full_text_read": 7,
+      "unresolved_high_priority": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 6,
+        "astro-ph.SR": 1
+      },
+      "distinct_scientific_analyses": 7,
+      "statistical_independence": "The Cygnus X-3 and supernova analyses use overlapping public IceCube track data for different hypotheses. The dark-matter recast uses the EHE event sample. The Rubin study reuses exposures discussed in an earlier report, and the pulsar-wind comparison reuses published fits. No combined significance or statistically independent event count is inferred."
+    },
+    "coverage": "All seven dated listings and all six astrophysics subdivisions were retrieved. New and cross-list titles and abstracts were deduplicated and screened in a broad pass and a targeted second pass. Primary listings outside the tracked set were checked for cross-lists. The shorter nucl-ex snapshots were reconciled against matching complete abstract and compact views.",
+    "gaps": [],
+    "revision_provenance": "Original 17 December 2026 selection. No additions from earlier or later batches.",
+    "scope_note": "Research cutoff is distinct from arXiv submission and announcement dates and from observation and publication dates."
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-26536 -->\n#### A gamma-ray-informed time-dependent search for neutrino emission from Cygnus X-3\n\n**Rong-Lan Li, Hao-Ning He, Da-Ming Wei, Jian Li, Ruo-Yu Liu.** Preprint. Submitted 16 December 2026 UTC. First announced 17 December 2026 in astro-ph.HE. [arXiv:2612.26536v1](https://arxiv.org/abs/2612.26536v1) · [Full text](https://arxiv.org/pdf/2612.26536v1)\n\nDoes the Galactic X-ray binary Cygnus X-3 emit neutrinos when its PeV gamma rays brighten? Li and colleagues tested 14 years of public IceCube muon tracks (April 2008–May 2022). A 0.1–100 GeV Fermi-LAT light curve defined 15 active intervals totaling 1,434 days. The LHAASO orbital light curve above 0.1 PeV independently defined two equal-duration phase windows within those intervals. The unbinned likelihood combines direction, reconstructed energy and arrival time. For discovery tests the authors fit a nonnegative signal yield and a power-law index from 1 to 5. They fixed the source position and calibrated the phase trials by scrambling the track data.\n\nThe PeV-bright half of the orbit gave a best fit of zero signal tracks. The dim half gave a test statistic of 5.02, with a local probability of 0.032 and a two-window probability of 0.056. The alert IC201120A contributes to that fit, so its overlap with an active interval supplies no independent confirmation. For emission constant during the active intervals and a fixed $E^{-2}$ spectrum, Table 2 gives a nominal 90% upper limit on the differential muon-neutrino plus antineutrino flux at 1 TeV of $2.23\\times10^{-12}$ TeV⁻¹ cm⁻² s⁻¹. The limit uses an asymptotic likelihood-ratio threshold of 2.71. The quoted normalization applies to the active-time template.\n\nThe physical implication depends on the acceleration site. A jet-core spectrum that includes pion and muon cooling yields just 0.046 expected tracks under the duration-weighted model. Its allowed normalization reaches about 210 times the nominal prediction. For protons interacting with X-rays in a corona, the same search instead gives $L_p<1.26\\times10^{37}$ erg s⁻¹ at nominal 90% confidence. This fixes the proton spectrum, coronal conditions and escape prescription, uses the GeV-active periods as a proxy for the coronal high state, and assumes negligible emission outside them. In the gamma-ray comparison the gas column is adjusted to keep the external proton–proton contribution fixed. Escaping protons can still supply sub-PeV photons in a dense wind, while their proton–photon emission has difficulty producing the whole PeV bump under these assumptions.\n\n##### History\n\nLHAASO detected photons up to 3.7 PeV from Cygnus X-3 and found an orbital modulation at 3.2σ after trials. Earlier IceCube searches tested flares or periodic emission and found no significant signal. Two track coincidences reported using a shorter sample also enter the present data. What the PeV light curve adds is a phase selection fixed by a different messenger, independent of the neutrino fit. [LHAASO observations](https://arxiv.org/abs/2512.16638) · [Earlier flare analysis](https://arxiv.org/abs/2306.11804) · [IceCube’s twelve-year binary search](https://arxiv.org/abs/2612.14052)\n\nYang and colleagues inferred a coronal proton-power ceiling of about $5\\times10^{37}$ erg s⁻¹ from earlier time-averaged neutrino limits with a 0.4 high-state duty cycle. Their spherical Wolf–Rayet wind required at least $2\\times10^{36}$ erg s⁻¹ to explain the sub-PeV flux. The new active-period fit cuts into that interval and leaves its low-power end viable. The time templates differ, so the two ceilings do not measure a detector-sensitivity gain at identical exposure. [Coronal model and earlier constraint](https://arxiv.org/abs/2612.06825)\n\n<!-- paper:arxiv-2612-25802 -->\n#### Searching for High-Energy Neutrinos in Stripped-Envelope Supernova Light-Curve Space\n\n**Sheng Yang.** Preprint submitted to The Astrophysical Journal. Submitted 16 December 2026 UTC. First announced 17 December 2026 in astro-ph.HE. [arXiv:2612.25802v1](https://arxiv.org/abs/2612.25802v1) · [Full text](https://arxiv.org/pdf/2612.25802v1)\n\nCould neutrino-emitting supernovae resemble one another in their light curves while belonging to different spectroscopic classes? Yang used peak absolute magnitude and the times to rise from and fade to half-maximum to define coordinates from 384 Zwicky Transient Facility events. The coordinates were fixed from optical data alone. Of these events, 241 stripped-envelope and related hydrogen-poor transients overlapped the public IceCube track record. Each source was tested against peak-centered Gaussian time profiles of 10, 30 and 100 days. Shared scrambled detector realizations account for correlations when the same background tracks contribute to several source tests.\n\nThree pre-specified tests gave global background probabilities of 0.539 for clusters of ten optical neighbors, 0.852 for a continuous gradient and 0.326 for spectroscopic subtype. In simulations a compact emitting group that straddles subtype boundaries can favor the neighborhood test. An intrinsically compact group can nevertheless look diffuse to IceCube once distance, declination and counting noise enter. At equal emission the 60 sources at one end of the first principal component supply 53% of expected tracks, versus 3.62% for the opposite 60.\n\nA separate physical stack fits a common nonnegative signal strength. It assumes equal isotropic-equivalent energy per source in the **sum** of muon neutrinos and antineutrinos after flavor conversion, an $E^{-2}$ source spectrum from 1 to 100 TeV, and emission centered on optical maximum with a 30-day observer-frame standard deviation. At $2.0\\times10^{49}$ erg per source the model predicts 21.1 tracks across the catalog. Only five of 100 injected realizations returned zero test statistic, as the data did. The lower-tail probability of 0.059 excludes this grid point at nominal 90% confidence. The adjacent $1.5\\times10^{49}$ erg point survives ($p=0.158$). The calculation fixes distances and detector response, with no interpolation or marginalization over timing, spectrum or the fraction of supernovae that emit. Jets active before optical maximum can evade this test.\n\n##### History\n\nThe seven-year IceCube supernova search already tested subclasses and physically motivated emission windows. Its stripped-envelope standard-candle limits on muon-flavor energy reached $4.5\\times10^{48}$ erg for a choked-jet time window and $2.7\\times10^{48}$ erg for a longer circumstellar-interaction box at 90% confidence. That study used a different catalog, time reference and spectral weighting. An earlier Type Ibc search also allowed only a fraction of jets to point at Earth, illustrating why a rare bright population need not satisfy an equal-energy population bound. Yang’s contribution is the direct test of cross-subtype structure and of how that structure changes detection power. None of the three optical coordinates directly measures the jet lifetime or target density for pion production. [IceCube subclass stacking](https://arxiv.org/abs/2303.03316) · [Type Ibc jet-fraction analysis](https://arxiv.org/abs/1706.02175) · [Choked-jet neutrino production](https://arxiv.org/abs/1512.08513)\n\n<!-- paper:arxiv-2612-25343 -->\n#### Super-heavy annihilating dark matter at present and upcoming neutrino telescopes\n\n**Marco Cirelli, Arpan Kar.** Preprint. Submitted 15 December 2026 UTC. First announced 17 December 2026 in astro-ph.HE. [arXiv:2612.25343v1](https://arxiv.org/abs/2612.25343v1) · [Full text](https://arxiv.org/pdf/2612.25343v1)\n\nCirelli and Kar ask how strongly extremely high-energy neutrinos constrain annihilation of self-conjugate dark matter with mass $10^5$–$10^{10}$ GeV. They calculate electroweak shower yields for individual two-body channels and for four-lepton cascades through a 1 TeV mediator. The flux includes the Galactic line-of-sight integral of density squared and a redshifted extragalactic contribution. The reference curves fix a Navarro–Frenk–White halo, a cosmological clumping normalization of one and equal arriving flavor fluxes.\n\nTwo recasts of current observations answer different statistical questions. The first requires the smeared signal alone to stay below IceCube’s 12.6-year differential 90% flux limit in every bin. The second uses a joint Poisson count for IceCube, KM3NeT/ARCA and Auger. It fixes the expected astrophysical background to the observed count of four and adds approximate Gaussian penalties from neutrino and photon measurements. For the latter prescription, the one-sided 95% upper limit at a fixed mass uses a likelihood-ratio statistic of 2.71. For annihilation exclusively into tau pairs at $m_\\chi=10^7$ GeV, Figure 2 gives approximately $8\\times10^{-23}$ cm³ s⁻¹ for the flux-envelope recast and $3\\times10^{-23}$ cm³ s⁻¹ for the joint limit on $\\langle\\sigma v\\rangle$. These values are read from the plotted curves. An envelope made from single-bin flux limits has no separately calibrated joint coverage.\n\nHalo and clumping variations are separate scenarios, without prior-weighted marginalization. Switching between the selected extreme Galactic profiles moves some limits by roughly a factor of 50. For $10^7$–$10^9$ GeV masses the new curves improve on previous limits for several channels. At higher masses, diffuse photon limits increasingly drive the joint result. The reported Gen2, GRAND200k, P-ONE and TRIDENT reaches are forecasts under assumed exposures and effective areas. Translating an annihilation rate to a composite-particle radius additionally assumes saturation of a geometric cross-section relation and a relative speed, taken as 300 km s⁻¹ in the Galaxy.\n\n##### History\n\nArgüelles and colleagues had derived annihilation-to-neutrino limits over a much wider mass range, including Galactic and extragalactic signals. IceCube subsequently measured a diffuse all-flavor flux limit of order $E^2\\Phi=10^{-8}$ GeV cm⁻² s⁻¹ sr⁻¹ near $10^9$ GeV with its 12.6-year sample. The new work converts that exposure into channel-dependent annihilation limits, including broad secondary spectra that place detectable particles well below the parent mass. [Earlier neutrino limits](https://arxiv.org/abs/1912.09486) · [IceCube extremely high-energy search](https://arxiv.org/abs/2502.01963)\n\nThere are strong photon constraints on the same parameter. LHAASO combined dwarf galaxies with individually uncertain density integrals. Analyses of Galactic-plane data by Bœhm and colleagues and by Rocamora and colleagues included attenuation, inverse-Compton emission and different treatments of diffuse backgrounds. The new paper compares with a previous-limit envelope that includes a low-background Galactic-plane model and also constructs its own prompt-photon limits. The relevant comparison changes with mass, final state and halo model. In particular, the high-mass joint curve already uses photon information. [LHAASO dwarf analysis](https://arxiv.org/abs/2406.08698) · [Galactic-plane constraints](https://arxiv.org/abs/2509.07982) · [HAWC and LHAASO diffuse-emission analysis](https://arxiv.org/abs/2509.09609)\n\n<!-- paper:arxiv-2612-25523 -->\n#### Energy-Dependent Evolution of the 2025 November 11 Solar Energetic Particle Population in a Preconditioned Heliosphere\n\n**Alessandro Bruno, David Lario, Ian G. Richardson.** Accepted for publication in Astronomy & Astrophysics, according to the arXiv record. Submitted 15 December 2026 UTC. First announced 17 December 2026 in astro-ph.SR. [arXiv:2612.25523v1](https://arxiv.org/abs/2612.25523v1) · [Full text](https://arxiv.org/pdf/2612.25523v1)\n\nThe solar energetic particles already at Earth when a shock arrives need not have been accelerated by that shock. Bruno, Lario and Richardson follow the decay of the 11 November 2025 ground-level enhancement, GLE 77, through two geomagnetic sudden commencements at 22:52 UTC on 11 November and 00:09 UTC on 12 November. Their heliospheric simulation places the 10 November eruption in the compressed aftermath of the 9 November eruption near 1 au. The shock from the eruption that produced GLE 77 itself arrived much later, near 19:30 UTC on 12 November.\n\nGOES-18 and GOES-19 measured proton intensity relative to the already elevated population just before the first shock. At a few MeV the largest changes were of order 100, with the strongest relative enhancement in the 3.40–6.48 MeV region and a pronounced double peak on GOES-18. The 267–390 MeV differential channel changed little. Both spacecraft still saw a weaker, broader perturbation in the integral channel above 500 MeV. Wind near the first Sun–Earth Lagrange point observed related low-energy structure, and Solar Orbiter at 0.82 au independently saw the post-shock modification weaken toward higher energies. These comparisons establish a heliospheric contribution even though instruments with different viewing directions need not see the same peaks.\n\nThe relativistic signal is consistent with redistribution of pre-existing particles, potentially including magnetic mirroring. Compression, confinement or additional local energization remain plausible at lower energies. The reference interval contains residual low-energy protons from 10 November. The ratios therefore measure a change in a mixed population. The authors’ 16th–84th percentile bars describe variability within time windows. Directional anisotropy, geomagnetic transmission and the onset of a Forbush decrease complicate the interpretation of individual neutron-monitor records.\n\n##### History\n\nMishev and colleagues assembled the neutron-monitor, radio and space-based measurements that established GLE 77 as a hard, anisotropic event. Standard neutron monitors reached a peak increase of about 125% during the main event, a different observable and reference level from the late spacecraft intensity ratios. Their SOHO/EPHIN profiles already showed structure across the following shocks. Thakur and colleagues independently resolved prompt and delayed components on 11 November, with different energy and geomagnetic-rigidity signatures. The new paper isolates the subsequent passage through the disturbed solar wind. Its comparison across energies and spacecraft favors transport of an existing relativistic population during that late phase, while leaving its original solar acceleration mechanism open. [Mishev et al., event and data analysis](https://doi.org/10.1016/j.asr.2026.03.023) · [Thakur et al., polar observations](https://arxiv.org/abs/2601.22807)\n\n<!-- paper:arxiv-2612-25858 -->\n#### Comparing Evolutionary One-Zone and Stationary Multi-Zone Models of Broadband Emission from Pulsar Wind Nebulae\n\n**Hongjun An, Giulia Brunelli, Chanho Kim.** Conference contribution to the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (Gamma 2026). Submitted 16 December 2026 UTC. First announced 17 December 2026 in astro-ph.HE. [arXiv:2612.25858v1](https://arxiv.org/abs/2612.25858v1) · [Full text](https://arxiv.org/pdf/2612.25858v1)\n\nHow well does an integrated radio-to-gamma-ray spectrum determine the maximum electron energy in a pulsar wind nebula? An, Brunelli and Kim compare two descriptions of G54.1+0.3, the nebula powered by PSR J1930+1852. One evolves a uniform bubble, following injection, compression and radiative losses through its history. The other injects electrons at the termination shock and transports them by advection and energy-dependent diffusion through a stationary radial flow and magnetic field. Electrons can escape the X-ray aperture and continue to scatter ambient photons. The authors derived radial X-ray brightness and photon-index profiles from archival XMM-Newton data and fitted these alongside the broadband spectrum, holding age and pulsar braking index common to the comparison.\n\nThe stationary transport model reproduces the profiles and integrated spectrum with a single injection index of 2.45, a maximum electron energy of 405 TeV and a mean field of 15 μG. The earlier uniform model gave 400 TeV and 7 μG with a broken injection power law. Thus the spectrum extending to roughly 100 TeV in photons favors a similar electron cutoff in both descriptions, while the inferred magnetic field shifts by more than a factor of two. Escape reduces the number of radiating particles inside the aperture, which can be compensated by a larger field. These are fitted model values with covariant parameters. Neither fit establishes acceleration to 1 PeV in this source.\n\n##### History\n\nVERITAS first detected the point-like TeV source at 6.8σ, with a flux above 1 TeV around 2.5% of the Crab Nebula’s. Later XMM-Newton and NuSTAR spectroscopy identified a break near 6 keV, with the photon index steepening from about 1.9 to 2.4. The resulting evolutionary model already supplied the 400 TeV estimate. The new evidence is that this energy scale survives fitting the resolved X-ray profiles under a different transport prescription. [VERITAS discovery](https://arxiv.org/abs/1005.0032) · [Broadband and hard-X-ray analysis](https://arxiv.org/abs/2506.22409)\n\nThe paper also revisits two previously published comparisons. For the older CTB 87, the evolutionary fit gave 325 TeV and 3.9 μG, compared with 180 TeV and 13 μG in the spatial fit. Compression by a reverse shock can preserve a cooled population visible in the radio and GeV emission, while transport is needed to reproduce radial X-ray softening. The mismatch in CTB 87 explains why agreement in the younger G54.1+0.3 cannot be generalized to all nebulae. [CTB 87 observations and earlier fits](https://arxiv.org/abs/2610.28781)\n\n<!-- paper:arxiv-2612-25791 -->\n#### Collective neutrino flavor conversions in 2D supernova models: Reversed explosion outcomes, higher energies, and more neutron-rich ejecta\n\n**Jakob Ehring, Sajad Abbar, Hans-Thomas Janka, Georg Raffelt.** Preprint submitted to Physical Review D. Submitted 16 December 2026 UTC. First announced 17 December 2026 in astro-ph.HE. [arXiv:2612.25791v1](https://arxiv.org/abs/2612.25791v1) · [Full text](https://arxiv.org/pdf/2612.25791v1)\n\nThe effect of exchanging neutrino flavors behind a stalled supernova shock can change sign during a single collapse. Ehring and colleagues carried out 89 axisymmetric neutrino-radiation hydrodynamics simulations for 16 progenitors of 9–40 solar masses. The Alcar calculations use energy-dependent two-moment transport and the SFHo equation of state. Each conversion run imposes instantaneous, maximally efficient redistribution within energy bins subject to flavor lepton-number conservation below a fixed density. Compared with otherwise equivalent runs without conversion, thresholds from $10^9$ to $10^{14}$ g cm⁻³ probe progressively deeper layers. The threshold is an imposed physical hypothesis, without a prior or an inferred probability.\n\nDuring the first roughly 200–300 ms after bounce, conversion of the hotter heavy-lepton spectral tails into electron flavors can increase charged-current heating. Continued accretion raises the electron-flavor energies and can reverse that effect. If the shock revives and accretion subsides, heating can increase again. In the 23-solar-mass sequence the shock revives at about 600 ms for a threshold of $10^9$ g cm⁻³, whereas extending conversion into the cooling layer at $10^{10}$ g cm⁻³ suppresses revival. For the 11.2-solar-mass model with the latter threshold, the diagnostic explosion energy at 500 ms after revival reaches about $5\\times10^{50}$ erg, roughly ten times its no-conversion counterpart.\n\nThe same 11.2-solar-mass model has a baryonic remnant mass of 1.291 solar masses and an estimated cold gravitational mass of 1.17–1.19 solar masses, depending on the assumed radius. The early ejecta include more material near electron fraction 0.5 and more neutron-rich material below 0.4. Final yields require nucleosynthesis calculations and subsequent ejecta evolution. Axisymmetry, a prescribed conversion region and maximal redistribution limit predictions for any individual star. The simulated diagnostic energy can also evolve after the calculation ends.\n\n##### History\n\nEarlier two-dimensional calculations by Ehring and colleagues had already shown that conversion could help low-mass models explode and hinder a more massive model. Wang and Burrows instead located fast-flavor instabilities mostly near or beyond the stalled shock and obtained modest effects on the dynamics. Akaho and colleagues, using multiangle neutrino radiation hydrodynamics, also found opposite responses across progenitors. These results probe different locations and durations of conversion. The larger parameter study follows successful models beyond revival and identifies when the evolving neutrino spectra switch the sign of the heating response. It quantifies how large the consequences could be if conversion reaches particular layers. Establishing which layers actually undergo efficient conversion remains a separate transport problem. [Earlier parametric simulations](https://arxiv.org/abs/2305.11207) · [Wang and Burrows](https://arxiv.org/abs/2503.04896) · [Multiangle study](https://arxiv.org/abs/2601.08269)\n\n<!-- paper:arxiv-2612-27087 -->\n#### NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm\n\n**Shreya Anand, Sean MacBride, Erin Howard, Eric Bellm, Tatiana Acero-Cuellar, Robert Armstrong, Alex Drlica-Wagner, Shenming Fu, Kenneth Herner, Lynne Jones, Kshitija Kelkar, Robert Lupton, Tiago Ribeiro, Bruno O. Sanchez, Ian Sullivan, Chin Yi Tan, Yousuke Utsumi, W. Michael Wood-Vasey, Peter Yoachim, Tomas Ahumada, Daniel Brethauer, Mattia Bulla, Xander Hall, Lei Hu, Natalya Johnson, Antonella Palmese, Anastasia Alexov, Erik Dennihy, Kevin Fanning, Narayan Khadka, Kate Napier, Alysha Shugart, Paulina Venegas, Danica Zilkova, Igor Andreoni, Keith Bechtol, Federica Bianco, Bob Blum, Michael Coughlin, Gautham Narayan, John Banovetz, Hsin-Fang Chiang, Johann Cohen-Tanugi, Anthony M. Englert, Minhee Hyun, Tim Jenness, Yijung Kang, Malhar Sonaniskar, Wouter van Reeven.** Preprint submitted to The Astrophysical Journal. Submitted 16 December 2026 UTC. First announced 17 December 2026 in astro-ph.HE. [arXiv:2612.27087v1](https://arxiv.org/abs/2612.27087v1) · [Full text](https://arxiv.org/pdf/2612.27087v1)\n\nRubin searched for a kilonova from S251112cm, a gravitational-wave candidate for a binary containing a subsolar-mass object. The LVK trigger occurred on **12 November 2025**. Section 2 of the preprint gives 2026 in error. The revised 90% credible region covered 1,681 square degrees at a distance of 93 ± 27 Mpc. The revised false-alarm rate of roughly one per four years leaves the astrophysical origin of the trigger uncertain. [LVK discovery circular](https://gcn.nasa.gov/circulars/42650) · [Revised localization and false-alarm rate](https://gcn.nasa.gov/circulars/42690)\n\nRubin began observing at 01:49 UTC on 15 November 2025, about 2.4 days after the trigger. Four epochs over about 800 square degrees covered 35.7% of the localization probability, with median limiting magnitudes of 24.4 in *g* and 23.6 in *i*. In fields lacking earlier Rubin templates, the team subtracted archival DECam images and independently repeated the search using later Rubin images as templates. The first reduction yielded 68 candidates for public reporting, the second nine additional candidates. Photometric evolution, prior detections and host-distance checks left no plausible counterpart.\n\nFor the observed footprint, the authors compared nightly limits with 33,792 POSSIS light curves spanning 3,072 ejecta models and 11 orientations uniform in the cosine of viewing angle. Requiring a model to exceed a limit once rejects 79% of this grid. Requiring the three detections across two filters used for candidate selection rejects 45%. A separate Sedona grid gives 75% and 47% under the two criteria. These are fractions of specified model grids in the observed region. They carry no population prior or statistical confidence level. The rest of the sky and rapidly fading counterparts that peaked before the first epoch remain viable.\n\n##### History\n\nWFST began about 20.2 hours after the trigger and covered roughly 51% of the revised localization probability, increasing to about 67% with DECam. Its surviving candidates evolved too slowly to resemble AT 2017gfo. A later ATLAS, Pan-STARRS and Rubin comparison already used the southern Rubin exposures and found no convincing counterpart. It tested an AT 2017gfo-like kilonova and an SN 1998bw-like supernova over about 80% of the 90% localization volume. The present analysis reuses part of the same imaging, so the null results cannot be multiplied as independent evidence. Its contribution is a deeper analysis of the Rubin candidates with two sets of templates and a comparison across ejecta properties and viewing angles. The fraction of model light curves excluded in one footprint and the fraction of localization volume tested for a fixed light curve answer different questions. [WFST observations](https://arxiv.org/abs/2609.18523) · [Earlier joint optical analysis](https://arxiv.org/abs/2611.26222)"
+  }
+}
