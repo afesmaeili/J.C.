@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-18",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-17T08:13:07+01:00",
+  "cutoff": "2026-12-18T08:10:36+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Previous verified news cutoff from 17 December. Earlier complete sets match the SHA-256 fingerprints of their assembled editions. Only alerts is present for 11 December. Compared archive and current handoffs on main 0697d358e9d135a88296200f4a7c77c670fe8d7c. The two 18 December alert headings do not overlap this section. No 18 December arxiv handoff was available at this check. The nuclear-clock experiments are archived on 10 October; the December award is new. Date-only news releases on a boundary day are reported with original dates; earlier material recovered in this pass is identified per story.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics and instrument construction",
+      "sources": [
+        "https://atlas.cern/Updates/News",
+        "https://atlas.cern/Updates/News/ITkStrip-First-Stave",
+        "https://science.nasa.gov/2026/12/17/",
+        "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+        "https://www.nature.com/articles/s41586-026-11349-y",
+        "https://arxiv.org/pdf/2610.16509",
+        "https://phy.princeton.edu/news/neutral-superfluid-reveals-itself-through-charged-whirlpools"
+      ],
+      "assessment": "Checked dated institution indexes, the ATLAS milestone, Gemini source records and the primary observing log. The Terra image release concerned a mission ending already covered. Targeted searches of SKAO, JAXA, ESO, IceCube, DESY and Fermilab are index-dependent and do not exhaust their dated bulletins. No arXiv listings or transient notices screened."
+    },
+    {
+      "field": "Missions, scientific community, meetings, awards and deaths",
+      "sources": [
+        "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+        "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+        "https://www.nasa.gov/architecture-white-papers/",
+        "https://home.cern/cern-publishes-its-strategy-and-main-objectives-for-the-period-2026-2030/",
+        "https://indico.cern.ch/event/1609263/",
+        "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/",
+        "https://www.aps.org/about/news/2026/10/aps-winner-2026-nobel-physics"
+      ],
+      "assessment": "Checked ESA decisions, NASA documents, CERN strategy date, the NuDM meeting programme, Physics World and APS/Fermilab award and obituary search results. The CERN strategy appeared in September. A scheduled conference talk alone does not establish a new result. Searches of community and obituary sources were selective."
+    },
+    {
+      "field": "Mathematics and AI-assisted science",
+      "sources": [
+        "https://www.ias.edu/math",
+        "https://math.mit.edu/~drew/beal/",
+        "https://doi.org/10.1126/science.aep0959",
+        "https://www.brightsurf.com/news/LDE2ZQ08/breakthrough-of-the-year-ais-transformation-of-mathematics.html",
+        "https://sciencemediacentre.es/en/science-has-chosen-impact-artificial-intelligence-mathematics-scientific-breakthrough-year",
+        "https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors"
+      ],
+      "assessment": "Separate searches of institute mathematics news, AI-assisted proof verification and AI-assisted materials discovery. Followed AAAS’s award and independent reactions, inspected the verifier’s status report, and compared the Cornell item with its earlier publication. The 16 December Beal verification story already appeared in the archive. No new proof claim adopted on the strength of the editorial selection."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://www.nature.com/subjects/biological-sciences/nature",
+        "https://doi.org/10.1073/pnas.2622971123",
+        "https://doi.org/10.64898/2026.06.22.732937",
+        "https://phys.org/news/2026-12-algal-lineage-rare-glimpse-evolution.html"
+      ],
+      "assessment": "Separate search of biological sciences, evolutionary genetics and cell biology. PNAS journal PDF inaccessible after retry. Read published abstract via Crossref and complete bioRxiv manuscript, including microscopy and single-cell sequence analyses."
+    },
+    {
+      "field": "Chemistry and materials",
+      "sources": [
+        "https://www.nature.com/natsynth/articles?type=news-and-views&year=2026",
+        "https://doi.org/10.1126/science.aeg3072",
+        "https://www.riken.jp/press/2026/20261218_1/index.html",
+        "https://www.t.u-tokyo.ac.jp/press/pr2026-12-18-001"
+      ],
+      "assessment": "Separate journal and institutional search. Confirmed polymer chemistry against Science’s deposited abstract and RIKEN’s detailed experimental descriptions in Japanese and its English release. Science full article and supplement returned HTTP 403. No lifecycle assessment verified."
+    },
+    {
+      "field": "Geology and paleontology",
+      "sources": [
+        "https://www.nature.com/articles/s41561-026-02150-7",
+        "https://doi.org/10.21203/rs.3.rs-8714153/v1",
+        "https://www.nature.com/subjects/paleontology",
+        "https://www.nature.com/articles/s42003-026-11396-1",
+        "https://www.museumfuernaturkunde.berlin/en/museum/services/press/press-release/default-c4c1c75ea1cf221c42b42f47f40f930b/"
+      ],
+      "assessment": "Independent searches in solid-Earth geophysics and paleontology. The megathrust final text was subscription-limited; read public abstract and figure descriptions and full preprint. The burrow study supplied open methods, anatomical and trace comparisons and excavation history."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.nature.com/articles/s41593-026-02494-8",
+        "https://openneuro.org/datasets/ds007196",
+        "https://www.nature.com/articles/s41593-026-02503-w"
+      ],
+      "assessment": "Checked the precision-mapping study in full, including selection, motion censoring and independent within-child comparison. The paper links the data. A separately reported mouse-neuron study had appeared online in November. The prior day’s mouse circuit atlas was excluded."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://doi.org/10.1016/S0140-6736(26)02249-X",
+        "https://www.remapcap.eu/2026/12/17/oseltamivir-for-critically-ill-patients-with-influenza-remap-cap-an-open-label-randomised-controlled-adaptive-platform-trial/",
+        "https://research.umcutrecht.nl/news/remap-cap-finds-oseltamivir-ineffective-in-critically-ill-patients-with-influenza/",
+        "https://research.umcutrecht.nl/news/oseltamivir-does-not-improve-survival-in-critically-ill-influenza-patients/",
+        "https://www.sciencemediacentre.org/expert-reaction-to-remap-cap-trial-looking-at-the-antiviral-oseltamivir-tamiflu-compared-with-no-treatment-and-survival-in-critically-ill-patients-with-influenza/"
+      ],
+      "assessment": "Deliberate clinical-journal and trial-group search. Read published abstract as reproduced by trial investigators and checked randomization dates, denominators, prespecified stopping rule, adjusted estimates and intervals. Journal DOI and Elsevier route returned HTTP 403. Checked external clinical and statistical criticism. The primary paper predates the start of this window by several hours and the updated investigator reporting is dated 17 December."
+    }
+  ],
+  "story_evidence": [
+    {
+      "story": "Gemini finds carbon-poor gas a billion years after the Big Bang",
+      "sources": [
+        {
+          "label": "Nature paper",
+          "url": "https://www.nature.com/articles/s41586-026-11349-y"
+        },
+        {
+          "label": "Full author manuscript",
+          "url": "https://arxiv.org/pdf/2610.16509"
+        },
+        {
+          "label": "Swinburne announcement",
+          "url": "https://www.swinburne.edu.au/news/2026/12/swinburne-astronomers-discover-most-chemically-pristine-galaxy-ever-observed/"
+        }
+      ],
+      "evidence": "Journal abstract, extended data and full author manuscript, including observing log, abundance fits and cooling interpretation. Date-only university release. The 16 December peer-reviewed paper is a catch-up item."
+    },
+    {
+      "story": "ATLAS installs the first silicon stave in its new strip barrel",
+      "sources": [
+        {
+          "label": "ATLAS installation and test report",
+          "url": "https://atlas.cern/Updates/News/ITkStrip-First-Stave"
+        }
+      ],
+      "evidence": "First-party construction milestone. Verified the dates separately in the collaboration report."
+    },
+    {
+      "story": "ESA Council approves longer NASA partnerships and agreements for a deep-space antenna in Chile",
+      "sources": [
+        {
+          "label": "ESA Council decisions, 17 December",
+          "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting"
+        }
+      ],
+      "evidence": "Institutional decision record. Distinguished the 16–17 December Council from the previously reported 15 December ministerial meeting."
+    },
+    {
+      "story": "NASA sets out what lunar and Mars science will need from crewed exploration",
+      "sources": [
+        {
+          "label": "NASA announcement",
+          "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+        },
+        {
+          "label": "Technical volumes",
+          "url": "https://www.nasa.gov/architecture-definition/"
+        },
+        {
+          "label": "Science white papers",
+          "url": "https://www.nasa.gov/architecture-white-papers/"
+        }
+      ],
+      "evidence": "Agency planning milestone and primary technical document indexes. Individual vehicle proposals are not treated as new flight results."
+    },
+    {
+      "story": "Two thorium-229 clock teams share Physics World’s 2026 award",
+      "sources": [
+        {
+          "label": "Award announcement",
+          "url": "https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/"
+        },
+        {
+          "label": "European experiment",
+          "url": "https://www.nature.com/articles/s41586-026-11084-4"
+        },
+        {
+          "label": "Chinese experiment",
+          "url": "https://www.nature.com/articles/s41586-026-11122-1"
+        }
+      ],
+      "evidence": "Read award issuer and both journal abstracts and publication histories. The archived October experiments are cited as context for the new award."
+    },
+    {
+      "story": "Science names AI’s impact on mathematics its Breakthrough of the Year",
+      "sources": [
+        {
+          "label": "Science feature",
+          "url": "https://doi.org/10.1126/science.aep0959"
+        },
+        {
+          "label": "AAAS announcement",
+          "url": "https://www.brightsurf.com/news/LDE2ZQ08/breakthrough-of-the-year-ais-transformation-of-mathematics.html"
+        },
+        {
+          "label": "Independent expert reactions",
+          "url": "https://sciencemediacentre.es/en/science-has-chosen-impact-artificial-intelligence-mathematics-scientific-breakthrough-year"
+        },
+        {
+          "label": "Example of documented verification checks",
+          "url": "https://math.mit.edu/~drew/beal/"
+        }
+      ],
+      "evidence": "AAAS public release and Spanish SMC expert responses read, feature identity verified from AAAS Crossref deposit. No individual conjecture adjudicated. The previously covered Beal checks are background."
+    },
+    {
+      "story": "An intensive-care trial finds no survival benefit from oseltamivir and a signal of harm",
+      "sources": [
+        {
+          "label": "Lancet paper",
+          "url": "https://doi.org/10.1016/S0140-6736(26)02249-X"
+        },
+        {
+          "label": "Trial results",
+          "url": "https://www.remapcap.eu/2026/12/17/oseltamivir-for-critically-ill-patients-with-influenza-remap-cap-an-open-label-randomised-controlled-adaptive-platform-trial/"
+        },
+        {
+          "label": "UMC Utrecht",
+          "url": "https://research.umcutrecht.nl/news/oseltamivir-does-not-improve-survival-in-critically-ill-influenza-patients/"
+        },
+        {
+          "label": "Independent expert review",
+          "url": "https://www.sciencemediacentre.org/expert-reaction-to-remap-cap-trial-looking-at-the-antiviral-oseltamivir-tamiflu-compared-with-no-treatment-and-survival-in-critically-ill-patients-with-influenza/"
+        }
+      ],
+      "evidence": "Lancet full text unavailable by publisher and alternate API. Primary abstract on investigator site, previous UMC preprint report and current report, UK Science Media Centre reaction and briefing read. The trial is a clinical paper, not medical advice."
+    },
+    {
+      "story": "Carbon dioxide provides the links in a recyclable plastic",
+      "sources": [
+        {
+          "label": "Science paper",
+          "url": "https://doi.org/10.1126/science.aeg3072"
+        },
+        {
+          "label": "RIKEN technical account",
+          "url": "https://www.riken.jp/press/2026/20261218_1/index.html"
+        },
+        {
+          "label": "RIKEN English release",
+          "url": "https://www.brightsurf.com/news/1ZZP96D1/sustainable-plastics-made-from-atmospheric-co2.html"
+        }
+      ],
+      "evidence": "Read author abstract deposited by Science, Japanese institute methods and figures and English RIKEN release. Journal PDF and supplement unavailable."
+    },
+    {
+      "story": "Fault creep changes how much of a megathrust appears locked",
+      "sources": [
+        {
+          "label": "Nature Geoscience",
+          "url": "https://www.nature.com/articles/s41561-026-02150-7"
+        },
+        {
+          "label": "Full preprint",
+          "url": "https://doi.org/10.21203/rs.3.rs-8714153/v1"
+        }
+      ],
+      "evidence": "Final journal abstract and figure descriptions, full March preprint including inversion assumptions. Multipliers refer to moment accumulation within locked patches, not their geographic area."
+    },
+    {
+      "story": "A Permian burrow preserves evidence of more than one occupant",
+      "sources": [
+        {
+          "label": "Open research paper",
+          "url": "https://www.nature.com/articles/s42003-026-11396-1"
+        },
+        {
+          "label": "Museum für Naturkunde Berlin announcement",
+          "url": "https://www.museumfuernaturkunde.berlin/en/museum/services/press/press-release/default-c4c1c75ea1cf221c42b42f47f40f930b/"
+        }
+      ],
+      "evidence": "Full open paper and museum account. Checked anatomical description, scratch measurements, burial interpretation and collection dates."
+    },
+    {
+      "story": "A marine predatory lineage shows signs of an inherited photosynthetic organelle",
+      "sources": [
+        {
+          "label": "PNAS paper",
+          "url": "https://doi.org/10.1073/pnas.2622971123"
+        },
+        {
+          "label": "Full preprint",
+          "url": "https://doi.org/10.64898/2026.06.22.732937"
+        },
+        {
+          "label": "Stockholm University account",
+          "url": "https://phys.org/news/2026-12-algal-lineage-rare-glimpse-evolution.html"
+        }
+      ],
+      "evidence": "Verified journal-issued abstract and online date in Crossref, fluorescence counts and field-sampling methods in full preprint and institute announcement. Original institutional syndication carries a 16 December dateline. The 17 December report is a dated catch-up."
+    },
+    {
+      "story": "Repeated MRI sessions reveal which childhood brain connections are reproducible",
+      "sources": [
+        {
+          "label": "Open paper, methods and data-access links",
+          "url": "https://www.nature.com/articles/s41593-026-02494-8"
+        },
+        {
+          "label": "Open pediatric dataset",
+          "url": "https://openneuro.org/datasets/ds007196"
+        }
+      ],
+      "evidence": "Full publisher text and PDF. Checked motion censoring, held-out scans and within-individual reliability; 45 minutes is usable data, not a prescribed visit duration."
+    }
+  ],
+  "carried_forward": "Earlier unresolved material includes MeerKAT cluster per-scan dates, Crato and Corral Bluffs fossil evidence, polymer full text, external LeanEval and Pisot checks, discontinuation-inclusive TRIUMPH-5 results, IMAP filament per-scan dates and a refereed filament publication, and elranatamab full journal access. The 11 December news and arxiv parts remain absent. The broader date range was not assigned a fabricated daily edition. Access gaps in today’s final journal texts, supplements and the pending current arxiv handoff are recorded above."
+}
