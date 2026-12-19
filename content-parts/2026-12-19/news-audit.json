@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-19",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-18T08:10:36+01:00",
+  "cutoff": "2026-12-19T08:07:55+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Verified 18 December news cutoff on main. The 18 December edition has all three parts assembled. All previously complete sets match the SHA-256 fingerprints of their reports. The earlier 11 December set still contains only alerts. At 5d8c43a6e4fcd4c82abddab79d992a57d187ea22, checked all eight current alert headings and the empty current arxiv paper list. Searched the archive and previous public parts for source identifiers, object names and shared topics. The Webb target Hebe and the Milky Way star DESI 1917 are distinct from yesterday’s absorbing cloud UMP-DLA-1. Retrospective context reviewed 19 December: older publications accompanying the current announcements are dated in the stories. No historical part replaced.",
+  "coverage_by_field": [
+    {
+      "field": "Physics and astrophysics, instrumentation and missions",
+      "sources": [
+        "https://www.eso.org/public/news/list/1/",
+        "https://www.eso.org/public/news/eso2616/",
+        "https://science.nasa.gov/2026/12/18/",
+        "https://esawebb.org/news/weic2623/",
+        "https://www.mpg.de/27062329/261030-hebe-a-glimpse-of-the-universe-s-first-stars",
+        "https://www.isas.jaxa.jp/en/topics/003675.html",
+        "https://home.cern/news?type=45",
+        "https://en.nagoya-u.ac.jp/news/articles/to-speed-up-muons-scientists-have-to-make-them-sluggish-first/",
+        "https://j-parc.jp/c/en/press-release/2026/08/31001875.html",
+        "https://www.rochester.edu/newscenter/qudits-nuclear-spin-control-silicon-quantum-computing-737712/",
+        "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
+      ],
+      "assessment": "Checked ESO, NASA/ESA Webb, JAXA, CERN and university releases and traced selected results to the observing papers. The Nagoya muon accelerator feature recounted the August J-PARC achievement. The 18 December Arianespace update established a reschedule, not orbital insertion. These were not counted as new scientific results. No blind preprint screening or transient-alert research."
+    },
+    {
+      "field": "Scientific community, awards, meetings, deaths and research policy",
+      "sources": [
+        "https://aas.org/news/astronomy-in-the-news",
+        "https://head.aas.org/",
+        "https://engage.aps.org/foep/resources/publications",
+        "https://home.cern/news?type=45",
+        "https://indico.cern.ch/event/1764262/",
+        "https://www.agu.org/agu26",
+        "https://public-inspection.federalregister.gov/2026-25972.pdf"
+      ],
+      "assessment": "Checked society and lab indexes and dated searches for meetings, obituaries, awards and operational decisions. No primary new result verified from the design meeting alone. Regional or member-only society notices are not exhaustively covered."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://www.ku.dk/news/all-news/danish-lego-enthusiast-and-mathematician-reaches-his-goal-after-20-years",
+        "https://www.simonsfoundation.org/news/david-roe-on-ai-proofs-and-shared-math-infrastructure/",
+        "https://www.ias.edu/math/events/philosophy-math-seminar",
+        "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+      ],
+      "assessment": "Deliberate mathematics-specific searches across IAS, Simons, university and mathematics reporting. The Copenhagen 11-brick enumeration was announced on 17 December. Did not find an in-window new verification. The Science editorial was already covered in the 18 December edition."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://www.nature.com/articles/s41467-026-81103-5",
+        "https://doi.org/10.5281/zenodo.24459992",
+        "https://www.nature.com/articles/s43588-026-01077-8",
+        "https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors"
+      ],
+      "assessment": "Separate computational-materials and AI-for-science searches. Selected the full primary polymer processing-history paper. Assessed inter-article validation as well as random splits. The general materials-discovery perspective and earlier Cornell item did not supply additional dated experimental results."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://doi.org/10.1093/gbe/evag308",
+        "https://api.crossref.org/works/10.1093/gbe/evag308",
+        "https://www.embl.org/news/",
+        "https://www.nature.com/subjects/biological-sciences/nature",
+        "https://www.nature.com/articles/s41559-026-03213-z",
+        "https://doi.org/10.1016/j.neuron.2026.11.012"
+      ],
+      "assessment": "Separate evolutionary and genome biology searches. Reviewed the gibbon Y chromosome study at published-abstract level after the Oxford route rejected access. Its proposed links between insertions and sperm motility were not tested functionally in the available evidence. The palaeoanthropology synthesis is a perspective. The selected disease-model study also covers human genetics."
+    },
+    {
+      "field": "Chemistry and materials",
+      "sources": [
+        "https://www.nature.com/subjects/chemistry",
+        "https://www.nature.com/articles/s41929-026-01650-4",
+        "https://www.nature.com/articles/s41467-026-80605-6",
+        "https://www.nature.com/articles/s41467-026-81103-5"
+      ],
+      "assessment": "Independent chemical research search with checks of electrocatalysis, olefin coupling and polymer materials. Read the electrocatalysis abstract, publisher figure summaries and full experimental supplement. The final main text was not accessible."
+    },
+    {
+      "field": "Geology and paleontology",
+      "sources": [
+        "https://www.nature.com/articles/s41467-026-79930-7",
+        "https://www.nature.com/articles/s41467-026-80622-5",
+        "https://www.agu.org/agu26",
+        "https://www.nature.com/articles/s41559-026-03213-z",
+        "https://www.nature.com/articles/d41586-026-04158-w",
+        "https://doi.org/10.1126/sciadv.aef2247",
+        "https://doi.org/10.1126/science.ads9600"
+      ],
+      "assessment": "Searched geoscience and fossil research independently. Read complete papers on sedimentary silica and Mesoproterozoic redox proxies, plus the lunar rock-diversity paper. The Bromacker fossil reported on 18 December was not repeated. For lunar mantle provenance checked independent comment from geologists in Nature, the AAAS release and the Ohtake abstract; the Ohtake full text and supplement were unavailable."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://doi.org/10.1016/j.neuron.2026.11.012",
+        "https://europepmc.org/articles/PMC13871298?pdf=render",
+        "https://www.brightsurf.com/news/LRDYZVO8/lab-grown-brain-cells-reveal-new-clue-to-genetic-epilepsy.html",
+        "https://phys.org/news/2026-12-prefrontal-cortex-memory.html"
+      ],
+      "assessment": "Separate search including working-memory and developmental epilepsy reports. Read the full accepted Neuron manuscript and the investigator’s press account. Confirmed online publication 14 December in Europe PMC. Identified the cell-line and organoid-specific limitations."
+    },
+    {
+      "field": "Medicine and clinical research",
+      "sources": [
+        "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+        "https://public-inspection.federalregister.gov/2026-25972.pdf",
+        "https://www.reuters.com/legal/litigation/moderna-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-2026-12-17/",
+        "https://kffhealthnews.org/morning-briefing/friday-december-18-2026/"
+      ],
+      "assessment": "Checked clinical research, regulator and journal-indexed sources. Verified the public inspection copy and the separate FDA pilot selection. The bladder-cancer vaccine announcement was dated 17 December and an in-window full new clinical dataset was not verified."
+    }
+  ],
+  "story_evidence": [
+    {
+      "story": "An iron-poor Milky Way star carries an unexpectedly strong barium signature",
+      "sources": [
+        {
+          "label": "Research paper and observing log",
+          "url": "https://doi.org/10.3847/2041-8213/aec841"
+        },
+        {
+          "label": "ESO announcement",
+          "url": "https://www.eso.org/public/news/eso2616/"
+        }
+      ],
+      "evidence": "Read the published IOP article, ESO’s copy of the author manuscript and the ESO announcement. MJD 59545.2–60647.2 in the observing log converted to calendar dates. Upper limits derive from the absence of iron lines. Additional origins and possible stellar binarity discussed by authors."
+    },
+    {
+      "story": "Webb detects hydrogen in a candidate first-star cluster near GN-z11",
+      "sources": [
+        {
+          "label": "Hydrogen measurement",
+          "url": "https://doi.org/10.1051/0004-6361/202659959"
+        },
+        {
+          "label": "Full author manuscript",
+          "url": "https://arxiv.org/pdf/2603.20360"
+        },
+        {
+          "label": "Helium measurement",
+          "url": "https://doi.org/10.1093/mnras/stag2336"
+        },
+        {
+          "label": "Stellar-population models",
+          "url": "https://doi.org/10.3847/2041-8213/ae64e1"
+        },
+        {
+          "label": "NASA announcement",
+          "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+        }
+      ],
+      "evidence": "Read the full author manuscripts for all three papers, journal metadata and NASA/ESA accounts. The analyses share collaborators. Searches for independent reassessment of this particular dataset did not verify an independent detection or replication. The conservative gas and stellar interpretation follows the hydrogen paper. Distinct from the Gemini absorption system in the 18 December edition."
+    },
+    {
+      "story": "SLIM finds a candidate fragment of the lunar mantle near Shioli crater",
+      "sources": [
+        {
+          "label": "Olivine analysis",
+          "url": "https://doi.org/10.1126/science.ads9600"
+        },
+        {
+          "label": "Ten-rock study",
+          "url": "https://doi.org/10.1126/sciadv.aef2247"
+        },
+        {
+          "label": "JAXA instrument record",
+          "url": "https://www.isas.jaxa.jp/en/topics/003675.html"
+        },
+        {
+          "label": "Independent geological assessment",
+          "url": "https://www.nature.com/articles/d41586-026-04158-w"
+        }
+      ],
+      "evidence": "Read the full Saiki paper via Europe PMC XML, including mineral classification, site selection and limitations. Checked published abstracts, primary camera record, AAAS release and independent Nature interview. Ohtake journal full text and supplement were unavailable. Earlier 17 December paper is paired with the new 18 December companion paper."
+    },
+    {
+      "story": "Electron pulses synchronize silicon nuclear spins in a quantum dot",
+      "sources": [
+        {
+          "label": "Science paper",
+          "url": "https://doi.org/10.1126/science.aek1747"
+        },
+        {
+          "label": "Full author manuscript",
+          "url": "https://arxiv.org/pdf/2606.20340"
+        },
+        {
+          "label": "Rochester announcement",
+          "url": "https://www.rochester.edu/newscenter/qudits-nuclear-spin-control-silicon-quantum-computing-737712/"
+        }
+      ],
+      "evidence": "Reviewed primary abstract, full June manuscript including pulse-timing and coherent-precession measurements, and the dated institutional release. Final Science full text was inaccessible."
+    },
+    {
+      "story": "A polymer’s processing history helps predict its stiffness",
+      "sources": [
+        {
+          "label": "Open paper, methods and tests",
+          "url": "https://www.nature.com/articles/s41467-026-81103-5"
+        },
+        {
+          "label": "Research data and code record",
+          "url": "https://doi.org/10.5281/zenodo.24459992"
+        }
+      ],
+      "evidence": "Full publisher text. Checked sample counts, six properties, article clustering, article-held-out epoxy evaluation and the contrasting melting-temperature result; R² is not accuracy or a production success rate."
+    },
+    {
+      "story": "A catalyst diverts carbon monoxide to formaldehyde before it reacts further",
+      "sources": [
+        {
+          "label": "Nature Catalysis paper",
+          "url": "https://www.nature.com/articles/s41929-026-01650-4"
+        },
+        {
+          "label": "Experimental supplement",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41929-026-01650-4/MediaObjects/41929_2026_1650_MOESM1_ESM.pdf"
+        }
+      ],
+      "evidence": "Publisher preview and full primary supplement, including product quantification by derivatization, spectroscopy, pressure-dependence figures and comparison tables. Main-text PDF was a subscription preview."
+    },
+    {
+      "story": "Deep-sea sediments trace a possible shift in circulation during ancient warming",
+      "sources": [
+        {
+          "label": "Open paper, core locations and circulation experiments",
+          "url": "https://www.nature.com/articles/s41467-026-79930-7"
+        }
+      ],
+      "evidence": "Full publisher text including basin-by-basin core geochemistry, Si/Al evidence and box-model assumptions. Outflow, heat transport and feedback are inferences."
+    },
+    {
+      "story": "A genetic epilepsy model links impaired inhibition to neurons that migrate less far",
+      "sources": [
+        {
+          "label": "Neuron paper",
+          "url": "https://doi.org/10.1016/j.neuron.2026.11.012"
+        },
+        {
+          "label": "Full accepted manuscript",
+          "url": "https://europepmc.org/articles/PMC13871298?pdf=render"
+        },
+        {
+          "label": "Michigan Medicine announcement",
+          "url": "https://www.brightsurf.com/news/LRDYZVO8/lab-grown-brain-cells-reveal-new-clue-to-genetic-epilepsy.html"
+        }
+      ],
+      "evidence": "Primary abstract and full accepted manuscript read, including the engineered-line rescue, patient comparison, electrophysiology and stated cell-line limitations. Earlier online publication, new 18 December institutional reporting."
+    },
+    {
+      "story": "FDA proposes new oversight rules for drug trials and selects nine first-in-human pilot partnerships",
+      "sources": [
+        {
+          "label": "FDA announcement",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer"
+        },
+        {
+          "label": "Proposed rule as filed for public inspection",
+          "url": "https://public-inspection.federalregister.gov/2026-25972.pdf"
+        }
+      ],
+      "evidence": "Read regulator announcement and proposed Federal Register text. Proposal distinguished from the already selected pilot participants; no claim that timelines have improved."
+    }
+  ],
+  "carried_forward": "Earlier unresolved materials include MeerKAT cluster and IMAP filament per-scan dates, refereed IMAP filament analysis, Crato and Corral Bluffs fossil evidence, polymer and elranatamab full texts, independent LeanEval and Pisot checks and discontinuation-inclusive TRIUMPH-5 results. The 18 December audit additionally records unavailable final primary texts for its ICU influenza, CO₂ polymer, plastid and megathrust studies. The missing 11 December news and arxiv parts were not reconstructed from newer material. Current coverage and access limitations are recorded without treating inaccessible records as absence of results."
+}
