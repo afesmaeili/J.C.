@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-20",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-19T08:07:55+01:00",
+  "cutoff": "2026-12-20T08:14:32+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Verified the 19 December news cutoff in the committed handoff. No earlier complete trio awaited assembly. The 11 December directory still contains only its alerts part. Checked earlier published reports, earlier news entries and the current arxiv and alerts parts on main at e4a88e06752abfb730755999524bc4d4dc4cd5e8. No duplicated stories. No listing-day or event-alert research was performed.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics, scientific-community and mission news",
+      "sources": [
+        "https://www.eso.org/public/news/",
+        "https://science.nasa.gov/science-news/",
+        "https://icecube.wisc.edu/news/",
+        "https://home.cern/news",
+        "https://atlas.cern/Updates",
+        "https://news.fnal.gov/",
+        "https://www.aps.org/about/news",
+        "https://aas.org/news",
+        "https://www.esa.int/",
+        "https://newsroom.arianespace.com/",
+        "https://www.eumetsat.int/news-events",
+        "https://api.crossref.org/journals/1432-0746/works?filter=from-online-pub-date:2026-12-19,until-online-pub-date:2026-12-20",
+        "https://api.crossref.org/journals/1079-7114/works?filter=from-online-pub-date:2026-12-19,until-online-pub-date:2026-12-20"
+      ],
+      "assessment": "Reviewed mission and laboratory newsroom pages and searched for instrument milestones, awards, meetings and deaths. CERN’s dynamic index showed no posts, so ATLAS and Fermilab pages were also used. The ESO iron-poor star and IceCube-Gen2 funding were already covered. The NASA aircraft photon-link and Caltech quantum simulation announcements are dated 18 December. APS and AAS landing pages returned 403 on alternate requests. EUMETSAT newsroom returned 403; ESA, CNES and the launch provider supplied the mission record. The A&A dated metadata search yielded a new online record for the MSA-3D analysis. The 4MIDABLE-HR paper is a survey design and catalogue overview already circulated in November, without a new observing milestone verified here."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://www.mathunion.org/",
+        "https://www.simonsfoundation.org/mathematics-physical-sciences/",
+        "https://www.quantamagazine.org/updates/transformation/at-least-four-major-mathematical-results-fall-to-ai/",
+        "https://www.ams.org/"
+      ],
+      "assessment": "Reviewed IMU and Simons pages and date-limited searches of society and independent mathematics news. The Quanta dispatch surfaced by the search was dated 11 December, and recent award and AI-math stories were compared against the archive. Direct AMS coverage was limited by robots restrictions."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://deepmind.google/blog/",
+        "https://doi.org/10.1038/s41612-026-01618-y",
+        "https://www.nature.com/ncomms/research-articles?year=2026",
+        "https://doi.org/10.1038/s41467-026-81131-1"
+      ],
+      "assessment": "Checked scientific applications independently of the mathematics search. Read the Chinese precipitation study including data, model, event definition and availability. The brain-age model is date-stamped 19 December, but its bibliographic record already existed at 00:54 UTC before the previous cutoff."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://www.nature.com/subjects/evolutionary-biology/ncomms",
+        "https://www.nature.com/subjects/genetics/ncomms",
+        "https://doi.org/10.1038/s41467-026-81005-6",
+        "https://doi.org/10.1038/s41467-026-80154-y",
+        "https://doi.org/10.1101/2025.04.07.647008"
+      ],
+      "assessment": "Checked subject indexes and individual records against the 19 December journal deposit. Read the sea-anemone HOX paper and axolotl regeneration paper in full at the publisher. Cross-checked the 2025 axolotl preprint."
+    },
+    {
+      "field": "Chemistry and materials",
+      "sources": [
+        "https://www.nature.com/ncomms/research-articles?year=2026",
+        "https://doi.org/10.1038/s41467-026-80536-2",
+        "https://doi.org/10.1038/s41467-026-80693-4",
+        "https://doi.org/10.1126/science.aao7287"
+      ],
+      "assessment": "Reviewed 19 December Nature Communications records and searches of catalyst and materials papers. Checked the rhodium article-in-press PDF and the organic film version of record, including measurements, comparison groups and mechanistic limits. The earlier radical-polymer work was checked for context."
+    },
+    {
+      "field": "Geology and paleontology",
+      "sources": [
+        "https://www.palass.org/",
+        "https://api.crossref.org/journals/0094-8373/works?filter=from-online-pub-date:2026-12-19,until-online-pub-date:2026-12-20",
+        "https://agupubs.onlinelibrary.wiley.com/toc/19448007/2026/53/24",
+        "https://doi.org/10.1038/s41467-026-80858-1"
+      ],
+      "assessment": "Checked the Palaeontological Association, date-limited searches in paleontology and geophysics, the Paleobiology journal metadata, and the Guaymas Basin primary manuscript. The journal issue date alone did not establish new first publication of a fossil or geophysical result."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.nature.com/neuro/research-articles",
+        "https://doi.org/10.1038/s41467-026-81131-1",
+        "https://doi.org/10.1038/s41467-026-81149-5"
+      ],
+      "assessment": "Screened the Nature Neuroscience index and date-specific Nature Communications studies. The human brain-age prediction study was indexed before the start of this window. Examined the NatB/α-synuclein cell-model report. Its findings on protein modification and aggregation remain specific to the model."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://api.crossref.org/journals/0140-6736/works?filter=from-online-pub-date:2026-12-19,until-online-pub-date:2026-12-20",
+        "https://api.crossref.org/journals/1538-3598/works?filter=from-online-pub-date:2026-12-19,until-online-pub-date:2026-12-20",
+        "https://api.crossref.org/journals/1533-4406/works?filter=from-online-pub-date:2026-12-19,until-online-pub-date:2026-12-20",
+        "https://www.nejm.org/toc/nejm/medical-journal",
+        "https://pubmed.ncbi.nlm.nih.gov/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
+      ],
+      "assessment": "Date-filtered primary-journal and clinical-trial searches included The Lancet, JAMA, NEJM and BMJ. Crossref returned no online-dated entries in the queried Lancet, JAMA and NEJM feeds for 19–20 December. Europe PMC trial searches timed out on retry, PubMed served a browser challenge, and NEJM’s direct issue page returned 403. These checks do not establish completeness of weekend trial reporting."
+    }
+  ],
+  "story_evidence": [
+    {
+      "story": "Webb rotation curves show how much a galaxy’s inferred dark matter depends on its stellar mass estimate",
+      "sources": [
+        "https://doi.org/10.1051/0004-6361/202661672",
+        "https://arxiv.org/abs/2606.27853v2",
+        "https://doi.org/10.3847/1538-4357/ada617",
+        "https://doi.org/10.1038/nature21685"
+      ],
+      "evidence": "Read the full v2 manuscript (mass decomposition, sections 7–8 and robustness tests), publisher-deposited Crossref abstract and dates, and Barišić et al. section 2 for the observing nights. Direct A&A article and PDF returned HTTP 403. The reported dark matter fraction is the squared-speed ratio at the disk effective radius. The 68% interval describes the sample. No new observing run in December."
+    },
+    {
+      "story": "High-altitude winds postpone the MetOp-SG-B1 weather satellite launch",
+      "sources": [
+        "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+        "https://cnes.fr/evenements/va272-suivez-lancement-dariane-6-satellite-europeen-metop-sgb1"
+      ],
+      "evidence": "Read the ESA 20 December status and the earlier Arianespace and CNES notices. ESA’s updated account supersedes the older target on the latter two sites. The next launch time is a plan. The B1 payload had produced no orbital observations."
+    },
+    {
+      "story": "Guaymas Basin vents point to a marine source of dissolved black carbon",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80858-1",
+        "https://www.nature.com/articles/s41467-026-80858-1_reference.pdf"
+      ],
+      "evidence": "Read the full publisher manuscript, sampling methods, sediment and bottom-water comparisons, heating experiments and global scaling assumptions. The two measured concentrations apply to Ringvent. No global flux is reported as measured."
+    },
+    {
+      "story": "Sea anemone proteins recognize DNA patterns also used to build the fruit-fly body",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81005-6",
+        "https://www.nature.com/articles/s41467-026-81005-6_reference.pdf"
+      ],
+      "evidence": "Read full publisher manuscript, quantitative binding experiments and Drosophila embryonic reporter results (figure 5). Evolutionary inference is restricted to biochemical specificity."
+    },
+    {
+      "story": "Axolotl limbs grow back faster where there is more tissue to replace",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80154-y",
+        "https://doi.org/10.1101/2025.04.07.647008"
+      ],
+      "evidence": "Read full journal text and the animal and culture measurements, including blastema stiffness, S-phase and YAP/TAZ reporter. Nature labels 19 December the version of record. Crossref posted date checked for the preprint."
+    },
+    {
+      "story": "A two-rhodium catalyst splits before it selects a product’s handedness",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80536-2",
+        "https://www.nature.com/articles/s41467-026-80536-2_reference.pdf"
+      ],
+      "evidence": "Read publisher PDF, crystal structure, spectroscopy, catalyst controls and table 1 for the comparison of isolated X1 and precursor. The comparison is substrate-specific. The detailed cleavage mechanism remains unresolved."
+    },
+    {
+      "story": "Polar molecules carry current across a film without an extended electron network",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80693-4",
+        "https://doi.org/10.1126/science.aao7287"
+      ],
+      "evidence": "Read version of record and full PDF, including temperature and field annealing experiments, contact-potential microscopy, ionic-transient discussion and limitations on comparisons of absolute currents. Mechanism is an interpretation of film/device measurements."
+    },
+    {
+      "story": "The shape of a rainstorm reveals extremes missed by a regional threshold",
+      "sources": [
+        "https://doi.org/10.1038/s41612-026-01618-y",
+        "https://data.tpdc.ac.cn/zh-hans/data/e5c335d9-cbb9-48a6-ba35-d67dd614bb8c",
+        "https://www.nature.com/articles/s41612-026-01618-y_reference.pdf"
+      ],
+      "evidence": "Read publisher PDF, event definitions, 1961–2022 observational input, retrospective Chaba comparison and clustering. No operational predictive skill claimed."
+    }
+  ],
+  "date_evidence": {
+    "publisher_dates": "The MSA-3D editor/publisher metadata at https://api.crossref.org/works/10.1051/0004-6361/202661672 records acceptance 2026-12-13 and online publication 2026-12-20; DOI record created 2026-12-19T19:49:57Z. The earlier author manuscript was available in full. Individual lab data-collection days were not stated for all experimental series. No separate press announcement is implied by a journal date.",
+    "crossref_records_created_utc_on_2026_12_19": {
+      "10.1038/s41467-026-81005-6": "08:55:27",
+      "10.1038/s41467-026-80154-y": "10:24 UTC (minute precision)",
+      "10.1038/s41467-026-80858-1": "13:03:27",
+      "10.1038/s41612-026-01618-y": "13:04:27",
+      "10.1038/s41467-026-80536-2": "14:54:33",
+      "10.1038/s41467-026-80693-4": "17:13 UTC (minute precision)"
+    }
+  },
+  "carried_forward": "No new observations or later material were substituted for 11 December. The 19 December audit retains unresolved earlier source gaps, including fossil evidence, unavailable full texts and independent verification of some mathematics claims. The 19 December access gaps on the lunar, Hebe, nuclear spin and electrochemistry papers remain in that dated audit. Pending clinical-index and society coverage and the A&A final full text remain open."
+}
