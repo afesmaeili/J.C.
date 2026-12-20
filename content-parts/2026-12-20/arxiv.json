@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-20",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-20T08:01:57+01:00",
+  "coverage": "The dated pages for the seven tracked archives and all six astro-ph subdivisions each reported zero entries on 20 December 2026 UTC. The latest listing in each archive was Friday, 18 December.",
+  "topics": [],
+  "papers": [],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-20",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 0,
+      "hep-ph": 0,
+      "hep-ex": 0,
+      "hep-th": 0,
+      "gr-qc": 0,
+      "nucl-ex": 0,
+      "nucl-th": 0
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 0,
+      "astro-ph.CO": 0,
+      "astro-ph.GA": 0,
+      "astro-ph.SR": 0,
+      "astro-ph.EP": 0,
+      "astro-ph.IM": 0
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/hep-ph/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/hep-ex/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/hep-th/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/gr-qc/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/nucl-th/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-20?abs=True",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-20?abs=True"
+    ],
+    "verified_at": "2026-12-20T08:01:57+01:00",
+    "screening_audit": "content-parts/2026-12-20/arxiv-screening.json",
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "source_audit": {
+      "cutoff": "2026-12-20T08:01:57+01:00",
+      "time_zone": "Europe/Berlin",
+      "coverage": "The dated pages for the seven tracked archives and all six astro-ph subdivisions each reported zero entries on 20 December 2026 UTC. The latest listing in each archive was Friday, 18 December.",
+      "access_gaps": [],
+      "screening_counts": {
+        "unique_listing_ids": 0,
+        "screened_unique_title_abstract_records": 0,
+        "selected_unique": 0,
+        "full_text_read": 0,
+        "unresolved_high_priority": 0,
+        "independent_featured_results": 0,
+        "selected_by_primary_category": {}
+      },
+      "screening_audit": "content-parts/2026-12-20/arxiv-screening.json",
+      "version_evidence": "Each dated page explicitly reported no updates. There were no paper IDs or version histories to verify.",
+      "announcement_schedule": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+      "latest_listing_date": "2026-12-18",
+      "next_regular_announcement_utc": "2026-12-21T01:00:00+00:00",
+      "revision_provenance": {
+        "edition": "2026-12-20",
+        "revision": "Initial edition",
+        "retrospective_batches": []
+      }
+    }
+  },
+  "source_audit": {
+    "cutoff": "2026-12-20T08:01:57+01:00",
+    "time_zone": "Europe/Berlin",
+    "coverage": "The dated pages for the seven tracked archives and all six astro-ph subdivisions each reported zero entries on 20 December 2026 UTC. The latest listing in each archive was Friday, 18 December.",
+    "access_gaps": [],
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "screening_audit": "content-parts/2026-12-20/arxiv-screening.json",
+    "version_evidence": "Each dated page explicitly reported no updates. There were no paper IDs or version histories to verify.",
+    "announcement_schedule": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+    "latest_listing_date": "2026-12-18",
+    "next_regular_announcement_utc": "2026-12-21T01:00:00+00:00",
+    "revision_provenance": {
+      "edition": "2026-12-20",
+      "revision": "Initial edition",
+      "retrospective_batches": []
+    }
+  },
+  "sections": {
+    "ArXiv Highlights": "arXiv has no announcement batch dated Sunday, 20 December 2026 UTC. Its Sunday evening announcement in New York is scheduled for Monday, 21 December at 01:00 UTC (02:00 in Berlin). [arXiv announcement schedule](https://info.arxiv.org/help/availability.html#announcement-schedule)"
+  }
+}
