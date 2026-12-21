@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-21",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-21T08:18:51+01:00",
+  "coverage": "All seven archives and all six astro-ph subdivisions were checked against dated listings. New and cross-listed titles and abstracts were deduplicated and screened twice, including an independent topic pass. External primaries were checked in their own dated New sections. The seven highlights have version-confirmed full-text reviews.",
+  "topics": [
+    "Particle acceleration",
+    "Cosmic rays",
+    "Supernova remnants",
+    "Air showers",
+    "Cosmic-ray composition",
+    "Gamma rays",
+    "Dark matter",
+    "Particle interactions",
+    "Neutrino oscillations",
+    "Big Bang nucleosynthesis",
+    "Cosmology",
+    "Neutrino interactions",
+    "Supernova neutrinos",
+    "Nuclear response",
+    "Blazars",
+    "Extragalactic background light",
+    "Astrophysical neutrinos",
+    "Point sources",
+    "Multimessenger astrophysics"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-29556",
+      "arxiv": "2612.29556",
+      "title": "Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?",
+      "authors": "Emily Simon, Damiano Caprioli, Colby Haggerty, Brian Reville, Luca Orusa, Benedikt Schroer",
+      "primary_category": "astro-ph.HE",
+      "label": "Magnetic growth at supernova shocks",
+      "teaser": "Ion trajectories and the upstream current independently measure the times for acceleration and magnetic amplification.",
+      "tags": [
+        "Particle acceleration",
+        "Cosmic rays",
+        "Supernova remnants"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.29556v1",
+        "version_history": "https://arxiv.org/abs/2612.29556",
+        "history_checked_at": "2026-12-21T08:14:19+01:00",
+        "submission_history": "Thu, 17 Dec 2026 19:06:30 UTC",
+        "first_announcement_utc": "2026-12-21",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-21?abs=True&",
+        "section": "New submissions",
+        "ordinal": 2,
+        "record_sha256": "d64001a4e59e5cc9d73f14aca5fc9736b3120de057ac927ee528e3dc0e606d79",
+        "history_record_sha256": "8ab8df60628e1fba3ad593ea00cd6d9de598b732d99a8f2014a54e25da6175f3",
+        "full_text": "https://arxiv.org/pdf/2612.29556v1",
+        "full_text_sha256": "b2c5e074e9e9b74585e846b858cd44681fa32c8444689f7d18c1d1c417172bce",
+        "pdf_pages": 12,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/1301.7264",
+          "https://arxiv.org/abs/2404.03903"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-29903",
+      "arxiv": "2612.29903",
+      "title": "Measurement of the all-particle energy spectrum of cosmic rays with the ALPAQUITA air shower observatory",
+      "authors": "ALPACA Collaboration (M. Anzorena et al.)",
+      "primary_category": "astro-ph.HE",
+      "label": "The all-particle spectrum below the knee",
+      "teaser": "A southern air-shower measurement resolves a softening near 29 TeV and tests how much the higher-energy slope depends on composition.",
+      "tags": [
+        "Cosmic rays",
+        "Air showers",
+        "Cosmic-ray composition"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.29903v1",
+        "version_history": "https://arxiv.org/abs/2612.29903",
+        "history_checked_at": "2026-12-21T08:14:19+01:00",
+        "submission_history": "Fri, 18 Dec 2026 02:30:17 UTC",
+        "first_announcement_utc": "2026-12-21",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-21?abs=True&",
+        "section": "New submissions",
+        "ordinal": 4,
+        "record_sha256": "20c8f42d5aaee96c9d7e28e59cead2bb4e379e437b3c06d9ef87884a3c625278",
+        "history_record_sha256": "ad560da8fe64c95f676b6c080b20af12ad770c3bbf270c4ec51e46348b06390a",
+        "full_text": "https://arxiv.org/pdf/2612.29903v1",
+        "full_text_sha256": "94daac4d4bb03de99565a25eb111c69e0fe730d52ffbdaf97dfe9b57190f5454",
+        "pdf_pages": 19,
+        "publication_status": "Accepted for publication in Physical Review D",
+        "history_sources": [
+          "https://arxiv.org/abs/2304.00137",
+          "https://arxiv.org/abs/2208.14245",
+          "https://doi.org/10.1016/j.astropartphys.2024.103077"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-30895",
+      "arxiv": "2612.30895",
+      "title": "Search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 Years of Fermi-LAT data",
+      "authors": "M. Giliberti, F. Loparco and M. N. Mazziotta for the Fermi-LAT Collaboration",
+      "primary_category": "astro-ph.HE",
+      "label": "Dark-matter lines and boxes in the Milky Way",
+      "teaser": "Seventeen years of LAT data constrain monochromatic photons and the upper edge of a cascade spectrum.",
+      "tags": [
+        "Gamma rays",
+        "Dark matter",
+        "Particle interactions"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.30895v1",
+        "version_history": "https://arxiv.org/abs/2612.30895",
+        "history_checked_at": "2026-12-21T08:14:19+01:00",
+        "submission_history": "Fri, 18 Dec 2026 14:49:13 UTC",
+        "first_announcement_utc": "2026-12-21",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-21?abs=True&",
+        "section": "New submissions",
+        "ordinal": 11,
+        "record_sha256": "dddb469d06d9375ee1d226616b7b29af278f0d39fe780b907824e4c26966e54c",
+        "history_record_sha256": "b4c6e0e013b0038b3ee271eb67d8c3f39c7f72a229d250f3f2999ffcc232ebf4",
+        "full_text": "https://arxiv.org/pdf/2612.30895v1",
+        "full_text_sha256": "8aeecc5b134d2e8a6d69f42e8ae582d095d54a50cdb2c26d6a09957ac33457e2",
+        "pdf_pages": 10,
+        "publication_status": "Fermi-LAT Collaboration preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/1506.00013",
+          "https://arxiv.org/abs/2212.07435",
+          "https://arxiv.org/abs/2309.03281",
+          "https://arxiv.org/abs/2112.08860",
+          "https://arxiv.org/abs/2608.07234",
+          "https://arxiv.org/abs/1205.0007"
+        ],
+        "author_order": "Card credits the three submitting authors identified on arXiv on behalf of the collaboration. The manuscript carries the full collaboration byline."
+      }
+    },
+    {
+      "id": "arxiv-2612-31132",
+      "arxiv": "2612.31132",
+      "title": "Big Bang Nucleosynthesis Constraints on Pseudo-Dirac Neutrinos",
+      "authors": "Chee Sheng Fong, Stefano Gariazzo, Jaume Moncho and Yago Porto",
+      "primary_category": "hep-ph",
+      "label": "Neutrino spectra during nucleosynthesis",
+      "teaser": "Helium probes an active–sterile splitting even after its effect on the total radiation density becomes small.",
+      "tags": [
+        "Neutrino oscillations",
+        "Big Bang nucleosynthesis",
+        "Cosmology"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.31132v1",
+        "version_history": "https://arxiv.org/abs/2612.31132",
+        "history_checked_at": "2026-12-21T08:14:21+01:00",
+        "submission_history": "Fri, 18 Dec 2026 16:46:10 UTC",
+        "first_announcement_utc": "2026-12-21",
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-12-21?abs=True&",
+        "section": "New submissions",
+        "ordinal": 33,
+        "record_sha256": "0c9f10245cab2176d81aed2d1a467d376cf52e28bae701de93333a1f6bc7aac7",
+        "history_record_sha256": "65683beaba549855b1ac7887835dce8e6d48ee0aecedb037acdade7b6afe0c43",
+        "full_text": "https://arxiv.org/pdf/2612.31132v1",
+        "full_text_sha256": "eb88ac41fbdf016b885a4549e1cee20815c0e3706374ea0283637d0ef1d49054",
+        "pdf_pages": 35,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/hep-ph/9707282",
+          "https://arxiv.org/abs/2512.19782",
+          "https://arxiv.org/abs/2211.16520"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-31124",
+      "arxiv": "2612.31124",
+      "title": "Estimation of charged-current neutrino cross sections on ²⁰⁸Pb",
+      "authors": "N. D. Pathirana, R. Smolović, E. Litvinova, N. Paar, A. Ravlić and R. G. T. Zegers",
+      "primary_category": "nucl-th",
+      "label": "Neutrino interactions in lead",
+      "teaser": "Nuclear data reveal why two large corrections compensate in the flux-averaged lead response.",
+      "tags": [
+        "Neutrino interactions",
+        "Supernova neutrinos",
+        "Nuclear response"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.31124v1",
+        "version_history": "https://arxiv.org/abs/2612.31124",
+        "history_checked_at": "2026-12-21T08:14:19+01:00",
+        "submission_history": "Fri, 18 Dec 2026 16:42:51 UTC",
+        "first_announcement_utc": "2026-12-21",
+        "primary_listing": "https://arxiv.org/catchup/nucl-th/2026-12-21?abs=True&",
+        "section": "New submissions",
+        "ordinal": 6,
+        "record_sha256": "4798237c0f62084cd0281f7fc248e197f2fddbede6e28f7fb44795e4ce10919e",
+        "history_record_sha256": "1c2c0b9b74f58537b4e6beff77f6eb7e5789a900e6a3bb716d5216970d9cdc12",
+        "full_text": "https://arxiv.org/pdf/2612.31124v1",
+        "full_text_sha256": "338d7f1bc0a074a2b3d5139b16fa417d57e315ba154f92e5c9cb56cb38399b02",
+        "pdf_pages": 14,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/nucl-th/0103039",
+          "https://arxiv.org/abs/2212.11295"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-31109",
+      "arxiv": "2612.31109",
+      "title": "Data-driven improvement of HE to VHE extrapolation schemes of AGN spectra",
+      "authors": "Lucas Gréaux",
+      "primary_category": "astro-ph.HE",
+      "label": "Predicting blazar fluxes at TeV energies",
+      "teaser": "Atmospheric-Cherenkov spectra test the assumed cutoff in extrapolations from the Fermi-LAT catalogue.",
+      "tags": [
+        "Gamma rays",
+        "Blazars",
+        "Extragalactic background light"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.31109v1",
+        "version_history": "https://arxiv.org/abs/2612.31109",
+        "history_checked_at": "2026-12-21T08:16:37+01:00",
+        "submission_history": "Fri, 18 Dec 2026 16:33:01 UTC",
+        "first_announcement_utc": "2026-12-21",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-21?abs=True&",
+        "section": "New submissions",
+        "ordinal": 12,
+        "record_sha256": "248ff8258a34fd7cfef7e78b4f2108d2cd0e33c12abf0e20452a19fba53bbe24",
+        "history_record_sha256": "1a9e0c1d9df253d9b85e14f20247083f51b2c794028b000c2d61b2795e562a68",
+        "full_text": "https://arxiv.org/pdf/2612.31109v1",
+        "full_text_sha256": "70bdf28f82207076512c5c139e4325a401e81fb1cc512a2f6a6eca73cba4a5e2",
+        "pdf_pages": 5,
+        "publication_status": "Conference proceedings preprint for the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy",
+        "history_sources": [
+          "https://arxiv.org/abs/2010.01349",
+          "https://doi.org/10.22323/1.395.0722",
+          "https://arxiv.org/abs/1508.04449"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-30505",
+      "arxiv": "2612.30505",
+      "title": "A Multi-Detector Gammapy Framework for Neutrino Source Searches",
+      "authors": "A. Condorelli, B. Baret, S. El Hedri, B. Khelifi and R. Terrier",
+      "primary_category": "astro-ph.HE",
+      "label": "Forecasting neutrino point-source discovery",
+      "teaser": "Two flux estimators use different false-positive thresholds in a ten-year simulated ARCA exposure.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Point sources",
+        "Multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.30505v1",
+        "version_history": "https://arxiv.org/abs/2612.30505",
+        "history_checked_at": "2026-12-21T08:14:21+01:00",
+        "submission_history": "Fri, 18 Dec 2026 10:58:40 UTC",
+        "first_announcement_utc": "2026-12-21",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-21?abs=True&",
+        "section": "New submissions",
+        "ordinal": 9,
+        "record_sha256": "406acb41ede59e364e0a9b985e7bcb01aa50962b6da2fe3e07cc83d1351818fd",
+        "history_record_sha256": "e9f39fc5af029cb68c338a32c912707a570e69a09346c21ae48eaaf9a0fbb83c",
+        "full_text": "https://arxiv.org/pdf/2612.30505v1",
+        "full_text_sha256": "003087d28e515700c824df92a92320e130d16ad698a56075f2fae4b145335029",
+        "pdf_pages": 4,
+        "publication_status": "CRIS–MAC conference proceedings preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/2309.03007",
+          "https://arxiv.org/abs/1908.07439"
+        ],
+        "author_order": "Bibliographic card follows the arXiv record. The proceedings PDF places B. Baret before A. Condorelli."
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-21",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 98,
+      "hep-ph": 43,
+      "hep-ex": 2,
+      "hep-th": 35,
+      "gr-qc": 38,
+      "nucl-ex": 0,
+      "nucl-th": 8
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 17,
+      "astro-ph.CO": 20,
+      "astro-ph.GA": 22,
+      "astro-ph.SR": 18,
+      "astro-ph.EP": 8,
+      "astro-ph.IM": 13
+    },
+    "verified_at": "2026-12-21T08:15:35+01:00",
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/hep-th/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-21?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-21?abs=True&"
+    ],
+    "source_audit": {
+      "edition_timezone": "Europe/Berlin",
+      "cutoff": "2026-12-21T08:18:51+01:00",
+      "listing_date_utc": "2026-12-21",
+      "screening": {
+        "unique_listing_ids": 379,
+        "unique_new_in_tracked_primaries": 224,
+        "unique_new_external_primaries": 20,
+        "earlier_cross_list_only": 1,
+        "replacement_only": 134,
+        "unique_titles_and_abstracts_screened": 245,
+        "unique_verified_new_candidates": 244,
+        "selected_unique_papers": 7,
+        "full_text_read": 7,
+        "unresolved_high_priority": 0,
+        "distinct_highlighted_studies": 7,
+        "independent_result_groups": 7,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 5,
+          "hep-ph": 1,
+          "nucl-th": 1
+        }
+      },
+      "coverage": "All seven archives and all six astro-ph subdivisions were checked against dated listings. New and cross-listed titles and abstracts were deduplicated and screened twice, including an independent topic pass. External primaries were checked in their own dated New sections. The seven highlights have version-confirmed full-text reviews.",
+      "source_variations": [
+        "The initial nucl-ex catchup response reported no rows. The alternate dated response and date-matched /new contained six cross-lists and three replacements. The dated /recent block independently listed all six cross-lists. New-primary count is verified as zero.",
+        "The dated hep-th catchup contains an extra cross-list compared with the dated heading on /new. Its gr-qc primary listing on 18 December establishes earlier announcement."
+      ],
+      "access_gaps": [],
+      "result_relationships": "Seven distinct studies. The LAT dark-matter analysis and the blazar extrapolations draw on overlapping LAT observing eras but use different targets, observables and hypotheses. Their results are not combined. Earlier data sets compared within individual histories are not additional highlights.",
+      "screening_audit": "content-parts/2026-12-21/arxiv-screening.json",
+      "revision_provenance": "Original 21 December 2026 edition. Version-1 texts and the 21 December UTC first-announcement batch only."
+    }
+  },
+  "source_audit": {
+    "edition_timezone": "Europe/Berlin",
+    "cutoff": "2026-12-21T08:18:51+01:00",
+    "listing_date_utc": "2026-12-21",
+    "screening": {
+      "unique_listing_ids": 379,
+      "unique_new_in_tracked_primaries": 224,
+      "unique_new_external_primaries": 20,
+      "earlier_cross_list_only": 1,
+      "replacement_only": 134,
+      "unique_titles_and_abstracts_screened": 245,
+      "unique_verified_new_candidates": 244,
+      "selected_unique_papers": 7,
+      "full_text_read": 7,
+      "unresolved_high_priority": 0,
+      "distinct_highlighted_studies": 7,
+      "independent_result_groups": 7,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 5,
+        "hep-ph": 1,
+        "nucl-th": 1
+      }
+    },
+    "coverage": "All seven archives and all six astro-ph subdivisions were checked against dated listings. New and cross-listed titles and abstracts were deduplicated and screened twice, including an independent topic pass. External primaries were checked in their own dated New sections. The seven highlights have version-confirmed full-text reviews.",
+    "source_variations": [
+      "The initial nucl-ex catchup response reported no rows. The alternate dated response and date-matched /new contained six cross-lists and three replacements. The dated /recent block independently listed all six cross-lists. New-primary count is verified as zero.",
+      "The dated hep-th catchup contains an extra cross-list compared with the dated heading on /new. Its gr-qc primary listing on 18 December establishes earlier announcement."
+    ],
+    "access_gaps": [],
+    "result_relationships": "Seven distinct studies. The LAT dark-matter analysis and the blazar extrapolations draw on overlapping LAT observing eras but use different targets, observables and hypotheses. Their results are not combined. Earlier data sets compared within individual histories are not additional highlights.",
+    "screening_audit": "content-parts/2026-12-21/arxiv-screening.json",
+    "revision_provenance": "Original 21 December 2026 edition. Version-1 texts and the 21 December UTC first-announcement batch only."
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-29556 -->\n#### Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?\n\n**Emily Simon, Damiano Caprioli, Colby Haggerty, Brian Reville, Luca Orusa, Benedikt Schroer.** arXiv preprint. Submitted 17 December 2026. First announced 21 December 2026 in astro-ph.HE. [arXiv:2612.29556v1](https://arxiv.org/abs/2612.29556v1) · [Full text](https://arxiv.org/pdf/2612.29556v1)\n\nA supernova shock has to do two things to accelerate an ion. It must scatter the ion back across the shock repeatedly, and the escaping ions must first generate the upstream magnetic fluctuations that make those returns possible. Simon and colleagues measure both times in the same two-dimensional hybrid plasma simulation. They treat ions kinetically and electrons as a fluid. A stationary boundary represents a parallel shock with compression ratio four, allowing the precursor to develop without the shock running into the upstream boundary. The benchmark upstream Alfvénic Mach number is 26.7.\n\nIn the benchmark, the escaping-ion current drives a right-handed, nonresonant magnetic instability. The upstream field approaches saturation after roughly five to eight exponential growth times, depending on the seed fluctuations. From individual excursions of ions that return to the shock, the authors infer a diffusion coefficient of about one to two times the Bohm value in the **unamplified** upstream field. Neglecting downstream residence gives an acceleration time of approximately four times this coefficient divided by the squared shock speed. After the initial transient, ions below the cutoff can gain energy faster than the upstream field can grow. The two times converge near the maximum energy. Seven growth times reproduce the cutoff evolution in the two higher-Mach-number runs. At Mach 6.7, resonant waves compete and the interpretation is less secure.\n\nThe late cutoff near 150 times the shock energy in the benchmark is sensitive to the box length. The astrophysical implication is conditional. If the measured ordering of times persists at much higher Mach numbers, ordinary isolated remnants may reach only a few hundred TeV. The simulated ions neither reach PeV energies nor sample an expanding spherical remnant.\n\n##### History\n\nBell and colleagues derived an escape-current condition for a spherical blast wave. For a fixed escaping energy flux, higher-energy ions carry less current, so an upstream fluid element can run out of time to amplify the field before the shock arrives. Requiring five to ten growth times led them to estimate about 100–200 TeV for several historical remnants at their then-current shock speeds, with a possible PeV phase earlier in the expansion. Inoue and colleagues subsequently evolved a blast wave with cosmic-ray transport and magnetic amplification. Their model gave a cutoff near 30 TeV at an age of 1,000 years and a field below its nominal saturation amplitude because the precursor had finite extent. The new simulation tests the time ordering directly against ion trajectories and the measured current. Its local geometry also explains why reaching saturation there need not imply saturation throughout a spherical precursor. [Bell et al.](https://arxiv.org/abs/1301.7264) · [Inoue et al.](https://arxiv.org/abs/2404.03903)\n\n<!-- paper:arxiv-2612-29903 -->\n#### Measurement of the all-particle energy spectrum of cosmic rays with the ALPAQUITA air shower observatory\n\n**ALPACA Collaboration (M. Anzorena et al.).** Accepted for publication in Physical Review D. Submitted 18 December 2026. First announced 21 December 2026 in astro-ph.HE. [arXiv:2612.29903v1](https://arxiv.org/abs/2612.29903v1) · [Full text](https://arxiv.org/pdf/2612.29903v1)\n\nDoes the all-particle cosmic-ray spectrum flatten again after it steepens at tens of TeV? ALPAQUITA measured showers at 4,740 m altitude on Mount Chacaltaya, Bolivia, between June 2023 and June 2024. The 97 surface scintillators recorded about a billion selected events in 5,860 hours. The analysis uses showers within 40° of zenith and four iterations of Bayesian unfolding. The response combines CORSIKA showers, EPOS-LHC and FLUKA hadronic interactions, and a GEANT4 detector simulation. Five primary mass groups enter the response calculation. Their reference spectra incorporate recent DAMPE and LHAASO measurements.\n\nAcross **10–300 TeV**, the nominal double-break fit steepens at **28.8 ± 2.0 TeV**, from a differential index of −2.530 ± 0.015 to −2.768 ± 0.018. It then hardens to −2.693 ± 0.007 at **88.9 ± 9.4 TeV**. These are statistical fit uncertainties. The single-break and double-break fits give χ²/degrees of freedom of 46.0/10 and 10.1/7. The detector is still approaching full efficiency across much of the break region, so the assumed energy and mass distributions affect the inferred flux. With the Polygonato input, the same comparison is 11.2/10 versus 7.1/7. With H4a it is 16.8/10 versus 9.3/7. The first softening survives these changes. Evidence for the second break depends appreciably on the input spectrum, which already includes rehardening in the nominal model.\n\n##### History\n\nDAMPE directly measured the combined proton and helium spectrum and found a softening near 29 TeV with 6.6σ significance. The energy agrees closely with ALPAQUITA's first break, although summing showers from all species cannot identify which nuclei cause it. HAWC measured the all-particle spectrum directly through air showers. Its preliminary unfolding placed the all-particle break near 31 TeV, while its published analysis of 5.3 years with QGSJET-II-04 placed it at 40.2 ± 1.0 TeV (statistical), with a systematic uncertainty of about 6 TeV. Those HAWC results are stages of the same experiment. ALPAQUITA contributes a southern-hemisphere measurement using a different detector and shower response. It independently supports spectral softening but does not yet establish a common all-particle break energy across arrays or isolate a second population of accelerators. [DAMPE light-component spectrum](https://arxiv.org/abs/2304.00137) · [HAWC preliminary analysis](https://arxiv.org/abs/2208.14245) · [Published HAWC measurement](https://doi.org/10.1016/j.astropartphys.2024.103077)\n\n<!-- paper:arxiv-2612-30895 -->\n#### Search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 Years of Fermi-LAT data\n\n**M. Giliberti, F. Loparco and M. N. Mazziotta for the Fermi-LAT Collaboration.** Fermi-LAT Collaboration preprint. Submitted 18 December 2026. First announced 21 December 2026 in astro-ph.HE. [arXiv:2612.30895v1](https://arxiv.org/abs/2612.30895v1) · [Full text](https://arxiv.org/pdf/2612.30895v1)\n\nA narrow line would be difficult to produce with an ordinary diffuse gamma-ray spectrum. Annihilation through a promptly decaying light scalar could instead produce four photons with a broad, nearly flat energy distribution and a sharp upper edge. The collaboration searches for both shapes in 17 years of Fermi-LAT Pass 8 CLEAN observations, from 4 August 2008 to 31 August 2025. It scans line energies and upper box edges from 1 GeV to 1 TeV in 32 steps per decade. Four energy-resolution classes enter the likelihood separately. A Galactic-plane control region constrains spurious features. Below 10 GeV the smooth background can curve. The analysis profiles the background and instrumental nuisance parameters at each nonnegative signal strength and uses simulated backgrounds to assess the energy trials.\n\nNo significant line or box appears. For self-conjugate dark matter annihilating into two photons, the 95% upper limit on the velocity-averaged partial cross section reaches approximately **10⁻³¹ cm³ s⁻¹ at a mass of 1 GeV/c²** in the 3° region, read from Figure 2. That curve assumes a contracted Navarro–Frenk–White halo. The 16°, 41° and 90° regions use fixed Einasto, Navarro–Frenk–White and isothermal profiles respectively. These regions overlap. The halo integrals are inputs and the likelihood does not marginalize over them. Limits use a decline of 2.71 in twice the profile log likelihood from its maximum. The line scan corresponds to annihilating masses of 1–1,000 GeV/c² where photon statistics permit. For decay to a photon and a neutrino, the mass is twice the line energy. The 180° analysis gives lower lifetime limits of order 10²⁹–10³⁰ s across the mass-dependent curve. The box interpretation assumes a mediator much lighter than its parent and prompt decay. For the 3° contracted-halo region at 10 GeV/c², the 95% upper limit on annihilation to two such mediators is of order 10⁻²⁹ cm³ s⁻¹ (Figure 4). A bound on a photon channel alone leaves annihilation into other final states unconstrained.\n\n##### History\n\nThe collaboration's earlier 5.8-year Pass 8 analysis used the same family of regions and halo assumptions. Its line sensitivity flattened at low energies as instrumental systematics became important. The new control-region fit and curved low-energy background address that limitation. At tens of GeV and above, the longer exposure carries more of the gain. Independent searches had already used 14 years of LAT data with spatial information and 15 years with single- and double-line templates. These analyses share photons with the present one, and their different halo weights and signals preclude a single improvement factor. DAMPE's independent five-year line search overlaps the LAT range. H.E.S.S. extends the comparison to 0.3–70 TeV using a different inner-Galaxy aperture. For a fixed Einasto halo its 546-hour analysis gives a 95% upper line-cross-section limit of 2.3 × 10⁻²⁸ cm³ s⁻¹ at 1 TeV/c². For boxes, Ibarra, López Gehler and Pato had already used measured gamma-ray fluxes to bound cascade annihilation and decay. The present analysis tests a sharp edge directly in the LAT counts while fitting the local background. [Earlier LAT collaboration search](https://arxiv.org/abs/1506.00013) · [14-year analysis](https://arxiv.org/abs/2212.07435) · [15-year analysis](https://arxiv.org/abs/2309.03281) · [DAMPE](https://arxiv.org/abs/2112.08860) · [H.E.S.S.](https://arxiv.org/abs/2608.07234) · [Earlier box constraints](https://arxiv.org/abs/1205.0007)\n\n<!-- paper:arxiv-2612-31132 -->\n#### Big Bang Nucleosynthesis Constraints on Pseudo-Dirac Neutrinos\n\n**Chee Sheng Fong, Stefano Gariazzo, Jaume Moncho and Yago Porto.** arXiv preprint. Submitted 18 December 2026. First announced 21 December 2026 in hep-ph. [arXiv:2612.31132v1](https://arxiv.org/abs/2612.31132v1) · [Full text](https://arxiv.org/pdf/2612.31132v1)\n\nA pseudo-Dirac mass eigenstate is a pair of almost degenerate states with maximal active–sterile mixing. Oscillations after thermal decoupling can deplete the electron-neutrino population without adding much to the total radiation density. Fong and colleagues evolve momentum-dependent neutrino density matrices and collision terms with FortEPiaNO, then use the distorted spectra to calculate neutron–proton conversion and the primordial light-element abundances with PArthENoPE. Their principal calculation varies the mass-squared splitting of the third pair, |δm₃²|, sets the other two splittings to zero and assumes negligible lepton asymmetry. The baryon-to-photon ratio is fixed at 10¹⁰η = 6.115. The abundance comparisons are conditional on these choices.\n\nAt **|δm₃²| = 10⁻⁸ eV²**, the effective number of relativistic species reaches only 3.049, compared with 3.044 in the standard calculation. The altered electron-neutrino distribution nevertheless leaves more neutrons available for helium synthesis. The calculated helium-4 mass fraction lies **2.83σ above** the PDG value of 0.245 ± 0.003 and **5.89σ above** the Large Binocular Telescope determination of 0.2458 ± 0.0013. The deuterium prediction differs by only 0.76σ from D/H = (2.508 ± 0.029) × 10⁻⁵. These pulls combine observational and theoretical errors in quadrature, with theoretical uncertainties of 0.00015 in helium mass fraction and 0.06 × 10⁻⁵ in D/H. For directly calculated splittings from 10⁻⁸ to 10⁻⁵ eV², the authors report at least 99.5% disagreement with the PDG helium measurement under this Gaussian comparison. This tests each sampled splitting with the other inputs fixed.\n\nBelow 10⁻⁸ eV², the authors extrapolate the evolution assuming complete flavor equilibration. The extrapolated helium curve crosses the observational 1σ bands near 3 × 10⁻¹⁰ eV² (PDG) and 3 × 10⁻¹¹ eV² (LBT). These are sensitivity estimates. Establishing an exclusion there requires solving the low-splitting evolution, including the possible effect of asymmetry, and specifying the statistical treatment of the cosmological and nuclear inputs.\n\n##### History\n\nKirilova and Chizhov had already followed nonequilibrium electron–sterile oscillations through neutron freeze-out and shown that the shape of the neutrino distribution matters for helium production. In the closer one-pair pseudo-Dirac model, Fong and Porto translated an ACT, Planck and baryon-acoustic-oscillation constraint of ΔNₑff < 0.17 at 95% confidence into |δm₃²| < 2 × 10⁻⁶ eV². The new calculation gains sensitivity where energy density alone changes little, because electron-flavor occupation enters the weak rates directly. A separate IceCube analysis of NGC 1068 tested oscillation-induced spectral structure over a much longer baseline and disfavored the interval 1.4 × 10⁻¹⁸ to 10⁻¹⁷ eV² at greater than 90% confidence assuming the same splitting for all three pairs. That window, the CMB upper limit and the helium pulls answer different statistical and physical questions. [Kinetic nucleosynthesis calculation](https://arxiv.org/abs/hep-ph/9707282) · [CMB one-pair analysis](https://arxiv.org/abs/2512.19782) · [NGC 1068 analysis](https://arxiv.org/abs/2211.16520)\n\n<!-- paper:arxiv-2612-31124 -->\n#### Estimation of charged-current neutrino cross sections on ²⁰⁸Pb\n\n**N. D. Pathirana, R. Smolović, E. Litvinova, N. Paar, A. Ravlić and R. G. T. Zegers.** arXiv preprint. Submitted 18 December 2026. First announced 21 December 2026 in nucl-th. [arXiv:2612.31124v1](https://arxiv.org/abs/2612.31124v1) · [Full text](https://arxiv.org/pdf/2612.31124v1)\n\nA lead detector can register a supernova electron neutrino through the neutrons released after the neutrino converts a neutron into a proton. The first step excites bismuth. The second depends on how that excited nucleus decays. Pathirana and colleagues measure the nuclear response with a 410 MeV ³He beam on ²⁰⁸Pb and detect the outgoing tritons. Their 200 keV excitation-energy resolution resolves low-lying states. They normalize the Gamow–Teller strength against earlier proton-to-neutron charge-exchange data and compare it with two relativistic nuclear response calculations. For incoming neutrinos up to 80 MeV, they correct the experimentally inferred 1⁺ response for finite momentum transfer and calculate the remaining multipoles through angular momentum four.\n\nTwo sizable corrections act in opposite directions. Above about 30 MeV the zero-momentum approximation overestimates the allowed response. Other spin and parity channels become dominant near 45 MeV. Averaged over the stopped-muon electron-neutrino spectrum at the Spallation Neutron Source, the inclusive prediction is **(39.2 ± 4.4 ± 5.9) × 10⁻⁴⁰ cm²** on ²⁰⁸Pb. The first uncertainty comes from the measured transition strengths and the second from how the weak axial coupling is quenched in the calculation. The 0⁺ and 1⁺ channels supply 61% of the total. Quenching every multipole with an effective axial coupling of 1.0, or quenching only the 1⁺ channel, changes the energy-dependent result by about 30% at 80 MeV.\n\n##### History\n\nVolpe and colleagues had calculated a stopped-muon-spectrum inclusive cross section of 44.39 × 10⁻⁴⁰ cm² using a random-phase treatment and demonstrated the growing importance of forbidden transitions with energy. COHERENT later looked for emitted neutrons from **natural** lead. The combined data gave 0.29 times the predicted MARLEY signal, with uncertainties of +0.17 and −0.16, and only 1.8σ evidence over the no-signal hypothesis. Its reference inclusive estimate for ²⁰⁸Pb was (42.1 ± 4.7) × 10⁻⁴⁰ cm². The new data constrain the nuclear strength more directly, but suppressing the allowed channels while restoring other multipoles leaves the flux-averaged inclusive rate close to that estimate. Predicting a detected neutron count still requires isotope abundances, decay branches, neutron spectra and detector efficiency. For example, proton emission competes with neutron emission from some states. The origin of the low neutron yield remains open. [Earlier nuclear response calculation](https://arxiv.org/abs/nucl-th/0103039) · [COHERENT neutron measurement](https://arxiv.org/abs/2212.11295)\n\n<!-- paper:arxiv-2612-31109 -->\n#### Data-driven improvement of HE to VHE extrapolation schemes of AGN spectra\n\n**Lucas Gréaux.** Conference proceedings preprint for the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy. Submitted 18 December 2026. First announced 21 December 2026 in astro-ph.HE. [arXiv:2612.31109v1](https://arxiv.org/abs/2612.31109v1) · [Full text](https://arxiv.org/pdf/2612.31109v1)\n\nHow far can a GeV catalogue spectrum be extrapolated when choosing targets for a TeV telescope? Gréaux compares Fermi-LAT 4FGL-DR3 spectra with 61 atmospheric-Cherenkov spectra from 33 active galaxies, each with a known redshift and observations spanning more than 100 days. The sample includes 28 BL Lac objects, one flat-spectrum radio quasar and four radio galaxies. Each extrapolation starts with the catalogue power law or log parabola, accounts for pair-production absorption on the extragalactic background light and varies the intrinsic source-frame cutoff.\n\nOf 379 very-high-energy flux points, 372 have a defined logarithmic residual. Assigning cutoffs of 0.1, 1 or 10 TeV according to synchrotron class underpredicts the flux, with a mean residual of **+6.1** and a point-to-point standard deviation of **15.1**, in units of each point's logarithmic flux uncertainty. A common 10 TeV cutoff yields −0.3 with a spread of 2.8. Omitting the intrinsic cutoff gives −0.6 with a spread of 2.8. Switching between two background-light models leaves this ranking intact. The residual distribution measures predictive error across heterogeneous observations. Its mean is not a detection significance, and its substantial width matters for any individual target. Selection requires an existing TeV detection and long-term spectral coverage, so these results cannot by themselves establish the cutoff distribution of undetected blazars.\n\n##### History\n\nCTA propagation forecasts had used a class-dependent prescription for intrinsic curvature, which matters because either source physics or absorption between the source and Earth can suppress the observed TeV flux. Nievas Rosillo and Hassan compared GeV extrapolations with archival spectra for 43 blazars and found that log parabolas performed well for high-synchrotron-peaked objects. Independently, the LAT's 2FHL catalogue measured sources directly from 50 GeV to 2 TeV and showed how strongly hard, high-synchrotron-peaked BL Lacs populate a high-energy-selected sample. Gréaux tests the additional cutoff after retaining each source's preferred LAT spectral shape. For the long-term TeV-detected sample, imposing a low cutoff can discard promising targets even when background-light attenuation is already included. The result calibrates a candidate-selection rule, without measuring a universal intrinsic acceleration ceiling. [CTA propagation forecasts](https://arxiv.org/abs/2010.01349) · [Earlier extrapolation test](https://doi.org/10.22323/1.395.0722) · [2FHL catalogue](https://arxiv.org/abs/1508.04449)\n\n<!-- paper:arxiv-2612-30505 -->\n#### A Multi-Detector Gammapy Framework for Neutrino Source Searches\n\n**A. Condorelli, B. Baret, S. El Hedri, B. Khelifi and R. Terrier.** CRIS–MAC conference proceedings preprint. Submitted 18 December 2026. First announced 21 December 2026 in astro-ph.HE. [arXiv:2612.30505v1](https://arxiv.org/abs/2612.30505v1) · [Full text](https://arxiv.org/pdf/2612.30505v1)\n\nHow accurately can a fast calculation predict the neutrino flux a telescope needs to discover a point source? The authors implement public KM3NeT/ARCA detector responses in Gammapy. They simulate ten years of observations for a point source with an E⁻² spectrum at each trial declination. Folding that spectrum through the response gives a signal template in reconstructed energy and direction. The expected count in each bin is the background plus a nonnegative flux normalization times the signal template. The templates and spectral shape remain fixed. Only the normalization is fitted.\n\nThe authors compare two ways to set the required flux. One uses 10,000 background-only pseudo-experiments and 2,000 signal-plus-background realizations per injected strength. It asks for 50% probability of exceeding the 90th percentile of the background statistic. The other evaluates the Cash likelihood on an Asimov data set, in which every bin equals its expected count, and requires a test statistic of nine. Across the tested declinations the Asimov-to-simulation flux ratio is **about 0.85–0.94**. The first threshold admits a background false-positive probability of 0.10. The second corresponds asymptotically to a one-sided 3σ threshold, about 0.00135. The plotted ratio therefore conflates the approximation with the choice of discovery criterion. A comparison at matched false-positive rate and power would be needed to calibrate the approximation. This study analyzes simulated ARCA exposure and measures no source flux.\n\n##### History\n\nThe CTA Consortium and KM3NeT had already used Gammapy to forecast joint constraints on the hadronic fraction of four Galactic gamma-ray sources. Their simulations connected hadronic gamma-ray and neutrino emission and showed that even long exposures can leave poorly constrained fractions for some targets. Earlier still, ANTARES and IceCube combined real nine- and seven-year event samples in a southern-sky search and found no significant source excess. The present contribution isolates a narrower statistical question that matters before applying a common framework to a source catalogue. It demonstrates how to run ARCA response templates through both estimators and identifies the threshold mismatch a joint discovery forecast must resolve. [CTA and KM3NeT source forecasts](https://arxiv.org/abs/2309.03007) · [Joint ANTARES–IceCube data analysis](https://arxiv.org/abs/1908.07439)"
+  }
+}
