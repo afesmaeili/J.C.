@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-21",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-20T08:14:32+01:00",
+  "cutoff": "2026-12-21T08:10:31+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Verified Sunday’s committed cutoff and checked prior handoffs, report headings and all complete prior trios. No earlier complete trio awaited assembly. The 11 December directory still has only the alerts part. On 21 December the committed alerts handoff on main at 773f27369a05e4b5a5dbe963a88c462d2f7a5ffd was checked for overlap; no arxiv handoff was present by the source-check cutoff. No arXiv listing screening or event-alert follow-up was performed.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics, missions and scientific community",
+      "sources": [
+        "https://www.esa.int/",
+        "https://science.nasa.gov/science-news/",
+        "https://www.eso.org/public/news/",
+        "https://www.isas.jaxa.jp/en/topics/004729.html",
+        "https://rocketlabcorp.com/missions/launches/loxsat/",
+        "https://home.cern/news",
+        "https://atlas.cern/Updates",
+        "https://icecube.wisc.edu/news/",
+        "https://news.fnal.gov/",
+        "https://www.cfa.harvard.edu/news",
+        "https://ithems.riken.jp/en/latest",
+        "https://api.crossref.org/journals/1432-0746/works?filter=from-online-pub-date:2026-12-20,until-online-pub-date:2026-12-21",
+        "https://api.crossref.org/journals/1079-7114/works?filter=from-online-pub-date:2026-12-20,until-online-pub-date:2026-12-21",
+        "https://aas.org/news",
+        "https://www.aps.org/about/news/press-releases",
+        "https://english.nssc.cas.cn/news/"
+      ],
+      "assessment": "Checked laboratory/collaboration releases and searched for instrument results, new observing milestones, awards, meetings and obituaries. ESA’s MetOp postponement and the first Roman images were already reported; NASA’s PRIMA announcement dates to 23 September. Rocket Lab’s LOXSAT page listed a future launch target. No completed launch or first on-orbit measurement inferred. CERN’s dynamic news index lacked accessible story listings; ATLAS and Fermilab pages supplied alternative coverage. APS and AAS returned 403 on alternate requests, and the Chinese National Space Science Center returned 503 on retry. Dated publisher records and the primary papers supplied the astronomy and condensed-matter selections."
+    },
+    {
+      "field": "Mathematics and community",
+      "sources": [
+        "https://www.mathunion.org/",
+        "https://aimath.org/",
+        "https://annals.math.princeton.edu/",
+        "https://www.simonsfoundation.org/mathematics-physical-sciences/",
+        "https://mathematics.stanford.edu/news/sarah-peluse-awarded-2026-sastra-ramanujan-prize",
+        "https://sas.sastra.edu/ramanujan/",
+        "https://alumni.sastra.edu/newsroom/news/STANFORD-RESEARCHER-WINS-2026-SASTRA-RAMANUJAN-AWARD",
+        "https://youth-aura.com/2026/12/20/sarah-peluse-presented-sastra-ramanujan-award/",
+        "https://doi.org/10.1093/imrn/rnaa261"
+      ],
+      "assessment": "Checked IMU, the American Institute of Mathematics, Annals of Mathematics and Simons pages plus domain-specific searches. Stanford’s dated award announcement, the host’s conference dates, two post-ceremony reports and the research abstract were compared. The 2025 award is unrelated."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://deepmind.google/research/",
+        "https://www.nature.com/ncomms/research-articles?year=2026",
+        "https://doi.org/10.1038/s41467-026-80460-5",
+        "https://doi.org/10.26434/chemrxiv.15000716/v1",
+        "https://doi.org/10.1038/s43856-026-02107-2"
+      ],
+      "assessment": "Independently checked scientific prediction studies and the current research index. Read the MACE-MDP publisher manuscript and earlier preprint and the stroke EEG article in full; distinguished benchmark results from clinical or materials generalization."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://www.nature.com/ncomms/research-articles?year=2026",
+        "https://www.nature.com/subjects/evolution/ncomms",
+        "https://doi.org/10.1038/s41467-026-81037-y"
+      ],
+      "assessment": "Reviewed dated genetics and evolution records and the Danio genomics and functional-cross experiments in the primary manuscript. The reconstructed hybrid ancestry is probabilistic."
+    },
+    {
+      "field": "Chemistry and materials",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80847-4",
+        "https://doi.org/10.1038/s41467-026-80604-7",
+        "https://doi.org/10.1038/s41535-026-00972-7",
+        "https://doi.org/10.1038/nmat2785",
+        "https://www.nature.com/ncomms/research-articles?year=2026"
+      ],
+      "assessment": "Compared the weekend chemistry and materials releases, including photocatalysis and rare-earth alkyne reduction. Read the Sc/P and chromium oxide manuscripts. Conditions, selection ratios, magnetoelectric memory measurement and alternative microscopic mechanisms were checked against the experimental results."
+    },
+    {
+      "field": "Geoscience, paleontology and archaeology",
+      "sources": [
+        "https://www.palass.org/",
+        "https://api.crossref.org/journals/0094-8373/works?filter=from-online-pub-date:2026-12-20,until-online-pub-date:2026-12-21",
+        "https://api.crossref.org/journals/2662-4435/works?filter=from-online-pub-date:2026-12-20,until-online-pub-date:2026-12-21",
+        "https://doi.org/10.1038/s43247-026-04275-4",
+        "https://doi.org/10.1038/s43247-024-01584-4",
+        "https://doi.org/10.1038/s43247-026-04174-8",
+        "https://doi.org/10.1038/s43247-026-04173-9",
+        "https://www.agu.org/news"
+      ],
+      "assessment": "Checked paleontology and geoscience searches, Palaeontological Association, Paleobiology and Communications Earth & Environment records. Read the Mallorca original, challenge and reply and located the underlying dating-data deposit. Also checked the Nanhua Sea nickel-isotope paper against its methods; its regional proxy evidence does not establish a cause of the Cambrian radiation. AGU’s direct newsroom returned 403; journal records and the association page provided alternative coverage."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.nature.com/ncomms/research-articles?year=2026",
+        "https://www.nature.com/subjects/systems-neuroscience",
+        "https://doi.org/10.1038/s43856-026-02107-2"
+      ],
+      "assessment": "Conducted a separate date-specific neuroscience search, following the stroke motor imagery report to its full publisher PDF after an early-PDF URL failed. Checked recruitment dates, participant-level validation, prognosis beyond baseline and lack of an independent test cohort."
+    },
+    {
+      "field": "Medicine and clinical research",
+      "sources": [
+        "https://www.nature.com/nm/research-articles",
+        "https://api.crossref.org/journals/0140-6736/works?filter=from-online-pub-date:2026-12-20,until-online-pub-date:2026-12-21",
+        "https://api.crossref.org/journals/1538-3598/works?filter=from-online-pub-date:2026-12-20,until-online-pub-date:2026-12-21",
+        "https://api.crossref.org/journals/1533-4406/works?filter=from-online-pub-date:2026-12-20,until-online-pub-date:2026-12-21",
+        "https://pubmed.ncbi.nlm.nih.gov/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "https://www.nejm.org/latest",
+        "https://doi.org/10.1038/s43856-026-02107-2"
+      ],
+      "assessment": "Searched for newly published trials and studies in Lancet, JAMA, NEJM and BMJ; checked Nature Medicine and the stroke study. A repeat metadata query returned a dated NEJM response; JAMA and Lancet Crossref queries remained rate-limited on retry. Europe PMC trial searches timed out twice, PubMed served a browser challenge, and direct NEJM access returned 403. The already covered critical-influenza trial was excluded. Weekend clinical-trial coverage remains incomplete."
+    }
+  ],
+  "story_evidence": [
+    {
+      "story": "An electric field leaves a memory in chromium oxide above its magnetic ordering temperature",
+      "sources": [
+        "https://doi.org/10.1038/s41535-026-00972-7",
+        "https://doi.org/10.1038/nmat2785",
+        "https://arxiv.org/abs/2611.10173"
+      ],
+      "evidence": "Read the publisher article-in-press PDF, especially figures 1–4, thermal histories, shorted electrodes and discussion of surface mechanisms. The electric field was removed before magnetic-field cooling. No claim of antiferromagnetic order persisting above the transition."
+    },
+    {
+      "story": "Eleven red giants trace sulfur enrichment in the Carina dwarf galaxy",
+      "sources": [
+        "https://doi.org/10.1051/0004-6361/202664385",
+        "https://api.crossref.org/works/10.1051/0004-6361/202664385",
+        "https://doi.org/10.1051/0004-6361/201525956"
+      ],
+      "evidence": "Read the publisher-deposited abstract, methods summary, results, uncertainties and dates in Crossref. The publisher DOI/PDF and alternative article paths returned 403. Read the Sculptor study via the University of Groningen repository. The December date is a publication date, not an observing date."
+    },
+    {
+      "story": "A submerged walkway’s age is disputed in the chronology of human arrival on Mallorca",
+      "sources": [
+        "https://doi.org/10.1038/s43247-024-01584-4",
+        "https://doi.org/10.1038/s43247-026-04174-8",
+        "https://doi.org/10.1038/s43247-026-04173-9",
+        "https://doi.org/10.5281/zenodo.12609107"
+      ],
+      "evidence": "Read full PDFs of the 2024 original and both peer-reviewed 2026 Matters Arising articles, including photogrammetry, distinction between sensitivity analysis and isochron regression, and reply figure 1. Original dated 30 August 2024. The independent reanalysis constitutes substantive scrutiny."
+    },
+    {
+      "story": "Sarah Peluse receives the SASTRA–Ramanujan Award in Kumbakonam",
+      "sources": [
+        "https://mathematics.stanford.edu/news/sarah-peluse-awarded-2026-sastra-ramanujan-prize",
+        "https://sas.sastra.edu/ramanujan/",
+        "https://www.deccanchronicle.com/southern-states/tamil-nadu/ai-maths-convergence-could-solve-real-world-problems-2015908",
+        "https://doi.org/10.1093/imrn/rnaa261"
+      ],
+      "evidence": "Verified award and significance at Stanford and SASTRA, conference dates at the host, *Deccan Chronicle* ceremony account and a 20 December report explicitly citing the university release. Verified theorem and online date from the publisher’s abstract and Crossref. The theorem is cited as context, not as a December discovery."
+    },
+    {
+      "story": "Predicted Raman spectra distinguish two crystal forms of paracetamol",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80460-5",
+        "https://doi.org/10.26434/chemrxiv.15000716/v1",
+        "https://www.nature.com/articles/s41467-026-80460-5_reference.pdf"
+      ],
+      "evidence": "Read publisher article-in-press PDF including SPICE-α, domain tests, harmonic versus anharmonic calculations and figure 5. Distinguished calculated training examples from experimental spectra and the response model from the force model. Checked preprint dated 9 March."
+    },
+    {
+      "story": "Danio fish genomes help explain how ancestral stripes gave way to spots and bars",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81037-y",
+        "https://www.nature.com/articles/s41467-026-81037-y_reference.pdf"
+      ],
+      "evidence": "Read publisher manuscript, phylogenomic analyses and interspecies complementation experiments, including figures 3–5. Ancient hybrid origin is an inference. The genetic experiments do not attribute every species’ pattern to either gene."
+    },
+    {
+      "story": "Scandium and phosphorus work together to stop hydrogenation at the alkene",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80847-4",
+        "https://www.nature.com/articles/s41467-026-80847-4_reference.pdf"
+      ],
+      "evidence": "Read publisher PDF including reaction and control tables, terminal/internal substrate distinction and figure 5 calculations. Selectivity ratios are restricted to demonstrated reactions."
+    },
+    {
+      "story": "Stroke patients’ EEG tracks current arm function more closely than later recovery",
+      "sources": [
+        "https://doi.org/10.1038/s43856-026-02107-2",
+        "https://www.nature.com/articles/s43856-026-02107-2.pdf"
+      ],
+      "evidence": "Read full publisher PDF including July 2017–December 2021 recruitment, patient-level cross-validation, contemporaneous score modelling and comparison with baseline-only prognosis. Clinical claims are observational and limited to the examined cohort."
+    }
+  ],
+  "date_evidence": {
+    "notes": "All selected journal articles had accessible publisher records by the cutoff. The following registry creation times help resolve the boundary for date-only records. They are deposit timestamps, not precise claims of first online release. Calendar dates for individual laboratory runs were not published for all studies.",
+    "registrations_utc": {
+      "10.1038/s41535-026-00972-7": "2026-12-20T07:34:05Z",
+      "10.1051/0004-6361/202664385": "2026-12-20T19:45:34Z",
+      "10.1038/s43247-026-04174-8": "2026-12-21T03:38:39Z",
+      "10.1038/s43247-026-04173-9": "2026-12-21T03:31:37Z",
+      "10.1038/s41467-026-81037-y": "2026-12-20T14:34:08Z",
+      "10.1038/s43856-026-02107-2": "2026-12-20T13:14:07Z",
+      "10.1038/s41467-026-80460-5": "2026-12-20 07:43 UTC (minute precision)",
+      "10.1038/s41467-026-80847-4": "2026-12-20 08:45 UTC (minute precision)"
+    }
+  },
+  "carried_forward": "Earlier access limitations remain recorded in their editions, including the 20 December MSA-3D final text, society feeds and clinical indexing. The 11 December arxiv and news parts remain missing. Newer stories were not used to reconstruct that date. Keep the Carina observing dates, current full text, society feeds and incompletely retrieved clinical records open for subsequent checks."
+}
