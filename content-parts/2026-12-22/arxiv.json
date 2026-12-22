@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-22",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-22T08:15:59+01:00",
+  "coverage": "Dated catchup pages covered seven archives and all six astro-ph subdivisions. New and cross-listed titles and abstracts were deduplicated and screened, followed by a topic pass, primary-announcement checks, and full version-1 reviews of the selected papers.",
+  "topics": [
+    "Astrophysical neutrinos",
+    "Hadronic interactions",
+    "Multimessenger astrophysics",
+    "Particle acceleration",
+    "Pair cascades",
+    "Magnetic reconnection",
+    "Particle propagation",
+    "Gamma rays",
+    "Pulsar halos",
+    "Photomeson interactions",
+    "Gamma-ray bursts",
+    "Extragalactic background light",
+    "Supernova neutrinos",
+    "Gravitational waves",
+    "Relativistic jets",
+    "Diffuse backgrounds",
+    "Stellar populations",
+    "Neutrino oscillations",
+    "Mass ordering",
+    "Axion-like particles",
+    "Blazars"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-34409",
+      "arxiv": "2612.34409",
+      "title": "Wind or jet? X-ray absorption in 1H 0323+342 in relation to a possible neutrino flare",
+      "authors": "Luigi Foschini",
+      "primary_category": "astro-ph.HE",
+      "label": "A possible neutrino target in a Seyfert jet",
+      "teaser": "Two tracks, two flares and a variable X-ray absorber test the conditions for proton–gas collisions.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Hadronic interactions",
+        "Multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.34409v1",
+        "version_history": "https://arxiv.org/abs/2612.34409",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Mon, 21 Dec 2026 09:48:27 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 27,
+        "record_sha256": "a9ec0e06454dba2ec40cda9e651984dd826fc1ec822b078d634cf09ca570d4f8",
+        "history_record_sha256": "34433270746571db2a04ecb6fb5b2ac07d28e9c3b4c221a30f74746c1fb004de",
+        "full_text": "https://arxiv.org/pdf/2612.34409v1",
+        "full_text_sha256": "598c3f145d5c203382d2b2b58d5027cbfcde93fbf7036953627d81f931d7d744",
+        "pdf_pages": 39,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/1908.05526",
+          "https://arxiv.org/abs/2001.10232",
+          "https://arxiv.org/abs/2512.01053"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-31554",
+      "arxiv": "2612.31554",
+      "title": "A dynamical-system approach to relativistic magnetic reconnection with pair production",
+      "authors": "Konstantinos Xanthos Argyropoulos, Maria Petropoulou, Fabio Bacchini",
+      "primary_category": "astro-ph.HE",
+      "label": "Pair feedback in reconnection",
+      "teaser": "A stability analysis identifies when synchrotron pair creation can regulate the magnetization of an accelerating layer.",
+      "tags": [
+        "Particle acceleration",
+        "Pair cascades",
+        "Magnetic reconnection"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.31554v1",
+        "version_history": "https://arxiv.org/abs/2612.31554",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Fri, 18 Dec 2026 19:35:43 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 3,
+        "record_sha256": "25432f4b07eb6fef52889121cf4ec9d6b6dea0450d0a6bb8a78d7d8f7ca237ad",
+        "history_record_sha256": "b948b9571ae73806d5529f7dfd3b75aa5af28a859b951a7a6963457ce702f34c",
+        "full_text": "https://arxiv.org/pdf/2612.31554v1",
+        "full_text_sha256": "62997c76c7fa2bb7ce7ab084565aa7c78dbf471c10836fbf387b6e3643b6916a",
+        "pdf_pages": 13,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/1809.10772",
+          "https://arxiv.org/abs/2209.03249"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-32133",
+      "arxiv": "2612.32133",
+      "title": "Spatial Offsets between X-ray and TeV Emission from a Single Pulsar-Injected Electron Population in Magnetic-Mirage Halos",
+      "authors": "Jiaxu Sun, Yiwei Bao, Yang Chen",
+      "primary_category": "astro-ph.HE",
+      "label": "X-ray and TeV peaks from one pulsar",
+      "teaser": "Particle trajectories predict different brightness peaks and nearly coincident centroids in two emission bands.",
+      "tags": [
+        "Particle propagation",
+        "Gamma rays",
+        "Pulsar halos"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.32133v1",
+        "version_history": "https://arxiv.org/abs/2612.32133",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Sat, 19 Dec 2026 13:20:06 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 13,
+        "record_sha256": "9d3ce9878f4cfb3068c6dfc5234cc884a09a51460a8698509e8420911462bf01",
+        "history_record_sha256": "bb774afd35206a616191aca062d73230514fc35db3a2cfbbbef561ef8c4ab808",
+        "full_text": "https://arxiv.org/pdf/2612.32133v1",
+        "full_text_sha256": "a352d896e751339bdae1adb257ae690d843e1b52ad0bb36f1a4d73c596cc8b3b",
+        "pdf_pages": 12,
+        "publication_status": "Accepted for publication in The Astrophysical Journal",
+        "history_sources": [
+          "https://arxiv.org/abs/2407.02478",
+          "https://arxiv.org/abs/2507.08526",
+          "https://arxiv.org/abs/2403.10902"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-33824",
+      "arxiv": "2612.33824",
+      "title": "A photohadronic interpretation of the MAGIC spectrum of GRB 201216C",
+      "authors": "Sarira Sahu, D. I. Páez-Sánchez, L. Salvador Miranda, Kamil Nadaf, Dingrong Xiong, Bin-Bin Zhang",
+      "primary_category": "astro-ph.HE",
+      "label": "The proton budget of a distant afterglow",
+      "teaser": "Three MAGIC spectral points test the energetic cost of a photomeson interpretation.",
+      "tags": [
+        "Photomeson interactions",
+        "Gamma-ray bursts",
+        "Extragalactic background light"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.33824v1",
+        "version_history": "https://arxiv.org/abs/2612.33824",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Mon, 21 Dec 2026 01:43:39 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 23,
+        "record_sha256": "6415577dfdeb07afc4faaf0f14672378ceac8b68ffaf9e97439d7155560753c1",
+        "history_record_sha256": "948e5aade3334b2842b7289a33bd25c2b97013f295e36df499307bd00e02a230",
+        "full_text": "https://arxiv.org/pdf/2612.33824v1",
+        "full_text_sha256": "5398e349ca2ddebca8d4caaa801e8d8a441e05b6b000be075d62c521b6fbe0f6",
+        "pdf_pages": 12,
+        "publication_status": "Forthcoming in The Astrophysical Journal",
+        "history_sources": [
+          "https://arxiv.org/abs/2310.06473",
+          "https://arxiv.org/abs/2204.05811"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-32351",
+      "arxiv": "2612.32351",
+      "title": "Gravitational Waves, Neutrinos and Light Curves of Black Hole Supernovae",
+      "authors": "Oliver Eggenberger Andersen, Evan O'Connor, Shuai Zha, Haakon Andresen",
+      "primary_category": "astro-ph.HE",
+      "label": "Stellar pulsations in the neutrino signal",
+      "teaser": "Motion of a proto-neutron star imprints a frequency track on simulated neutrino counts before black-hole formation.",
+      "tags": [
+        "Supernova neutrinos",
+        "Gravitational waves",
+        "Multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.32351v1",
+        "version_history": "https://arxiv.org/abs/2612.32351",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Sat, 19 Dec 2026 16:08:32 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 15,
+        "record_sha256": "92a3b0e811607e68131d52366344602c40c9e7c261436948cedca6d2b0b4cb70",
+        "history_record_sha256": "3743d7bf8524720b89399eb970e5fb2aaa67292a93dd3c2fadcf8fc95411d284",
+        "full_text": "https://arxiv.org/pdf/2612.32351v1",
+        "full_text_sha256": "8ebb9675c6639e9a750730fa9d052fff3d423d3cc29c383e923f0f262f9aa5ea",
+        "pdf_pages": 27,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/2605.01405",
+          "https://arxiv.org/abs/2108.02484",
+          "https://arxiv.org/abs/1907.01138"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-34036",
+      "arxiv": "2612.34036",
+      "title": "Superluminal features in the jet of 3C 84 and the GeV and TeV flares of 2022-2026",
+      "authors": "Jae-Young Kim",
+      "primary_category": "astro-ph.HE",
+      "label": "Fast jet features in 3C 84",
+      "teaser": "VLBA proper motions and polarization constrain the geometry of the jet during GeV and TeV activity.",
+      "tags": [
+        "Relativistic jets",
+        "Gamma rays",
+        "Particle acceleration"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.34036v1",
+        "version_history": "https://arxiv.org/abs/2612.34036",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Mon, 21 Dec 2026 05:08:08 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 24,
+        "record_sha256": "cf0b1e7955c85f9f57617438a4ec7c91836f5d4be8905386bb23f4e8343f8f3a",
+        "history_record_sha256": "98f6b5a7b09c989aa5cf50d33e4e8970f380d11199bfa40809aa117b908cff9c",
+        "full_text": "https://arxiv.org/pdf/2612.34036v1",
+        "full_text_sha256": "5e157b11a72c4a2994ca81a2b6ad095422dc1486c9f1defdf37d8e9928377af2",
+        "pdf_pages": 29,
+        "publication_status": "Accepted for publication in The Astrophysical Journal Letters",
+        "history_sources": [
+          "https://arxiv.org/abs/2104.03081",
+          "https://arxiv.org/abs/1806.01559"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-32422",
+      "arxiv": "2612.32422",
+      "title": "Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness",
+      "authors": "Andrew Caruso, Shunsaku Horiuchi, Tomoya Kinugawa, Volodymyr Takhistov",
+      "primary_category": "astro-ph.HE",
+      "label": "Interpreting the diffuse supernova neutrino spectrum",
+      "teaser": "The amplitude and slope respond differently to the cosmic collapse rate and the limiting proto-neutron-star mass.",
+      "tags": [
+        "Supernova neutrinos",
+        "Diffuse backgrounds",
+        "Stellar populations"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.32422v1",
+        "version_history": "https://arxiv.org/abs/2612.32422",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Sat, 19 Dec 2026 17:21:44 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 16,
+        "record_sha256": "e5e90ce76266a2e51320ae0519bd4fec734ad5aa16cc36f01dd23d9f74239160",
+        "history_record_sha256": "a1185bef21e9a85fc85c75dde14cfe4e284863b8ec98376b87bf0a5187773e9c",
+        "full_text": "https://arxiv.org/pdf/2612.32422v1",
+        "full_text_sha256": "7f5305ee2315dff937f0bff104c8171675dc6d7c6891defdfeec5df4cf46c71d",
+        "pdf_pages": 14,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/2610.35619",
+          "https://arxiv.org/abs/2609.08753"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-34662",
+      "arxiv": "2612.34662",
+      "title": "Global analysis of neutrino oscillations and mass ordering in the light of JUNO",
+      "authors": "Francesco Capozzi, Eligio Lisi, Francesco Marcone, Antonio Marrone",
+      "primary_category": "hep-ph",
+      "label": "Mass ordering in a global oscillation fit",
+      "teaser": "Reactor and atmospheric mass-splitting information drive the preference for normal ordering.",
+      "tags": [
+        "Neutrino oscillations",
+        "Mass ordering"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.34662v1",
+        "version_history": "https://arxiv.org/abs/2612.34662",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Mon, 21 Dec 2026 12:28:55 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 54,
+        "record_sha256": "00fd58f06b7e0ebf2b5ab4f6de5c6a2977c8a80746e0db0fa886607ccb49d948",
+        "history_record_sha256": "6f2cec773bb6e44afcd25a29bf81846ab952f04fc07f83fe042b642511281292",
+        "full_text": "https://arxiv.org/pdf/2612.34662v1",
+        "full_text_sha256": "84d2d2c478dd40da1a1e7e6674066a846922b2bf5dc555652c12418dc813a053",
+        "pdf_pages": 20,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/2609.37895",
+          "https://arxiv.org/abs/2612.18488"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-34752",
+      "arxiv": "2612.34752",
+      "title": "ALP-photon coupling constraints from three-year LHAASO observations of Mrk 421",
+      "authors": "Yugen Lin, Lin-Qing Gao, Jun-Guang Guo, Hai-Jun Li",
+      "primary_category": "hep-ph",
+      "label": "Photon–ALP mixing toward Mrk 421",
+      "teaser": "Separate epoch fits and simulated test statistics quantify an exclusion conditional on the assumed jet field.",
+      "tags": [
+        "Gamma rays",
+        "Axion-like particles",
+        "Blazars"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.34752v1",
+        "version_history": "https://arxiv.org/abs/2612.34752",
+        "history_checked_at": "2026-12-22T08:15:59+01:00",
+        "submission_history": "Mon, 21 Dec 2026 13:22:19 UTC",
+        "version_entries": [
+          "1"
+        ],
+        "first_announcement_utc": "2026-12-22",
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-12-22?abs=True&",
+        "section": "New submissions",
+        "ordinal": 56,
+        "record_sha256": "75455746612b092176072f427608dde66bc624674c7e0f4e031b9c9204175db7",
+        "history_record_sha256": "56ae86a23028517b10aff36062fd72b45e1fdee091e9b21860c27b099173ed71",
+        "full_text": "https://arxiv.org/pdf/2612.34752v1",
+        "full_text_sha256": "f49fa57673e57d1f9e6e417709d7fc2a62fa1762e057bce5764a9dc21252519a",
+        "pdf_pages": 9,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/2602.13411",
+          "https://arxiv.org/abs/2606.05738"
+        ]
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-22",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 118,
+      "hep-ph": 56,
+      "hep-ex": 4,
+      "hep-th": 51,
+      "gr-qc": 41,
+      "nucl-ex": 4,
+      "nucl-th": 10
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 28,
+      "astro-ph.CO": 18,
+      "astro-ph.GA": 23,
+      "astro-ph.IM": 11,
+      "astro-ph.SR": 26,
+      "astro-ph.EP": 12
+    },
+    "verified_at": "2026-12-22T08:01:02+01:00",
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/hep-th/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-22?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-22?abs=True&"
+    ],
+    "source_audit": {
+      "edition_timezone": "Europe/Berlin",
+      "cutoff": "2026-12-22T08:15:59+01:00",
+      "listing_date_utc": "2026-12-22",
+      "screening": {
+        "inventory_unique_ids": 498,
+        "title_abstract_screened": 306,
+        "second_topic_pass": 306,
+        "eligible_unique_candidates": 300,
+        "selected": 9,
+        "full_text_read": 9,
+        "unresolved_high_priority": 0,
+        "unresolved_eligibility": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 7,
+          "hep-ph": 2
+        },
+        "distinct_highlighted_studies": 9,
+        "independent_result_groups": 9
+      },
+      "coverage": "Dated catchup pages covered seven archives and all six astro-ph subdivisions. New and cross-listed titles and abstracts were deduplicated and screened, followed by a topic pass, primary-announcement checks, and full version-1 reviews of the selected papers.",
+      "access_gaps": [],
+      "source_variations": [
+        "The initial cs.LG response omitted the matching cross-list. A separately retrieved dated listing verified the original New entry."
+      ],
+      "result_relationships": [
+        "Each highlighted ID is one study. Counts do not treat correlated epochs, model combinations, or reanalyses of shared data as independent measurements.",
+        "The black-hole supernova predictions reuse the earlier progenitor simulations. The GRB, mass-ordering and Mrk 421 studies reuse observations also analysed in the cited historical work."
+      ],
+      "screening_audit": "content-parts/2026-12-22/arxiv-screening.json",
+      "revision_provenance": "Original 22 December 2026 edition, restricted to first announcements in the 22 December UTC batch. No retrospective entries."
+    }
+  },
+  "source_audit": {
+    "edition_timezone": "Europe/Berlin",
+    "cutoff": "2026-12-22T08:15:59+01:00",
+    "listing_date_utc": "2026-12-22",
+    "screening": {
+      "inventory_unique_ids": 498,
+      "title_abstract_screened": 306,
+      "second_topic_pass": 306,
+      "eligible_unique_candidates": 300,
+      "selected": 9,
+      "full_text_read": 9,
+      "unresolved_high_priority": 0,
+      "unresolved_eligibility": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 7,
+        "hep-ph": 2
+      },
+      "distinct_highlighted_studies": 9,
+      "independent_result_groups": 9
+    },
+    "coverage": "Dated catchup pages covered seven archives and all six astro-ph subdivisions. New and cross-listed titles and abstracts were deduplicated and screened, followed by a topic pass, primary-announcement checks, and full version-1 reviews of the selected papers.",
+    "access_gaps": [],
+    "source_variations": [
+      "The initial cs.LG response omitted the matching cross-list. A separately retrieved dated listing verified the original New entry."
+    ],
+    "result_relationships": [
+      "Each highlighted ID is one study. Counts do not treat correlated epochs, model combinations, or reanalyses of shared data as independent measurements.",
+      "The black-hole supernova predictions reuse the earlier progenitor simulations. The GRB, mass-ordering and Mrk 421 studies reuse observations also analysed in the cited historical work."
+    ],
+    "screening_audit": "content-parts/2026-12-22/arxiv-screening.json",
+    "revision_provenance": "Original 22 December 2026 edition, restricted to first announcements in the 22 December UTC batch. No retrospective entries."
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-34409 -->\n#### Wind or jet? X-ray absorption in 1H 0323+342 in relation to a possible neutrino flare\n\n**Luigi Foschini.** arXiv preprint. Submitted 21 December 2026. First announced 22 December 2026 in astro-ph.HE. [arXiv:2612.34409v1](https://arxiv.org/abs/2612.34409v1) · [Full text](https://arxiv.org/pdf/2612.34409v1)\n\nDoes a dense target help explain why a jetted Seyfert galaxy would produce a neutrino during one gamma-ray flare but remain quiet during a brighter one? Two IceCube tracks arrived 106 seconds apart on 31 October 2015 near 1H 0323+342. Foschini reanalyses the public track sample, Fermi-LAT light curves and Swift spectra. The preceding day's gamma-ray peak reached 14 times the catalogue mean. Swift/XRT favours a rest-frame absorption edge at 1.06 ± 0.05 keV, with optical depth 0.6–1.0, on 22 and 31 October. Simulated spectra give at least 99% confidence for adding the edge on those dates. The September 2025 outburst had a brighter jet and at most a marginal edge.\n\nThe tracks provide quite different evidence. Folding a signal spectrum proportional to energy to the power −1.7 through IceCube's response gives median true energies of 57 and 129 TeV, with central 68% intervals of 11–415 and 38–697 TeV. An atmospheric prior with index 3.7 gives medians of 1.7 and 8 TeV. Only the second event is a plausible source neutrino in the author's interpretation. A local chance probability of 0.0003 uses cuts chosen from the event. Searching across variable gamma-ray AGN raises it to roughly 0.1–0.2 with those cuts held fixed. The association remains unestablished.\n\nFor an oxygen-bearing fast wind launched near its escape radius, even raising its kinetic power to the inferred disc luminosity of about 7 × 10⁴⁴ erg s⁻¹ leaves a factor of roughly five short of the inferred neutrino power. Jet protons colliding with gas offer a different division of labour. For Doppler factor 17, the required target column is about 10²³–10²⁴ cm⁻², one to two orders of magnitude above the edge-based lower limit. The CCD spectra cannot establish the ion fraction, clumping, or whether the absorbing gas actually intercepts the jet.\n\n##### History\n\nIceCube's time-dependent catalogue search identified the short cluster in a search across many AGN. Franckowiak and colleagues had already connected this source with elevated LAT emission, finding an 8% chance of sampling at least that gamma-ray activity under their light-curve test. That probability concerns the electromagnetic state and answers a different question from the neutrino trial calculation. Earlier spectroscopy of this galaxy had also identified variable absorption. The new comparison places the absorber, jet and neutrino on a common timeline, and uses the brighter 2025 flare as a control. It strengthens the motivation for monitoring the target gas while leaving the source association open. [IceCube catalogue search](https://arxiv.org/abs/1908.05526) · [Multiwavelength analysis](https://arxiv.org/abs/2001.10232) · [Earlier spectroscopy](https://arxiv.org/abs/2512.01053)\n\n<!-- paper:arxiv-2612-31554 -->\n#### A dynamical-system approach to relativistic magnetic reconnection with pair production\n\n**Konstantinos Xanthos Argyropoulos, Maria Petropoulou, Fabio Bacchini.** arXiv preprint. Submitted 18 December 2026. First announced 22 December 2026 in astro-ph.HE. [arXiv:2612.31554v1](https://arxiv.org/abs/2612.31554v1) · [Full text](https://arxiv.org/pdf/2612.31554v1)\n\nA reconnection layer can make its own plasma. Synchrotron photons from accelerated pairs collide and produce secondary pairs, whose inertia reduces the magnetic energy available per particle. The authors evolve coupled number densities for the primary radiators, photons and secondaries, retain the original upstream plasma in the magnetization, and test the equilibria both by linearizing the equations and by perturbing numerical trajectories.\n\nThere are two distinct outcomes even when pair creation is kinematically possible. Above a critical initial magnetization, the upper equilibrium is stable and weakly loaded. A lower, unstable saddle separates its basin of attraction from evolution toward the pair threshold. As the initial magnetization falls through the critical value the two above-threshold solutions merge and disappear. A layer that starts above the pair threshold can then load strongly until further production shuts down. Initial conditions matter where both stable outcomes are accessible.\n\nFor the M87* example, a field of about 30 G and a layer roughly 5 × 10¹⁵ cm long give a threshold magnetization of order 3 × 10⁵. The much larger critical magnetization lets the formal maximum secondary multiplicity reach order 10⁵. Taking the initial magnetization instead to be comparable to the radiation-reaction Lorentz factor gives a multiplicity of about 19. These dimensionless numbers describe particular model regimes. A hard particle spectrum represented by one characteristic energy and a single population of synchrotron emitters ties the cutoff closely to the magnetization. Radiation from secondaries, a wider energy distribution or sustained acceleration along the current layer could keep pair creation active below the predicted threshold.\n\n##### History\n\nHakobyan, Philippov and Spitkovsky followed photons and pairs in kinetic simulations. They demonstrated the negative feedback and found that secondary loading could reduce the upstream magnetization by a factor of several. Chen, Uzdensky and Dexter subsequently derived steady-state branches by balancing production and escape, including a low-magnetization solution with the same inverse-square-root dependence on field strength found here. The present analysis asks which states actually attract a time-dependent plasma. Retaining primary-pair inertia allows a stable, nearly unloaded branch, and the saddle identifies which perturbations can take the system out of it. This supplies a dynamical criterion for interpreting the earlier equilibria without assigning every astrophysical current sheet the same pair yield. [Kinetic simulations](https://arxiv.org/abs/1809.10772) · [Earlier balance model](https://arxiv.org/abs/2209.03249)\n\n<!-- paper:arxiv-2612-32133 -->\n#### Spatial Offsets between X-ray and TeV Emission from a Single Pulsar-Injected Electron Population in Magnetic-Mirage Halos\n\n**Jiaxu Sun, Yiwei Bao, Yang Chen.** Accepted for publication in The Astrophysical Journal. Submitted 19 December 2026. First announced 22 December 2026 in astro-ph.HE. [arXiv:2612.32133v1](https://arxiv.org/abs/2612.32133v1) · [Full text](https://arxiv.org/pdf/2612.32133v1)\n\nCan separated X-ray and TeV peaks be made by electrons from a single pulsar? Sun and colleagues integrate particle trajectories through a prescribed three-dimensional magnetic field and calculate synchrotron and inverse-Compton maps from the same electrons. The reference run injects particles into a hemisphere for 300 years with an energy index of 2 and a 1 PeV exponential cutoff. The uniform field and nominal turbulent amplitude are each 1 μG. The distinction between the two emission processes matters locally. A larger transverse magnetic field brightens a synchrotron patch, whereas inverse-Compton emission can peak where more of the relevant electrons accumulate.\n\nViewed along one axis, the 1–10 keV and 1–500 TeV brightness maxima lie 16.12 pc apart, but the intensity-weighted centroids differ by only 2.10 pc. From another direction the maxima are only 2.83 pc apart. Setting the transverse field in the synchrotron emissivity to a common 1 μG at all locations reverses which aperture is brighter. When the injection spectrum is extended to lower energy, the predicted inverse-Compton flux ratio between the two 6 pc apertures changes from 1.32 at 1–10 GeV to 0.77 at 100–500 TeV.\n\nThis is a test of a mechanism, with a specific observational diagnostic. Observers can compare the peak positions, centroids and aperture spectra as a function of energy. The calculation does not establish a common origin for any particular source pair. For example, normalizing to the 30 TeV measurement near PSR J1740+1000 overpredicts the 200 TeV central flux by about a factor of eight. Viewing direction, injection history, resolution and the finite set of field realizations all affect the maps.\n\n##### History\n\nBao and colleagues had shown in particle-trajectory calculations that field-aligned transport could make one pulsar appear as several displaced TeV sources. Later simulations showed how transport across multiple magnetic coherence lengths changes the apparent symmetry of a halo. Observationally, Manconi and colleagues placed X-ray upper limits on the Geminga halo using XMM-Newton and NuSTAR. Those limits already illustrated how strongly an inferred X-ray counterpart depends on the local field. This paper follows the same particles in both bands and separates motion of the brightest pixel from motion of the light centroid. That extends the earlier TeV-only projection argument to a directly testable cross-band signature. [Original trajectory calculation](https://arxiv.org/abs/2407.02478) · [Transport over multiple coherence lengths](https://arxiv.org/abs/2507.08526) · [Geminga X-ray observations](https://arxiv.org/abs/2403.10902)\n\n<!-- paper:arxiv-2612-33824 -->\n#### A photohadronic interpretation of the MAGIC spectrum of GRB 201216C\n\n**Sarira Sahu, D. I. Páez-Sánchez, L. Salvador Miranda, Kamil Nadaf, Dingrong Xiong, Bin-Bin Zhang.** Forthcoming in The Astrophysical Journal. Submitted 21 December 2026. First announced 22 December 2026 in astro-ph.HE. [arXiv:2612.33824v1](https://arxiv.org/abs/2612.33824v1) · [Full text](https://arxiv.org/pdf/2612.33824v1)\n\nThe afterglow of GRB 201216C at redshift 1.1 offers a test of whether pion decay could supply its highest-energy photons. MAGIC observed from 56 to 1,224 seconds after the Swift trigger on 16 December 2020. Sahu and colleagues fit three spectral points spanning approximately 40–155 GeV. In their model, shock-accelerated protons interact with photons near the Δ resonance, and neutral-pion decay transfers about a tenth of the proton energy to each gamma ray. Absorption on the extragalactic background light then steepens the spectrum on its way to Earth.\n\nThe intrinsic energy flux per logarithmic energy interval scales as energy to the power 3 − δ. The parameter δ combines the proton and target-photon slopes, with a reference proton index of 2. All three background-light prescriptions put the best fit at δ = 3.0, the upper edge of the allowed interval 2.5–3.0. With two free parameters, the three flux measurements give χ² values of 0.999–1.038 for one degree of freedom. The 191 GeV upper limit serves as a check. It was excluded from the fit, and the extension up to 240 GeV contributes to the energy budget through extrapolation.\n\nThe deabsorbed 0.04–0.24 TeV isotropic-equivalent luminosity is about 4.14 × 10⁴⁸ erg s⁻¹. Roughly 570 seconds in the source frame and an assumed proton–photon optical depth of 0.1–0.2 imply an isotropic-equivalent proton energy of about (0.9–1.8) × 10⁵³ erg, or 14–28% of the prompt gamma-ray energy. The optical depth is an input. The three points cannot independently determine the proton slope, target field and pion efficiency. Partial GBM coverage and later LAT observations also limit a simultaneous broadband test.\n\n##### History\n\nMAGIC established the very-high-energy signal at over six standard deviations and described the early afterglow with forward-shock synchrotron and synchrotron self-Compton emission. Independent radio monitoring found that the later broadband evolution favoured a narrow outflow plus a wider component, illustrating the limits of extrapolating one early emitting zone to late times. Both the MAGIC fit and the present pion interpretation draw on the same set of sub-TeV MAGIC measurements. The addition here is an explicit hadronic energy requirement and its dependence on optical depth. Similar fit quality with one degree of freedom does little to distinguish the emission channels. [Original MAGIC observations and modelling](https://arxiv.org/abs/2310.06473) · [Radio and broadband afterglow](https://arxiv.org/abs/2204.05811)\n\n<!-- paper:arxiv-2612-32351 -->\n#### Gravitational Waves, Neutrinos and Light Curves of Black Hole Supernovae\n\n**Oliver Eggenberger Andersen, Evan O'Connor, Shuai Zha, Haakon Andresen.** arXiv preprint. Submitted 19 December 2026. First announced 22 December 2026 in astro-ph.HE. [arXiv:2612.32351v1](https://arxiv.org/abs/2612.32351v1) · [Full text](https://arxiv.org/pdf/2612.32351v1)\n\nA stellar core can collapse to a black hole after the shock has already revived. What would distinguish such an explosion from one that leaves a neutron star? Eggenberger Andersen and colleagues post-process 18 axisymmetric core-collapse simulations with initial stellar masses of 20–60 solar masses. The models form black holes 0.75–4.7 s after core bounce and release explosion energies of about 2 × 10⁴⁹ to 3 × 10⁵¹ erg. The authors compare gravitational-wave spectrograms with oscillations of the proto-neutron star, fold the neutrino spectra through detector responses, and use tracer-particle nucleosynthesis and angle-averaged ejecta to calculate optical light curves.\n\nTwo frequencies carry different information. The dominant quadrupolar gravitational-wave ridge rises to 2.3–4.1 kHz at black-hole formation. The fundamental radial mode instead turns over and falls toward zero as the core loses stability. Its compression and expansion change the emitted neutrino energies and luminosity. In the high-resolution 27-solar-mass example, the predicted IceCube counting-rate modulation reaches about 2%. For a source at 3.5 kpc, with no flavour conversion, the expected Fourier power in a specified 200 ms window corresponds to 4.5σ in a **single-trial forecast**. A blind search over time and frequency would incur a trials penalty. At 10 kpc the predicted excess power in that window is small.\n\nSeveral models produce an ordinary-looking Type IIP plateau and eject up to 0.15 solar masses of nickel-56 despite forming a black hole. A neutrino cutoff or a time-dependent mode could therefore reveal a collapse missed by optical classification. The grid uses one dense-matter equation of state (SFHo), two-dimensional dynamics and an effective relativistic potential. Absolute frequencies, oscillation amplitudes and the distance at which a detector could resolve them remain model dependent.\n\n##### History\n\nThe same group's earlier survey established which progenitors underwent shock revival followed by black-hole formation. The 18 outcomes analysed here are drawn from that survey, so the two papers share simulations. Sotani and Sumiyoshi had independently followed radial perturbations of relativistic spherical stellar models toward instability, finding that the fundamental mode softens near collapse. Westernacher-Schneider and colleagues had also shown in rotating-collapse simulations how stellar oscillations could imprint correlated structure on neutrino and gravitational-wave signals. The new calculation follows the radial and quadrupolar tracks separately in exploding black-hole progenitors and carries the radial signature through to expected detector counts. Its optical calculations explain why that potential neutrino diagnostic has value even for a visible supernova. [Parent simulation survey](https://arxiv.org/abs/2605.01405) · [Radial stability calculation](https://arxiv.org/abs/2108.02484) · [Earlier multimessenger mode analysis](https://arxiv.org/abs/1907.01138)\n\n<!-- paper:arxiv-2612-34036 -->\n#### Superluminal features in the jet of 3C 84 and the GeV and TeV flares of 2022-2026\n\n**Jae-Young Kim.** Accepted for publication in The Astrophysical Journal Letters. Submitted 21 December 2026. First announced 22 December 2026 in astro-ph.HE. [arXiv:2612.34036v1](https://arxiv.org/abs/2612.34036v1) · [Full text](https://arxiv.org/pdf/2612.34036v1)\n\nThe radio galaxy 3C 84 provides a nearby test of where a misaligned jet accelerates particles during gamma-ray flares. Kim compares 64 VLBA images at 43 GHz from 2020.0 to 2026.6 with the GeV light curve and reported TeV activity. Tracking intensity maxima along the jet ridge and matching two-dimensional wavelet features independently identifies two fast disturbances, F1 and F2. They move at 2.1 and 1.8 milliarcseconds per year, corresponding to apparent speeds of 2.6 and 2.2 times the speed of light, at projected distances of 0.8–1.4 pc from the core. Both decelerate within a year.\n\nF1's apparent speed requires a pattern Lorentz factor of at least 2.8 and a viewing angle no greater than 42°. A receding feature moves at 0.09 milliarcseconds per year. If that traces bulk motion along the same axis, the angle must also exceed about 13°, limiting the Doppler factor to 4.6. These are geometric bounds under the stated assumptions. They do not measure the Doppler factor of the unresolved TeV emitter.\n\nExtrapolating the fast segments at constant speed puts F1 at the core around 2023.3, near the end of the first GeV flare, and F2 around 2023.7–2023.9 during the strongest 43 GHz core flare. Where F2 caught F1, fractional linear polarization increased from 0.9–2.3% to 2.1–4.2%, compared with about 0.4% in the core. Compression or interaction with slower jet material is plausible. Extrapolation before a feature becomes visible, changes in pattern speed, and the chance alignment of flare and ejection times limit the inference. The 2026 flare has no demonstrated new ejection in these data.\n\n##### History\n\nEarlier 43 GHz monitoring by Hodgson and colleagues had associated three gamma-ray flares with a slowly moving region splitting into substructures, at estimated significances of only about 2–3σ. MAGIC's observations during the 2016–2017 high state measured a flux-doubling time of 611 ± 101 minutes, independently motivating a compact TeV source inside this radio galaxy. The new VLBA record establishes that substantially faster patterns also propagate down the parsec-scale jet and can brighten where they interact. It narrows the allowed geometry under a common-axis interpretation. It leaves open how a compact rapidly variable gamma-ray zone relates to the much larger radio features. [Earlier VLBI flare study](https://arxiv.org/abs/2104.03081) · [MAGIC high-state observations](https://arxiv.org/abs/1806.01559)\n\n<!-- paper:arxiv-2612-32422 -->\n#### Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness\n\n**Andrew Caruso, Shunsaku Horiuchi, Tomoya Kinugawa, Volodymyr Takhistov.** arXiv preprint. Submitted 19 December 2026. First announced 22 December 2026 in astro-ph.HE. [arXiv:2612.32422v1](https://arxiv.org/abs/2612.32422v1) · [Full text](https://arxiv.org/pdf/2612.32422v1)\n\nIf a diffuse supernova neutrino signal is confirmed, which stellar properties could its flux and spectral slope distinguish? Caruso and colleagues propagate single and binary stellar populations through collapse prescriptions, assign neutrino spectra to neutron-star and black-hole outcomes, and integrate the emission over the cosmic collapse history. They evaluate 10,800 combinations before varying the rate normalization. The calculation compares flavour-conversion prescriptions and allows failed explosions to radiate while material accretes onto the proto-neutron star.\n\nWith the W18 explosion engine, a limiting baryonic proto-neutron-star mass of 2.7 solar masses and adiabatic matter conversion in normal mass ordering, the fiducial electron-antineutrino flux is 7.84 cm⁻² s⁻¹ from 10 to 35 MeV and 3.78 cm⁻² s⁻¹ from 13.3 to 35 MeV. The latter spectrum has a fitted tail scale of 4.46 MeV. Holding the other inputs fixed, varying the collapse-rate normalization gives 2.50–7.26 cm⁻² s⁻¹ in the upper window while leaving the spectral scale unchanged. Varying the limiting baryonic proto-neutron-star mass yields 2.80–6.14 cm⁻² s⁻¹ and scales of 4.18–5.09 MeV. A larger limiting mass can prolong accretion before black-hole formation and harden the tail. Changing the single/binary population prescriptions alone spans 3.06–5.09 cm⁻² s⁻¹.\n\nWith the nominal cosmic rate, simultaneous changes to the other assumptions span 2.11–11.07 cm⁻² s⁻¹. These extremes bound a discrete model grid with no probability weighting. They are neither a flux confidence interval nor a measured neutron-star mass range. A detector-level spectral fit with backgrounds and response would be needed to infer stellar parameters from events.\n\n##### History\n\nSuper-Kamiokande's 5,003-live-day fit reported a 2.6σ indication against background only. For its Horiuchi 6 MeV template it inferred 3.6 (+1.6, −1.5) cm⁻² s⁻¹ above 13.3 MeV. The experimental integral extends above the theoretical table's 35 MeV endpoint, and the fitted normalization depends on the assumed shape. Lunardini and Yang independently proposed describing the observable tail by its amplitude and slope because quite different supernova populations can give similar event counts. The new population calculation gives those two coordinates a physical interpretation. Rate changes mostly move the amplitude, while the duration of emission before black-hole formation can move both. Present statistics still permit several collapse prescriptions with comparable integrated fluxes. [Super-Kamiokande signal analysis](https://arxiv.org/abs/2610.35619) · [Two-parameter spectral framework](https://arxiv.org/abs/2609.08753)\n\n<!-- paper:arxiv-2612-34662 -->\n#### Global analysis of neutrino oscillations and mass ordering in the light of JUNO\n\n**Francesco Capozzi, Eligio Lisi, Francesco Marcone, Antonio Marrone.** arXiv preprint. Submitted 21 December 2026. First announced 22 December 2026 in hep-ph. [arXiv:2612.34662v1](https://arxiv.org/abs/2612.34662v1) · [Full text](https://arxiv.org/pdf/2612.34662v1)\n\nJUNO measures electron-antineutrino disappearance at a baseline where the two atmospheric oscillation frequencies leave slightly different patterns in energy. Capozzi and colleagues combine the reactor spectrum with solar, accelerator and atmospheric neutrino measurements in a three-active-flavour fit. They fit the continuous mixing parameters separately for normal and inverted ordering, incorporating the available experimental constraints and χ² surfaces. The mass splitting used here is Δm² = m₃² − (m₁² + m₂²)/2. No cosmological mass information enters.\n\nThe global minimum favours normal ordering by Δχ² = 15.3, which the authors express as 3.9σ using the square root of the difference in minima. In normal ordering they find |Δm²| = 2.472 × 10⁻³ eV², with a one-parameter 1σ range of (2.459–2.485) × 10⁻³ eV² after fitting the other oscillation parameters. JUNO alone contributes a small ordering difference of about 0.4 in χ². Its more important contribution is precision. In inverted ordering the mass splittings preferred by JUNO and the other data are displaced from one another. The combined penalty of 15.3 exceeds the sum of the separate minimum differences, 7.8.\n\nRemoving JUNO lowers the ordering preference to 2.7σ. Removing atmospheric data gives 2.0σ, and removing both gives 1.0σ. The CP phase and θ₂₃ octant remain much less settled, with preferences of only 1.4σ for sin δ below zero and 0.3σ for the lower octant. The reported ordering significance is a fit convention for two discrete hypotheses. It is sensitive to which atmospheric likelihood surfaces and between-ordering offsets are available. Several preliminary experimental updates could not enter that comparison.\n\n##### History\n\nJUNO's own 207.2-live-day analysis used 8,294 inverse beta-decay candidates. It reached roughly 1% precision on the atmospheric splitting and reported at least 2.1σ one-sided evidence for normal ordering **with external accelerator constraints**. An independent global fit by Beccaria and colleagues, using many of the same experiments, subsequently found Δχ² = 14.1 and traced the gain to agreement between reactor and other splitting measurements in normal ordering. The present analysis corroborates that mechanism and quantifies the roles of the atmospheric and accelerator subsets. The 3.8σ and 3.9σ global preferences share the underlying events and should not be combined as independent evidence. [JUNO measurement](https://arxiv.org/abs/2609.37895) · [Independent global analysis](https://arxiv.org/abs/2612.18488)\n\n<!-- paper:arxiv-2612-34752 -->\n#### ALP-photon coupling constraints from three-year LHAASO observations of Mrk 421\n\n**Yugen Lin, Lin-Qing Gao, Jun-Guang Guo, Hai-Jun Li.** arXiv preprint. Submitted 21 December 2026. First announced 22 December 2026 in hep-ph. [arXiv:2612.34752v1](https://arxiv.org/abs/2612.34752v1) · [Full text](https://arxiv.org/pdf/2612.34752v1)\n\nPhoton conversion into axion-like particles (ALPs) in a blazar jet, followed by reconversion in the Milky Way, could imprint structure on a smooth gamma-ray spectrum. Lin and colleagues test for this in simultaneous Fermi-LAT and LHAASO spectra of Mrk 421 at redshift 0.031. The LHAASO observations cover 0.4–20 TeV from March 2021 to March 2024 and contain 23 identified outbursts. The authors fit the four calendar-year spectra and the full exposure separately. The full spectrum overlaps all four shorter samples.\n\nFor the three-year spectrum the reported 95% CLs upper limit on the photon coupling is approximately 3 × 10⁻¹² GeV⁻¹ across ALP masses of roughly 5–40 neV. At each mass and coupling they refit the normalization, slope and cutoff energy of an intrinsic power law with a sub-exponential cutoff. They average the trial spectrum over each energy bin and calibrate the test statistic with 5,000 Gaussian mock spectra per hypothesis per grid point. A small reduction in χ² when mixing is allowed does not establish a signal.\n\nThe bound is conditional on a steady one-zone jet field, emitting-region size and Doppler factor taken from the LHAASO synchrotron self-Compton fit. The transverse field falls as inverse distance, and the electron density falls as inverse distance squared from a fixed 3,000 cm⁻³ at the emitting region. The propagation model fixes the Saldana-Lopez background light and the regular Jansson–Farrar Galactic field, and neglects intergalactic mixing. These environmental parameters are fixed rather than marginalized. The calendar-year fits test exposure dependence but do not cover the full uncertainty from changes in the source field.\n\n##### History\n\nLHAASO's monitoring established how strongly the source varies and gave both the spectra and jet model used here. Qin and colleagues had already searched overlapping Fermi-LAT and LHAASO observations for ALPs. They combined epochs with a Gaussian copula, considered one- and two-zone jet prescriptions, and set limits using an asymptotic likelihood threshold. Their two-zone result was comparable to or somewhat tighter in the overlapping 5–40 neV window and reached 6.35 × 10⁻¹³ GeV⁻¹ below about 1 neV. That low-mass number refers to a different interval. The present result tests how much of the exclusion survives separate fits, spectral refitting and simulation-based calibration. Both analyses depend strongly on the assumed jet field and share photon data. [Original monitoring and jet fits](https://arxiv.org/abs/2602.13411) · [Earlier joint-epoch limits](https://arxiv.org/abs/2606.05738)"
+  }
+}
