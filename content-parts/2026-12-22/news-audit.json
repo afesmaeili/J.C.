@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-22",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-21T08:10:31+01:00",
+  "cutoff": "2026-12-22T08:09:36+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Monday’s news cutoff verified in the committed part. Main at 9d75fb813517a292a6faee03242984208f0beb84 contained the assembled 21 December edition and had no current-day parts. Checked previous reports for duplication and earlier directories for unassembled complete trios. None awaited assembly. The 11 December directory still has only the alerts part.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics, scientific community and missions",
+      "sources": [
+        "https://atlas.cern/Updates",
+        "https://home.cern/news",
+        "https://home.cern/science/long-shutdown-3",
+        "https://www.eso.org/public/news/viewall/",
+        "https://news.fnal.gov/",
+        "https://www.bnl.gov/newsroom/news.php?a=123342",
+        "https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/",
+        "https://www.aps.org/about/news/press-releases",
+        "https://aas.org/news",
+        "https://www.mmx.jaxa.jp/en/index.html",
+        "https://rocketlabcorp.com/missions/launches/loxsat/",
+        "https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation",
+        "https://api.crossref.org/journals/1079-7114/works",
+        "https://api.crossref.org/journals/2397-3366/works"
+      ],
+      "assessment": "Checked detector, mission and telescope milestones plus dated searches for awards, deaths, and meetings. No fresh physics result inferred from ESO, Brookhaven or Fermilab year-end retrospectives. IceCube-Gen2 funding and scientific review covered 16 December. JAXA MMX launched in October. LOXSAT was targeted for a future date. APS and AAS returned 403 on repeat. PRL registry query was rate-limited; facility and instrument-owner sources used instead."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://www.mathunion.org/",
+        "https://aimath.org/",
+        "https://www.claymath.org/events/",
+        "https://math.virginia.edu/allnews/",
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://math.mit.edu/~drew/openai-bsd/",
+        "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/"
+      ],
+      "assessment": "IMU and AIM pages retrieved, dated searches also checked society, Clay and university material. SASTRA award and inaugural medal already covered 21 December. AMS search domain blocked. Compared the rank claim with independent verification and with the qualifying-publication and review requirements."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://api.crossref.org/journals/2522-5839/works",
+        "https://www.nature.com/natmachintell/articles?type=article&year=2026",
+        "https://www.kaist.ac.kr/newsen/html/news/?mng_no=71690&mode=V",
+        "https://doi.org/10.1002/adma.75804",
+        "https://chem.web.ox.ac.uk/article/new-ai-tool-opens-up-opportunities-for-chemical-discovery"
+      ],
+      "assessment": "Inspected dated Nature Machine Intelligence research, method paper and reproducible code statement. Date checks separated KAIST’s December press report from a 27 November theoretical paper and Oxford’s 18 December announcement."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://www.nature.com/subjects/neuroscience/ng",
+        "https://api.crossref.org/journals/1546-1718/works",
+        "https://api.crossref.org/journals/1091-6490/works",
+        "https://doi.org/10.1038/s41588-026-02878-3"
+      ],
+      "assessment": "Read stem-cell-derived neuronal cohort and functional comparisons. Searched comparative biology, evolutionary genetics and PNAS records; prior Danio study excluded. The Nature Genetics index in Crossref failed but the selected original article was accessible."
+    },
+    {
+      "field": "Chemistry",
+      "sources": [
+        "https://api.crossref.org/journals/1755-4349/works",
+        "https://www.nature.com/nchem/articles",
+        "https://doi.org/10.1021/acs.inorgchem.4c02576",
+        "https://doi.org/10.1038/s41467-026-80849-2",
+        "https://www.riken.jp/en/news_pubs/research_news/pr/2026/20261218_1/index.html"
+      ],
+      "assessment": "Checked Nature Chemistry retraction against the original editorial note and follow-up. Checked an asymmetric-catalysis publication and verified that the CO₂ plastic paper in Monday’s newspapers appeared 17 December, with RIKEN’s release on 18 December."
+    },
+    {
+      "field": "Geology, paleoclimate and paleontology",
+      "sources": [
+        "https://api.crossref.org/journals/1752-0908/works",
+        "https://api.crossref.org/journals/1938-5331/works",
+        "https://api.crossref.org/journals/1091-6490/works",
+        "https://doi.org/10.1038/s41467-026-77003-3",
+        "https://doi.org/10.1038/s41467-026-79616-0",
+        "https://api.crossref.org/works/10.1073/pnas.2620142123",
+        "https://geosciences.princeton.edu/news/revealing-evolution-and-ecology-lost-family-cretaceous-birds"
+      ],
+      "assessment": "Dated article and institution searches, research record from PNAS, full ice-core studies. Paleobiology index rate-limited; fossil paper itself accessible only as a deposited abstract."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.nature.com/subjects/neuroscience/ng",
+        "https://api.crossref.org/journals/1546-1726/works",
+        "https://www.elsevier.com/en-gb/about/press-releases/experimental-mrna-therapy-for-schizophrenia-shows-promise",
+        "https://doi.org/10.1038/s41588-026-02878-3"
+      ],
+      "assessment": "Dedicated searches of primary neuroscience articles. Separated same-day reports on preclinical interventions from the donor neuronal study. Nature Neuroscience Crossref index rate-limited."
+    },
+    {
+      "field": "Medicine and clinical trials",
+      "sources": [
+        "https://jamanetwork.com/journals/jamapediatrics/newonline/index.aspx",
+        "https://cdn.jamanetwork.com/article-minimal/2858014",
+        "https://cdn.jamanetwork.com/article-minimal/2858000",
+        "https://api.crossref.org/journals/1538-3598/works",
+        "https://api.crossref.org/journals/1533-4406/works",
+        "https://api.crossref.org/journals/0140-6736/works",
+        "https://api.crossref.org/journals/1546-170X/works"
+      ],
+      "assessment": "Checked JAMA Pediatrics randomized shock trial and JAMA Internal Medicine platelet-response trial. JAMA and Nature Medicine registry queries returned 429; NEJM and The Lancet date-range queries timed out on retry. Direct JAMA records provided alternative access. No inference of no other trials."
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "ATLAS completes the electronics upgrade on four muon-trigger wheels",
+      "sources": [
+        "https://atlas.cern/updates/photo-story/big-wheels-get-ready-to-roll/",
+        "https://home.cern/science/long-shutdown-3"
+      ],
+      "evidence": "ATLAS collaboration report, including count, system scope and pending integration. Actual installation campaign lasted six months; a more precise end date is not specified. CERN shutdown record corroborates milestone."
+    },
+    {
+      "title": "A programmable coronagraph takes its first look at a known stellar companion",
+      "sources": [
+        "https://mediarelations.unibe.ch/media_releases/2026/media_releases_2026/a_revolution_in_exoplanet_direct_imaging/index_eng.html",
+        "https://arxiv.org/abs/2510.23339"
+      ],
+      "evidence": "University of Bern first-light release and the installation team’s dated preprint; first-light observation dates, engineering camera, known-companion signal and limitations are explicit."
+    },
+    {
+      "title": "NASA’s EXCITE telescope reaches observing altitude over Antarctica",
+      "sources": [
+        "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+        "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+        "https://ntrs.nasa.gov/citations/20250009023"
+      ],
+      "evidence": "NASA flight report, preparatory mission overview and technical presentation. Launch instant converted from NZDT (UTC+13); 127,000 ft converted at 0.3048 m/ft. No inferred spectra, target selection or return date."
+    },
+    {
+      "title": "High-altitude winds move the MetOp-SG-B1 launch target to 23 December UTC",
+      "sources": [
+        "https://newsroom.arianespace.com/flight-va272-launch-rescheduled-543329/",
+        "https://www.ariane.group/en/news/flight-va272-now-planned-on-december-22nd-2026/"
+      ],
+      "evidence": "Arianespace operator and ArianeGroup gave the new target after the window reported on 20 December was postponed. Operator time is 00:36 UTC on 23 December. A schedule is not confirmation of launch."
+    },
+    {
+      "title": "Independent checks clarify the status of the Birch–Swinnerton-Dyer rank claim",
+      "sources": [
+        "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+        "https://math.mit.edu/~drew/openai-bsd/",
+        "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+        "https://www.claymath.org/millennium-problems/rules/"
+      ],
+      "evidence": "Catch-up of the 19 December preprint and the 20 December independent checks, occasioned by new 21 December scrutiny in Quanta. Compared the primary claim with the precise scope and status of the public independent check, expert reporting and Clay rules. No independent proof audit performed for this edition."
+    },
+    {
+      "title": "An Antarctic ice core separates the timing of local climate change and atmospheric CO₂",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-77003-3",
+        "https://doi.org/10.1038/s41467-026-79616-0"
+      ],
+      "evidence": "Read the two open publisher papers, including measurements, methods, timing results and limitations. Nitrogen and atmospheric carbon dioxide are both in the gas phase. Timing study identifies a near-synchronous fourth termination and method dependence at onset. Shared data and authors: these are complementary analyses, not independent replications."
+    },
+    {
+      "title": "A generative model samples rare molecular configurations directly from an energy model",
+      "sources": [
+        "https://doi.org/10.1038/s42256-026-01361-2",
+        "https://doi.org/10.5281/zenodo.23909283",
+        "https://arxiv.org/abs/2604.09769"
+      ],
+      "evidence": "Journal abstract, figure listings, dates, and data/code statements retrieved. Access to journal body by subscription. Read full publicly available preprint including benchmark models, coordinate selection, structural comparison and limitations. Exact dimer RMSE from the journal abstract. No kinetics or blind experimental prediction inferred."
+    },
+    {
+      "title": "A retraction resolves the origin of a second emission band in an iron complex",
+      "sources": [
+        "https://doi.org/10.1038/s41557-026-02335-y",
+        "https://doi.org/10.1038/s41557-023-01137-w",
+        "https://doi.org/10.1021/acs.inorgchem.4c02576"
+      ],
+      "evidence": "Compared original manuscript, contemporaneous editorial warning, full retraction and the 2024 same-team follow-up abstract. The second band is attributed to an unidentified impurity in the notice. Searched for independent experimental scrutiny: no corroborating independent identification of the impurity verified."
+    },
+    {
+      "title": "North American fossils give a Cretaceous bird from Mongolia a wider family",
+      "sources": [
+        "https://doi.org/10.1073/pnas.2620142123",
+        "https://api.crossref.org/works/10.1073/pnas.2620142123",
+        "https://geosciences.princeton.edu/news/revealing-evolution-and-ecology-lost-family-cretaceous-birds",
+        "https://phys.org/news/2026-12-mysterious-group-dinosaur-era-birds.html"
+      ],
+      "evidence": "Publisher-deposited abstract (Crossref), University of Reading author-team statement and indexed Princeton Geosciences field report read. PNAS full text returned 403 on retry; Princeton page also blocked on direct access. Physical fossil recovery is distinct from geological age. No exact manuscript submission date or detailed confidence interval for the tree verified. No claim of post-extinction survival included."
+    },
+    {
+      "title": "Neurons from donors with schizophrenia point to a change in how synaptic RNA ends",
+      "sources": [
+        "https://doi.org/10.1038/s41588-026-02878-3"
+      ],
+      "evidence": "Read the full journal paper including cohort construction, network activity experiments, ancestry, limits of the cell model and timing. Cohort is 106 lines representing 104 donors. Changes in culture are not a clinical trial or a diagnostic test."
+    },
+    {
+      "title": "A pediatric septic-shock trial finds no clear gain in days free of circulatory support",
+      "sources": [
+        "https://doi.org/10.1001/jamapediatrics.2026.5724",
+        "https://cdn.jamanetwork.com/article-minimal/2858014",
+        "https://doi.org/10.1097/PCC.0000000000003674"
+      ],
+      "evidence": "Read full JAMA Pediatrics manuscript, primary analysis table, protocol reference and limitations. Compared 426 randomized versus 386 primary-analysis participants, specified simultaneous confidence intervals and control-group steroid exposure. Exact recruitment dates and acceptance are given; exact manuscript submission date was not verified."
+    }
+  ],
+  "date_evidence": {
+    "note": "Registry creation times corroborate availability and distinguish the boundary for records with day-level online dates. They do not measure the precise hour the paper first became public.",
+    "crossref_created_utc": {
+      "10.1038/s41467-026-77003-3": "2026-12-21T10:04:14Z",
+      "10.1038/s41467-026-79616-0": "2026-12-21T10:05:07Z",
+      "10.1038/s41588-026-02878-3": "2026-12-21T10:04:06Z",
+      "10.1001/jamapediatrics.2026.5724": "2026-12-21T16:30:49Z",
+      "10.1038/s41557-026-02335-y": "2026-12-21T16:17:18Z",
+      "10.1038/s42256-026-01361-2": "2026-12-21T10:04:42Z",
+      "10.1073/pnas.2620142123": "2026-12-21T20:19:37Z"
+    }
+  },
+  "carried_forward": "Direct APS and AAS access and some journal indexing remain incomplete. The earlier Carina observing dates and full text could not be established on recheck. Prior MSA-3D full-text and 11 December coverage gaps remain with those editions. No newer result was used to reconstruct earlier missing sections."
+}
