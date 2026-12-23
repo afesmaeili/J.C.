@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-23",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-22T08:09:36+01:00",
+  "cutoff": "2026-12-23T08:11:07+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Previous cutoff verified in the 22 December news handoff on main. The 22 December assembled edition was present. At 7e63ccd0de29a78a2ac1826c7f29d62bd1e23c45 the 23 December directory did not exist. Earlier source reports and part titles checked by topic and identifier. Roman’s 8 December report concerned Beta Carinae and the earlier contrast. The 22 December weather scrub and the new ground-equipment hold are separate developments. The separate sea-anemone developmental study discussed earlier is unrelated to the feeding experiment. No previous dated directory had three finished parts and a missing assembled source. The 11 December directory still had only alerts. No missing section was reconstructed. Before committing, main advanced to 7b72ae5c63db5a6aab6cb29b6caffd470deee72d with both companion parts. Checked their actual selected titles and none overlaps a Science News story.",
+  "coverage_by_field": [
+    {
+      "field": "Particle, nuclear and astroparticle physics",
+      "sources": [
+        "https://home.cern/charming-baryons-go-with-the-flow/",
+        "https://alice-figure.web.cern.ch/node/36386",
+        "https://www.ill.eu/",
+        "https://icecube.wisc.edu/news/",
+        "https://news.fnal.gov/",
+        "https://www.desy.de/news/",
+        "https://www.aps.org/about/news"
+      ],
+      "assessment": "Searched collaboration and institute notices. ALICE final statistics were checked in the published APS PDF, directly retrieved from the publisher’s Harvest service. SuperSUN was verified the same way. Read primary full texts in addition to the announcements. Separate general APS news page returned 403 after retry."
+    },
+    {
+      "field": "Astronomy, missions and scientific community",
+      "sources": [
+        "https://science.nasa.gov/blogs/roman/",
+        "https://science.nasa.gov/blogs/voyager/",
+        "https://newsroom.arianespace.com/launch-va272-launch-update/?lang=eng",
+        "https://www.eso.org/public/news/",
+        "https://www.esa.int/Newsroom",
+        "https://www.jaxa.jp/press/index_e.html",
+        "https://rocketlabcorp.com/missions/launches/loxsat/",
+        "https://www.iau.org/news/",
+        "https://aas.org/press",
+        "https://doi.org/10.1051/0004-6361/202664385"
+      ],
+      "assessment": "Reviewed mission/institute pages and dated searches for milestones, awards, deaths and meetings. A planned LOXSAT launch was not treated as an accomplished launch. No superseding MetOp launch time was verified. Retried AAS and the previously inaccessible A&A Carina item; both returned HTTP 403. Reporting on Roman and Voyager is based on mission-team accounts. No alert or listing review performed."
+    },
+    {
+      "field": "Mathematics and community",
+      "sources": [
+        "https://www.mathunion.org/",
+        "https://aimath.org/",
+        "https://dimag.ibs.re.kr/talks/",
+        "https://www.ams.org/news",
+        "https://www.nature.com/articles/d41586-026-03980-6"
+      ],
+      "assessment": "Checked IMU, the American Institute of Mathematics and the IBS Discrete Mathematics Group calendar. A 21–23 December combinatorics meeting listing supplied no new result. Nature’s 22 December editorial makes recommendations about norms and transparency. It was not counted as new verification of a mathematics claim. AMS news returned 403 after retry."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80768-2",
+        "https://doi.org/10.1038/s41524-026-02430-1",
+        "https://www.nature.com/subjects/machine-learning/nmeth"
+      ],
+      "assessment": "Checked Nature-family listings and full papers on MOF simulation and a model for dual-atom catalysis. Selected the SimMOF benchmark. Table 2 assesses input generation and Table 3 compares simulated values, a distinct endpoint."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://idw-online.de/de/news883048",
+        "https://doi.org/10.1016/j.cub.2026.11.065",
+        "https://api.crossref.org/works/10.1016/j.cub.2026.11.065",
+        "https://doi.org/10.1126/sciadv.adv0752",
+        "https://doi.org/10.1038/s41559-025-02859-5",
+        "https://doi.org/10.1038/s41467-026-80297-y"
+      ],
+      "assessment": "Verified the six Schöningen specimens in the authors’ institutional account. Cell, ScienceDirect and Elsevier API retrievals returned 403, PubMed presented a browser challenge, and Europe PMC did not yet return the DOI. No full text or study abstract was verified for the new paper. Read prior independent dating and horse-genome work for the age uncertainty. Also checked the nanopore diploid assembly study published 14 December against later institutional publicity."
+    },
+    {
+      "field": "Chemistry and materials",
+      "sources": [
+        "https://www.nature.com/subjects/chemistry",
+        "https://doi.org/10.1038/s41467-026-81345-3"
+      ],
+      "assessment": "Reviewed chemistry announcements and the full heterophase tungsten oxide study. Verified single-cell rather than half-cell quantities, loading, temperature and durability in the results/methods. Used mechanistic language commensurate with the spectroscopy."
+    },
+    {
+      "field": "Geology and paleontology",
+      "sources": [
+        "https://www.nature.com/subjects/volcanology/ncomms",
+        "https://doi.org/10.1038/s41467-026-80581-x",
+        "https://www.agu.org/news",
+        "https://doi.org/10.1126/sciadv.adv0752"
+      ],
+      "assessment": "Searched dated geology and fossil reports. Read the Wrangellia full paper, including U–Pb crystallization ages and comparisons with sedimentary climate records. AGU news returned 403 after retry. The Schöningen chronology is treated separately from methods used to determine species identity."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79343-6",
+        "https://doi.org/10.1038/s41467-026-81356-0"
+      ],
+      "assessment": "Searched human and comparative neuroscience reports and read both selected papers. Checked timing over successive feeding trials, the whole-animal perturbation and the distinction between blood and imaging cohorts."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://jamanetwork.com/journals/jama/issue/336/24",
+        "https://pubmed.ncbi.nlm.nih.gov/42998244/",
+        "https://api.crossref.org/journals/0098-7484/works",
+        "https://api.crossref.org/journals/0140-6736/works",
+        "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_2.htm",
+        "https://doi.org/10.1038/s41467-026-81356-0"
+      ],
+      "assessment": "Checked JAMA’s issue and dated JAMA/Lancet DOI-registry searches as well as disease-specific reports. The ISCHEMIA-EXTEND trial results were public before the 22 December issue. A sponsor’s interim public reporting on inflammatory biomarkers in QUELL-CV was not equivalent to a clinical-event outcome. No inference of field-wide absence from registry counts. The tau study was read in the full publisher PDF."
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "ALICE measures stronger elliptic flow for charm baryons than for D mesons",
+      "classification": "Charm-quark hadronization",
+      "evidence": "Full peer-reviewed APS text, collaboration figure and CERN announcement. The interval and significance refer specifically to Λc⁺ versus D⁰.",
+      "sources": [
+        "https://doi.org/10.1103/kvk5-1h1r",
+        "https://alice-figure.web.cern.ch/node/36386",
+        "https://home.cern/charming-baryons-go-with-the-flow/"
+      ]
+    },
+    {
+      "title": "Roman suppresses starlight by more than ten million to one in orbit",
+      "classification": "Direct imaging of exoplanets",
+      "evidence": "NASA mission-team account with comparison images and distinct dates for observation and public releases.",
+      "sources": [
+        "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+      ]
+    },
+    {
+      "title": "Voyager 1 resumes sending science data from interstellar space",
+      "classification": "Interstellar mission operations",
+      "evidence": "NASA/JPL operations account. The dates distinguish loss of data, restoration of engineering telemetry, command, receipt of science data and announcement.",
+      "sources": [
+        "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+      ]
+    },
+    {
+      "title": "SuperSUN stores at least 3.88 million ultracold neutrons",
+      "classification": "Low-energy neutron experiments",
+      "evidence": "Catch-up of the 15 December peer-reviewed paper and facility announcement prompted by the 22 December Heidelberg release. Full APS text and author version read. Calendar dates of the 60-day operating period were not established.",
+      "sources": [
+        "https://doi.org/10.1103/r7s2-rsgb",
+        "https://www.ill.eu/en/about-the-ill/news-and-events/news/supersun-a-high-density-source-of-ultracold-neutrons-for-low-energy-particle-physics-experiments/",
+        "https://idw-online.de/de/news?id=883164&print=1"
+      ]
+    },
+    {
+      "title": "A ground-support problem halts the MetOp-SG-B1 countdown",
+      "classification": "Polar weather satellite mission",
+      "evidence": "Launch operator’s stop notice and preceding target. Kourou and UTC date change verified. Exact time of countdown interruption was not supplied.",
+      "sources": [
+        "https://newsroom.arianespace.com/launch-va272-launch-update/?lang=eng",
+        "https://newsroom.arianespace.com/flight-va272-launch-rescheduled-543329/"
+      ]
+    },
+    {
+      "title": "Ancient DNA distinguishes four mammalian lineages at Schöningen",
+      "classification": "Middle Pleistocene ancient DNA",
+      "evidence": "Peer-reviewed Current Biology paper. Results and specimen counts verified from the authors’ institutional account. Journal full text and abstract could not be retrieved. Crossref confirmed the DOI and December 2026 publication but did not supply a day. The exact date used here is the announcement. The Spear Horizon age dispute was checked in Hutson et al. and Weingarten et al. (2025). The press account does not independently establish a directly measured age or specify the stratigraphic position of each of the six samples.",
+      "sources": [
+        "https://doi.org/10.1016/j.cub.2026.11.065",
+        "https://idw-online.de/de/news883048",
+        "https://doi.org/10.1126/sciadv.adv0752",
+        "https://doi.org/10.1038/s41559-025-02859-5"
+      ]
+    },
+    {
+      "title": "Zircon dates place Wrangellia’s main magmatism within a Triassic climate shift",
+      "classification": "Volcanism and paleoclimate",
+      "evidence": "Full Nature Communications article-in-press PDF and journal record. Received 5 July, accepted 19 November and published 22 December 2026. Methods, ages and climate age-model comparison checked.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80581-x"
+      ]
+    },
+    {
+      "title": "A tungsten oxide boundary helps a low-ruthenium electrolyzer run for 1,000 hours",
+      "classification": "Acidic water electrolysis",
+      "evidence": "Full Nature Communications paper. Received 21 July, accepted 16 December and published 22 December 2026. Fig. 4 and its accompanying text verified for cell temperature, loading, current density, duration and voltage drift.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81345-3"
+      ]
+    },
+    {
+      "title": "A materials-simulation benchmark distinguishes runnable inputs from accurate predictions",
+      "classification": "AI-assisted materials science",
+      "evidence": "Full Nature Communications article-in-press PDF, tables 2–3 and qualification of reference simulations. Received 4 May, accepted 23 November and published 22 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80768-2"
+      ]
+    },
+    {
+      "title": "A nerve ring helps time the first swallow in a sea anemone",
+      "classification": "Evolution of nervous systems",
+      "evidence": "Full Nature Communications paper, feeding assay and figure 6. Received 1 February, accepted 13 October and published 22 December 2026.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79343-6"
+      ]
+    },
+    {
+      "title": "Two blood markers track different aspects of Alzheimer’s tau pathology",
+      "classification": "Alzheimer’s disease biomarkers",
+      "evidence": "Full Nature Communications article-in-press PDF. Received 20 April, accepted 1 December and published 22 December 2026. Methods and limitations distinguish cohort totals from biomarker and imaging subsets.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-81356-0"
+      ]
+    }
+  ],
+  "date_control": "December dates refer to 2026 unless otherwise stated. The cutoff is a Europe/Berlin wall-clock timestamp converted from the execution UTC clock. Where a publisher supplies a date without a time, no hour of first availability is inferred. Journal receipt, public preprint, acceptance, online publication, agency announcement and earlier observations are distinguished when known.",
+  "reviewed_at": "2026-12-23T08:11:07+01:00"
+}
