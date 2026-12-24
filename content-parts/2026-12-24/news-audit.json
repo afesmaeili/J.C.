@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-24",
+  "part": "news",
+  "status": "partial",
+  "start_exclusive": "2026-12-23T08:11:07+01:00",
+  "cutoff": "2026-12-24T08:08:27+01:00",
+  "timezone": "Europe/Berlin",
+  "continuity": "Verified the previous cutoff in the committed 23 December news part. Its assembled content and website commit b5a001a58ae34b42579d95c1dae5531072c1771c were present on main. Compared the archive and saved handoffs by subject, title and identifier. At the final check on that head no current companion part was present. No prior set of three completed parts lacked an assembled report. The 11 December directory still has only alerts. Its missing news and arxiv parts remain unresolved.",
+  "coverage_by_field": [
+    {
+      "field": "Physics, astrophysics and the scientific community",
+      "sources": [
+        "https://home.cern/news",
+        "https://atlas.cern/Updates",
+        "https://www.eso.org/public/news/",
+        "https://icecube.wisc.edu/news/",
+        "https://www.bnl.gov/newsroom/",
+        "https://news.fnal.gov/",
+        "https://www.iau.org/news/",
+        "https://aas.org/press",
+        "https://www.aps.org/about/news",
+        "https://doi.org/10.1051/0004-6361/202664385"
+      ],
+      "assessment": "Checked facility, collaboration and observatory news and separate date-targeted searches for awards, deaths, and meetings. The Higgs-to-dimuon and ALMA black-hole results were earlier releases. Society news coverage is partial: AAS and APS press returned 403 after retry. The Carina sulfur study was already covered on 21 December; the DOI and alternate A&A PDF returned 503 and 403 respectively. Crossref confirms its 21 December publication, but dates of the observations remain unverified. Checked full articles for the MMS shock and Rydberg readout. For CaF checked the journal preview and full primary author manuscript. No listing-day or alert follow-up performed."
+    },
+    {
+      "field": "Space missions and instruments",
+      "sources": [
+        "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+        "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/",
+        "https://www.ariane.group/en/news/lancement-va272-reprogramme-debut-janvier-2027/",
+        "https://www.nasa.gov/blogs/",
+        "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+      ],
+      "assessment": "Verified LOXSAT launch time against both agency and launch provider, separately from NASA’s subsequent announcement. Early January is the first target window recovered following the earlier VA272 stop notice, not an exact launch date. Roman and Voyager were covered on 23 December."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://www.mathunion.org/",
+        "https://aimath.org/",
+        "https://www.nature.com/articles/d41586-026-03994-0",
+        "https://math.mit.edu/~drew/exotic4sphere/",
+        "https://www.min.uni-hamburg.de/en/ueber-die-fakultaet/aktuelles/2026/1208-poincare-openai.html"
+      ],
+      "assessment": "Checked IMU, the American Institute of Mathematics, dated topology and combinatorics searches, and primary and independent accounts of the four-dimensional smooth Poincaré developments. The apparent new Nature result was an earlier report with a 23 December correction to Milnor’s historical date. The December 4/7 proof files and 8 December Hamburg assessment predate the window. No new proof inferred from the correction or year-end retrospectives."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://doi.org/10.1038/s41746-026-03749-1",
+        "https://github.com/pharmbio/repuragent",
+        "https://www.nature.com/subjects/artificial-intelligence"
+      ],
+      "assessment": "Reviewed dated reports and retrieved the complete peer-reviewed RepurAgent paper. Checked specialist blinding, the comparison scale and limits of its three-system comparison. Distinct from the MOF simulation tool covered on 23 December."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11564-7",
+        "https://www.sanger.ac.uk/news_item/mistletoe-genome-claims-guinness-world-records-title/",
+        "https://wellcomeopenresearch.org/articles/10-517/v1",
+        "https://doi.org/10.1038/s41586-026-11442-2"
+      ],
+      "assessment": "Checked developmental genetics and the Sanger announcement. The new mistletoe announcement recognizes an existing assembly. The genome-note page provided no readable article on retry. HOX journal HTML and both PDF endpoints returned a subscription preview, so inference is limited to the peer-reviewed abstract. No whole-embryo findings are inferred."
+    },
+    {
+      "field": "Chemistry",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11442-2",
+        "https://doi.org/10.1021/acssuschemeng.6c08771",
+        "https://www.jst.go.jp/pr/announce/20261223/index.html"
+      ],
+      "assessment": "Read the published methane enzyme structures, spectroscopy and interpretation. Also followed the Japanese agency notice on aqueous sulfur polymerization to the ACS-deposited abstract. ACS full article inaccessible (403); Crossref places publication on 22 December while JST identifies 23 December in Japan. The report selects the active nickel structure."
+    },
+    {
+      "field": "Geology, paleontology and climate",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80946-2",
+        "https://doi.org/10.1111/pala.70101",
+        "https://doi.org/10.1038/s41598-026-68688-z",
+        "https://www.tepapa.govt.nz/about/press-and-media/press-releases/2026-media-releases/te-papa-research-sheds-light-on-the-origins-of-toothed-whales",
+        "https://www.agu.org/news"
+      ],
+      "assessment": "Read coupled-model methods, energy budgets and scope of interbasin compensation. Checked fossil and paleoclimate reports by original publication or museum date. The Perucetus whale-fall study was published 14 December and the Camp dels Ninots chronostratigraphy paper 1 September; current pickup alone did not establish new findings. AGU newsroom returned 403 after retry."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11469-5",
+        "https://doi.org/10.1038/s41586-026-11435-1"
+      ],
+      "assessment": "Retrieved full research articles on auditory memory timing and neocortical plasticity. Selected the causal tutoring manipulation and checked the whole-motif regression separately from syllable-level outcomes."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://doi.org/10.1001/jamaoncol.2026.5486",
+        "https://clinicaltrials.gov/study/NCT05201859",
+        "https://doi.org/10.1200/JCO.2026.44.17_suppl.LBA6005",
+        "https://doi.org/10.1016/S1470-2045(26)00558-9"
+      ],
+      "assessment": "Reviewed oncology journal releases and trial records. Checked the full structured JAMA abstract, registration and earlier meeting report. The full JAMA PDF was inaccessible. For ORACLE, retrieved its publisher DOI metadata but no readable primary results: publisher HTML/PDF, ScienceDirect and Elsevier API returned 403, and no Europe PMC abstract was retrieved. Secondary summaries were insufficient for a clinical finding. Carry forward ORACLE for primary-source verification."
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "Earth’s bow shock preserves order in a strongly fluctuating magnetic field",
+      "evidence": "Published journal article read in full, including the two selected downstream intervals in Fig. 5 and the distinction between mean magnitude and magnitude of the vector mean.",
+      "sources": [
+        "https://doi.org/10.1038/s41598-026-84943-9"
+      ]
+    },
+    {
+      "title": "Trapped molecules retain a spin-squeezing advantage for up to 100 milliseconds",
+      "evidence": "Journal abstract and publication history checked against the full public author manuscript. The quoted raw and measurement-corrected gains are from the journal abstract.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11481-9",
+        "https://arxiv.org/abs/2606.02500"
+      ]
+    },
+    {
+      "title": "A nearby atomic cloud reads out a single Rydberg atom",
+      "evidence": "Full published APS PDF, notably Fig. 3, read alongside the dated MIT account. Distinguishes the authors’ contrast-style fidelity from raw classification accuracy and projected performance.",
+      "sources": [
+        "https://doi.org/10.1103/bm5h-5jpx",
+        "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
+      ]
+    },
+    {
+      "title": "LOXSAT reaches orbit for a liquid-oxygen storage and transfer test",
+      "evidence": "NASA specifies 00:16 EST and the launch provider specifies 18:16 NZDT. NASA posted its account at 10:16 AM on 23 December. Prior news audit listed only the planned launch. Milestone is deployment, not demonstration results.",
+      "sources": [
+        "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+        "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/"
+      ]
+    },
+    {
+      "title": "MetOp-SG-B1 moves to an early-January launch window",
+      "evidence": "Catch-up. The 23 December edition reported the stop notice, which had no new date. An operator-group statement dated 22 December and ESA’s updated mission page identify early January. The publication hour of the revised window is unverified.",
+      "sources": [
+        "https://www.ariane.group/en/news/lancement-va272-reprogramme-debut-janvier-2027/",
+        "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+      ]
+    },
+    {
+      "title": "The active form of a methane-producing enzyme reveals a different nickel site",
+      "evidence": "Full journal article and publisher PDF read, including comparison of active Ni(I) and inactive Ni(II) structures and the independent spectroscopic oxidation-state checks.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11442-2"
+      ]
+    },
+    {
+      "title": "Human stem-cell models separate the segmentation clock from the formation of somites",
+      "evidence": "Peer-reviewed, early online article. Publisher returned a subscription preview for the HTML and PDF paths. Abstract and publication history only.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11564-7"
+      ]
+    },
+    {
+      "title": "Indo-Pacific heat transport partly offsets a weaker Atlantic overturning circulation",
+      "evidence": "Full article-in-press PDF and journal history read. Reviewed model experiments with freshwater perturbations, warming and control ensembles. The inference concerns modeled responses.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80946-2"
+      ]
+    },
+    {
+      "title": "Cooling a songbird’s brain during lessons speeds up its later imitation",
+      "evidence": "Full publisher article read. The estimate is the regression coefficient for whole-motif dilation, 2.34 ± 0.63% per °C across 17 birds, not the separate syllable-level estimate.",
+      "sources": [
+        "https://doi.org/10.1038/s41586-026-11469-5"
+      ]
+    },
+    {
+      "title": "An AI drug-repurposing study measures a trade-off between novelty and plausibility",
+      "evidence": "Full publisher PDF, main text and Fig. 3 checked. Scores are expert ratings normalized to a 0–1 scale. Multiple runs were available for the baseline and RepurAgent, but only one comparator output for Google Co-Scientist.",
+      "sources": [
+        "https://doi.org/10.1038/s41746-026-03749-1"
+      ]
+    },
+    {
+      "title": "Adding sintilimab after chemoradiotherapy shows no clear benefit in a nasopharyngeal cancer trial",
+      "evidence": "JAMA page, full publisher-deposited structured abstract, public ClinicalTrials.gov record and prior ASCO abstract compared. Full journal PDF returned 403. Intervals reported by the trial are 90%, not 95%.",
+      "sources": [
+        "https://doi.org/10.1001/jamaoncol.2026.5486",
+        "https://clinicaltrials.gov/study/NCT05201859",
+        "https://doi.org/10.1200/JCO.2026.44.17_suppl.LBA6005"
+      ]
+    }
+  ],
+  "date_control": "Berlin reporting date independently resolved at execution. Receipt, preprint and journal dates, earlier measurements and operation milestones are distinguished where the primary record supplies them. A date-only listing is not used to invent a time. Catch-up launch and launch-window provenance is recorded above.",
+  "reviewed_at": "2026-12-24T08:08:27+01:00"
+}
