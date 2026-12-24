@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-24",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-24T08:10:14+01:00",
+  "coverage": "UTC listing of 2026-12-24. All seven aggregate and six astro-ph subdivision pages were retrieved with their complete record totals and abstracts. 240 deduplicated New/Cross records underwent title-and-abstract screening and a second topic pass. 235 have a verified primary New entry, including 28 relevant cross-lists from external categories. 5 older cross-lists and 104 replacement-only records were excluded. 6 selected studies were read in full; no identified high-priority candidates remain unresolved. External primary listings were used to verify in-scope cross-lists.",
+  "topics": [
+    "Seyfert coronae",
+    "astrophysical neutrinos",
+    "magnetic reconnection",
+    "meson cooling",
+    "cosmic-ray nuclei",
+    "nuclear cascades",
+    "molecular clouds",
+    "neutrino production",
+    "cosmic-ray propagation",
+    "diffuse gamma rays",
+    "Galactic neutrinos",
+    "pulsar halos",
+    "particle diffusion",
+    "gamma rays",
+    "HAWC",
+    "neutrino oscillations",
+    "sterile neutrinos",
+    "JUNO",
+    "blazar jets",
+    "gravitational lensing",
+    "multimessenger astrophysics"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-39446",
+      "arxiv": "2612.39446",
+      "title": "Neutrinos from magnetized Seyfert coronae: Probing magnetic reconnection with IceCube",
+      "authors": "Jose Maria Sanchez Zaballa, Despina Karavola, Alessandra Azzollini, Damiano Fiorillo, Maria Petropoulou, Georgios Vasilopoulos, Annette Bremer, Sara Buson",
+      "primary_category": "astro-ph.HE",
+      "label": "Neutrino emission from Seyfert coronae",
+      "teaser": "The scarcity of recovered Seyfert sources constrains how often coronal reconnection can operate at high proton magnetization.",
+      "tags": [
+        "Seyfert coronae",
+        "astrophysical neutrinos",
+        "magnetic reconnection",
+        "meson cooling"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.39446v1",
+        "version_history": "https://arxiv.org/abs/2612.39446",
+        "history_checked_at": "2026-12-24T08:01:59+01:00",
+        "submission_history": "2026-12-23T16:20:07+00:00",
+        "version_entries": "[v1] Wed, 23 Dec 2026 16:20:07 UTC (1,687 KB)",
+        "first_announcement_utc": "2026-12-24",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-24?abs=True&",
+        "section": "New submissions",
+        "ordinal": 16,
+        "record_sha256": "37e6e7a4a14db0a0fbd25a84d145413a0e2d0f0ce443ac81a95d5e3497e2d5ea",
+        "history_record_sha256": "327204d98f3e1caed8ce6c78b7a2ad04927d31394838376e7d7fcbc6606e6620",
+        "full_text": "https://arxiv.org/pdf/2612.39446v1",
+        "full_text_sha256": "ece2896cb15e260695f60a186d3ad08e9bc524253d86c5d8bca380ef19b2ee7f",
+        "pdf_pages": 16,
+        "publication_status": "Submitted to Astronomy & Astrophysics, under review",
+        "history_sources": [
+          "https://arxiv.org/abs/2310.18254",
+          "https://arxiv.org/abs/2601.01533",
+          "https://arxiv.org/abs/2406.06684",
+          "https://arxiv.org/abs/2606.23812"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-39735",
+      "arxiv": "2612.39735",
+      "title": "Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition",
+      "authors": "Luiz A. Stuani Pereira, Luan Torres",
+      "primary_category": "astro-ph.HE",
+      "label": "Nuclear cascades in molecular clouds",
+      "teaser": "A six-species calculation traces how projectile charge changes pion production, escaping neutrinos and the energy deposited in a cloud.",
+      "tags": [
+        "cosmic-ray nuclei",
+        "nuclear cascades",
+        "molecular clouds",
+        "neutrino production"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.39735v1",
+        "version_history": "https://arxiv.org/abs/2612.39735",
+        "history_checked_at": "2026-12-24T08:01:59+01:00",
+        "submission_history": "2026-12-23T18:51:16+00:00",
+        "version_entries": "[v1] Wed, 23 Dec 2026 18:51:16 UTC (812 KB)",
+        "first_announcement_utc": "2026-12-24",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-24?abs=True&",
+        "section": "New submissions",
+        "ordinal": 21,
+        "record_sha256": "8963985290239cde1c274d7d8b62b8724277bb1dff09d1d4fa6cf487a898b07c",
+        "history_record_sha256": "837cb1f71487a4b8c4c66aacc986b10b54c6ad12133f2a77e9630eeae62165f8",
+        "full_text": "https://arxiv.org/pdf/2612.39735v1",
+        "full_text_sha256": "e3cafe7166e4468cfc0a6967b67d1725def3be0608ff047453b32c0ab3099b66",
+        "pdf_pages": 35,
+        "publication_status": "Published in Physical Review D 114, 043074 on 31 August 2026",
+        "history_sources": [
+          "https://doi.org/10.3847/1538-4357/abe7f3",
+          "https://doi.org/10.3390/universe11070218",
+          "https://arxiv.org/abs/0903.3260",
+          "https://arxiv.org/abs/1406.0035"
+        ],
+        "publication_date": "2026-08-31",
+        "journal_record": "https://doi.org/10.1103/2crw-p17x",
+        "journal_date_source": "https://api.crossref.org/works/10.1103/2crw-p17x"
+      }
+    },
+    {
+      "id": "arxiv-2612-39605",
+      "arxiv": "2612.39605",
+      "title": "Diffuse Galactic gamma-ray and neutrino emission in a model with slow cosmic-ray diffusion in the Galactic disk",
+      "authors": "Z. F. Zhu, S. Koldobskiy, M. Kachelrieß, A. Neronov, D. Semikoz",
+      "primary_category": "astro-ph.HE",
+      "label": "Diffuse Galactic gamma rays and neutrinos",
+      "teaser": "Gamma-ray spectra fit with slow disk diffusion predict a break near 10 TeV in the Galactic neutrino component.",
+      "tags": [
+        "cosmic-ray propagation",
+        "diffuse gamma rays",
+        "Galactic neutrinos"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.39605v1",
+        "version_history": "https://arxiv.org/abs/2612.39605",
+        "history_checked_at": "2026-12-24T08:01:59+01:00",
+        "submission_history": "2026-12-23T17:48:53+00:00",
+        "version_entries": "[v1] Wed, 23 Dec 2026 17:48:53 UTC (311 KB)",
+        "first_announcement_utc": "2026-12-24",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-24?abs=True&",
+        "section": "New submissions",
+        "ordinal": 19,
+        "record_sha256": "4c027e9bea22af9f751cda1b6e527440b5fe306db234a52b93db3bc18c14ec01",
+        "history_record_sha256": "aa9ea4988620b4e2edd5fe563e041a32d3b0abce20150143f102bed2d689c870",
+        "full_text": "https://arxiv.org/pdf/2612.39605v1",
+        "full_text_sha256": "406a39e8c32355754bd40dd1281032a444f45bb46bbe4487aa58cc810f99b148",
+        "pdf_pages": 8,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/2507.10823",
+          "https://arxiv.org/abs/2612.04242",
+          "https://arxiv.org/abs/2307.04427",
+          "https://arxiv.org/abs/2612.36452"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-37881",
+      "arxiv": "2612.37881",
+      "title": "Evidence for a TeV Halo around B0611+22 from HAWC Observations of the IC 443 Region",
+      "authors": "A. Andrés, E. Anita-Rangel, M. Araya, J.C. Arteaga-Velázquez, H.A. Ayala Solares, R. Babu, P. Bangale, A. Bernal, K.S. Caballero-Mora, T. Capistrán, A. Carramiñana, U. Cotti, J. Cotzomi, E. De la Fuente, P. Desiati, N. Di Lalla, R. Diaz Hernandez, M.A. DuVernois, T. Ergin, C. Espinoza, N. Fraija, J.A. García-González, F. Garfias, N. Ghosh, S. Giri, M.M. González, J.A. González, J. Gyeong, I. Herzog, D. Huang, A. Iriarte, S. Kaufmann, R. Kirk, J.S. Lee, H. León Vargas, J.T. Linnemann, A.L. Longinotti, G. Luis-Raya, K. Malone, O. Martinez, J. Martínez-Castro, J.A. Matthews, P. Miranda-Romagnoli, E. Moreno, M. Mostafá, M. Najafi, L. Nellen, Y. Niroula, N. Omodei, M. Osorio-Archila, E.G. Pérez-Pérez, E. Ponce, S. Recchia, C.D. Rho, A. Rodriguez Parra, D. Rosa-González, M. Roth, A. Sandoval, J. Serna-Franco, S. Shankar, M. Shin, Y. Son, R.W. Springer, O. Tibolla, K. Tollefson, I. Torres, X. Wang, Z. Wang, I.J. Watson, H. Wu, S. Yu, S. Yun-Cárcamo, X. Zhang, H. Zhou, C. de León, HAWC Collaboration",
+      "primary_category": "astro-ph.HE",
+      "label": "Electron propagation around pulsars",
+      "teaser": "An extended TeV source near IC 443 favors a pulsar halo model with slow diffusion, subject to source confusion and transport assumptions.",
+      "tags": [
+        "pulsar halos",
+        "particle diffusion",
+        "gamma rays",
+        "HAWC"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.37881v1",
+        "version_history": "https://arxiv.org/abs/2612.37881",
+        "history_checked_at": "2026-12-24T08:01:59+01:00",
+        "submission_history": "2026-12-22T20:18:52+00:00",
+        "version_entries": "[v1] Tue, 22 Dec 2026 20:18:52 UTC (4,214 KB)",
+        "first_announcement_utc": "2026-12-24",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-24?abs=True&",
+        "section": "New submissions",
+        "ordinal": 3,
+        "record_sha256": "2d44cfa42cd21f0bfec6db5310ec1722d022a8713071fd18de59cdb33ab46604",
+        "history_record_sha256": "e2d97c9f6dd02a7fb0cd95861f471a65a304345e53a186493079b04fcd8f10d6",
+        "full_text": "https://arxiv.org/pdf/2612.37881v1",
+        "full_text_sha256": "70a46a337569d67579251fe987b8bc39b5b2a2e96237a9368510d22683556824",
+        "pdf_pages": 19,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/2501.12613",
+          "https://arxiv.org/abs/1711.06223"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-39111",
+      "arxiv": "2612.39111",
+      "title": "Super-light sterile neutrinos with 207 days of JUNO data",
+      "authors": "Pedro C. de Holanda, Marcos F. Miranda, Guilherme A. Nogueira, Orlando L. G. Peres",
+      "primary_category": "hep-ph",
+      "label": "Reactor neutrino oscillations",
+      "teaser": "The sterile-mixing reach of JUNO depends on whether the fourth state may replace one of the known oscillation eigenstates.",
+      "tags": [
+        "neutrino oscillations",
+        "sterile neutrinos",
+        "JUNO"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.39111v1",
+        "version_history": "https://arxiv.org/abs/2612.39111",
+        "history_checked_at": "2026-12-24T08:02:05+01:00",
+        "submission_history": "2026-12-23T13:46:16+00:00",
+        "version_entries": "[v1] Wed, 23 Dec 2026 13:46:16 UTC (1,005 KB)",
+        "first_announcement_utc": "2026-12-24",
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-12-24?abs=True&",
+        "section": "New submissions",
+        "ordinal": 32,
+        "record_sha256": "0d0bf07c6b35b1692a1494c227f9b9ccb376a196feafd55fb74eb5194d45c2bf",
+        "history_record_sha256": "3f48a73aff3e09b8f11a3da481d44d26ffaac59a267d2bc8b8866c83c61af9b3",
+        "full_text": "https://arxiv.org/pdf/2612.39111v1",
+        "full_text_sha256": "b2b24c2213fa58e2d4146b24ea30f5e613ac37e0876d0a5ff5d8bc5a3a2097f1",
+        "pdf_pages": 6,
+        "publication_status": "arXiv preprint",
+        "history_sources": [
+          "https://arxiv.org/abs/2609.37895",
+          "https://arxiv.org/abs/2612.23152",
+          "https://arxiv.org/abs/2404.01687"
+        ]
+      }
+    },
+    {
+      "id": "arxiv-2612-39185",
+      "arxiv": "2612.39185",
+      "title": "IceCube candidate neutrino emitter PKS 1413+135 is gravitationally lensed on pc-scales",
+      "authors": "S. Britzen, M. Zajaček, C. Fendt, H. Best, F. Jaron, I. N. Pashchenko, T. Plšek, G. Seidel, A. Tursunov",
+      "primary_category": "astro-ph.GA",
+      "label": "Radio lensing of a candidate neutrino counterpart",
+      "teaser": "Multi-frequency radio arcs test a lensing explanation of an apparent counterjet in a blazar near an IceCube alert.",
+      "tags": [
+        "blazar jets",
+        "gravitational lensing",
+        "multimessenger astrophysics"
+      ],
+      "source_audit": {
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.39185v1",
+        "version_history": "https://arxiv.org/abs/2612.39185",
+        "history_checked_at": "2026-12-24T08:01:59+01:00",
+        "submission_history": "2026-12-23T14:22:49+00:00",
+        "version_entries": "[v1] Wed, 23 Dec 2026 14:22:49 UTC (9,738 KB)",
+        "first_announcement_utc": "2026-12-24",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.GA/2026-12-24?abs=True&",
+        "section": "New submissions",
+        "ordinal": 13,
+        "record_sha256": "6ec99c1b3ca5cde7b71671f8554b1a5f8b01ea01ae62600954a245440c22f5d9",
+        "history_record_sha256": "9690ff06f4bd4df57c2981b919e119ba595e7e2c9c252bd9908f0ece957c29e2",
+        "full_text": "https://arxiv.org/pdf/2612.39185v1",
+        "full_text_sha256": "79d15e7e497dd8a711769823364dc625e2322280824abd25becae66409651260",
+        "pdf_pages": 58,
+        "publication_status": "arXiv preprint, listed for submission",
+        "history_sources": [
+          "https://arxiv.org/abs/2012.04045",
+          "https://arxiv.org/abs/2201.01110"
+        ]
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-24",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 73,
+      "hep-ph": 44,
+      "hep-ex": 4,
+      "hep-th": 52,
+      "gr-qc": 22,
+      "nucl-ex": 1,
+      "nucl-th": 11
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 21,
+      "astro-ph.CO": 7,
+      "astro-ph.GA": 18,
+      "astro-ph.EP": 10,
+      "astro-ph.SR": 10,
+      "astro-ph.IM": 7
+    },
+    "verified_at": "2026-12-24T08:01:43+01:00",
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/hep-th/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-24?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-24?abs=True&"
+    ],
+    "source_audit": {
+      "edition_timezone": "Europe/Berlin",
+      "cutoff": "2026-12-24T08:10:14+01:00",
+      "listing_date_utc": "2026-12-24",
+      "screening": {
+        "inventory_unique_ids": 344,
+        "title_abstract_screened": 240,
+        "second_topic_pass": 240,
+        "eligible_unique_candidates": 235,
+        "replacement_only": 104,
+        "older_crosslists": 5,
+        "selected": 6,
+        "full_text_read": 6,
+        "unresolved_high_priority": 0,
+        "unresolved_eligibility": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 4,
+          "hep-ph": 1,
+          "astro-ph.GA": 1
+        },
+        "distinct_highlighted_studies": 6,
+        "independent_result_groups": 6
+      },
+      "coverage": "UTC listing of 2026-12-24. All seven aggregate and six astro-ph subdivision pages were retrieved with their complete record totals and abstracts. 240 deduplicated New/Cross records underwent title-and-abstract screening and a second topic pass. 235 have a verified primary New entry, including 28 relevant cross-lists from external categories. 5 older cross-lists and 104 replacement-only records were excluded. 6 selected studies were read in full; no identified high-priority candidates remain unresolved. External primary listings were used to verify in-scope cross-lists.",
+      "access_gaps": [],
+      "source_variations": "Complete dated listings with abstracts, and contemporaneous canonical and v1 records for all selected papers. Drafts without a confirmed journal publication are described by their arXiv status.",
+      "result_relationships": "Six distinct studies address separate physical or statistical results. The HAWC, IceCube and JUNO entries reuse earlier observations as identified in their History discussions; the alert cited in the radio study is a historical event. The two Galactic emission calculations use different geometries and input spectra. The six studies are not six independent particle detections.",
+      "screening_audit": "content-parts/2026-12-24/arxiv-screening.json",
+      "revision_provenance": "Original 24 December 2026 edition. All highlighted IDs first appeared in this UTC batch. The molecular-cloud study was published in a journal in August; its arXiv announcement occurred in December."
+    }
+  },
+  "source_audit": {
+    "edition_timezone": "Europe/Berlin",
+    "cutoff": "2026-12-24T08:10:14+01:00",
+    "listing_date_utc": "2026-12-24",
+    "screening": {
+      "inventory_unique_ids": 344,
+      "title_abstract_screened": 240,
+      "second_topic_pass": 240,
+      "eligible_unique_candidates": 235,
+      "replacement_only": 104,
+      "older_crosslists": 5,
+      "selected": 6,
+      "full_text_read": 6,
+      "unresolved_high_priority": 0,
+      "unresolved_eligibility": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 4,
+        "hep-ph": 1,
+        "astro-ph.GA": 1
+      },
+      "distinct_highlighted_studies": 6,
+      "independent_result_groups": 6
+    },
+    "coverage": "UTC listing of 2026-12-24. All seven aggregate and six astro-ph subdivision pages were retrieved with their complete record totals and abstracts. 240 deduplicated New/Cross records underwent title-and-abstract screening and a second topic pass. 235 have a verified primary New entry, including 28 relevant cross-lists from external categories. 5 older cross-lists and 104 replacement-only records were excluded. 6 selected studies were read in full; no identified high-priority candidates remain unresolved. External primary listings were used to verify in-scope cross-lists.",
+    "access_gaps": [],
+    "source_variations": "Complete dated listings with abstracts, and contemporaneous canonical and v1 records for all selected papers. Drafts without a confirmed journal publication are described by their arXiv status.",
+    "result_relationships": "Six distinct studies address separate physical or statistical results. The HAWC, IceCube and JUNO entries reuse earlier observations as identified in their History discussions; the alert cited in the radio study is a historical event. The two Galactic emission calculations use different geometries and input spectra. The six studies are not six independent particle detections.",
+    "screening_audit": "content-parts/2026-12-24/arxiv-screening.json",
+    "revision_provenance": "Original 24 December 2026 edition. All highlighted IDs first appeared in this UTC batch. The molecular-cloud study was published in a journal in August; its arXiv announcement occurred in December."
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-39446 -->\n#### Neutrinos from magnetized Seyfert coronae: Probing magnetic reconnection with IceCube\n\n**Jose Maria Sanchez Zaballa, Despina Karavola, Alessandra Azzollini, Damiano Fiorillo, Maria Petropoulou, Georgios Vasilopoulos, Annette Bremer, Sara Buson.** Submitted to Astronomy & Astrophysics, under review. Submitted to arXiv 23 December 2026. First announced 24 December 2026 in astro-ph.HE. [arXiv:2612.39446v1](https://arxiv.org/abs/2612.39446v1) · [Full text](https://arxiv.org/pdf/2612.39446v1)\n\nHow common can highly magnetized proton plasmas be in the coronae of X-ray-bright Seyfert galaxies? In the reconnection model, the break Lorentz factor of the accelerated protons is approximately the upstream proton magnetization, σₚ = B²/(4πnₚmₚc²). Raising this dimensionless ratio shifts the energy at which protons efficiently make neutrinos on coronal photons. Pions and muons can lose energy by synchrotron radiation before they decay. The calculation propagates those losses into the spectrum that IceCube would see.\n\nThe authors use ten years of public IceCube muon tracks (2008–2018) and 82 Swift/BAT Seyfert targets between declinations −5° and +81°. An intrinsic X-ray flux ranking selects approximately the brightest fifth. NGC 1068 is tested separately because it helped motivate the model. Five targets coincide with excesses under the authors’ spatial recovery criterion. NGC 4151 has the largest local significance, 3.8σ. The binomial scan over the catalog gives a trials-corrected p-value of 0.063. The five coincidences do not establish five neutrino sources.\n\nThe population test compares recovered-source counts with simulations at four fixed values of σₚ, from 10³ to 10⁶, using measured black-hole masses and redshifts, a coronal X-ray photon index of 2 and a fiducial post-break proton index of 3. When zero-signal realizations are included, the count test gives CLs = 0.449 for a universal σₚ = 10⁴ and 7.98 × 10⁻⁷ for 10⁵. The former survives the 95% exclusion test and the latter does not. In a separate four-component population mixture, the approximate 2σ upper limits on the fractions at exactly 10⁵ and 10⁶ are 17% and 12%, respectively (15% and 9% when injections are conditioned on at least one signal event). The other mixture fractions vary in the profile likelihood, and finite simulation statistics enter the recovery probabilities. These limits apply to the selected northern sample and the assumed emission efficiencies.\n\nFor NGC 1068, a test with intrinsic 2–10 keV luminosity 7 × 10⁴³ erg s⁻¹, post-break proton index 4 and proton energy fraction 0.3 gives a simulated cluster near 65 tracks and neutrino index 3 at σₚ = 10⁴. The measured fit lies on its 0.8σ highest-density contour. The favored range of roughly 10³–10⁴ depends on the obscured source’s intrinsic luminosity and proton spectrum. It is not a direct field measurement.\n\n##### History\n\nFiorillo and colleagues showed that magnetic reconnection near the black hole in NGC 1068 could power TeV neutrinos while the accompanying gamma rays cascade to lower energies. That single-source calculation left open how representative the source was. Karavola and colleagues then found that a diffuse-flux model could accommodate σₚ near 10⁵ in about a tenth of non-jetted AGN coronae. The new source-count test admits such a minority while disfavoring that value throughout the sample. Its limit on an X-ray-selected population is a different observable from the fraction needed to reproduce the diffuse intensity. Earlier IceCube searches used overlapping Seyfert samples and different event selections, so their significances cannot be added to the present result. An independent nuclear-transport calculation for NGC 1068 also found that the source size changes the neutrino yield per unit nuclear power. The proton-magnetization inference here does not marginalize over that composition freedom. [Single-source reconnection calculation](https://arxiv.org/abs/2310.18254) · [Diffuse population calculation](https://arxiv.org/abs/2601.01533) · [IceCube Seyfert search](https://arxiv.org/abs/2406.06684) · [Nuclear transport and source-size dependence](https://arxiv.org/abs/2606.23812)\n\n<!-- paper:arxiv-2612-39735 -->\n#### Hadronic cosmic-ray interactions in molecular clouds: gamma-ray, neutrino, and secondary particle fluxes from a full six-species nuclear composition\n\n**Luiz A. Stuani Pereira, Luan Torres.** Published in Physical Review D 114, 043074 on 31 August 2026. Submitted to arXiv 23 December 2026. First announced 24 December 2026 in astro-ph.HE. [arXiv:2612.39735v1](https://arxiv.org/abs/2612.39735v1) · [Full text](https://arxiv.org/pdf/2612.39735v1) · [Journal article](https://doi.org/10.1103/2crw-p17x)\n\nA molecular cloud converts some of the energy of incoming cosmic-ray nuclei into pions, nuclear fragments, photons and neutrinos. Stuani Pereira and Torres follow this conversion particle by particle in Geant4. Their model cloud has a radius of 4.56 pc and a mass of about 5,400 solar masses, divided into 13 shells with density proportional to radius to the power −1.2. Protons, helium, carbon, oxygen, silicon and iron enter through the surface with an isotropic incident intensity. For each species, 100,000 primaries are sampled from a GALPROP–HelMod local interstellar spectrum between 1 GeV and 1 PeV per nucleon. The emerging yields are weighted by the integrated incident intensity of each species. Equal Monte Carlo sample sizes therefore do not imply equal incident abundances.\n\nIn the dense innermost shell, secondaries account for at least 92% of the deposited energy for every primary species. For photons emerging above 100 MeV, the helium-initiated contribution is 0.125 cm⁻² s⁻¹ sr⁻¹ and the proton contribution 0.0671 cm⁻² s⁻¹ sr⁻¹. Together they supply about 96% of the emerging photon and neutrino intensities in this calculation. These are intensities normalized to the assumed incident spectra. A telescope flux for a particular cloud additionally depends on its distance and geometry.\n\nThere is information in the charge of the pions as well as their total yield. For proton primaries the simulated π⁺/π⁻ production ratio is about 8–11 across layers, and the escaping electron-neutrino to electron-antineutrino ratio above 100 MeV is about 6.4. The latter falls to about 2.8 for carbon, oxygen and silicon, each with equal neutron and proton numbers. These are production and escape predictions, before propagation to Earth or detector response. A harder nearby accelerator, magnetic filtering at the boundary, or unresolved gas structure would change the illumination. The quoted Monte Carlo counting errors do not cover those uncertainties.\n\n##### History\n\nPazianotto and colleagues had calculated how Voyager-based proton, helium and electron spectra heat a cloud of this mass and density profile. Torres and Stuani Pereira subsequently transported several species through a six-layer Perseus model with selected incidence angles. The present paper combines the finer radial geometry with isotropic illumination, a wider energy range and species-resolved escaping products. A separate line of work estimated how nuclei enhance diffuse gamma-ray emission relative to proton–hydrogen collisions. Mori obtained an enhancement of 1.84 at 10 GeV per nucleon for a specified beam and target mixture. Kachelrieß and colleagues showed why spectral shape and interaction model matter to such a factor. A single multiplier cannot predict a pion charge ratio, the escaping nuclear fragments or the deposition profile of a particular cloud. The present flux fractions describe its particular input spectra and target. [Earlier cloud deposition calculation](https://doi.org/10.3847/1538-4357/abe7f3) · [Perseus transport study](https://doi.org/10.3390/universe11070218) · [Mori’s nuclear-enhancement calculation](https://arxiv.org/abs/0903.3260) · [Spectral dependence of nuclear enhancement](https://arxiv.org/abs/1406.0035)\n\n<!-- paper:arxiv-2612-39605 -->\n#### Diffuse Galactic gamma-ray and neutrino emission in a model with slow cosmic-ray diffusion in the Galactic disk\n\n**Z. F. Zhu, S. Koldobskiy, M. Kachelrieß, A. Neronov, D. Semikoz.** arXiv preprint. Submitted to arXiv 23 December 2026. First announced 24 December 2026 in astro-ph.HE. [arXiv:2612.39605v1](https://arxiv.org/abs/2612.39605v1) · [Full text](https://arxiv.org/pdf/2612.39605v1)\n\nIf particles diffuse much more slowly in the Galactic disk than in the halo, nearby accelerators can dominate the cosmic-ray spectrum at Earth. Zhu and colleagues ask what spectrum the rest of the disk requires. They integrate cosmic-ray interactions along sightlines through the gas and radiation fields, using AAfrag for the hadronic photon and neutrino yields and including bremsstrahlung and inverse-Compton emission from electrons. They fit the diffuse gamma-ray spectra in two Galactic-plane windows, longitudes 15°–125° and 125°–235° with |b| < 5°, and compare the resulting all-flavor neutrino prediction with IceCube. The ratio of halo to disk diffusion coefficients is fixed at 100, with vertical scales of 3 kpc and 150 pc, respectively.\n\nThe joint gamma-ray fit gives proton rigidity slopes 2.63 ± 0.02 and 3.09 ± 0.12 on either side of a break at 0.13 ± 0.03 PV (130 ± 30 TV). The fit has χ² = 87.7 for 76 degrees of freedom, with the smoothing parameter at its lower allowed boundary, 0.10. The data favor an electron cutoff near 10 TeV but localize it poorly. The authors fix it to 10 TeV in the subsequent fits. The nuclear break then predicts a softening of the Galactic neutrino spectrum near 10 TeV. Existing Galactic-plane neutrino results rely on spectral templates and have not independently resolved this break.\n\nThe result identifies a disk-averaged spectrum that can account for the observed photon emission and neutrino normalization. It does not measure the disk-to-halo diffusion contrast. Converting between masked and unmasked emission depends on the gas tracer and the contribution from unresolved sources. Two longitude windows also offer limited leverage on a radial variation in the spectral slopes. Separating such variation from a common break would require finer spatial information.\n\n##### History\n\nAn earlier analysis by members of the same group used local measurements around the primary knee to predict Galactic gamma rays and neutrinos. It found that a surrounding region with enhanced PeV cosmic rays could reconcile local and line-of-sight results. Their later slow-diffusion model supplied a mechanism for local source histories to imprint features that need not repeat across the disk. The present study reverses the inference, fitting the average nuclear spectrum from photons and predicting what neutrinos should do. IceCube’s earlier detection of Galactic-plane emission established the component, not a spectral break at 10 TeV. A complementary time-dependent electron calculation found that stochastic local injection alone can change the inverse-Compton share of the diffuse gamma-ray flux. The neutrino prediction matters because the competing electron contribution cannot itself produce that signal. [Earlier local-knee test](https://arxiv.org/abs/2507.10823) · [Slow-diffusion source model](https://arxiv.org/abs/2612.04242) · [IceCube Galactic-plane measurement](https://arxiv.org/abs/2307.04427) · [Local electron variability and diffuse gamma rays](https://arxiv.org/abs/2612.36452)\n\n<!-- paper:arxiv-2612-37881 -->\n#### Evidence for a TeV Halo around B0611+22 from HAWC Observations of the IC 443 Region\n\n**A. Andrés, E. Anita-Rangel, M. Araya, J.C. Arteaga-Velázquez, H.A. Ayala Solares, R. Babu, P. Bangale, A. Bernal, K.S. Caballero-Mora, T. Capistrán, A. Carramiñana, U. Cotti, J. Cotzomi, E. De la Fuente, P. Desiati, N. Di Lalla, R. Diaz Hernandez, M.A. DuVernois, T. Ergin, C. Espinoza, N. Fraija, J.A. García-González, F. Garfias, N. Ghosh, S. Giri, M.M. González, J.A. González, J. Gyeong, I. Herzog, D. Huang, A. Iriarte, S. Kaufmann, R. Kirk, J.S. Lee, H. León Vargas, J.T. Linnemann, A.L. Longinotti, G. Luis-Raya, K. Malone, O. Martinez, J. Martínez-Castro, J.A. Matthews, P. Miranda-Romagnoli, E. Moreno, M. Mostafá, M. Najafi, L. Nellen, Y. Niroula, N. Omodei, M. Osorio-Archila, E.G. Pérez-Pérez, E. Ponce, S. Recchia, C.D. Rho, A. Rodriguez Parra, D. Rosa-González, M. Roth, A. Sandoval, J. Serna-Franco, S. Shankar, M. Shin, Y. Son, R.W. Springer, O. Tibolla, K. Tollefson, I. Torres, X. Wang, Z. Wang, I.J. Watson, H. Wu, S. Yu, S. Yun-Cárcamo, X. Zhang, H. Zhou, C. de León, HAWC Collaboration.** arXiv preprint. Submitted to arXiv 22 December 2026. First announced 24 December 2026 in astro-ph.HE. [arXiv:2612.37881v1](https://arxiv.org/abs/2612.37881v1) · [Full text](https://arxiv.org/pdf/2612.37881v1)\n\nHAWC resolves an extended gamma-ray source next to the supernova remnant IC 443. Can electrons escaping from the nearby pulsar B0611+22 explain it? The analysis uses 3,070 live days from 2015–2024 and fits the remnant, Geminga, the diffuse background and the extended source together. A Gaussian fit places the centroid 0.13° from the pulsar and gives an angular width of 0.84° (+0.09°, −0.08°, statistical). The differential photon spectrum has index −2.55 (+0.05, −0.06, statistical). HAWC significantly measures emission from about 0.47 to 43 TeV. A pulsar-centered transport template improves the Bayesian information criterion by 30.1 relative to the Gaussian. Fermi-LAT finds no significant counterpart at the pulsar position, and its upper limits are compatible with the HAWC model.\n\nThe template describes continuously injected electrons scattering ambient photons. It assumes isotropic diffusion with Kolmogorov energy scaling, a 3 μG magnetic field, a distance of 3.5 kpc and an exponential electron cutoff fixed at 100 TeV. The main fit gives an injection index of 0.6 ± 0.4 and converts 0.17 ± 0.05 of the pulsar spin-down power to electrons integrated over 1 GeV–500 TeV (68% statistical uncertainties). The additional systematic ranges are −0.1/+0.4 on the index and −0.04/+0.09 on the efficiency. The inferred diffusion coefficient near 100 TeV is of order 10²⁸ cm² s⁻¹, compared with about 10³⁰ cm² s⁻¹ for the adopted average interstellar reference. The corresponding diffusion radius is about 56 pc.\n\nThe extent is measured in photons. Inferring slow diffusion requires a cooling history and a source assignment, and the hard electron slope trades off against the fixed cutoff. Structured diffuse emission and the neighboring remnant G189.6+3.3 complicate the decomposition. The morphology favors a halo around B0611+22, while the diffusion coefficient and conversion efficiency remain conditional on that interpretation.\n\n##### History\n\nHAWC’s previous 2,966-day study of the same region had already separated an extended component, HAWC J0615+2213, from IC 443 and reported a photon index of −2.49 ± 0.08. The exposures overlap substantially. The new result is the fit to electron transport and pulsar energetics, rather than a second independent discovery of the gamma-ray source. In the earlier Geminga and Monogem study, a joint isotropic-diffusion fit gave (4.5 ± 1.2) × 10²⁷ cm² s⁻¹ at 100 TeV. The B0611+22 result extends that physical test to a more distant and crowded field. Similar suppression relative to the interstellar reference supports local confinement without establishing identical transport conditions around every pulsar. [Earlier IC 443 field analysis](https://arxiv.org/abs/2501.12613) · [Geminga and Monogem diffusion measurement](https://arxiv.org/abs/1711.06223)\n\n<!-- paper:arxiv-2612-39111 -->\n#### Super-light sterile neutrinos with 207 days of JUNO data\n\n**Pedro C. de Holanda, Marcos F. Miranda, Guilherme A. Nogueira, Orlando L. G. Peres.** arXiv preprint. Submitted to arXiv 23 December 2026. First announced 24 December 2026 in hep-ph. [arXiv:2612.39111v1](https://arxiv.org/abs/2612.39111v1) · [Full text](https://arxiv.org/pdf/2612.39111v1)\n\nA reactor disappearance experiment measures oscillation frequencies and electron-flavor weights. Two states with the same mass contribute only their summed weight. This creates a practical ambiguity at JUNO: a fourth state can supply a frequency normally assigned to a standard state. De Holanda and colleagues derive these interchangeable solutions and fit 156 reconstructed-energy bins from 207.2 days of JUNO exposure. They digitize the published spectrum, simulate the reactor contributions with GLoBES, include a Daya Bay flux covariance and allow a 4% normalization uncertainty. Matter effects are omitted in the fit.\n\nThe paper uses a nominal two-parameter 95% exclusion threshold, χ²(four neutrinos) − χ²(best three neutrinos) = 5.99. It profiles the other two mixing angles and two mass splittings at each point. With both mass orderings and unrestricted mixing angles, a fourth state can replace one of the standard three. Nowhere does the exclusion reach sin²θ₁₄ below 0.05. In the alternative fit, the fourth electron-flavor weight must be smaller than the second. Sharp, uniformly allowed ranges restrict sin²θ₁₂ to 0.2–0.4, sin²θ₁₃ to at most 0.12, Δm²₂₁ to (2–20) × 10⁻⁵ eV² and |Δm²₃₁| to (1.8–2.8) × 10⁻³ eV². The sign of Δm²₃₁ is profiled, and the two signs of Δm²₄₁ are tested separately.\n\nUnder those restrictions, JUNO excludes sin²θ₁₄ above approximately 0.01–0.03 for |Δm²₄₁| = (0.2–1.7) × 10⁻³ eV². At the positive solar splitting, mixing up to about 0.14 remains allowed because two states can share the solar weight. Near the negative solar splitting the limit is about 0.05. The restriction on the solar angle encodes a physical identification of the standard states, rather than a joint solar-data fit. The plotted contours smooth fine oscillation fringes over 5% in splitting, and some local exclusions are weaker than the smoothed line. These are limits from a reanalysis of an observed spectrum, with a nominal threshold rather than simulation-calibrated coverage at degeneracies.\n\n##### History\n\nJUNO’s published 207.2-day spectrum supplies the data in this analysis. Gonzalez-Garcia and colleagues had already tested a general four-state description of that spectrum and shown how label degeneracies weaken mass-ordering and mixing conclusions. The unrestricted fit here reproduces that broader exclusion with an independent simulation of the same events. Specifying an additional, subleading state makes a stronger and more sharply defined question possible. The paper also compares the result with Daya Bay’s observed full-data exclusion map. In the restricted case JUNO reaches smaller mixing for splittings below about 5 × 10⁻⁴ eV² in the compared region. This crossover depends on splitting, the sign convention and the restrictions on the other eigenstates. It cannot be summarized as a single gain in sensitivity. [JUNO measurement](https://arxiv.org/abs/2609.37895) · [Previous four-state JUNO analysis](https://arxiv.org/abs/2612.23152) · [Daya Bay full-data sterile-neutrino search](https://arxiv.org/abs/2404.01687)\n\n<!-- paper:arxiv-2612-39185 -->\n#### IceCube candidate neutrino emitter PKS 1413+135 is gravitationally lensed on pc-scales\n\n**S. Britzen, M. Zajaček, C. Fendt, H. Best, F. Jaron, I. N. Pashchenko, T. Plšek, G. Seidel, A. Tursunov.** arXiv preprint, listed for submission. Submitted to arXiv 23 December 2026. First announced 24 December 2026 in astro-ph.GA. [arXiv:2612.39185v1](https://arxiv.org/abs/2612.39185v1) · [Full text](https://arxiv.org/pdf/2612.39185v1)\n\nIs the apparent counterjet of PKS 1413+135 a second image of the approaching jet? The BL Lac object lies along a sightline through an edge-on spiral at redshift 0.247. The authors reanalyze 23 epochs of 15 GHz VLBA data from 1995–2011, multi-frequency interferometry and radio-to-gamma-ray light curves. Faint components trace ring-like structures at S band on 2 June 2005 and L band on 23 August 2010. Ellipse fits give characteristic angular radii of 22.1 ± 3.7 and 82.3 ± 9.3 milliarcseconds, respectively. The structures were observed at different frequencies and epochs. Their sizes alone do not measure a frequency dependence of lensing.\n\nLens reconstructions can map emission on both apparent sides of the core to a single, straighter source jet. In this interpretation, a compact component fading near a caustic contributes to the pronounced 1999–2000 radio dip. The effective lens mass and the distance between lens and source are degenerate. For a fixed lens mass of 3 × 10¹⁰ solar masses, assigning the L-band radius to the Einstein angle gives a source redshift of 0.253 ± 0.001. This is a geometric inference conditional on the mass and the ring identification. Neither the source redshift nor the lens mass has been independently measured this way. The simplified lens model leaves image residuals, and jet precession offers another source of variability.\n\nIceCube detected the Bronze track IC-220205A on 5 February 2022, with initial energy estimate 109.6 TeV and signal probability 32.2%. Fermi-LAT reported that the blazar had been bright in the preceding month. The quoted IceCube probability concerns an astrophysical origin for the track. Radio evidence for lensing and a contemporaneous gamma-ray flare do not determine the neutrino’s source or magnification. [IceCube event reconstruction](https://gcn.nasa.gov/circulars/31551) · [Fermi-LAT follow-up](https://gcn.nasa.gov/circulars/31557)\n\n##### History\n\nReadhead and colleagues had already argued from the jet orientation and the foreground system that the blazar could lie behind the spiral. A later analysis modeled four of five symmetric, achromatic radio variations with a common millilensing configuration. The remaining event did not fit that model well. Those tests primarily used the timing and shapes of flux variations. The new study adds spatial information: it asks whether resolved arcs and an apparent counterjet map back to a consistent source. It therefore supplies a different diagnostic while retaining a substantial mass–distance degeneracy. The two radio approaches address different angular scales, and neither provides an independent neutrino association. [Earlier jet geometry and foreground-galaxy analysis](https://arxiv.org/abs/2012.04045) · [Earlier tests of millilensing using radio variability](https://arxiv.org/abs/2201.01110)"
+  }
+}
