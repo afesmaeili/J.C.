@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-25",
+  "part": "news",
+  "status": "partial",
+  "timezone": "Europe/Berlin",
+  "start_exclusive": "2026-12-24T08:08:27+01:00",
+  "cutoff": "2026-12-25T08:08:30+01:00",
+  "previous_part": "content-parts/2026-12-24/news.json",
+  "coverage_by_field": [
+    {
+      "field": "Physics facilities, scientific community and meetings",
+      "sources": [
+        "https://www.cas.cn/sygz/202612/t20261223_5127057.shtml",
+        "https://english.cas.cn/newsroom/cas-in-media/202612/t20261224_1252759.shtml",
+        "https://ihep.cas.cn/dkxzz/HEPS/user/",
+        "https://home.cern/news",
+        "https://news.fnal.gov/",
+        "https://lz.lbl.gov/",
+        "https://www2.kek.jp/qup/en/news/detail20261224.html",
+        "https://www.aps.org/about/news",
+        "https://news.cornell.edu/stories/2026/12/distinguished-physicist-vinay-ambegaokar-dies-92"
+      ],
+      "assessment": "Checked accelerator and society news, plus date-targeted awards, deaths, collaborations and meetings. Cornell and HEPS notices verified. KEK's 24 December account concerned its 8–10 December symposium. LZ announced the recoil result in September. The 24 December perovskite polariton item is News & Views on an earlier paper. The retrievable APS newsroom snapshot was stale, and the PRL recent-articles page returned 403."
+    },
+    {
+      "field": "Astrophysics, instrumentation and space missions",
+      "sources": [
+        "https://www.eso.org/public/news/",
+        "https://www.nao.ac.jp/en/news/",
+        "https://www.esa.int/Newsroom",
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+        "https://exoplanetarchive.ipac.caltech.edu/docs/exonews_archive.html",
+        "https://www.cnsa.gov.cn/english/",
+        "https://www.isro.gov.in/Press.html",
+        "https://nssc.cas.cn/xwdt2015/kydt2015/",
+        "https://www.ynao.ac.cn/",
+        "https://keckobservatory.org/leda4014647/",
+        "https://www.isct.ac.jp/ja/news/ystsrog3sl00",
+        "https://doi.org/10.3847/2041-8213/aec1db",
+        "https://aas.org/press",
+        "https://doi.org/10.1051/0004-6361/202664385"
+      ],
+      "assessment": "Checked English-, Japanese- and Chinese-language releases and followed Science Tokyo to the paper and archive. NASA Exoplanet Archive announces an update break from 24 December. Recent Keck dwarf-galaxy coverage traces to an earlier announcement. Several observatory indexes were cached before the window, and AAS press was inaccessible. The inherited Carina dwarf-galaxy sulfur-paper observing nights remain unverified after another DOI/ESO search; excluded from the section as previously covered."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://www.mathunion.org/",
+        "https://annals.math.princeton.edu/",
+        "https://www.quantamagazine.org/mathematics/",
+        "https://www.math.ucla.edu/~pak/papers/research.htm",
+        "https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/open-access",
+        "https://www.uni-muenster.de/MathematicsMuenster/CRC-Geometry/research/publications.shtml"
+      ],
+      "assessment": "Checked announcements, geometry and combinatorics research indexes, author listings, and date-targeted searches. The link-complement result surfaced by the search had an earlier public manuscript. No newly established theorem selected. The Münster page could not be opened and some listings gave no publication hour."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://www.nature.com/natmachintell/articles?type=article&year=2026",
+        "https://doi.org/10.1038/s41467-026-81391-x",
+        "https://doi.org/10.1038/s41467-026-80613-6",
+        "https://doi.org/10.1038/s44172-026-00872-5",
+        "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+      ],
+      "assessment": "Searched AI applications to scientific measurement, molecular transition states, materials and crystallography. The crystallography and transition-state papers have 23 December datelines. The axion-detector item concerned design work. The Nature Machine Intelligence index and full electromagnetic field-reconstruction methods were unavailable. No additional study selected."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://doi.org/10.1093/nar/gkag1379",
+        "https://oup.silverchair-cdn.com/article-minimal/9283242",
+        "https://link.springer.com/article/10.1186/s10194-026-02621-7",
+        "https://www.nature.com/subjects/biological-sciences/ncomms"
+      ],
+      "assessment": "Checked journal leads on cancer genome instability, twin methylation and plant genetics. Compared the genome-mapping paper's methods and limitations with the abstract. This was the selected original research in genetics."
+    },
+    {
+      "field": "Chemistry and materials",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80704-4",
+        "https://www.nature.com/ncomms/",
+        "https://doi.org/10.1038/s41563-026-02841-x",
+        "https://www.nature.com/subjects/reaction-mechanisms/ncomms",
+        "https://pubs.acs.org/"
+      ],
+      "assessment": "Searched for surface chemistry, porous materials, mechanistic and catalysis results, including RSC/ACS date searches. Checked publisher results for the NO₂ experiment and corroborated acceptance against the authors' laboratory record. The peer-reviewed accepted article's abstract and history were accessible; full PDF returned 503. Some ACS search hits were older papers."
+    },
+    {
+      "field": "Geology, paleontology, ecology and climate",
+      "sources": [
+        "https://doi.org/10.1038/s43247-026-04255-8",
+        "https://api.crossref.org/works/10.1038/s43247-026-04255-8",
+        "https://meetingorganizer.copernicus.org/EGU25/EGU25-19988.html",
+        "https://www.nature.com/articles/s41467-026-80812-1.pdf",
+        "https://www.egu.eu/news/highlight-articles/",
+        "https://www.usgs.gov/programs/VHP/volcano-updates"
+      ],
+      "assessment": "Searched eruption deposits, palaeoclimate, fossil and palaeontology results, and forest phenology. Checked the Erciyes journal abstract and original conference abstract, distinguishing season from inferred weather. Full journal HTML and PDF were inaccessible through multiple endpoints. Some fossil leads were holiday media accounts of earlier work."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.nature.com/neuro/",
+        "https://doi.org/10.1038/s41593-026-02531-6",
+        "https://www.medrxiv.org/content/10.1101/2023.11.22.23298729v3",
+        "https://api.biorxiv.org/details/medrxiv/10.1101/2023.11.22.23298729",
+        "https://pubmed.ncbi.nlm.nih.gov/38323322/",
+        "https://doi.org/10.1038/s42003-026-11390-7"
+      ],
+      "assessment": "Checked the journal's 24 December listing, primary preprint methods, version history and independent research on the limits of EEG physiology. The final research article could not be retrieved after retry, so final participant numbers and prediction accuracy are not reported. A separately circulated NMDA receptor result dated to August."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://doi.org/10.1016/S1470-2045(26)00558-9",
+        "https://pubmed.ncbi.nlm.nih.gov/43233992/",
+        "https://clinicaltrials.gov/api/v2/studies/NCT04931394",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43233992&resultType=core&format=json",
+        "https://medicinova.jp/wp-content/uploads/2026/12/12232026.pdf"
+      ],
+      "assessment": "Checked original ORACLE paper's abstract and registry to recover the prior edition's gap, including analysis population, endpoint, hazard ratio and confidence interval. The full Lancet Oncology article was inaccessible. Also checked MediciNova's 23 December COMBAT-ALS topline announcement; subsequent press pickup did not establish a new trial result."
+    }
+  ],
+  "story_evidence": [
+    {
+      "title": "ALMA traces outflows from 39 massive young stars in the Magellanic Clouds",
+      "evidence": "Read the full journal PDF, institutional announcement and preprint history. Checked the minimum and maximum MJD across the project's ObsCore t_min/t_max records. These dates bound the project, not a continuous exposure. An archival November screening record lists the identifier, but no earlier published highlight covers this study.",
+      "sources": [
+        "https://www.isct.ac.jp/ja/news/ystsrog3sl00",
+        "https://doi.org/10.3847/2041-8213/aec1db",
+        "https://almascience.eso.org/aq/?projectCode=2019.1.01770.S",
+        "https://arxiv.org/abs/2611.16830"
+      ]
+    },
+    {
+      "title": "Beijing’s High Energy Photon Source enters formal user operation",
+      "evidence": "Full primary CAS acceptance notice and IHEP machine specifications checked in English and Chinese. Catch-up for the 23 December decision, with a follow-up dated 24 December. Pilot-use figures are explicitly as of 12 December. The 24 December follow-up has no verified publication hour.",
+      "sources": [
+        "https://english.cas.cn/newsroom/research-news/202612/t20261218_1249543.shtml",
+        "https://english.cas.cn/newsroom/cas-in-media/202612/t20261224_1252759.shtml",
+        "https://ihep.cas.cn/dkxzz/HEPS/user/"
+      ]
+    },
+    {
+      "title": "Vinay Ambegaokar, who connected Josephson current to a measurable resistance, dies at 92",
+      "evidence": "Catch-up from the 23 December institutional obituary. Death date checked against Cornell. Original PRL bibliographic record and erratum identified. No new experimental result is attributed to the obituary.",
+      "sources": [
+        "https://news.cornell.edu/stories/2026/12/distinguished-physicist-vinay-ambegaokar-dies-92",
+        "https://doi.org/10.1103/PhysRevLett.10.486",
+        "https://doi.org/10.1103/PhysRevLett.11.104"
+      ]
+    },
+    {
+      "title": "A room-temperature nitrogen dioxide sensor detects gas without a heater",
+      "evidence": "Publisher abstract, article history and journal issue listing checked, with author laboratory record confirming acceptance. Full paper and figure access returned HTTP 503. No field deployment, minimum experimentally tested concentration or response-time definition inferred.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-80704-4"
+      ]
+    },
+    {
+      "title": "A Dead Sea winter layer dates ashfall from an Anatolian eruption to the season",
+      "evidence": "Publisher-deposited abstract, EGU primary abstract and publication history checked. The Crossref record was created at 04:37:46 UTC on 24 December, before the previous cutoff. Included as catch-up. No exact eruption year, ash arrival delay, plume height or unique ancient weather reconstruction asserted.",
+      "sources": [
+        "https://doi.org/10.1038/s43247-026-04255-8",
+        "https://doi.org/10.5194/egusphere-egu25-19988"
+      ]
+    },
+    {
+      "title": "Replication stress shifts where chromosomes break in two cancer cell lines",
+      "evidence": "Full publisher article read, including the methods and Limitations of the study. Used the explicit 24 December online publication field, not the 11 December issue label. R-loops were measured only in U2-OS. No result extrapolated to patient tumors.",
+      "sources": [
+        "https://doi.org/10.1093/nar/gkag1379"
+      ]
+    },
+    {
+      "title": "Resting EEG reveals two contrasting patterns in males with idiopathic autism",
+      "evidence": "Verified publication against the publisher listing, preprint version dates against medRxiv API and methods against the authors' v3 manuscript/abstract. Final journal body unavailable after retry. The independent manipulation study concerns physiological interpretation of EEG spectra, not a replication or rebuttal of the two-feature clustering result. No preprint cohort size presented as a verified final-paper value.",
+      "sources": [
+        "https://doi.org/10.1038/s41593-026-02531-6",
+        "https://www.medrxiv.org/content/10.1101/2023.11.22.23298729v3",
+        "https://doi.org/10.1152/jn.00445.2023"
+      ]
+    },
+    {
+      "title": "Tumour organoids guide chemotherapy choice in a randomized pancreatic-cancer trial",
+      "evidence": "Catch-up explicitly carried forward by the 24 December audit. Primary author abstract verified in NLM EFetch and Europe PMC, first Europe PMC index date 24 December. Registry confirms disease-free time as the primary endpoint. Publisher full text returned 403. The screening denominator is not treated as an organoid culture failure denominator.",
+      "sources": [
+        "https://doi.org/10.1016/S1470-2045(26)00558-9",
+        "https://pubmed.ncbi.nlm.nih.gov/43233992/",
+        "https://clinicaltrials.gov/study/NCT04931394"
+      ]
+    }
+  ],
+  "observation_archive": {
+    "project": "2019.1.01770.S",
+    "service": "https://almascience.eso.org/tap/sync",
+    "query": "SELECT DISTINCT t_min, t_max FROM ivoa.ObsCore WHERE proposal_id = '2019.1.01770.S'",
+    "project_time_bounds_utc": [
+      "2019-10-08",
+      "2022-05-17"
+    ]
+  },
+  "recovery": "Previous cutoff verified on main. ORACLE verification completed 25 December. The 23 December Cornell obituary and the Erciyes paper are earlier-window catch-up. Other 24 December date-only records are included once without inferring which side of the earlier morning cutoff they were released. Publication dates, earlier measurements and new institutional press dates are given separately. No complete three-part set awaiting assembly was found before this edition. The older 11 December directory still has only the alerts part.",
+  "coverage_limits": "Many exact-date Crossref journal searches received HTTP 429 on retry; used individual publisher, author, agency and bibliographic sources. Purple Mountain Observatory and other institution listings had stale snapshots. Full texts of the NO₂, Erciyes, EEG and ORACLE journal papers were unavailable in this run. No clinical guidance follows from these selected studies.",
+  "duplicate_check": "Checked saved recent reports, previous news parts and the current alerts part against the selected stories on main e77fffc21cccba71dddd9a6bcced49eac38bfe1f. The current arxiv part was absent. MAGOS appeared previously only in a screening inventory, not as a published story. No arXiv listing or alert follow-up was researched.",
+  "reviewed_at": "2026-12-25T08:08:30+01:00"
+}
