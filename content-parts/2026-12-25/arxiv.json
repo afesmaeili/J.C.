@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-25",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-25T08:13:38+01:00",
+  "coverage": "Checked the complete 2026-12-25 UTC catchup listings for astro-ph, its six subcategories, hep-ph, hep-ex, hep-th, gr-qc, nucl-ex and nucl-th. All dated section totals reconciled to article rows. Screened 192 unique new/cross-listed titles and abstracts, with a second pass for scientific topics and cross-list checks against the dated primary listings. Selected and read 4 full manuscripts. No unresolved high-priority candidates or listing gaps.",
+  "topics": [
+    "astrophysical neutrinos",
+    "neutrino flavor",
+    "tau neutrinos",
+    "muon cooling",
+    "gamma rays",
+    "DAMPE",
+    "pulsars",
+    "particle acceleration",
+    "primordial black holes",
+    "particle transport",
+    "energy losses",
+    "dark matter",
+    "hadronic interactions",
+    "nuclear physics",
+    "strangeness"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-41336",
+      "arxiv": "2612.41336",
+      "title": "Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+      "authors": "Zheyang Chen, Zelong Zhang and Joanna Kiryluk, for the IceCube Collaboration",
+      "primary_category": "astro-ph.HE",
+      "label": "Diffuse neutrino flavor",
+      "teaser": "A double cascade with a 41 m separation helps distinguish tau from electron flavor in the diffuse astrophysical flux.",
+      "tags": [
+        "astrophysical neutrinos",
+        "neutrino flavor",
+        "tau neutrinos",
+        "muon cooling"
+      ],
+      "source_audit": {
+        "version_history": "https://arxiv.org/abs/2612.41336",
+        "checked_at": "2026-12-25T08:09:32+01:00",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_at": "2026-12-24T17:58:25+00:00"
+          }
+        ],
+        "arxiv_journal_metadata": [],
+        "doi": [],
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.41336v1",
+        "first_announcement_utc_date": "2026-12-25",
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-25?abs=True&",
+        "listing_section": "New submissions",
+        "full_text": [
+          "https://arxiv.org/html/2612.41336v1",
+          "https://arxiv.org/pdf/2612.41336v1"
+        ],
+        "full_text_status": "Full version reviewed, including methods, figures, results, limitations and supplementary material in the manuscript.",
+        "pdf_sha256": "7fd2423574772db3d14a14cb4ba4cc2ced48495b693e8276ed040498bf35b698",
+        "publication_status": "Conference contribution reporting preliminary results presented at ISVHECRI, 5–10 July 2026.",
+        "author_byline": [
+          "Zheyang Chen",
+          "Zelong Zhang",
+          "Joanna Kiryluk",
+          "IceCube Collaboration"
+        ],
+        "history_sources": [
+          "https://arxiv.org/abs/2011.03561",
+          "https://arxiv.org/abs/2403.02516",
+          "https://arxiv.org/abs/2507.08421",
+          "https://arxiv.org/abs/2510.24957",
+          "https://arxiv.org/abs/astro-ph/0507599"
+        ],
+        "editorial_review_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "arxiv-2612-40576",
+      "arxiv": "2612.40576",
+      "title": "The gamma-ray source catalog from ten years of DAMPE observations",
+      "authors": "Francesca Alemanno et al. (DAMPE Collaboration)",
+      "primary_category": "astro-ph.HE",
+      "label": "Gamma-ray source catalog",
+      "teaser": "Independent photons, blind seeds and pulsar timing test the GeV source population and reveal where an apparent neighboring source dissolves into extended emission.",
+      "tags": [
+        "gamma rays",
+        "DAMPE",
+        "pulsars",
+        "particle acceleration"
+      ],
+      "source_audit": {
+        "version_history": "https://arxiv.org/abs/2612.40576",
+        "checked_at": "2026-12-25T08:09:32+01:00",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_at": "2026-12-24T08:34:04+00:00"
+          }
+        ],
+        "arxiv_journal_metadata": [
+          [
+            "31 pages, 8 figures, 10 tables, submitted to ApJS",
+            []
+          ]
+        ],
+        "doi": [],
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.40576v1",
+        "first_announcement_utc_date": "2026-12-25",
+        "listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-25?abs=True&",
+        "listing_section": "New submissions",
+        "full_text": [
+          "https://arxiv.org/html/2612.40576v1",
+          "https://arxiv.org/pdf/2612.40576v1"
+        ],
+        "full_text_status": "Full version reviewed, including methods, figures, results, limitations and supplementary material in the manuscript.",
+        "pdf_sha256": "21f76be0c0821be97cd89cfab65fb77af1693830c9e08c32330da8506587b9af",
+        "publication_status": "Submitted to The Astrophysical Journal Supplement Series.",
+        "author_byline": [
+          "Francesca Alemanno",
+          "Qi An",
+          "Philipp Azzarello",
+          "Felicia-Carla-Tiziana Barbato",
+          "Paolo Bernardini",
+          "Xiao-Jun Bi",
+          "Hugo-Valentin Boutin",
+          "Claudio Brugnoni",
+          "Irene Cagnoli",
+          "Ming-Sheng Cai",
+          "Elisabetta Casilli",
+          "Jin Chang",
+          "Deng-Yi Chen",
+          "Jun-Ling Chen",
+          "Zhan-Fang Chen",
+          "Zi-Xuan Chen",
+          "Paul Coppin",
+          "Ming-Yang Cui",
+          "Tian-Shu Cui",
+          "Ivan De Mitri",
+          "Francesco de Palma",
+          "Adriano Di Giovanni",
+          "Tie-Kuang Dong",
+          "Zhen-Xing Dong",
+          "Giacinto Donvito",
+          "Jing-Lai Duan",
+          "Kai-Kai Duan",
+          "Rui-Rui Fan",
+          "Yi-Zhong Fan",
+          "Fang Fang",
+          "Kun Fang",
+          "Chang-Qing Feng",
+          "Lei Feng",
+          "Sara Fogliacco",
+          "Jennifer-Maria Frieden",
+          "Piergiorgio Fusco",
+          "Min Gao",
+          "Fabio Gargano",
+          "Ke Gong",
+          "Yi-Zhong Gong",
+          "Dong-Ya Guo",
+          "Jian-Hua Guo",
+          "Shuang-Xue Han",
+          "Jia-Yin He",
+          "Yi-Ming Hu",
+          "Guang-Shun Huang",
+          "Xiao-Yuan Huang",
+          "Yong-Yi Huang",
+          "Maria Ionica",
+          "Lu-Yao Jiang",
+          "Wei Jiang",
+          "Yao-Zu Jiang",
+          "Jie Kong",
+          "Andrii Kotenko",
+          "Dimitrios Kyratzis",
+          "Shi-Jun Lei",
+          "Bo Li",
+          "Manbing Li",
+          "Wei-Liang Li",
+          "Wen-Hao Li",
+          "Xiang Li",
+          "Xian-Qiang Li",
+          "Yao-Ming Liang",
+          "Cheng-Ming Liu",
+          "Hao Liu",
+          "Jie Liu",
+          "Shu-Bin Liu",
+          "Yang Liu",
+          "Francesco Loparco",
+          "Miao Ma",
+          "Peng-Xiong Ma",
+          "Tao Ma",
+          "Xiao-Yong Ma",
+          "Giovanni Marsella",
+          "Mario-Nicola Mazziotta",
+          "Dan Mo",
+          "Riccardo Nicolaidis",
+          "Yu Nie",
+          "Xiao-Yang Niu",
+          "Wen-Xi Peng",
+          "Xiao-Yan Peng",
+          "Chiara Perrina",
+          "Enzo Putti-Garcia",
+          "Rui Qiao",
+          "Jia-Ning Rao",
+          "Yi Rong",
+          "Ritabrata Sarkar",
+          "Pierpaolo Savina",
+          "Ivan Semendyaev",
+          "Andrea Serpolla",
+          "Zhi Shangguan",
+          "Wei-Hua Shen",
+          "Zhao-Qiang Shen",
+          "Zhong-Tao Shen",
+          "Jing-Xing Song",
+          "Hong Su",
+          "Meng Su",
+          "Hao-Ran Sun",
+          "Zhi-Yu Sun",
+          "Antonio Surdo",
+          "Irwin Tay",
+          "Xue-Jian Teng",
+          "Andrii Tykhonov",
+          "Lorenzo Unich",
+          "Gui-Fu Wang",
+          "Jin-Zhou Wang",
+          "Lian-Guo Wang",
+          "Shen Wang",
+          "Xiao-Lian Wang",
+          "Yan-Fang Wang",
+          "Da-Ming Wei",
+          "Jia-Ju Wei",
+          "Yi-Feng Wei",
+          "Di Wu",
+          "Jian Wu",
+          "Sha-Sha Wu",
+          "Xin Wu",
+          "Zi-Qing Xia",
+          "Zheng Xiong",
+          "En-Heng Xu",
+          "Hai-Tao Xu",
+          "Jing Xu",
+          "Zhi-Hui Xu",
+          "Zi-Zong Xu",
+          "Zun-Lei Xu",
+          "Guo-Feng Xue",
+          "Ming-Yu Yan",
+          "Hai-Bo Yang",
+          "Peng Yang",
+          "Ya-Qing Yang",
+          "Hui-Jun Yao",
+          "Yu-Hong Yu",
+          "Qiang Yuan",
+          "Chuan Yue",
+          "Jing-Jing Zang",
+          "Sheng-Xia Zhang",
+          "Wen-Zhang Zhang",
+          "Yan Zhang",
+          "Ya-Peng Zhang",
+          "Yi Zhang",
+          "Yong-Jie Zhang",
+          "Yong-Qiang Zhang",
+          "Yun-Long Zhang",
+          "Zhe Zhang",
+          "Zhi-Yong Zhang",
+          "Cong Zhao",
+          "Hong-Yun Zhao",
+          "Xun-Feng Zhao",
+          "Chang-Yi Zhou",
+          "Xun Zhu",
+          "Yan Zhu"
+        ],
+        "history_sources": [
+          "https://doi.org/10.22323/1.301.0603",
+          "https://arxiv.org/abs/2307.12546"
+        ],
+        "editorial_review_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "arxiv-2612-41266",
+      "arxiv": "2612.41266",
+      "title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
+      "authors": "Ramananda Santra and Samik Mitra",
+      "primary_category": "astro-ph.CO",
+      "label": "Evaporating primordial black holes",
+      "teaser": "Lepton escape, metal-line cooling and the central dark-matter density determine how strongly a cluster core can constrain Hawking heating.",
+      "tags": [
+        "primordial black holes",
+        "particle transport",
+        "energy losses",
+        "dark matter"
+      ],
+      "source_audit": {
+        "version_history": "https://arxiv.org/abs/2612.41266",
+        "checked_at": "2026-12-25T08:09:29+01:00",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_at": "2026-12-24T17:07:13+00:00"
+          }
+        ],
+        "arxiv_journal_metadata": [
+          [
+            "18 pages total, 7 figures. Accepted for publication in Phys. Rev. D. Abstract abridged for arXiv submission",
+            []
+          ]
+        ],
+        "doi": [],
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.41266v1",
+        "first_announcement_utc_date": "2026-12-25",
+        "listing": "https://arxiv.org/catchup/astro-ph.CO/2026-12-25?abs=True&",
+        "listing_section": "New submissions",
+        "full_text": [
+          "https://arxiv.org/html/2612.41266v1",
+          "https://arxiv.org/pdf/2612.41266v1"
+        ],
+        "full_text_status": "Full version reviewed, including methods, figures, results, limitations and supplementary material in the manuscript.",
+        "pdf_sha256": "d7462e781fc170f2b11a1f260bff5a6a05bb3e1026752a040767a232b03e0895",
+        "publication_status": "Accepted for publication in Physical Review D.",
+        "author_byline": [
+          "Ramananda Santra",
+          "Samik Mitra"
+        ],
+        "history_sources": [
+          "https://arxiv.org/abs/2103.12354",
+          "https://arxiv.org/abs/2009.11837",
+          "https://arxiv.org/abs/2406.11949",
+          "https://doi.org/10.1103/msry-jczm"
+        ],
+        "editorial_review_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "arxiv-2612-40369",
+      "arxiv": "2612.40369",
+      "title": "First observation of an H-dibaryon state between the ΛΛ and Ξ⁻p thresholds",
+      "authors": "Woo Seung Jung et al. (J-PARC E42 Collaboration)",
+      "primary_category": "nucl-ex",
+      "label": "Double-strangeness spectroscopy",
+      "teaser": "A carbon-target experiment resolves a near-threshold peak in the two-lambda invariant mass and tests how much the data reveal about the coupled channels.",
+      "tags": [
+        "hadronic interactions",
+        "nuclear physics",
+        "strangeness"
+      ],
+      "source_audit": {
+        "version_history": "https://arxiv.org/abs/2612.40369",
+        "checked_at": "2026-12-25T08:09:29+01:00",
+        "versions": [
+          {
+            "version": "v1",
+            "submitted_at": "2026-12-24T05:42:58+00:00"
+          }
+        ],
+        "arxiv_journal_metadata": [
+          [
+            "J-PARC E42 Collaboration",
+            []
+          ]
+        ],
+        "doi": [],
+        "version": "v1",
+        "version_record": "https://arxiv.org/abs/2612.40369v1",
+        "first_announcement_utc_date": "2026-12-25",
+        "listing": "https://arxiv.org/catchup/nucl-ex/2026-12-25?abs=True&",
+        "listing_section": "New submissions",
+        "full_text": [
+          "https://arxiv.org/html/2612.40369v1",
+          "https://arxiv.org/pdf/2612.40369v1"
+        ],
+        "full_text_status": "Full version reviewed, including methods, figures, results, limitations and supplementary material in the manuscript.",
+        "pdf_sha256": "8cd01f1c99f9f3086a6fd25604bddeb3e534b21f6a7a3237a7924a5f1df6c217",
+        "publication_status": "Preprint. The v1 record gives no journal reference.",
+        "author_byline": [
+          "Woo Seung Jung",
+          "Byung Min Kang",
+          "Yudai Ichikawa",
+          "Jung Keun Ahn",
+          "Bernd Bassalleck",
+          "Sung Wook Choi",
+          "Manami Fujita",
+          "Takeshi Harada",
+          "Shoichi Hasegawa",
+          "Shuhei Hayakawa",
+          "Sang Hoon Hwang",
+          "Kenneth Hicks",
+          "Ken’ichi Imai",
+          "Yuji Ishikawa",
+          "Shunsuke Kajikawa",
+          "Kento Kamada",
+          "Shin Hyung Kim",
+          "Tomomasa Kitaoka",
+          "Jaeyong Lee",
+          "Jong Won Lee",
+          "Koji Miwa",
+          "Taito Morino",
+          "Fumiya Oura",
+          "Tamao Sakao",
+          "Hiroyuki Sako",
+          "Masayoshi Saito",
+          "Susumu Sato",
+          "Toshiyuki Takahashi",
+          "Hirokazu Tamura",
+          "Kiyoshi Tanida",
+          "Mifuyu Ukai",
+          "Shunsuke Wada",
+          "Takeshi O. Yamamoto",
+          "Seongbae Yang"
+        ],
+        "history_sources": [
+          "https://doi.org/10.1103/PhysRevLett.38.195",
+          "https://doi.org/10.1103/PhysRevC.75.022201",
+          "https://arxiv.org/abs/1302.4028",
+          "https://arxiv.org/abs/1607.04053"
+        ],
+        "editorial_review_date": "2026-12-25"
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-25",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 53,
+      "hep-ph": 27,
+      "hep-ex": 0,
+      "hep-th": 49,
+      "gr-qc": 26,
+      "nucl-ex": 2,
+      "nucl-th": 3
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 7,
+      "astro-ph.CO": 9,
+      "astro-ph.EP": 6,
+      "astro-ph.GA": 15,
+      "astro-ph.IM": 4,
+      "astro-ph.SR": 12
+    },
+    "verified_at": "2026-12-25T08:05:18+01:00",
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/hep-th/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-25?abs=True&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-25?abs=True&"
+    ],
+    "source_audit": {
+      "cutoff": "2026-12-25T08:13:38+01:00",
+      "edition_timezone": "Europe/Berlin",
+      "listing_date_utc": "2026-12-25",
+      "screening": {
+        "inventory_unique_ids": 298,
+        "title_abstract_screened": 192,
+        "second_topic_pass": 192,
+        "eligible_unique_candidates": 180,
+        "replacement_only": 106,
+        "older_crosslists": 12,
+        "selected": 4,
+        "full_text_read": 4,
+        "unresolved_high_priority": 0,
+        "unresolved_eligibility": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 2,
+          "astro-ph.CO": 1,
+          "nucl-ex": 1
+        },
+        "independent_result_groups": 4
+      },
+      "coverage": "Checked the complete 2026-12-25 UTC catchup listings for astro-ph, its six subcategories, hep-ph, hep-ex, hep-th, gr-qc, nucl-ex and nucl-th. All dated section totals reconciled to article rows. Screened 192 unique new/cross-listed titles and abstracts, with a second pass for scientific topics and cross-list checks against the dated primary listings. Selected and read 4 full manuscripts. No unresolved high-priority candidates or listing gaps.",
+      "access_gaps": [],
+      "screening_audit": "content-parts/2026-12-25/arxiv-screening.json",
+      "revision_provenance": {
+        "kind": "initial dated selection",
+        "retrospective": false,
+        "previous_dated_report": "2026-12-24",
+        "base_commit": "6966b5881abb4748d0285ceb49246dda9c20b292"
+      },
+      "batch_evidence": {
+        "holiday_schedule": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+        "regular_schedule": "https://info.arxiv.org/help/availability.html",
+        "meaning": "The normal Thursday 20:00 EST release is Friday 01:00 UTC. The holiday notice defers submissions received and accepted from Thursday 14:00 EST onward to Monday evening. The 25 December UTC batch is independently present in the dated listings."
+      },
+      "result_relationships": [
+        "Each highlighted arXiv ID represents one distinct study.",
+        "The two DAMPE search pipelines share photons. IceCube event selections overlap earlier publications. The Breit–Wigner and Flatté fits describe one E42 spectrum."
+      ]
+    }
+  },
+  "source_audit": {
+    "cutoff": "2026-12-25T08:13:38+01:00",
+    "edition_timezone": "Europe/Berlin",
+    "listing_date_utc": "2026-12-25",
+    "screening": {
+      "inventory_unique_ids": 298,
+      "title_abstract_screened": 192,
+      "second_topic_pass": 192,
+      "eligible_unique_candidates": 180,
+      "replacement_only": 106,
+      "older_crosslists": 12,
+      "selected": 4,
+      "full_text_read": 4,
+      "unresolved_high_priority": 0,
+      "unresolved_eligibility": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 2,
+        "astro-ph.CO": 1,
+        "nucl-ex": 1
+      },
+      "independent_result_groups": 4
+    },
+    "coverage": "Checked the complete 2026-12-25 UTC catchup listings for astro-ph, its six subcategories, hep-ph, hep-ex, hep-th, gr-qc, nucl-ex and nucl-th. All dated section totals reconciled to article rows. Screened 192 unique new/cross-listed titles and abstracts, with a second pass for scientific topics and cross-list checks against the dated primary listings. Selected and read 4 full manuscripts. No unresolved high-priority candidates or listing gaps.",
+    "access_gaps": [],
+    "screening_audit": "content-parts/2026-12-25/arxiv-screening.json",
+    "revision_provenance": {
+      "kind": "initial dated selection",
+      "retrospective": false,
+      "previous_dated_report": "2026-12-24",
+      "base_commit": "6966b5881abb4748d0285ceb49246dda9c20b292"
+    },
+    "batch_evidence": {
+      "holiday_schedule": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+      "regular_schedule": "https://info.arxiv.org/help/availability.html",
+      "meaning": "The normal Thursday 20:00 EST release is Friday 01:00 UTC. The holiday notice defers submissions received and accepted from Thursday 14:00 EST onward to Monday evening. The 25 December UTC batch is independently present in the dated listings."
+    },
+    "result_relationships": [
+      "Each highlighted arXiv ID represents one distinct study.",
+      "The two DAMPE search pipelines share photons. IceCube event selections overlap earlier publications. The Breit–Wigner and Flatté fits describe one E42 spectrum."
+    ]
+  },
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-41336 -->\n#### Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data\n\n**Zheyang Chen, Zelong Zhang and Joanna Kiryluk, for the IceCube Collaboration.** Conference contribution reporting preliminary results presented at ISVHECRI, 5–10 July 2026. Submitted to arXiv on 24 December 2026 and first announced on 25 December 2026 UTC in astro-ph.HE. [arXiv:2612.41336v1](https://arxiv.org/abs/2612.41336v1) · [Full text](https://arxiv.org/pdf/2612.41336v1)\n\nA tau neutrino can leave two showers in the ice, one where it creates a tau lepton and another where the tau decays. Resolving both showers helps separate tau neutrinos from electron neutrinos, which commonly produce just one. In the 2010–2023 cascade data, IceCube fitted the two vertices to their Cherenkov light and used two boosted decision trees to reject single showers and starting muon tracks. The selection required contained vertices, a reconstructed separation of 10–400 m and a single-shower energy estimate above 31.6 TeV. Simulations give about 90% tau purity and a central 68% separation resolution of about 2 m for the selected signal.\n\n**Six events passed the cuts.** Their reconstructed separations span 13–41 m and their summed shower energies span 35.6–789.2 TeV. Single- and broken-power-law flux models predict 7.5 and 5.5 total events, respectively. In the highest-energy event, a 31.0 TeV first shower precedes a 758.2 TeV second shower by 41 m. Two of the six events had appeared as tau candidates in earlier searches. A one-sided counting test gives about 3.9σ against zero astrophysical tau flux with the background parameters held fixed.\n\nFor the flavor measurement, the team removed overlapping events and fitted the six double cascades jointly with 13,702 single cascades and 542,084 tracks from 10.5 and 8.2 years, respectively. With a common single-power-law spectrum and energy-independent flavor fractions, the preliminary best fit at Earth is **electron : muon : tau = 0.23 : 0.35 : 0.41** (rounded). Figure 5 gives nominal 68% and 95% two-parameter profile-likelihood contours. The fit profiles flux, atmospheric, hadronic and detector uncertainties. The 3.9σ counting result has a different statistical meaning. The broken-power-law flavor fit was still in progress at v1.\n\n##### History\n\nIceCube's 7.5-year starting-event analysis resolved two double cascades among 60 events. A separate 9.7-year analysis using images of the light patterns found seven candidates over an expected background of about 0.5 and reported 5σ evidence against zero astrophysical tau flux. The newer total of six comes from a different event selection with overlapping exposure. Adding the counts or comparing their significances as an exposure trend would double-count information. [Starting-event analysis](https://arxiv.org/abs/2011.03561) · [Image-based analysis](https://arxiv.org/abs/2403.02516)\n\nThe authors' 2025 cascade analysis presented the two-classifier selection and its expected flavor sensitivity. The present report gives the unblinded events and the joint fit. Its central fractions agree with IceCube's 11.4-year contained-event measurement, which found 0.30 : 0.37 : 0.33 using a broken power law over 5 TeV–10 PeV. The comparison matters for source physics. If muons lose energy before they decay, the flavor composition produced in a pion source can change with energy even after averaging oscillations on the way to Earth. A constant-fraction fit can test a diffuse average but cannot locate that transition or identify an individual accelerator. [2025 selection](https://arxiv.org/abs/2507.08421) · [Contained-event measurement](https://arxiv.org/abs/2510.24957) · [Kashti & Waxman on energy-dependent flavor](https://arxiv.org/abs/astro-ph/0507599)\n\n<!-- paper:arxiv-2612-40576 -->\n#### The gamma-ray source catalog from ten years of DAMPE observations\n\n**Francesca Alemanno et al. (DAMPE Collaboration).** Submitted to The Astrophysical Journal Supplement Series. Submitted to arXiv on 24 December 2026 and first announced on 25 December 2026 UTC in astro-ph.HE. [arXiv:2612.40576v1](https://arxiv.org/abs/2612.40576v1) · [Full text](https://arxiv.org/pdf/2612.40576v1)\n\nHow much of the GeV gamma-ray sky does a second spaceborne detector recover with its own photons? DAMPE recorded 2–814 GeV photons between January 2016 and January 2026, with 2,803 days of effective exposure. One search began with 2,881 peaks above the local diffuse background. A second started from Fermi-LAT 4FGL-DR4 positions. Both fitted neighboring sources, the Galactic diffuse template and an isotropic component. At a detection threshold of TS > 25 they recovered 369 and 413 sources, with 361 in common. Their union has **421 distinct sources**. The two searches use the same photons.\n\nDAMPE matches 417 catalog positions to 4FGL-DR4. Table 2 assigns 312 sources to active galactic nuclei, 70 to pulsars and 16 to supernova remnants or pulsar wind nebulae. Of 14 unassociated sources, only three lack a counterpart within 0.2° in both the 14- and 16-year LAT catalogs. These three lie close to the DAMPE threshold (TS 26.0–29.1). Folding photons with published ephemerides confirms pulsations at 17 positions, with Vela reaching a peak weighted H-test significance of 50σ. Twelve of 366 candidates with curved LAT spectra prefer curvature in DAMPE at ΔTS > 9.\n\nSource shape matters for identifying accelerators in crowded fields. Eight of twelve extended LAT templates improve the fit by ΔTS > 9 relative to point emission. Around IC 443, fitting the remnant's extent leaves a nearby apparent source with only 7% of its assigned flux and a removal cost of just 0.07 in twice the log likelihood. Diffuse emission can be comparable to a faint source in the inner Galaxy. The use of LAT positions and spatial templates also makes catalog completeness and counterpart assignment dependent on the LAT analysis. The classes above follow Table 2, which includes the additional AGN associated through the 16-year catalog.\n\n##### History\n\nLiang and colleagues used DAMPE's first 17 months to study 20 bright sources over 2–200 GeV. Their regional fits seeded neighboring sources from Fermi's 3FGL. Those spectra and light curves demonstrated that DAMPE could recover bright pulsars and flaring AGN, but the selected targets supplied no all-sky census. The ten-year work adds a blind search, a uniform threshold and a source-by-source test of which objects a seeded analysis misses. [Liang et al., ICRC 2017](https://doi.org/10.22323/1.301.0603)\n\nFermi's 4FGL-DR4 had already surveyed 14 years of data from 50 MeV to 1 TeV. Its positions and associations enter the new catalog, while the independent DAMPE photon sample tests the fluxes, pulsed phases and spatial extent of bright sources. The blind and seeded counts show where that independence matters most. Of 52 seeded-only detections, 43 had no blind seed within 0.2°. Some faint sources become detectable once their position is supplied, while the blind search can still recover objects absent from the source list. [4FGL-DR4 catalog and methods](https://arxiv.org/abs/2307.12546)\n\n<!-- paper:arxiv-2612-41266 -->\n#### Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes\n\n**Ramananda Santra and Samik Mitra.** Accepted for publication in Physical Review D. Submitted to arXiv on 24 December 2026 and first announced on 25 December 2026 UTC in astro-ph.CO. [arXiv:2612.41266v1](https://arxiv.org/abs/2612.41266v1) · [Full text](https://arxiv.org/pdf/2612.41266v1)\n\nElectrons and positrons from Hawking evaporation can heat a galaxy cluster's central gas through Coulomb collisions. Santra and Mitra ask how much of the observed X-ray cooling this process could offset. They calculate the stable lepton spectra of neutral, nonrotating black holes with BlackHawk and Hazma. Only the kinetic energy deposited by Coulomb losses counts as heat. Bremsstrahlung, synchrotron radiation, inverse Compton scattering and escape compete with deposition. Shell emissivities from Chandra's ACCEPT archive provide the radiative cooling, including metal lines, for 22 cool-core systems.\n\nFor a monochromatic population with **current mass** $M=10^{15}$ g, the most restrictive system, EXO 0422, gives **$f_{\\rm PBH}\\leq 1.16\\times10^{-5}$**, where $f_{\\rm PBH}$ is the dimensionless fraction of the dark-matter mass in black holes. At the lowest calculated current mass, $3.162\\times10^{14}$ g, the envelope reaches $4.50\\times10^{-7}$. It is the smallest of 22 ratios of cooling power to predicted heating for unit abundance. The calculation fixes an NFW dark-matter halo, a 2 kpc aperture and absorbing boundary, energy-independent diffusion at $10^{27}$ cm² s⁻¹, and zero heating from other sources. It assigns no likelihood, prior or confidence level to the limit. Halo, plasma and transport uncertainties are not marginalized.\n\nTwo physically distinct corrections act in opposite directions. With the A262 atmosphere held fixed, the exact primary Hawking spectrum supplies roughly 4–7 times the heating of the analytic approximation across the spectrum test. Metal-line emission raises the inferred 2 kpc cooling luminosities by factors of 1.8–4.7. Neither ratio is an improvement factor for the abundance bound. The model treats escape locally and omits inflow of leptons from adjacent shells. Escape strongly weakens the result for diffusion coefficients around $10^{29}$ cm² s⁻¹ or larger. EXO 0422's innermost spectral shell extends to 3.71 kpc, so its emissivity within 2 kpc also involves extrapolation. Limits on present masses near the evaporation scale require mass evolution before they can be applied to a primordial distribution.\n\n##### History\n\nLee and Chan had already used the balance between lepton heating and free–free cooling in cluster cores to constrain evaporating black holes. The new analysis tests a key assumption in that calculation. The hydrostatic density inferred from isothermal gas includes stars and gas as well as dark matter. In NGC 4636 it falls below the independently modeled stellar density through much of the inner 2 kpc. Using that profile for the black-hole source term would give an unphysical residual after baryon subtraction. Independent work on the much cooler, predominantly neutral gas of Leo T likewise found that assumptions about energy deposition change a calorimetric constraint. [Lee & Chan](https://arxiv.org/abs/2103.12354) · [Leo T gas-heating study](https://arxiv.org/abs/2009.11837)\n\nGalactic data already give tighter limits in this mass range. For example, the **corrected** 511 keV longitude-profile analysis of De la Torre Luque and colleagues gives a fraction of order $10^{-8}$–$10^{-7}$ at $10^{15}$ g (their erratum, Fig. S4). That curve uses a monochromatic Schwarzschild population, a fixed NFW profile and benchmark Galactic propagation, with a nominal 2σ excess-over-data criterion. Their erratum restricts the line calculation to thermalized positrons and revises the XMM-Newton solid angle. The corrected low-mass line bound is weaker than the comparison curve labeled “511 keV (2024)” in the cluster paper's Fig. 3. Cluster calorimetry tests energy deposition in a separate environment and does not improve the leading Galactic exclusion. [Galactic analysis with corrected figures](https://arxiv.org/abs/2406.11949) · [Published erratum](https://doi.org/10.1103/msry-jczm)\n\n<!-- paper:arxiv-2612-40369 -->\n#### First observation of an H-dibaryon state between the ΛΛ and Ξ⁻p thresholds\n\n**Woo Seung Jung et al. (J-PARC E42 Collaboration).** Preprint. The v1 record gives no journal reference. Submitted to arXiv on 24 December 2026 and first announced on 25 December 2026 UTC in nucl-ex. [arXiv:2612.40369v1](https://arxiv.org/abs/2612.40369v1) · [Full text](https://arxiv.org/pdf/2612.40369v1)\n\nThe J-PARC E42 experiment asks whether two Λ hyperons emerge through a common short-lived state. A 1.82 GeV/$c$ negative-kaon beam hit a carbon target, and the experiment tagged forward positive kaons and reconstructed two displaced Λ → pπ⁻ decays. The four charged daughter tracks can also arise from a Ξ⁻ and a proton. A likelihood using masses, decay times and track-fit quality assigned about 1,244 of 1,718 candidates to the ΛΛ component. The signal fit used the pair mass and opening angle, with a higher-mass sideband constraining production backgrounds.\n\nA Breit–Wigner component gives **103 ± 20 signal events** (statistical), a mass of $2250.6\\pm1.5\\,{}^{+0.2}_{-0.3}$ MeV/$c^2$ and an intrinsic width of $9.4\\pm4.3\\,{}^{+1.6}_{-1.0}$ MeV (statistical and systematic errors). The peak is above ΛΛ breakup and below both ΞN thresholds. The reported angle-averaged production cross section at kaon scattering angles below 14° is $0.67\\pm0.13\\pm0.06$ μb/sr. At fixed fitted mass and width, the local background-only significance is 6.1σ. Scanning 2231.4–2259.9 MeV/$c^2$ in mass and 1–15 MeV in width gives an **estimated global 5.6σ**. This uses a tail extrapolation from one million background-only pseudo-experiments, with detector response and classification calibration fixed.\n\nThe peak supports a resonance interpretation. Its microscopic structure is less certain. A coupled-channel Flatté fit describes a peak of similar width, but its fitted mass and couplings trade off. Including the ΞN coupling improves twice the log likelihood by only 0.53, and the nominal 68% profile interval for the coupling ratio includes zero. A compact six-quark configuration and a resonance generated by interacting baryons cannot be distinguished by this mass spectrum alone.\n\n##### History\n\nThe original H hypothesis allowed a deeply bound configuration of two up, two down and two strange quarks. A state below ΛΛ threshold would have different decay modes from E42's peak. In the same carbon double-charge-exchange reaction, KEK E522 saw a near-threshold enhancement but could also describe contributions from ΛΛ final-state interactions. Belle later found no corresponding peak in inclusive bottomonium decays and constrained the product of production and decay branching fractions. Those limits concern bottomonium decay rates, so they cannot be applied directly to a kaon–carbon production cross section. [Jaffe's prediction](https://doi.org/10.1103/PhysRevLett.38.195) · [KEK E522](https://doi.org/10.1103/PhysRevC.75.022201) · [Belle search](https://arxiv.org/abs/1302.4028)\n\nAn effective-field-theory extrapolation of coupled-channel lattice results had already shown how changing quark masses could produce a weak resonance below the NΞ threshold even when the flavor-symmetric system supported a bound state. E42 now supplies a measured peak position, width and differential yield in that interval. Its ΛΛ data give a much sharper test of the lineshape than of the underlying ΞN coupling, which would benefit from a measurement in another channel. [Coupled-channel study](https://arxiv.org/abs/1607.04053)"
+  }
+}
