@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-26",
+  "part": "news",
+  "status": "partial",
+  "timezone": "Europe/Berlin",
+  "start_exclusive": "2026-12-25T08:08:30+01:00",
+  "cutoff": "2026-12-26T08:09:26+01:00",
+  "previous_part": "content-parts/2026-12-25/news.json",
+  "reviewed_on": "2026-12-26",
+  "reviewed_main": "d4602ae0f64f27de2dfaf299fbdc48b68c3240db",
+  "overlap_check": "Compared the current arxiv part. The alerts part was pending. No individual event coverage included. Compared existing editions and saved parts. No earlier complete trio awaiting assembly. The 11 December set remains incomplete.",
+  "date_control": "Source-check time is the end of the search, not evidence that every source had indexed the whole interval. Checked date-only notices across the 25 December boundary for omissions. Crossref creation timestamps are indexing evidence, not guaranteed times of first public access. Recovery of the twister-sister report is dated 26 December. Retrieval failures and unresolved dating carry forward.",
+  "coverage_by_field": [
+    {
+      "field": "Physics and accelerator laboratories",
+      "sources_searched_or_consulted": [
+        "CERN News",
+        "ATLAS",
+        "Fermilab",
+        "DESY",
+        "Institute of High Energy Physics, CAS",
+        "Institute of Science Tokyo",
+        "ACS Engineering Au"
+      ],
+      "assessment": "Compared laboratory releases with the previous HEPS entry. Retained the Science Tokyo announcement with published power and heat measurements."
+    },
+    {
+      "field": "Astrophysics and observatories",
+      "sources_searched_or_consulted": [
+        "NAOC",
+        "Yunnan Observatories",
+        "ESO",
+        "IceCube",
+        "NAOJ",
+        "KASI",
+        "SETI Institute",
+        "Chinese Academy of Sciences"
+      ],
+      "assessment": "Reviewed facility news. Selected Daozong control software only. Older Hat Creek coverage excluded. The earlier Carina dwarf sulfur study (10.1051/0004-6361/202664385) still lacks verified observing nights after access failures. No new claim about those dates."
+    },
+    {
+      "field": "Missions and spaceflight",
+      "sources_searched_or_consulted": [
+        "ISRO",
+        "NASA",
+        "JPL",
+        "ESA",
+        "JAXA"
+      ],
+      "assessment": "Read both ISRO float reports. JAXA press redirected, limiting verification."
+    },
+    {
+      "field": "Community, awards, deaths and meetings",
+      "sources_searched_or_consulted": [
+        "IAU deceased members",
+        "AAS",
+        "APS",
+        "SolarNews",
+        "CERN",
+        "DESY"
+      ],
+      "assessment": "Searched for newly announced meetings, awards and deaths. AAS press and APS news indexes were inaccessible directly (HTTP 403). Search results cannot cover all notices."
+    },
+    {
+      "field": "Mathematics",
+      "sources_searched_or_consulted": [
+        "IMU",
+        "Quanta mathematics",
+        "Forum of Mathematics, Sigma",
+        "AMS",
+        "Simons Foundation"
+      ],
+      "assessment": "Searched geometry and combinatorics as well as society and journal news. No qualifying dated primary result verified. AMS returned 403 and Simons coverage was incomplete."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources_searched_or_consulted": [
+        "Europe PMC",
+        "PubMed",
+        "JACS",
+        "Crossref",
+        "ACS Figshare"
+      ],
+      "assessment": "Screened work on machine learning, protein models and literature analysis. Fischer–Tropsch article selected. Earlier Boltz work excluded. Extraction validation could not be assessed from the abstract."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources_searched_or_consulted": [
+        "CAS research news",
+        "PubMed",
+        "Europe PMC",
+        "Developmental Cell"
+      ],
+      "assessment": "Separate genetics and genome searches. Compared the KLF17 paper abstract and CAS report. No full article reviewed."
+    },
+    {
+      "field": "Chemistry",
+      "sources_searched_or_consulted": [
+        "JACS",
+        "ACS Engineering Au",
+        "PubMed",
+        "Europe PMC",
+        "Crossref",
+        "ACS Figshare",
+        "Science Tokyo"
+      ],
+      "assessment": "Retrieved journal abstracts and checked publication history. ACS article and PDF requests returned 403. No full-text claim for these three studies."
+    },
+    {
+      "field": "Geology, palaeontology and ocean science",
+      "sources_searched_or_consulted": [
+        "Tohoku University Earth Sciences",
+        "CAS",
+        "Hokkaido University",
+        "JGR Oceans",
+        "Europe PMC"
+      ],
+      "assessment": "Searched fossil, volcanism and palaeoclimate reports separately. Wrangellia volcanism and earlier fossil reports were already covered or predated the window. Checked northwest Pacific study and figures."
+    },
+    {
+      "field": "Neuroscience",
+      "sources_searched_or_consulted": [
+        "CAS",
+        "Europe PMC",
+        "Research Square",
+        "ClinicalTrials.gov"
+      ],
+      "assessment": "Checked brain mapping, memory and clinical neuroscience. Earlier mouse mapping study excluded as a repeat. Checked full LISPHEM preprint against the official outcome record."
+    },
+    {
+      "field": "Medicine",
+      "sources_searched_or_consulted": [
+        "Europe PMC dated trial and journal searches",
+        "PubMed",
+        "Research Square",
+        "ClinicalTrials.gov"
+      ],
+      "assessment": "Searched randomized studies and phase 3 reports. Registry and manuscript distinguish trial dates, first journal submission and v1 posting. Late indexing can omit new papers. No treatment recommendation."
+    }
+  ],
+  "database_queries": {
+    "top": "(FIRST_PDATE:[2026-12-25 TO 2026-12-26]) AND (JOURNAL:\"Nat Commun\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Science\" OR JOURNAL:\"JAMA\" OR JOURNAL:\"Lancet\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Sci Adv\" OR JOURNAL:\"NEJM\" OR JOURNAL:\"Nat Med\" OR JOURNAL:\"Nat Neurosci\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"Nat Genet\")",
+    "trials": "FIRST_PDATE:[2026-12-25 TO 2026-12-26] AND (PUB_TYPE:\"Randomized Controlled Trial\" OR TITLE:\"randomised\" OR TITLE:\"randomized\" OR TITLE:\"phase 3\")",
+    "other": "FIRST_PDATE:[2026-12-25 TO 2026-12-26] AND (TITLE:\"fossil\" OR TITLE:\"genome\" OR TITLE:\"paleoclimate\" OR TITLE:\"memory\" OR TITLE:\"machine learning\" OR TITLE:\"catalysis\" OR TITLE:\"quantum\") AND NOT SRC:PPR"
+  },
+  "additional_records": [
+    "https://clinicaltrials.gov/api/v2/studies/NCT04623398",
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43241609,43241219,43241533,43241536,43241363,43241259,43241543&retmode=xml",
+    "https://api.crossref.org/works/10.21203/rs.3.rs-11969029/v1",
+    "https://api.crossref.org/works/10.1021/acsengineeringau.6c00092",
+    "https://api.crossref.org/works/10.1021/jacs.6c16395",
+    "https://api.crossref.org/works/10.1021/jacs.6c17593",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=DOI%3A10.1016%2Fj.devcel.2026.12.001&resultType=core",
+    "https://api.crossref.org/works/10.1029/2026JC024375"
+  ],
+  "story_evidence": [
+    {
+      "title": "An infrared telescope starts collecting data within 15 seconds of a satellite notice",
+      "evidence": "Full institutional account in Chinese and seminar notice. Installation date unspecified. Timing relates only to the instrument. No individual event analysis or photometry included.",
+      "sources": [
+        "https://nao.cas.cn/news/ky/202612/t20261225_8330235.html",
+        "https://www.ynao.cas.cn/xwzx/xshd/202608/t20260831_8269534.html"
+      ]
+    },
+    {
+      "title": "Gaganyaan’s recovery system passes a primary float test",
+      "evidence": "Two official engineering reports read. Secondary test provides context for the new primary test. No integrated qualification or flight outcome inferred.",
+      "sources": [
+        "https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html",
+        "https://www.isro.gov.in/Successful_Development_of_CMUS_Gaganyaan_G1_mission.html"
+      ]
+    },
+    {
+      "title": "A cooling cell removes kilowatts of heat and produces milliwatts of electricity",
+      "evidence": "Journal abstract via Crossref and indexed publisher excerpts, including figure descriptions and article history, plus full Japanese release. Full paper unavailable. Revised and accepted 19 November 2026. Used the published 1–4.5 kW range in place of the rounded release figure. The 13 W figure is an estimate of heat transfer between electrodes.",
+      "sources": [
+        "https://doi.org/10.1021/acsengineeringau.6c00092",
+        "https://www.isct.ac.jp/ja/news/hjl0o13nh9gv"
+      ]
+    },
+    {
+      "title": "A summer typhoon’s warm wake can resurface in winter",
+      "evidence": "Read journal text including methods and results and the five-page university release with figures. Submission date unavailable. Distinguish the regional Argo analysis from the selected 42-storm satellite composite.",
+      "sources": [
+        "https://doi.org/10.1029/2026JC024375",
+        "https://www.hokudai.ac.jp/news/2026/12/content-48.html",
+        "https://www.hokudai.ac.jp/news/pdf/261225_pr3.pdf"
+      ]
+    },
+    {
+      "title": "A century of catalyst studies reveals a trade-off in making olefins",
+      "evidence": "Abstract only via PubMed XML, Europe PMC and Crossref. Crossref record created 25 December 2026 at 18:01:20 UTC. No model accuracy, number of individual experiments or comparative cost inferred.",
+      "sources": [
+        "https://doi.org/10.1021/jacs.6c17593",
+        "https://pubmed.ncbi.nlm.nih.gov/43241609/"
+      ]
+    },
+    {
+      "title": "Two magnesium ions help a self-cutting RNA line up its target bond",
+      "evidence": "Catch-up identified 26 December. Crossref record created 25 December at 03:01:18 UTC, before the previous cutoff. Absent from the previous report. Abstract only via PubMed XML, Europe PMC and Crossref. No inference of direct proton imaging.",
+      "sources": [
+        "https://doi.org/10.1021/jacs.6c16395",
+        "https://pubmed.ncbi.nlm.nih.gov/43241219/"
+      ]
+    },
+    {
+      "title": "KLF17 helps activate genes at the eight-cell stage of human development",
+      "evidence": "Primary abstract and PubMed XML chronology plus full academy report, dated 25 December on the page despite 24 December in its URL. Rescue detail from institutional report. No clinical extrapolation.",
+      "sources": [
+        "https://doi.org/10.1016/j.devcel.2026.12.001",
+        "https://english.cas.cn/newsroom/research-news/202612/t20261224_1252763.shtml",
+        "https://pubmed.ncbi.nlm.nih.gov/43240558/"
+      ]
+    },
+    {
+      "title": "Small SHANK3 trial finds no clear social responsiveness benefit from lithium",
+      "evidence": "Read full preprint, including primary analysis, attrition and exposure, plus registry record via ClinicalTrials.gov API. Registration submitted 5 November 2020 and first publicly posted 10 November 2020. Enrolment February 2022–July 2024. Registry endpoint is the week 12 total score. Manuscript tests the longitudinal interaction. Research Square editorial history gives journal submission 7 December 2026 and posting 25 December at 21:05 UTC. The Crossref posted-content record is not a journal acceptance.",
+      "sources": [
+        "https://www.researchsquare.com/article/rs-11969029/v1",
+        "https://www.researchsquare.com/article/rs-11969029/v1.pdf",
+        "https://clinicaltrials.gov/study/NCT04623398"
+      ]
+    }
+  ]
+}
