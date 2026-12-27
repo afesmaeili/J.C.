@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-27",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-27T08:06:13+01:00",
+  "coverage": "The dated listings for all seven archives and all six astro-ph subjects explicitly reported no updates for 27 December 2026 UTC. No primary submissions, cross-lists or replacements appeared.",
+  "topics": [],
+  "papers": [],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "listing_statistics": {
+    "date": "2026-12-27",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 0,
+      "hep-ph": 0,
+      "hep-ex": 0,
+      "hep-th": 0,
+      "gr-qc": 0,
+      "nucl-ex": 0,
+      "nucl-th": 0
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 0,
+      "astro-ph.CO": 0,
+      "astro-ph.EP": 0,
+      "astro-ph.GA": 0,
+      "astro-ph.IM": 0,
+      "astro-ph.SR": 0
+    },
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/hep-th/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-27?abs=True&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-27?abs=True&"
+    ],
+    "verified_at": "2026-12-27T08:06:01+01:00",
+    "screening_audit": "content-parts/2026-12-27/arxiv-screening.json",
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "second_topic_pass_records": 0,
+      "eligible_unique_candidates": 0,
+      "replacements": 0,
+      "older_cross_lists": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "unresolved_eligibility": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "source_audit": {
+      "cutoff": "2026-12-27T08:06:13+01:00",
+      "time_zone": "Europe/Berlin",
+      "listing_date_utc": "2026-12-27",
+      "coverage": "The dated listings for all seven archives and all six astro-ph subjects explicitly reported no updates for 27 December 2026 UTC. No primary submissions, cross-lists or replacements appeared.",
+      "access_gaps": [],
+      "screening_counts": {
+        "unique_listing_ids": 0,
+        "screened_unique_title_abstract_records": 0,
+        "second_topic_pass_records": 0,
+        "eligible_unique_candidates": 0,
+        "replacements": 0,
+        "older_cross_lists": 0,
+        "selected_unique": 0,
+        "full_text_read": 0,
+        "unresolved_high_priority": 0,
+        "unresolved_eligibility": 0,
+        "independent_featured_results": 0,
+        "selected_by_primary_category": {}
+      },
+      "screening_audit": "content-parts/2026-12-27/arxiv-screening.json",
+      "version_evidence": "There were no identifiers in the dated listings for which first-announcement dates or versions needed verification.",
+      "batch_evidence": {
+        "announcement_batch": false,
+        "regular_schedule": "https://info.arxiv.org/help/availability.html",
+        "holiday_schedule": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+        "schedule_checks": {
+          "holiday": {
+            "url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+            "verified_at": "2026-12-27T08:04:43+01:00",
+            "sha256": "21f17843868e48cca0afbfce1195b851e240e893480e0db05e08fb2881c693fc"
+          },
+          "regular": {
+            "url": "https://info.arxiv.org/help/availability.html",
+            "verified_at": "2026-12-27T08:04:47+01:00",
+            "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990"
+          }
+        },
+        "next_scheduled_announcement_et": "2026-12-28T20:00:00-05:00",
+        "next_scheduled_announcement_utc": "2026-12-29T01:00:00+00:00",
+        "next_scheduled_announcement_berlin": "2026-12-29T02:00:00+01:00",
+        "basis": "The Sunday UTC listing corresponds to Saturday evening in New York, outside the regular announcement schedule. The Christmas schedule gives Monday evening in New York as the next announcement. Each dated listing independently reported zero entries."
+      },
+      "revision_provenance": {
+        "edition": "2026-12-27",
+        "revision": "Initial edition",
+        "retrospective_batches": []
+      }
+    }
+  },
+  "source_audit": {
+    "cutoff": "2026-12-27T08:06:13+01:00",
+    "time_zone": "Europe/Berlin",
+    "listing_date_utc": "2026-12-27",
+    "coverage": "The dated listings for all seven archives and all six astro-ph subjects explicitly reported no updates for 27 December 2026 UTC. No primary submissions, cross-lists or replacements appeared.",
+    "access_gaps": [],
+    "screening_counts": {
+      "unique_listing_ids": 0,
+      "screened_unique_title_abstract_records": 0,
+      "second_topic_pass_records": 0,
+      "eligible_unique_candidates": 0,
+      "replacements": 0,
+      "older_cross_lists": 0,
+      "selected_unique": 0,
+      "full_text_read": 0,
+      "unresolved_high_priority": 0,
+      "unresolved_eligibility": 0,
+      "independent_featured_results": 0,
+      "selected_by_primary_category": {}
+    },
+    "screening_audit": "content-parts/2026-12-27/arxiv-screening.json",
+    "version_evidence": "There were no identifiers in the dated listings for which first-announcement dates or versions needed verification.",
+    "batch_evidence": {
+      "announcement_batch": false,
+      "regular_schedule": "https://info.arxiv.org/help/availability.html",
+      "holiday_schedule": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+      "schedule_checks": {
+        "holiday": {
+          "url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+          "verified_at": "2026-12-27T08:04:43+01:00",
+          "sha256": "21f17843868e48cca0afbfce1195b851e240e893480e0db05e08fb2881c693fc"
+        },
+        "regular": {
+          "url": "https://info.arxiv.org/help/availability.html",
+          "verified_at": "2026-12-27T08:04:47+01:00",
+          "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990"
+        }
+      },
+      "next_scheduled_announcement_et": "2026-12-28T20:00:00-05:00",
+      "next_scheduled_announcement_utc": "2026-12-29T01:00:00+00:00",
+      "next_scheduled_announcement_berlin": "2026-12-29T02:00:00+01:00",
+      "basis": "The Sunday UTC listing corresponds to Saturday evening in New York, outside the regular announcement schedule. The Christmas schedule gives Monday evening in New York as the next announcement. Each dated listing independently reported zero entries."
+    },
+    "revision_provenance": {
+      "edition": "2026-12-27",
+      "revision": "Initial edition",
+      "retrospective_batches": []
+    }
+  },
+  "sections": {
+    "ArXiv Highlights": "arXiv issued no announcement batch for 27 December 2026 UTC. The [holiday schedule](https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/) gives 29 December at 01:00 UTC (02:00 in Berlin) as the next announcement."
+  }
+}
