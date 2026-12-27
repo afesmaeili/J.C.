@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-27",
+  "part": "news",
+  "status": "partial",
+  "timezone": "Europe/Berlin",
+  "start_exclusive": "2026-12-26T08:09:26+01:00",
+  "cutoff": "2026-12-27T08:11:41+01:00",
+  "review_date": "2026-12-27",
+  "previous_part": "content-parts/2026-12-26/news.json",
+  "reviewed_main": "8f87d4a545455526ee8799fd6b7042e7ca163c95",
+  "recovery": "26 December assembled and live. No earlier complete unassembled trio located. Only the alerts part was present for 11 December. No substitution made. The earlier unresolved observing dates for the Carina sulfur paper 10.1051/0004-6361/202664385 remain open after retries.",
+  "overlap": "Compared 27 December arxiv and alerts parts, prior saved news and report text. No selected subject overlap.",
+  "date_control": "Selected newly published results with 26 December publisher dates. When a publication hour is missing, the date overlaps the prior cutoff. Checked earlier coverage to avoid repeats. Crossref creation and preprint postings are distinct from journal publication. No prior article was silently revised.",
+  "coverage_by_field": [
+    {
+      "field": "Laboratory and particle physics",
+      "sources": "CERN News, ATLAS Updates, Fermilab, IceCube, DESY, KEK, IHEP, Berkeley Lab, Institute of Physics CAS and APS journal deposits",
+      "assessment": "Checked substantive results and experiment dates. The SBND story was older. Physical Review Research acceptance records appeared but the corresponding APS article pages and full texts did not resolve. No fresh instrument claim inferred."
+    },
+    {
+      "field": "Astrophysics and space missions",
+      "sources": "ESA Science, ESA Webb TAP, STScI, NASA/JPL, NAOJ, NAOC, ESO, ISRO, JAXA annual release archive, CAS, MNRAS, JGR Planets",
+      "assessment": "Cross-checked the GATOS spectroscopy against ESA and the programme. Recovered JAXA via the annual archive. Excluded recirculation of J1504+6252 from 25 November and previously reported Roman observations. CNSA returned HTTP 503. NGC 3227 observation dates are archive dates, not the dates of analysis."
+    },
+    {
+      "field": "Community, awards, deaths, meetings",
+      "sources": "IAU deceased members, AAS calendars and awards, APS, CERN, Clay Mathematics Institute, society searches",
+      "assessment": "AAS press and APS news returned HTTP 403. The IAU list may lag. Dated meeting searches did not verify an in-window substantive announcement. CMI statement dated 23 December predates the window."
+    },
+    {
+      "field": "Mathematics",
+      "sources": "Clay, Quanta, AMS, Simons, Cambridge, PNAS Nexus, author bibliography, Hexagon and MathPreprints",
+      "assessment": "Searched geometry, combinatorics, proof claims and statistical theory. The partial-sum claim on Pólya’s conjecture had versions at 11:55 UTC on 25 December and 01:20 UTC on 26 December, before the window, and no independent scrutiny located. AMS returned 403 and a Simons category URL 404. The PNAS Nexus study is newly published. Only a specific earlier methods manuscript was consulted via its author."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": "Europe PMC, PubMed XML, ACS journal deposits, RCSB PDB, OUP",
+      "assessment": "Checked learning methods in spectroscopy and structural predictions. The YdcD structure 8WJ5 was released in 2024. The new comparison and DynaAllo abstracts were considered alongside the selected metabolic study."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": "Genetics, G3, CAS, PubMed, Europe PMC, Crossref",
+      "assessment": "Examined genome, heredity and embryo searches and journal titles including the lizard reference genome. No assumption of comprehensive coverage of unindexed releases."
+    },
+    {
+      "field": "Chemistry",
+      "sources": "Analytical Chemistry, Angewandte Chemie International Edition, ChemRxiv, Crossref, PubMed",
+      "assessment": "Separately examined polystyrene hydrogenation and zinc-mediated polyester depolymerisation. Checked preprint and article dates. Primary abstracts used where Wiley or ACS returned 403."
+    },
+    {
+      "field": "Geology and palaeontology",
+      "sources": "AGU, USGS Bulletin 1171, Okubo and Martel, Texas Data Repository, US Antarctic Program Data Center, Quaternary International",
+      "assessment": "Compared full articles and source records. A 26 December story on Spirocerus was linked to an earlier DOI record and a 2027 issue. First online date not established, so excluded."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": "Brain, Epilepsia, Human Brain Mapping, PubMed, Europe PMC",
+      "assessment": "Compared MS ageing study with normative intraoperative electrophysiology and other studies. The prediagnostic MS estimate is a group comparison."
+    },
+    {
+      "field": "Medicine",
+      "sources": "Europe PMC trials and selected journals, PubMed, Brain, searches for NEJM, JAMA and The Lancet",
+      "assessment": "Reviewed randomized-trial searches and meta-analysis candidates separately. No independent prospective individual screening performance inferred for MS. Unindexed and paywalled clinical work may be absent."
+    }
+  ],
+  "institutional_checks": {
+    "prev": "https://afesmaeili.github.io/J.C./2026/12/26/",
+    "cern": "https://home.cern/news",
+    "atlas": "https://atlas.cern/Updates",
+    "fermi": "https://news.fnal.gov/",
+    "ice": "https://icecube.wisc.edu/news/",
+    "desy": "https://www.desy.de/news/news_search/index_eng.html",
+    "ihep": "https://english.ihep.cas.cn/nw/han/",
+    "nao": "https://nao.cas.cn/news/ky/",
+    "cas": "https://www.cas.cn/syky/",
+    "casen": "https://english.cas.cn/newsroom/research-news/",
+    "eso": "https://www.eso.org/public/news/",
+    "esa": "https://www.esa.int/Science_Exploration/Space_Science",
+    "nasa": "https://science.nasa.gov/news/",
+    "isro": "https://www.isro.gov.in/Press.html",
+    "naoj": "https://www.nao.ac.jp/en/news/",
+    "aas": "https://aas.org/press",
+    "aps": "https://www.aps.org/about/news",
+    "clay": "https://www.claymath.org/news/",
+    "ams": "https://www.ams.org/news",
+    "simons": "https://www.simonsfoundation.org/category/mathematics-physical-sciences/",
+    "jaxa": "https://global.jaxa.jp/press/",
+    "kek": "https://www.kek.jp/en/press/",
+    "iau": "https://www.iau.org/Iau/Membership/Deceased-Members.aspx",
+    "jpl": "https://www.jpl.nasa.gov/news/",
+    "nasamain": "https://www.nasa.gov/news/all-news/",
+    "isromain": "https://www.isro.gov.in/",
+    "astroch": "https://www.cnsa.gov.cn/",
+    "physcn": "https://www.iop.cas.cn/xwzx/kydt/",
+    "lbnl": "https://newscenter.lbl.gov/",
+    "sciencemath": "https://www.quantamagazine.org/mathematics/",
+    "clayupdate": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+    "jaxa26": "https://global.jaxa.jp/press/2026/"
+  },
+  "databases": {
+    "crossref": "https://api.crossref.org/works?filter=from-online-pub-date:2026-12-26,until-online-pub-date:2026-12-27,type:journal-article&rows=1000&select=DOI,title,container-title,created",
+    "paging": "Five offset pages retrieved for discovery, with overlapping records. Selective title and abstract review only. No completeness or listing count inferred.",
+    "europe_pmc": {
+      "epjournal": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-26%20TO%202026-12-27%5D%20AND%20(JOURNAL%3A%22Nat%20Commun%22%20OR%20JOURNAL%3A%22Nature%22%20OR%20JOURNAL%3A%22Science%22%20OR%20JOURNAL%3A%22JAMA%22%20OR%20JOURNAL%3A%22Lancet%22%20OR%20JOURNAL%3A%22Cell%22%20OR%20JOURNAL%3A%22Sci%20Adv%22%20OR%20JOURNAL%3A%22NEJM%22%20OR%20JOURNAL%3A%22Nat%20Med%22%20OR%20JOURNAL%3A%22Nat%20Neurosci%22%20OR%20JOURNAL%3A%22PNAS%22%20OR%20JOURNAL%3A%22Nat%20Genet%22%20OR%20JOURNAL%3A%22J%20Am%20Chem%20Soc%22)",
+      "eptrials": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-26%20TO%202026-12-27%5D%20AND%20(PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20OR%20TITLE%3A%22randomised%22%20OR%20TITLE%3A%22randomized%22%20OR%20TITLE%3A%22phase%203%22)",
+      "epgeo": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-26%20TO%202026-12-27%5D%20AND%20(TITLE%3A%22fossil%22%20OR%20TITLE%3A%22volcano%22%20OR%20TITLE%3A%22climate%22%20OR%20TITLE%3A%22dinosaur%22%20OR%20TITLE%3A%22ancient%22%20OR%20TITLE%3A%22ocean%22%20OR%20TITLE%3A%22eocene%22%20OR%20TITLE%3A%22seismic%22%20OR%20TITLE%3A%22extinction%22)",
+      "epai": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-26%20TO%202026-12-27%5D%20AND%20(TITLE%3A%22machine%20learning%22%20OR%20TITLE%3A%22deep%20learning%22%20OR%20TITLE%3A%22language%20model%22%20OR%20TITLE%3A%22AI%22%20OR%20TITLE%3A%22generative%22)",
+      "epchem": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-26%20TO%202026-12-27%5D%20AND%20(TITLE%3A%22catalysis%22%20OR%20TITLE%3A%22catalyst%22%20OR%20TITLE%3A%22photocatalytic%22%20OR%20TITLE%3A%22synthesis%22%20OR%20TITLE%3A%22electrochemical%22%20OR%20TITLE%3A%22quantum%22)",
+      "epgen": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-26%20TO%202026-12-27%5D%20AND%20(TITLE%3A%22genomic%22%20OR%20TITLE%3A%22genome%22%20OR%20TITLE%3A%22evolution%22%20OR%20TITLE%3A%22chromosome%22%20OR%20TITLE%3A%22heritable%22%20OR%20TITLE%3A%22epigenetic%22%20OR%20TITLE%3A%22embryo%22%20OR%20TITLE%3A%22DNA%22)",
+      "epbrain": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-26%20TO%202026-12-27%5D%20AND%20(TITLE%3A%22neural%22%20OR%20TITLE%3A%22neuron%22%20OR%20TITLE%3A%22brain%22%20OR%20TITLE%3A%22synaptic%22%20OR%20TITLE%3A%22memory%22%20OR%20TITLE%3A%22cortical%22)"
+    },
+    "pmid_records": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43242101,43242593,43242463,43242285,43242574,43242024,43242234,43242537&retmode=xml",
+    "extra_observation_checks": [
+      "https://jwst.esac.esa.int/server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT%20TOP%202500%20obs_id%2Ctarget_name%2Ct_min%2Ct_max%2Cinstrument_name%2Ctemplate%20FROM%20ivoa.obscore%20WHERE%20target_name%20LIKE%20'%253227%25'",
+      "https://zenodo.org/api/records/22095831",
+      "https://api.datacite.org/dois/10.18738/T8/B1VJGE",
+      "https://api.crossref.org/works/10.22541/essoar.15008756/v1",
+      "https://api.crossref.org/works/10.22541/essoar.15005881/v1"
+    ]
+  },
+  "story_evidence": [
+    {
+      "title": "Webb spectra favour X-ray heating of molecular gas in NGC 3227",
+      "evidence": "Oxford Academic advance article and author abstract, with the STScI programme and ESA JWST archive. In two TAP queries, 03535 observations 006 and 005 are the on-target NIRSpec and MIRI IFU observations. Converted start and stop MJD to UTC. The MIRI sequence crosses midnight. Excluded imaging, acquisition and backgrounds. The article PDF was unavailable, so no assertion about individual exposures selected by the authors. Publisher publication date takes precedence over Crossref creation on 25 December.",
+      "sources": [
+        "https://doi.org/10.1093/mnras/stag2496",
+        "https://jwst.esac.esa.int/server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT%20TOP%202500%20obs_id%2Ctarget_name%2Ct_min%2Ct_max%2Cinstrument_name%2Ctemplate%20FROM%20ivoa.obscore%20WHERE%20s_ra%20BETWEEN%20155.8700%20AND%20155.885%20AND%20s_dec%20BETWEEN%2019.859%20AND%2019.870",
+        "https://www.stsci.edu/jwst/phase2-public/3535.pdf"
+      ]
+    },
+    {
+      "title": "Cloud ripples constrain winds ten kilometres above Mars",
+      "evidence": "Peer-reviewed online publication. Mars years and solar longitudes are the original time coordinates. The calendar brackets late northern winter in MY29 and MY36. The paper’s Crossref record links ESS Open Archive postings dated 9 July and 14 September 2026. Version 2 of the Zenodo data is distinct from manuscript versions. Checked archive description, not the underlying dataset. Index record created 27 December at 01:24:01 UTC.",
+      "sources": [
+        "https://doi.org/10.1029/2026JE010145",
+        "https://doi.org/10.5281/zenodo.22095831",
+        "https://www.planetary.org/articles/mars-calendar"
+      ]
+    },
+    {
+      "title": "How to distinguish a sudden jump in event counts from a changing background",
+      "evidence": "Journal advance page confirmed publication and chronology. Read the specific earlier manuscript linked by Brandenberger to the PNAS Nexus result for the polynomial construction and the interpretation of the threshold. No new listing review. No quantitative transfer of an epidemic threshold to other applications.",
+      "sources": [
+        "https://doi.org/10.1093/pnasnexus/pgag451",
+        "https://arxiv.org/abs/2501.08392",
+        "https://abrandenberger.github.io/"
+      ]
+    },
+    {
+      "title": "Radar echoes reveal a wider zone of refreezing beneath Lake Vostok’s ice cover",
+      "evidence": "Full journal text, especially sections on radar statistics, interpretation and limitations. The data repository records submission on 27 July, availability on 15 September and update on 2 October 2026. Acquisition is dated to the SOAR field season, not to the data or article release. The eastern ridge had prior evidence and is not described as newly discovered.",
+      "sources": [
+        "https://doi.org/10.1029/2026GL126516",
+        "https://doi.org/10.18738/T8/B1VJGE"
+      ]
+    },
+    {
+      "title": "How a gas pocket beneath Kīlauea could open a pit crater",
+      "evidence": "Full paper, historical account and earlier fracture interpretation checked. The USGS report gives a 20-foot opening on 21 March and 25 feet on 22 March, consistent with the metric figures. Original observations distinguish roof failure from the smaller explosive component. No direct subsurface observation of the proposed bubble-rich zone.",
+      "sources": [
+        "https://doi.org/10.1029/2025GL118652",
+        "https://pubs.usgs.gov/bul/1171/report.pdf#page=104",
+        "https://doi.org/10.1016/S0377-0273(98)00070-5"
+      ]
+    },
+    {
+      "title": "A neural network helps NMR follow cell metabolism minute by minute",
+      "evidence": "Primary abstract checked through the ACS Crossref deposit and PubMed XML. The 900-minute application was in HepG2 cells exposed to palmitic acid. Reported correlation range applies only to well-resolved signals. No direct inference of intracellular flux or clinical performance.",
+      "sources": [
+        "https://doi.org/10.1021/acs.analchem.6c06763",
+        "https://pubmed.ncbi.nlm.nih.gov/43242593/"
+      ]
+    },
+    {
+      "title": "A zinc catalyst separates polyester building blocks from mixed waste",
+      "evidence": "Crossref publisher abstracts and publication history checked for the preprint and journal article. Journal metadata created 27 December at 04:40 UTC. No industrial operation claimed. No yields or exact experimental dates inferred.",
+      "sources": [
+        "https://doi.org/10.1002/anie.2703683",
+        "https://doi.org/10.26434/chemrxiv.15007884/v1"
+      ]
+    },
+    {
+      "title": "A blood protein pattern diverges years before multiple sclerosis diagnosis",
+      "evidence": "Journal page, abstract and PubMed record reviewed. Independent serum series comprised 314 samples from 213 participants. The earlier separation was modelled with restricted cubic splines. No exact blood collection dates or journal acceptance date verified. No claim that the replication independently reproduced the eleven-year estimate.",
+      "sources": [
+        "https://doi.org/10.1093/brain/awag462",
+        "https://pubmed.ncbi.nlm.nih.gov/43242285/"
+      ]
+    }
+  ]
+}
