@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-28",
+  "part": "news",
+  "status": "partial",
+  "timezone": "Europe/Berlin",
+  "start_exclusive": "2026-12-27T08:11:41+01:00",
+  "cutoff": "2026-12-28T08:10:58+01:00",
+  "previous_part": "content-parts/2026-12-27/news.json",
+  "review_date": "2026-12-28",
+  "comparison_head": "94f6a8679ae229c5306aeea63c3addfe9044f04c",
+  "comparison": "The saved arXiv part was checked. The Alerts part was pending at the last comparison. No overlap identified among the available entries. Checked previous stories by topic, mission, title, source and DOI. No prior set of three finished parts awaiting assembly. Only alerts.json was present for 11 December. That date is unresolved and remains separate.",
+  "date_control": "Use first publication online or a dated new institutional announcement. Crossref creation, PubMed indexing, DOI path components and issue dates do not substitute for first publication. Sunday items dated 27 December without a time were checked against Sunday’s edition and Crossref deposit records. The hour of first availability cannot be proved for every item. The 28 December journal articles and announcement were accessible before cutoff. No previously published story repeated.",
+  "coverage_by_field": [
+    {
+      "field": "Accelerators, particles and astroparticle physics",
+      "sources": [
+        "https://home.cern/news",
+        "https://home.cern/",
+        "https://atlas.cern/Updates",
+        "https://cms.cern/news",
+        "https://lhcb-outreach.web.cern.ch/",
+        "https://news.fnal.gov/",
+        "https://icecube.wisc.edu/news/",
+        "https://www.desy.de/",
+        "https://english.ihep.cas.cn/nw/han/",
+        "https://www.ihep.cas.cn/",
+        "https://www.kek.jp/en/press/",
+        "https://www.ligo.caltech.edu/news",
+        "https://www.auger.org/"
+      ],
+      "assessment": "Checked laboratory and collaboration news and dated discovery queries. CERN’s filtered news view returned no usable list and the alternate feed failed. Used home, experiment pages and other laboratories. No transient notices screened."
+    },
+    {
+      "field": "Space science and observatories",
+      "sources": [
+        "https://www.nasa.gov/news/all-news/",
+        "https://www.jpl.nasa.gov/news/",
+        "https://science.nasa.gov/mission/webb/latestnews/",
+        "https://www.esa.int/Science_Exploration/Space_Science",
+        "https://www.eso.org/public/news/",
+        "https://www.nao.ac.jp/en/news/",
+        "https://nao.cas.cn/news/ky/",
+        "https://global.jaxa.jp/press/2026/",
+        "https://www.isro.gov.in/",
+        "https://www.cnsa.gov.cn/",
+        "https://www.cas.cn/syky/",
+        "https://english.cas.cn/newsroom/research-news/",
+        "https://www.almaobservatory.org/en/",
+        "https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/",
+        "https://agupubs.onlinelibrary.wiley.com/journal/19448007/",
+        "https://iopscience.iop.org/issue/0004-637X/1014/1",
+        "https://agupubs.onlinelibrary.wiley.com/journal/19448007"
+      ],
+      "assessment": "NASA and JPL, ESA, ESO, NAOJ, Chinese observatories and agencies, ISRO, JAXA, ALMA, Simons, ApJ and GRL. The CNSA homepage was reachable on this check. AGU journal index and papers retrieved through the journal’s article links after direct failures. The 28 December CAS asteroid modelling release was checked against DOI metadata 10.1016/j.asr.2026.12.015. Unable to verify the exact original publication day or access the full model, so the quantitative claim was omitted."
+    },
+    {
+      "field": "Scientific community, awards, meetings and deaths",
+      "sources": [
+        "https://www.iau.org/Iau/Membership/Deceased-Members.aspx",
+        "https://ras.ac.uk/",
+        "https://aas.org/press",
+        "https://www.aps.org/about/news",
+        "https://www.iop.org/about/news",
+        "https://physicsworld.com/",
+        "https://www.aip.org/fyi",
+        "https://www.mpg.de/research-news",
+        "https://aasnova.org/",
+        "https://www.ias.edu/news",
+        "https://ras.ac.uk/news-and-press",
+        "https://aas.org/news/announcements?page=0"
+      ],
+      "assessment": "IAU memorial list, RAS meetings and news, AIP FYI, Physics World and Max Planck. Also checked AAS Nova, IAS news, RAS news and indexed AAS announcements. Some indexes predate the window. AAS press, APS news and IOP direct pages denied access. Searches for prizes, obituaries, meetings and field developments are incomplete."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://www.claymath.org/news/",
+        "https://www.lms.ac.uk/",
+        "https://www.mathunion.org/",
+        "https://www.maths.ox.ac.uk/news",
+        "https://www.mpim-bonn.mpg.de/",
+        "https://annals.math.princeton.edu/",
+        "https://www.quantamagazine.org/mathematics/",
+        "https://www.ams.org/news"
+      ],
+      "assessment": "Clay Mathematics Institute, London Mathematical Society, IMU, Oxford, MPIM Bonn, Annals of Mathematics, IAS, Quanta and dated journal title searches in geometry, combinatorics and number theory. No independently verified new result selected. AMS blocked."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://deepmind.google/blog/",
+        "https://github.com/srezaeeucr/wiser-sr",
+        "https://iopscience.iop.org/issue/0004-637X/1014/1",
+        "https://iopscience.iop.org/article/10.3847/1538-4357/aec6a5/pdf"
+      ],
+      "assessment": "DeepMind news, scientific discovery searches, journal title searches for simulation, image reconstruction and protein design. Checked the full WISE paper and code repository description. No model rerun."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://www.broadinstitute.org/news",
+        "https://www.riken.jp/en/news_pubs/research_news/",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43242326,43243601,43243598,43243614,43243610,43242714&retmode=xml",
+        "https://www.biorxiv.org/content/10.64898/2026.08.06.743053v1.full.pdf",
+        "https://files.rcsb.org/download/36IQ.cif"
+      ],
+      "assessment": "Broad and RIKEN research pages, Europe PMC, PubMed, Crossref and targeted genome, development and protein searches. Considered MED25 in Arabidopsis and checked Ouchida et al. against a full preprint and PDB. No paywalled or unavailable supplement inferred."
+    },
+    {
+      "field": "Chemistry",
+      "sources": [
+        "https://www.cas.cn/syky/",
+        "https://www.cas.cn/syky/202612/t20261216_5126592.shtml",
+        "https://api.crossref.org/works/10.1002/anie.2125984",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1002/anie.2125984&format=json"
+      ],
+      "assessment": "Targeted ACS, Angewandte Chemie, materials and chemical biology checks. The CAS announcement concerns a paper from 7 December. ACS Chemical Biology journal text and the full Angewandte paper unavailable. Both abstract limits disclosed in context."
+    },
+    {
+      "field": "Earth science and palaeontology",
+      "sources": [
+        "https://www.usgs.gov/news",
+        "https://agupubs.onlinelibrary.wiley.com/journal/19448007/",
+        "https://www.palass.org/",
+        "https://www.nhm.ac.uk/discover/news.html",
+        "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2026.2017446/full",
+        "https://api.crossref.org/works/10.1111/joa.70295"
+      ],
+      "assessment": "USGS, AGU, Natural History Museum and Palaeontological Association pages, Quaternary Research titles and searches for fossils, dietary proxies and anatomy. Considered the Middle Awash vervet article and a diceCT validation abstract. Some institutional feeds were stale. Used the full off-Iwate paper."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1991486/full",
+        "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1991486/pdf",
+        "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1934253/full",
+        "https://doi.org/10.1111/ejn.70789",
+        "https://doi.org/10.1111/ejn.70792"
+      ],
+      "assessment": "European Journal of Neuroscience abstracts on fear memory and a secondary pilot trial analysis, Frontiers in Neuroscience and in vitro neural-network studies. Read Mendoza’s report including methods and molecular results."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-27%20TO%202026-12-28%5D%20AND%20(PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20OR%20TITLE%3A%22randomised%22%20OR%20TITLE%3A%22randomized%22%20OR%20TITLE%3A%22phase%203%22)",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43242326,43243601,43243598,43243614,43243610,43242714&retmode=xml",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43242714&format=json&resultType=core",
+        "https://pubmed.ncbi.nlm.nih.gov/32407785/",
+        "https://doi.org/10.1515/jpm-2026-0586"
+      ],
+      "assessment": "Europe PMC date and trial filters, PubMed records, targeted journal searches, Clinical Chemistry and Laboratory Medicine abstracts where available, full Journal of Perinatal Medicine evidence map and SMFM guidance record. Trial indexing is incomplete. Evidence map and mouse study are not clinical recommendations."
+    }
+  ],
+  "discovery": {
+    "crossref": "https://api.crossref.org/works?filter=from-online-pub-date:2026-12-27,until-online-pub-date:2026-12-28,type:journal-article&rows=1000&select=DOI,title,container-title,created&offset=0",
+    "offsets": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000
+    ],
+    "europe_pmc": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE:2026-12-27",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE:2026-12-28",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=500&query=FIRST_PDATE%3A%5B2026-12-27%20TO%202026-12-28%5D%20AND%20(PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20OR%20TITLE%3A%22randomised%22%20OR%20TITLE%3A%22randomized%22%20OR%20TITLE%3A%22phase%203%22)"
+    ],
+    "scope": "27–28 December online dates, targeted title and journal filters plus individual DOI, database and publisher lookups. Initial Crossref rate limits resolved on retry. Offset pages shifted during retrieval. Neither index establishes a complete census. No arXiv screening or transient follow-up."
+  },
+  "limitations": "Partial coverage. Delayed listings and undated or hourless sources require overlap checks on the next run. Public retrieval for the Carina sulfur study 10.1051/0004-6361/202664385 and its observing log remained blocked on retry. A&A full text for 10.1051/0004-6361/202662615 could not be verified. No absence inferred. Original individual observation dates for the multi-epoch mosaics, all galaxy spectra and undated laboratory measurements are not known.",
+  "additional_records": [
+    "https://jwst.esac.esa.int/server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT%20TOP%2040000%20obs_id%2Ctarget_name%2Ct_min%2Ct_max%2Cinstrument_name%2Ctemplate%20FROM%20ivoa.obscore%20WHERE%20obs_id%20LIKE%20'jw06368%25'",
+    "https://jwst.esac.esa.int/server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT%20DISTINCT%20target_name%2Ct_min%2Ct_max%2Cinstrument_name%2Ctemplate%20FROM%20ivoa.obscore%20WHERE%20obs_id%20LIKE%20'jw06368%25'",
+    "https://www.ebi.ac.uk/pdbe/search/pdb/select?q=title%3A*doxorubicin*&wt=json&rows=12&sort=release_date+desc",
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43242326,43242714&retmode=xml",
+    "https://api.biorxiv.org/details/biorxiv/10.64898/2026.08.06.743053",
+    "https://api.crossref.org/works/10.22541/essoar.15006173/v1",
+    "https://api.crossref.org/works/10.1016/j.asr.2026.12.015",
+    "https://doi.org/10.1051/0004-6361/202664385",
+    "https://www.aanda.org/articles/aa/pdf/forth/aa64385-26.pdf",
+    "https://www.aanda.org/articles/aa/pdf/forth/aa62615-26.pdf"
+  ],
+  "story_evidence": [
+    {
+      "title": "Juno appears to have flown through the source of Io’s millisecond radio bursts",
+      "evidence": "Full GRL text, Table 1 (4 + 95 + 1 + 106 + 70), Figs. 1–3 and discussion. The local frequency test depends on a cyclotron maser model. Data links are the paper’s archive references. Issue dated 16 January 2027.",
+      "sources": [
+        "https://doi.org/10.1029/2026GL126261",
+        "https://doi.org/10.17189/1522461",
+        "https://doi.org/10.17189/1519711"
+      ]
+    },
+    {
+      "title": "Webb spectra show how star-forming galaxies slip into counts of quiet galaxies",
+      "evidence": "Full publisher PDF, §§2–4, 6–7. The synthetic ugi colour box gives 89% completeness and 40% purity. Quiescence uses a 100 Myr average specific star-formation rate below 0.2 divided by cosmic age. Use the paired main-text estimates, avoiding the abstract’s compressed range. Model comparisons use corrected photometric densities, not the raw 19. ESA program 6368 NIRSpec/MSA original COSMOS_cat observations 001/004/007/010/013/016/019, MJD converted to UTC. The program also includes later visits and replans. A unique exposure list for all 19 galaxies was not established.",
+      "sources": [
+        "https://doi.org/10.3847/1538-4357/aec162",
+        "https://iopscience.iop.org/article/10.3847/1538-4357/aec162/pdf",
+        "https://doi.org/10.17909/0q3p-sp24"
+      ]
+    },
+    {
+      "title": "A neural network separates more infrared sources in WISE images, but misses most close peaks",
+      "evidence": "Full journal PDF §§2–5 and Table 5, plus code repository description. Table 5 bins patches by minimum true separation. Overall match precision and recall in a separation bin have distinct denominators. No independently verified all-sky accuracy.",
+      "sources": [
+        "https://doi.org/10.3847/1538-4357/aec6a5",
+        "https://iopscience.iop.org/article/10.3847/1538-4357/aec6a5/pdf",
+        "https://github.com/srezaeeucr/wiser-sr"
+      ]
+    },
+    {
+      "title": "The Moon’s magnetic patches may depend on the size of the grains that recorded them",
+      "evidence": "Full GRL article, especially §§2, 4.1–4.3 and 5. Existing mineral and field constraints, no new sample or spacecraft epoch. The inference depends on source geometry, mineral abundance, field strength and cooling history. Issue dated 16 January 2027.",
+      "sources": [
+        "https://doi.org/10.1029/2026GL126018"
+      ]
+    },
+    {
+      "title": "April’s earthquake off Iwate ruptured a familiar patch of the Japan Trench",
+      "evidence": "Full GRL text, inversion and Figs. 1–5, including alternatives in §4. ESS Open Archive v1 posting and DOI relationship via Crossref. The 2011 local event and Tohoku megathrust event are distinct. Issue dated 16 January 2027.",
+      "sources": [
+        "https://doi.org/10.1029/2026GL125272",
+        "https://doi.org/10.22541/essoar.15006173/v1"
+      ]
+    },
+    {
+      "title": "A designed five-helix protein captures doxorubicin between aromatic rings",
+      "evidence": "Peer-reviewed abstract from PubMed 43242326 and Crossref. Full bioRxiv v1 methods and Figs. 1, 4 and 5, plus PDB 36IQ mmCIF and RCSB. The affinity is from fluorescence titrations. The design length refers to the protein core, not the full deposited construct. Index records appeared before the journal publication date.",
+      "sources": [
+        "https://doi.org/10.1021/acschembio.6c00917",
+        "https://www.biorxiv.org/content/10.64898/2026.08.06.743053v1.full",
+        "https://www.rcsb.org/structure/36IQ"
+      ]
+    },
+    {
+      "title": "Gold and copper share the work of turning methane into methanol",
+      "evidence": "CAS research news dated 28 December, distinct from the CMS path date and 7 December article. Abstract and graphical abstract only at Wiley. CAS gives the denominator and control experiments. Converted 7426 micromoles to 7.426 millimoles. No carbon balance or scale-up inferred.",
+      "sources": [
+        "https://www.cas.cn/syky/202612/t20261216_5126592.shtml",
+        "https://doi.org/10.1002/anie.2125984"
+      ]
+    },
+    {
+      "title": "Daily activity returns in mice even as a molecular clock signal weakens",
+      "evidence": "Full publisher HTML and PDF, animal groups, behavioural recordings and Figs. 1–3. The second experiment has distinct cohorts and explant sample sizes. Constant darkness operationally used dim red light. The measurements in excised tissue cannot locate an independent oscillator.",
+      "sources": [
+        "https://doi.org/10.3389/fnins.2026.1991486",
+        "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1991486/pdf"
+      ]
+    },
+    {
+      "title": "Few pregnancy studies directly compare absent and reversed umbilical blood flow",
+      "evidence": "Full publisher text including Table 1, Fig. 4, registration and post-hoc checks. PubMed 43242714 for manuscript dates. The denominator is 54 extracted units, not 193 eligible units or pregnancies. Three studies included deaths before delivery and two counted neonatal deaths only. SMFM Consult 52 supplies context, not independent review of the new paper.",
+      "sources": [
+        "https://doi.org/10.1515/jpm-2026-0586",
+        "https://pubmed.ncbi.nlm.nih.gov/32407785/"
+      ]
+    }
+  ]
+}
