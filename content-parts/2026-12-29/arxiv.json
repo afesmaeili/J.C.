@@ -1,0 +1,813 @@
+{
+  "date": "2026-12-29",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-29T08:17:33+01:00",
+  "coverage": "29 December 2026 UTC. Dated arXiv listings for all seven archives and six astro-ph subcategories reconciled by section and ID. Screened 296 unique new or cross-listed titles and abstracts in two automated topic passes with editorial review of matches and close alternatives. Read the five selected v1 papers in full. Earlier cross-listings and replacement-only entries excluded. Dated copies with fewer rows were subsets of the verified listings. The undated new listings still showed 25 December.",
+  "topics": [
+    "gamma rays",
+    "gamma-ray bursts",
+    "MAGIC",
+    "afterglows",
+    "inverse Compton",
+    "particle acceleration",
+    "cosmic rays",
+    "ultrahigh-energy photons",
+    "air showers",
+    "Pierre Auger Observatory",
+    "hadronic interactions",
+    "blazars",
+    "H.E.S.S.",
+    "Fermi-LAT",
+    "extragalactic background light",
+    "pair production",
+    "photon opacity",
+    "Fermi",
+    "AMS-02",
+    "antiprotons",
+    "positrons",
+    "solar modulation",
+    "particle transport"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-42470",
+      "arxiv": "2612.42470",
+      "title": "MAGIC observations of GRB 190829A and GRB 201015A: Two long GRBs with low isotropic-equivalent prompt gamma-ray energies",
+      "authors": "K. Abe et al. (MAGIC Collaboration)",
+      "primary_category": "astro-ph.HE",
+      "label": "Gamma-ray burst afterglows",
+      "teaser": "MAGIC tests the late TeV decline of GRB 190829A and the radio and inverse Compton predictions of a narrow jet in GRB 201015A.",
+      "tags": [
+        "gamma rays",
+        "gamma-ray bursts",
+        "MAGIC",
+        "afterglows",
+        "inverse Compton",
+        "particle acceleration"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-29",
+        "listing_evidence": [
+          {
+            "category": "astro-ph.HE",
+            "section": "new",
+            "position_1_based": 7,
+            "dated_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-29?abs=%54rue&"
+          },
+          {
+            "category": "astro-ph",
+            "section": "new",
+            "position_1_based": 32,
+            "dated_url": "https://arxiv.org/catchup/astro-ph/2026-12-29?abs=%54rue&"
+          }
+        ],
+        "version": "v1",
+        "submission_history": "[v1] Sat, 26 Dec 2026 01:50:16 UTC (348 KB)",
+        "abstract_record": {
+          "url": "https://arxiv.org/abs/2612.42470",
+          "resolved_url": "https://arxiv.org/abs/2612.42470",
+          "http_status": 200,
+          "checked_at": "2026-12-29T07:59:59+01:00",
+          "sha256": "368e99559fefb109638a0f7a5f88a492bd02f06c759c2901bbb2ec2d0c7a4909",
+          "prior_attempts": []
+        },
+        "publication_evidence": "Comments: Accepted in Astronomy and Astrophysics (on December 24th 2026). Corresponding authors (in alphabetical order): Davide Miceli, Yuri Sato, Yusuke Suda, Kenta Terauchi",
+        "author_list": [
+          "K. Abe",
+          "J. Abhir",
+          "A. Abhishek",
+          "V. A. Acciari",
+          "A. Aguasca-Cabot",
+          "I. Agudo",
+          "I. Albanese",
+          "T. Aniello",
+          "L. A. Antonelli",
+          "A. Arbet Engels",
+          "C. Arcaro",
+          "T. T. H. Arnesen",
+          "A. Babić",
+          "C. Bakshi",
+          "U. Barres de Almeida",
+          "J. A. Barrio",
+          "L. Barrios-Jiménez",
+          "I. Batković",
+          "J. Becerra González",
+          "W. Bednarek",
+          "E. Bernardini",
+          "J. Bernete",
+          "A. Berti",
+          "J. Besenrieder",
+          "C. Bigongiari",
+          "A. Biland",
+          "O. Blanch",
+          "G. Bonnoli",
+          "Ž. Bošnjak",
+          "E. Bronzini",
+          "I. Burelli",
+          "C. Campa",
+          "A. Campoy-Ordaz",
+          "A. Carosi",
+          "R. Carosi",
+          "M. Carretero-Castrillo",
+          "A. J. Castro-Tirado",
+          "D. Cerasole",
+          "G. Ceribella",
+          "A. Cerviño",
+          "Y. Chen",
+          "A. Chilingarian",
+          "G. Chon",
+          "A. Cifuentes Santos",
+          "J. L. Contreras",
+          "J. Cortina",
+          "S. Covino",
+          "P. Da Vela",
+          "F. Dazzi",
+          "A. De Angelis",
+          "B. De Lotto",
+          "M. Delfino",
+          "J. Delgado",
+          "C. Delgado Mendez",
+          "F. Di Pierro",
+          "R. Di Tria",
+          "L. Di Venere",
+          "A. Dinesh",
+          "D. Dominis Prester",
+          "A. Donini",
+          "D. Dorner",
+          "M. Doro",
+          "L. Eisenberger",
+          "D. Elsaesser",
+          "L. Foffano",
+          "L. Font",
+          "F. Frías García-Lago",
+          "Y. Fukazawa",
+          "R. J. García López",
+          "S. García Soto",
+          "M. Garczarczyk",
+          "M. Gaug",
+          "J. G. Giesbrecht Paiva",
+          "N. Giglietto",
+          "F. Giordano",
+          "P. Gliwny",
+          "T. Gradetzke",
+          "R. Grau",
+          "J. G. Green",
+          "P. Günther",
+          "D. Hadasch",
+          "A. Hahn",
+          "M. Hashizume",
+          "T. Hassan",
+          "J. Herrera Llorente",
+          "D. Hrupec",
+          "D. Israyelyan",
+          "J. Jahanvi",
+          "I. Jiménez Martínez",
+          "J. Jiménez Quiles",
+          "S. Kankkunen",
+          "T. Kayanoki",
+          "M. Khachatryan",
+          "J. Konrad",
+          "P. M. Kouch",
+          "H. Kubo",
+          "J. Kushida",
+          "M. Láinez",
+          "A. Lamastra",
+          "E. Lindfors",
+          "S. Lombardi",
+          "F. Longo",
+          "R. López-Coto",
+          "M. López-Moya",
+          "A. López-Oramas",
+          "S. Loporchio",
+          "L. Lulić",
+          "P. Majumdar",
+          "M. Makariev",
+          "G. Maneva",
+          "M. Manganaro",
+          "S. Mangano",
+          "K. Mannheim",
+          "M. Mariotti",
+          "M. Martínez",
+          "P. Maruševec",
+          "D. Mazin",
+          "J. Méndez Gallego",
+          "S. Menon",
+          "D. Miceli",
+          "R. Mirzoyan",
+          "M. Molero González",
+          "E. Molina",
+          "H. A. Mondal",
+          "A. Moralejo",
+          "C. Nanci",
+          "A. Negro",
+          "V. Neustroev",
+          "M. Nievas Rosillo",
+          "C. Nigro",
+          "L. Nikolić",
+          "K. Noda",
+          "S. Nozaki",
+          "A. Okumura",
+          "J. Otero-Santos",
+          "S. Paiano",
+          "D. Paneque",
+          "R. Paoletti",
+          "J. M. Paredes",
+          "M. Peresano",
+          "M. Persic",
+          "M. Pihet",
+          "F. Podobnik",
+          "P. G. Prada Moroni",
+          "E. Prandini",
+          "W. Rhode",
+          "M. Ribó",
+          "J. Rico",
+          "A. Roy",
+          "F. G. Saturni",
+          "F. Schiavone",
+          "K. Schmitz",
+          "G. Silvestri",
+          "A. Simongini",
+          "J. Sitarek",
+          "V. Sliusar",
+          "D. Sobczynska",
+          "A. Stamerra",
+          "J. Strišković",
+          "D. Strom",
+          "M. Strzys",
+          "Y. Suda",
+          "M. Takahashi",
+          "R. Takeishi",
+          "J. Tartera Barberà",
+          "P. Temnikov",
+          "T. Terzić",
+          "A. Tutone",
+          "S. Ubach",
+          "M. Vazquez Acosta",
+          "S. Ventura",
+          "G. Verna",
+          "I. Viale",
+          "A. Vigliano",
+          "C. F. Vigorito",
+          "E. Visentin",
+          "V. Vitale",
+          "M. Vorbrugg",
+          "I. Vovk",
+          "R. Walter",
+          "C. Walther",
+          "F. Wersig",
+          "P. K. H. Yeung",
+          "Y. Sato",
+          "K. Terauchi",
+          "R. Yamazaki"
+        ],
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.42470v1",
+          "resolved_url": "https://arxiv.org/pdf/2612.42470v1",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:00:03+01:00",
+          "sha256": "08bf9c15e09308dabdc69534e65b2726244c801758a674257b6bbcccb764eec4",
+          "prior_attempts": [],
+          "pages": 11,
+          "reviewed": "All pages including methods, equations, figures, results and limitations"
+        },
+        "result_relationship": "Two objects in one paper. The 2020 circular and the new analysis draw on the same MAGIC follow-up. H.E.S.S. observed GRB 190829A independently.",
+        "history_sources": [
+          {
+            "link": "https://arxiv.org/abs/2106.02510",
+            "source": "https://arxiv.org/pdf/2106.02510",
+            "checked_at": "2026-12-29T08:01:27+01:00",
+            "sha256": "b401fd6e091a40197cf9b9c0601a2745b4ef7fbc42966bc8a19820b0e8e1db7d",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://arxiv.org/abs/2505.18041",
+            "source": "https://arxiv.org/pdf/2505.18041",
+            "checked_at": "2026-12-29T08:06:04+01:00",
+            "sha256": "6a46d392261a9c3f2da409b910c385678d86d04b42d77d920756322144c98c5f",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://gcn.nasa.gov/circulars/28659",
+            "source": "https://gcn.nasa.gov/circulars/28659",
+            "checked_at": "2026-12-29T08:07:04+01:00",
+            "sha256": "7d4e5e38a22f67a82b20d9e3d2079af1083155123af8be1c8fe900e2a7f47ba5",
+            "access": "circular"
+          },
+          {
+            "link": "https://arxiv.org/abs/2205.12750",
+            "source": "https://arxiv.org/pdf/2205.12750",
+            "checked_at": "2026-12-29T08:01:36+01:00",
+            "sha256": "f18b90b5bc5976052e24aaa5783a236c646776356642425d2639875bf4fc723b",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://arxiv.org/abs/2305.00847",
+            "source": "https://arxiv.org/pdf/2305.00847",
+            "checked_at": "2026-12-29T08:01:31+01:00",
+            "sha256": "5b19b5949f8d16ec528a3bf451e1b31c692293602030b15af111f766d05ea83d",
+            "access": "primary paper, relevant methods and results"
+          }
+        ],
+        "independent_comparison": "https://arxiv.org/abs/2505.18041"
+      }
+    },
+    {
+      "id": "arxiv-2612-41546",
+      "arxiv": "2612.41546",
+      "title": "Towards a Universal Photon-Hadron Discriminant for Surface Detector Arrays",
+      "authors": "Nataliia Borodai",
+      "primary_category": "astro-ph.HE",
+      "label": "Air-shower simulations",
+      "teaser": "Simulated photon–proton separation improves when shower depth and the outer array footprint enter the same classifier.",
+      "tags": [
+        "cosmic rays",
+        "ultrahigh-energy photons",
+        "air showers",
+        "Pierre Auger Observatory",
+        "hadronic interactions"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-29",
+        "listing_evidence": [
+          {
+            "category": "astro-ph.HE",
+            "section": "new",
+            "position_1_based": 1,
+            "dated_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-29?abs=%54rue&"
+          },
+          {
+            "category": "astro-ph",
+            "section": "new",
+            "position_1_based": 8,
+            "dated_url": "https://arxiv.org/catchup/astro-ph/2026-12-29?abs=%54rue&"
+          }
+        ],
+        "version": "v1",
+        "submission_history": "[v1] Thu, 24 Dec 2026 21:25:54 UTC (1,038 KB)",
+        "abstract_record": {
+          "url": "https://arxiv.org/abs/2612.41546",
+          "resolved_url": "https://arxiv.org/abs/2612.41546",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:00:17+01:00",
+          "sha256": "913218480510cb29674405d900cd50f1cf9ca82b56b7b8bf4f92481f3be94e78",
+          "prior_attempts": []
+        },
+        "publication_evidence": "Comments: Proceedings of the RICAP 2026 conference, to be published in EPJ Web of Conferences",
+        "author_list": [
+          "Nataliia Borodai"
+        ],
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.41546v1",
+          "resolved_url": "https://arxiv.org/pdf/2612.41546v1",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:00:21+01:00",
+          "sha256": "fd5534fd5adfd27275ed91e1c78f466a72d05ba9c43989104e88f8242115a695",
+          "prior_attempts": [],
+          "pages": 4,
+          "reviewed": "All pages including methods, equations, figures, results and limitations"
+        },
+        "result_relationship": "Simulation study. The classifier variants share the simulated showers.",
+        "history_sources": [
+          {
+            "link": "https://arxiv.org/abs/2205.14864",
+            "source": "https://arxiv.org/pdf/2205.14864",
+            "checked_at": "2026-12-29T08:01:40+01:00",
+            "sha256": "cae05903f8ab5c5b30ee0bd13a1d66a337aa2cbe261b0d50f4042d6e46d7d157",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://arxiv.org/abs/2507.04546",
+            "source": "https://arxiv.org/pdf/2507.04546",
+            "checked_at": "2026-12-29T08:01:21+01:00",
+            "sha256": "3ff0725c31becfc328442878e1932df3cea32c6458ddadbe6eb8016fc0ee0c3c",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://arxiv.org/abs/2602.12167",
+            "source": "https://arxiv.org/pdf/2602.12167",
+            "checked_at": "2026-12-29T08:01:16+01:00",
+            "sha256": "c74d6a63d970984c84c7ddddf70d008e37fa1b36ed152eb118ba1d0ea20b5da0",
+            "access": "primary paper, relevant methods and results"
+          }
+        ],
+        "independent_comparison": "https://arxiv.org/abs/2205.14864"
+      }
+    },
+    {
+      "id": "arxiv-2612-43039",
+      "arxiv": "2612.43039",
+      "title": "A VHE All-Sky Survey with H.E.S.S",
+      "authors": "Pranjupriya Goswami, Michael Zacharias, Stefan J. Wagner and Faical Ait-Benkhali for the H.E.S.S. Collaboration",
+      "primary_category": "astro-ph.HE",
+      "label": "Very-high-energy gamma rays",
+      "teaser": "Targeted H.E.S.S. observations resolve four BL Lac spectra and hour-scale variability in a sample selected with Fermi-LAT.",
+      "tags": [
+        "gamma rays",
+        "blazars",
+        "H.E.S.S.",
+        "Fermi-LAT",
+        "extragalactic background light"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-29",
+        "listing_evidence": [
+          {
+            "category": "astro-ph.HE",
+            "section": "new",
+            "position_1_based": 14,
+            "dated_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-29?abs=%54rue&"
+          },
+          {
+            "category": "astro-ph",
+            "section": "new",
+            "position_1_based": 47,
+            "dated_url": "https://arxiv.org/catchup/astro-ph/2026-12-29?abs=%54rue&"
+          }
+        ],
+        "version": "v1",
+        "submission_history": "[v1] Sat, 26 Dec 2026 21:08:52 UTC (1,821 KB)",
+        "abstract_record": {
+          "url": "https://arxiv.org/abs/2612.43039",
+          "resolved_url": "https://arxiv.org/abs/2612.43039",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:00:08+01:00",
+          "sha256": "c734a9b75c21b45d2a46403178730883216f66d994bdb3b6b003711ec92430c9",
+          "prior_attempts": []
+        },
+        "publication_evidence": "Comments: 6 pages, 5 figures, Proceedings of the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (Gamma 2026)",
+        "author_list": [
+          "Pranjupriya Goswami",
+          "Michael Zacharias",
+          "Stefan J. Wagner",
+          "Faical Ait-Benkhali"
+        ],
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.43039v1",
+          "resolved_url": "https://arxiv.org/pdf/2612.43039v1",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:00:12+01:00",
+          "sha256": "005da4416827b85f5be0cdc376e647c5d71247266259795efb870e15a1175eb1",
+          "prior_attempts": [],
+          "pages": 6,
+          "reviewed": "All pages including methods, equations, figures, results and limitations"
+        },
+        "result_relationship": "Four objects in one study. The two analysis chains use the same showers. The LAT archive overlaps earlier selections.",
+        "history_sources": [
+          {
+            "link": "https://arxiv.org/abs/1410.1709",
+            "source": "https://arxiv.org/pdf/1410.1709",
+            "checked_at": "2026-12-29T08:01:36+01:00",
+            "sha256": "c0f266e1e05918337846b765a1131fe92d1dca69e4f015a136861a6bfcbccf19",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://arxiv.org/abs/1506.06947",
+            "source": "https://arxiv.org/pdf/1506.06947",
+            "checked_at": "2026-12-29T08:01:45+01:00",
+            "sha256": "0cb4daebde6f6e23c9e72eb84af4d36c3e96df4c39365df7a63c255c246cfee8",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://arxiv.org/abs/2506.08497",
+            "source": "https://arxiv.org/pdf/2506.08497",
+            "checked_at": "2026-12-29T08:01:50+01:00",
+            "sha256": "1b6aa6859cae557933940203b91d1c784c07f499143bbec4557d5ad47e2034c5",
+            "access": "primary paper, relevant methods and results"
+          }
+        ],
+        "independent_comparison": "https://arxiv.org/abs/1410.1709"
+      }
+    },
+    {
+      "id": "arxiv-2612-42767",
+      "arxiv": "2612.42767",
+      "title": "Negative spectral lags in gamma-ray bursts: spectral evolution versus pair opacity",
+      "authors": "C. Maraventano, R. Mochkovitch and F. Daigne",
+      "primary_category": "astro-ph.HE",
+      "label": "Prompt gamma-ray emission",
+      "teaser": "Pulse calculations distinguish the imprint of pair absorption from spectral hardening in the timing of MeV photons.",
+      "tags": [
+        "gamma-ray bursts",
+        "pair production",
+        "gamma rays",
+        "photon opacity",
+        "Fermi"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-29",
+        "listing_evidence": [
+          {
+            "category": "astro-ph.HE",
+            "section": "new",
+            "position_1_based": 10,
+            "dated_url": "https://arxiv.org/catchup/astro-ph.HE/2026-12-29?abs=%54rue&"
+          },
+          {
+            "category": "astro-ph",
+            "section": "new",
+            "position_1_based": 41,
+            "dated_url": "https://arxiv.org/catchup/astro-ph/2026-12-29?abs=%54rue&"
+          }
+        ],
+        "version": "v1",
+        "submission_history": "[v1] Sat, 26 Dec 2026 12:25:18 UTC (259 KB)",
+        "abstract_record": {
+          "url": "https://arxiv.org/abs/2612.42767",
+          "resolved_url": "https://arxiv.org/abs/2612.42767",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:10:44+01:00",
+          "sha256": "49103bcb8173eedb03bdce67097a95b7251d6553623db78ddc012620c8bc9a54",
+          "prior_attempts": []
+        },
+        "publication_evidence": "Comments: Accepted for publication in A&A. 13 pages, 9 figures, 2 tables",
+        "author_list": [
+          "C. Maraventano",
+          "R. Mochkovitch",
+          "F. Daigne"
+        ],
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.42767v1",
+          "resolved_url": "https://arxiv.org/pdf/2612.42767v1",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:10:49+01:00",
+          "sha256": "8376918325aad26d4969c119ed101eebe50c16ab159cbf70ab6b8d4a301d42df",
+          "prior_attempts": [],
+          "pages": 13,
+          "reviewed": "All pages including methods, equations, figures, results and limitations"
+        },
+        "result_relationship": "Model comparison using previously published Fermi observations. The worked burst differs from both MAGIC targets.",
+        "history_sources": [
+          {
+            "link": "https://arxiv.org/abs/2503.17216",
+            "source": "https://arxiv.org/pdf/2503.17216",
+            "checked_at": "2026-12-29T08:10:49+01:00",
+            "sha256": "86a6fda22f34fd56c4cc71b73165de26b57df7a2e2135e5d1547cfb0dc51df4f",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://arxiv.org/abs/2606.10926",
+            "source": "https://arxiv.org/pdf/2606.10926",
+            "checked_at": "2026-12-29T08:11:19+01:00",
+            "sha256": "68e165c5fa20242216369f1f922f28824acf6770cd291f549a8a9fd48bcb2593",
+            "access": "primary paper, relevant methods and results"
+          },
+          {
+            "link": "https://arxiv.org/abs/1908.04641",
+            "source": "https://arxiv.org/pdf/1908.04641",
+            "checked_at": "2026-12-29T08:10:59+01:00",
+            "sha256": "a5a08c40140a2777a7264d31c7644ce05dbf98cf7554170e8d7f565d1fd2810f",
+            "access": "primary paper, relevant methods and results"
+          }
+        ],
+        "independent_comparison": "https://arxiv.org/abs/1908.04641"
+      }
+    },
+    {
+      "id": "arxiv-2612-42057",
+      "arxiv": "2612.42057",
+      "title": "Residual modulation in AMS cosmic-ray fluxes across the Solar Cycle 24 magnetic-polarity reversal",
+      "authors": "Ting-Ting Ge, Jie Feng, Su-Jie Lin, Hai-Feng Zhou and Pak-Hin Thomas Tam",
+      "primary_category": "astro-ph.SR",
+      "label": "Cosmic-ray propagation",
+      "teaser": "A small antiproton residual in AMS data changes sign as the post-reversal comparison window moves through the solar cycle.",
+      "tags": [
+        "cosmic rays",
+        "AMS-02",
+        "antiprotons",
+        "positrons",
+        "solar modulation",
+        "particle transport"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2026-12-29",
+        "listing_evidence": [
+          {
+            "category": "astro-ph",
+            "section": "new",
+            "position_1_based": 14,
+            "dated_url": "https://arxiv.org/catchup/astro-ph/2026-12-29?abs=%54rue&"
+          },
+          {
+            "category": "astro-ph.SR",
+            "section": "new",
+            "position_1_based": 4,
+            "dated_url": "https://arxiv.org/catchup/astro-ph.SR/2026-12-29?abs=%54rue&"
+          }
+        ],
+        "version": "v1",
+        "submission_history": "[v1] Fri, 25 Dec 2026 11:27:32 UTC (823 KB)",
+        "abstract_record": {
+          "url": "https://arxiv.org/abs/2612.42057",
+          "resolved_url": "https://arxiv.org/abs/2612.42057",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:00:25+01:00",
+          "sha256": "526ad57590392902f2b79e751ed1c46422d482f39944d172dcd6351374a2e7af",
+          "prior_attempts": []
+        },
+        "publication_evidence": "Comments: 14 pages, 6 figures, 4 tables. Accepted for publication in The Astrophysical Journal Supplement Series (ApJS)",
+        "author_list": [
+          "Ting-Ting Ge",
+          "Jie Feng",
+          "Su-Jie Lin",
+          "Hai-Feng Zhou",
+          "Pak-Hin Thomas Tam"
+        ],
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.42057v1",
+          "resolved_url": "https://arxiv.org/pdf/2612.42057v1",
+          "http_status": 200,
+          "checked_at": "2026-12-29T08:00:29+01:00",
+          "sha256": "ba49be4617c909aa96f83eb406c65520bc2476a9aa6c7da02d7e557a494fa4bf",
+          "prior_attempts": [],
+          "pages": 14,
+          "reviewed": "All pages including methods, equations, figures, results and limitations"
+        },
+        "result_relationship": "Reanalysis of published AMS data. The time windows and alternative error prescriptions overlap.",
+        "history_sources": [
+          {
+            "link": "https://doi.org/10.1103/PhysRevLett.134.051002",
+            "source": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevLett.134.051002/fulltext",
+            "checked_at": "2026-12-29T08:06:17+01:00",
+            "sha256": "9499b0aa76f81dc5bf79df13a9634f121e3e509a32a88d8cccd37fbfc08cdf95",
+            "access": "primary paper, relevant methods and results",
+            "alternate_access": [
+              {
+                "url": "https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.134.051002",
+                "checked_at": "2026-12-29T08:06:09+01:00",
+                "error": "HTTP Error 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "link": "https://arxiv.org/abs/2602.17759",
+            "source": "https://arxiv.org/pdf/2602.17759",
+            "checked_at": "2026-12-29T08:05:47+01:00",
+            "sha256": "24c8cf0e1c9f18ea1e7bb5af4f841f9360d31c1070bd2aa92e6cd553c57ed95f",
+            "access": "primary paper, relevant methods and results"
+          }
+        ],
+        "independent_comparison": "https://arxiv.org/abs/2602.17759"
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-42470 -->\n#### MAGIC observations of GRB 190829A and GRB 201015A: Two long GRBs with low isotropic-equivalent prompt gamma-ray energies\n\n**K. Abe et al. (MAGIC Collaboration).** Accepted by Astronomy & Astrophysics on 24 December 2026. Submitted to arXiv on 26 December 2026 and first announced on 29 December 2026 UTC in astro-ph.HE. [arXiv:2612.42470v1](https://arxiv.org/abs/2612.42470v1) · [Full text](https://arxiv.org/pdf/2612.42470v1)\n\n**How much TeV radiation accompanies a faint prompt flash?** The two bursts radiated comparable isotropic-equivalent prompt energies, about 2 × 10⁵⁰ erg for GRB 190829A (z = 0.0785) and (1.1 ± 0.2) × 10⁵⁰ erg for GRB 201015A (z = 0.426). MAGIC caught very different phases of their afterglows. Neither excess by itself establishes a detection with MAGIC.\n\n**The measurements.** The two 17 m Cherenkov telescopes on La Palma measured the excess at each burst position using the squared angular separation of the reconstructed showers. The collaboration tested standard cuts and cuts optimized using simulated E⁻² photons over measured background. The simulation normalization approximately matched the observed angular distribution. The quoted correction to the Li–Ma significance accounts for those two choices.\n\n- **GRB 190829A.** Fermi-GBM triggered on 29 August 2019 at 19:55:53 UTC. From 30.45 to 33.50 hours later, 2.93 hours of live time yielded 43.3 ± 12.8 excess events above about 200 GeV (3.7σ before trials, 3.5σ after). The spectrum was too weak to unfold. Figure 3 gives a 95% confidence upper limit on the intrinsic mean energy flux of roughly 4 × 10⁻¹² erg cm⁻² s⁻¹ in 0.5–1.4 TeV. Extrapolating to 0.2–4 TeV gives roughly 1.2 × 10⁻¹¹ erg cm⁻² s⁻¹. The higher analysis threshold keeps the estimated systematic uncertainty below 30%. The Rolke limits use the Domínguez et al. extragalactic background light (EBL) model and two fixed intrinsic photon indices, 1.86 and 2.2. The two curves nearly coincide.\n- **GRB 201015A.** Swift-BAT triggered on 15 October 2020 at 22:50:13 UTC. Observations began 33 s later. After removing 0.45 h affected by clouds, MAGIC found 65.8 ± 20.6 excess events above about 140 GeV (3.3σ before trials, 3.1σ after). For an E⁻² spectrum the Rolke–López 95% confidence upper limits on photon flux above 0.14 TeV are **8.2 × 10⁻¹¹ cm⁻² s⁻¹** at 33–1,000 s and **2.6 × 10⁻¹¹ cm⁻² s⁻¹** at 1,000–14,666 s. Treating the excess as real instead gives estimates of (2.4 ± 1.6) × 10⁻¹¹ and (7.6 ± 5.1) × 10⁻¹² cm⁻² s⁻¹. The instrument flux normalization carries a 15% systematic uncertainty. The limits are conditional on the adopted spectra, with no marginalization over photon index or EBL model reported.\n\n**Why the radio data matter.** For GRB 201015A the authors model an on-axis forward shock in uniform gas, including synchrotron self-Compton (SSC) cooling with Klein–Nishina suppression. Deceleration at about 200 s and the passage of the characteristic synchrotron frequency through the optical bands account for the peak near 300 s. An electron index of 2.5 gives an early optical decline close to \\(t^{-1.1}\\). With initial Lorentz factor 150, isotropic kinetic energy 4 × 10⁵² erg, density 0.4 cm⁻³, electron and magnetic energy fractions 0.01 and 0.001, and 30% of electrons accelerated, a jet half-angle of 0.10 rad overpredicts the radio flux near 10⁵ s by more than a factor of ten.\n\nNarrowing only that angle to 0.02 rad brings forward the model jet break to about 10³ s and suppresses the radio emission. The authors chose the angle by inspection. There is no clear observed break, and the model then falls below the late radio, optical and X-ray data. Its weak SSC component also falls below the putative very-high-energy flux but satisfies the upper limits. The data therefore do not require another radiation mechanism. The inferred prompt efficiency of about 0.25% depends directly on the assumed kinetic energy.\n\n##### History\n\n[H.E.S.S.](https://arxiv.org/abs/2106.02510) followed GRB 190829A from 4.3 to 56 hours, measuring a 0.2–4 TeV decay index of 1.09 ± 0.05, close to the Swift-XRT value of 1.07 ± 0.09. Its second-night intrinsic photon index, 1.86 ± 0.26 (statistical) ± 0.17 (systematic), supplies one of MAGIC’s spectral assumptions. The MAGIC interval overlaps that night. Its independent event sample is consistent with the measured decline and adds little leverage on the spectral origin. In a separate [multi-burst analysis](https://arxiv.org/abs/2505.18041), Barnard et al. favored uniform gas over a wind for this burst because the wind solution fell below the X-ray data. The MAGIC upper limit alone cannot discriminate between those environments.\n\nFor GRB 201015A, [the October 2020 circular](https://gcn.nasa.gov/circulars/28659) described the initial excess in these same observations. [Giarratana et al.](https://arxiv.org/abs/2205.12750) subsequently followed the radio source for 117 days and showed that an on-axis jet in uniform gas could reproduce much of the lower-energy evolution. [Zhang et al.](https://arxiv.org/abs/2305.00847) fitted a harder electron distribution (p = 2.08 ± 0.02) and much denser gas (about 1,200 cm⁻³), predicting a bright SSC peak near 50 GeV. Their 40–600 s prediction integrates 60–600 GeV. A direct exclusion factor against MAGIC’s longer, higher-threshold bins would require integrating that evolving spectrum through the same response. The new time-resolved limits provide that test with a clearer observational basis than the initial significance alone.\n\n<!-- paper:arxiv-2612-41546 -->\n#### Towards a Universal Photon-Hadron Discriminant for Surface Detector Arrays\n\n**Nataliia Borodai.** RICAP 2026 conference paper, forthcoming in EPJ Web of Conferences. Submitted to arXiv on 24 December 2026 and first announced on 29 December 2026 UTC in astro-ph.HE. [arXiv:2612.41546v1](https://arxiv.org/abs/2612.41546v1) · [Full text](https://arxiv.org/pdf/2612.41546v1)\n\n**Can a small set of shower observables separate photons from protons over a wide range of arrival directions?** A photon shower generally develops deeper in the atmosphere and leaves fewer muons far from the core. The most useful combination in this simulation captures both features, along with the size of the ground footprint.\n\n**Simulation and classifier.** Borodai generated 42,000 showers, half photons and half protons, with CORSIKA 7.8050, EPOS LHC-R and UrQMD 1.3cr at 10¹⁷, \\(10^{17.5}\\) and 10¹⁸ eV. A triangular array of water-Cherenkov detectors spaced 750 m apart, modeled on the Pierre Auger infill, reconstructed about 30,000 events (45% photons). Generated zenith angles stop at 60°. Resolution effects populate reconstructed angles up to 70°.\n\nThe logistic regression score T₄ is a weighted sum of four standardized quantities plus an intercept. S₄ sums station signals weighted by the fourth power of core distance divided by 450 m, emphasizing the muon-rich outer footprint. The tail statistic sums powers of the cumulative signal rank in each station’s radial ring. Shower maximum depth Xₘₐₓ and triggered station multiplicity add longitudinal and footprint information. The explicit waveform statistic and shower-front curvature add little at the middle energy once the other four variables are present.\n\n**Performance.** In order of increasing energy, Table 1 gives areas under the receiver operating characteristic curve of **0.930, 0.961 and 0.974** for T₄, compared with **0.898, 0.922 and 0.966** for S₄ alone. At \\(10^{17.5}\\) eV the combination particularly helps in the more inclined bins. Figure 2 also shows fairly stable performance across azimuth. An area of 0.961 measures the probability of correctly ranking a randomly drawn photon–proton pair. It gives no direct estimate of proton leakage at a chosen photon efficiency.\n\n**Limits of the test.** The proceedings do not specify an independent validation split, fitted coefficients, uncertainties on the areas, or how accurately a surface-only reconstruction supplies Xₘₐₓ in this sample. An estimator inferred from the same stations could duplicate information already present in S₄. A search for a rare photon population would need out-of-sample leakage measurements, including nuclear primaries, energy migration and variation of the hadronic model.\n\n##### History\n\nThe [Pierre Auger hybrid search](https://arxiv.org/abs/2205.14864) already combined Xₘₐₓ from fluorescence observations, S₄ and station multiplicity in a boosted decision tree with energy and zenith angle. With E⁻² weighting and one third of the simulations reserved for testing, it reported (99.87 ± 0.03)% proton rejection at 50% photon efficiency. That operating point and the present integrated area answer different questions. The hybrid result also benefits from an independent measurement of the shower profile.\n\n[Earlier work by Borodai](https://arxiv.org/abs/2507.04546) explored cumulative station traces and their dependence on radial and time cuts. [Conceição et al.](https://arxiv.org/abs/2602.12167) instead retained both radius and time in a tail probability, obtaining about 2% background acceptance at 50% photon efficiency in simulations of a denser 433 m array. Compressing each waveform into one scalar can lose that timing information. The present comparison isolates the diminishing returns of extra variables in a 750 m layout. It leaves open how much a time-resolved statistic could add at the low background acceptance required in data.\n\n<!-- paper:arxiv-2612-43039 -->\n#### A VHE All-Sky Survey with H.E.S.S\n\n**Pranjupriya Goswami, Michael Zacharias, Stefan J. Wagner and Faical Ait-Benkhali for the H.E.S.S. Collaboration.** Proceedings of the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (Gamma 2026). Submitted to arXiv on 26 December 2026 and first announced on 29 December 2026 UTC in astro-ph.HE. [arXiv:2612.43039v1](https://arxiv.org/abs/2612.43039v1) · [Full text](https://arxiv.org/pdf/2612.43039v1)\n\n**From individual photons to light curves.** A few photons above 100 GeV in the Fermi Large Area Telescope (LAT) archive can identify jets worth observing with a much larger collecting area. H.E.S.S. reports four ground-based detections of high-frequency-peaked BL Lac objects. The all-sky component is the satellite selection. The Cherenkov observations target a small subset of 4FGL sources with little previous H.E.S.S. exposure.\n\n**Data and detections.** The LAT analysis uses Pass 8 data from 4 August 2008 to 2 August 2025 and a binned likelihood over 100 MeV–1 TeV. Most pointed observations took place in 2023–2024, with some earlier coverage. The team reconstructed stereoscopic events from the four 12 m H.E.S.S. telescopes with two independent analysis chains. Fits to the maps above 100 GeV locate point-like emission consistent with the LAT counterparts. A 0.1° signal aperture and reflected background regions give the following cumulative Li–Ma significances. Errors on the observed spectral parameters are statistical and then systematic.\n\n- **HESS J0543−555** (RBS 0679, z = 0.273) reaches 22.8σ in 38.6 h. It has the steepest observed power law, with photon index 3.97 ± 0.16 ± 0.11. Its December 2022 high state above 316 GeV coincided with elevated GeV emission.\n- **HESS J0847−236** (z = 0.059) reaches 33.1σ in 14.9 h. A log-parabola improves the test statistic by 12 over a power law. At a 1 TeV pivot the slope is 2.67 ± 0.07 ± 0.02 and curvature 0.20 ± 0.07 ± 0.03. Above 200 GeV the fractional variability is 0.37 ± 0.06, with doubling and halving times of 10.4 h and 11.0 h during MJD 60042.7–60044.7.\n- **HESS J1544−068** (z = 0.171) reaches 5.1σ in 29.5 h, with photon index 3.28 ± 0.36 ± 0.31. The largest measured flux above 200 GeV occurred in June 2021, with another high state in 2024.\n- **HESS J1823−349** (z = 0.1826) reaches 6.3σ in 10.5 h, with photon index 2.89 ± 0.27 ± 0.21. The available light curve above 200 GeV shows no significant variability.\n\n**What the spectra establish.** Joint fits over 100 MeV–100 TeV use an intrinsic log-parabola attenuated by the Franceschini–Rodighiero EBL model at the adopted redshift. The inferred high-energy peaks fall around 10–100 GeV. The LAT data dominate below the peak. For J0543−555 the authors selected the LAT high state at MJD 58823–60863, which partly overlaps H.E.S.S. For the other three they used 17-year LAT averages. Variable fluxes and unequal sampling limit how closely those curves represent any single emission state. The proceedings give source-level significances without a survey-wide trials correction or a complete count of observed candidates. A population detection fraction cannot be inferred from these four successes.\n\n##### History\n\n[Brown, Chadwick and Landt](https://arxiv.org/abs/1410.1709) had already found three photons above 100 GeV within 0.1° of RBS 0679 in 5.3 years of LAT data. Their unbinned 100–300 GeV likelihood gave TS = 47.5, with a poorly constrained spectral slope. The new H.E.S.S. spectrum and variability extend that evidence to a different instrument and energy range. Calling the source itself a first discovery above 100 GeV would overlook the satellite result.\n\n[Armstrong et al.](https://arxiv.org/abs/1506.06947) used density-based clustering of high-latitude LAT photons and then checked candidates by likelihood analysis. [Neronov and Semikoz](https://arxiv.org/abs/2506.08497) counted events in two angular apertures around catalogued positions, assembling 175 high-confidence candidates or detections at high Galactic latitude. Those studies and the current selection share LAT observations. The independent contribution here is the ground-based photon sample, especially its ability to resolve changes within a day that years of sparse LAT photons above 100 GeV cannot trace.\n\n<!-- paper:arxiv-2612-42767 -->\n#### Negative spectral lags in gamma-ray bursts: spectral evolution versus pair opacity\n\n**C. Maraventano, R. Mochkovitch and F. Daigne.** Accepted by Astronomy & Astrophysics. Submitted to arXiv on 26 December 2026 and first announced on 29 December 2026 UTC in astro-ph.HE. [arXiv:2612.42767v1](https://arxiv.org/abs/2612.42767v1) · [Full text](https://arxiv.org/pdf/2612.42767v1)\n\n**Why would the most energetic photons peak last?** Define τ₁₄ as the peak time at 10–100 keV minus that at 30–100 MeV. A negative lag means that the hard pulse arrives later. Two mechanisms can produce the same sign. A hardening spectral tail transfers more of the power into the MeV band late in the pulse. Absorption through γγ → e⁺e⁻ can instead erase the early high-energy peak. Only the second mechanism predicts a strong absorption cutoff accompanying the delay.\n\n**A controlled comparison.** The authors integrate a time-dependent Band spectrum over four observer bands in 1 ms steps. The roughly 3 s bolometric pulse rises sinusoidally and decays exponentially. The spectral peak energy declines even during the rise, with its normalization set by the Yonetoku relation. For a transparent source at redshift zero with isotropic peak luminosity 10⁵³ erg s⁻¹ and fixed low-energy index −1, keeping the high-energy index β at −2.5 gives τ₁₄ = +128 ms. Steepening β gives +327 ms. Hardening it on the adopted 8 s scale up to −2.1 gives **−85 ms**. The corresponding lags against 150–500 keV and 0.5–1 MeV stay positive in all three cases (Table 1). Those two bands mainly track the motion of the spectral peak.\n\nFor the absorption calculation the bulk Lorentz factor falls exponentially on a 5 s scale and the emission radius is R = 2Γ²ct, with t measured from pulse onset. At fixed phase and photon energy for β = −2.5 the optical depth scales as \\(L_{\\mathrm{peak}}^{5/4}\\Gamma^{-7}\\). Reducing Γ₀ from 150 to 100 at the same luminosity with fixed indices brings the cutoff down to about 80 MeV, suppresses the high-energy peak by about a factor of ten and shifts τ₁₄ from +0.12 to −0.37 s.\n\nThe assumed population relation matters. With Γ₀ = 300 at 10⁵³ erg s⁻¹ and Γ₀ proportional to the fourth root of peak luminosity, the sign stays positive down to 3 × 10⁵¹ erg s⁻¹. A square-root relation reverses the sign below about 5 × 10⁵¹ erg s⁻¹. At 3 × 10⁵¹ erg s⁻¹ only about 4% of the unabsorbed peak survives and the source would be Thomson thick for 10% radiative efficiency. The very conditions that favor a measurable delay undermine the transparent-source calculation and make the burst difficult to detect.\n\n**An observational test.** In GRB 160625B (25 June 2016, z = 1.406), the measured lags are positive. What changes is their ordering. Between the first and late pulses in the 186–205 s interval after trigger, τ₁₄ minus the 150–500 keV lag changes from +107 ± 48 ms to −43 ± 26 ms. The nominal 2.8σ difference neglects covariance from the shared reference band. Hardening β from −2.82 to −2.60 over 3 s reproduces the reordering but overpredicts the 0.5–1 MeV lag by a factor of three to four.\n\nFor the first pulse, positive τ₁₄ requires **Γ₀ ≳ 170** for a peak luminosity of 3.2 × 10⁵³ erg s⁻¹ and fixed indices −1 and −2.5. Varying the luminosity over 2.4–5.1 × 10⁵³ erg s⁻¹ moves the sign change to about 160–180. This dimensionless threshold depends on the radius law and radiation geometry. It carries no confidence level and involves no prior or marginalization over those assumptions.\n\n##### History\n\n[Maraventano et al.](https://arxiv.org/abs/2503.17216) cross-correlated Fermi light curves for 70 bursts. They reported negative 30–100 MeV lags at ≥2σ in 37% of the sample, with none meeting that criterion in either lower-energy comparison. In the present paper’s Figure 7, **12 of the 24** negative-lag events plotted exceed even the roughly 0.9 s delay from spectral evolution at 10⁵² erg s⁻¹ and z = 3. This favors a separate delayed component in some bursts. The scale varies with pulse width, curvature and the prescribed hardening, and a cross-correlation lag in overlapping pulses need not equal a separation of maxima.\n\nThe [earlier time-resolved analysis](https://arxiv.org/abs/2606.10926) supplies the very same GRB 160625B data. Interpreting the first 186–189 s bin’s 32.4 MeV cutoff as pair absorption gave Γ = 119 ± 12. The new onset threshold corresponds to a bin average near 150, in some tension with that inference. An intrinsic spectral break changes the comparison entirely, since the earlier study then required transparency to a 99.46 MeV photon, giving a lower threshold of 163 ± 24. [Lin et al.](https://arxiv.org/abs/1908.04641) linked successive radii of one expanding shell across the 186–192 s pulse and obtained a nearly coasting solution with Γ₀ = 58 and initial radius 8.27 × 10¹⁶ cm. These analyses reuse the burst with different geometric constraints. The lag provides another test of the assumed radius and opacity, without establishing a model-independent improvement on the spectral estimates.\n\n<!-- paper:arxiv-2612-42057 -->\n#### Residual modulation in AMS cosmic-ray fluxes across the Solar Cycle 24 magnetic-polarity reversal\n\n**Ting-Ting Ge, Jie Feng, Su-Jie Lin, Hai-Feng Zhou and Pak-Hin Thomas Tam.** Accepted by The Astrophysical Journal Supplement Series. Submitted to arXiv on 25 December 2026 and first announced on 29 December 2026 UTC in astro-ph.SR. [arXiv:2612.42057v1](https://arxiv.org/abs/2612.42057v1) · [Full text](https://arxiv.org/pdf/2612.42057v1)\n\n**How much solar modulation survives a same-charge correction?** The direction of cosmic-ray drift in the heliosphere depends on charge sign and solar magnetic polarity. Positrons and protons therefore share a preferred route inward, as do antiprotons and electrons. Their different speeds and interstellar spectra can still produce different time responses at the same rigidity. Ge and colleagues use those small differences to test how well a same-charge reference removes the solar cycle.\n\n**Constructing the residual.** The analysis matches 27-day AMS measurements from 15 May 2011 to 20 May 2022 in 11 rigidity bins spanning 1.00–41.9 GV. Each bin contains 143 positron–proton and 139 antiproton–electron epochs. The authors fit a separate straight line with a free intercept to each pair, accounting for errors in both fluxes. They divide each measured target flux by the prediction from its reference, then compare inverse-variance weighted means on either side of 1 January 2014, a fixed approximation to the extended field reversal. For positrons the phase ratio P₊ is later divided by earlier. For antiprotons P₋ reverses that order. Both ratios thus compare nominal polar access with access along the heliospheric current sheet.\n\n**The size and stability of the effect.** The phase ratios in individual bins lie within 2% of unity. Combining the three bins at **11.0–41.9 GV** yields P₊ − 1 = **(0.66 ± 0.46)%** and P₋ − 1 = **(1.10 ± 0.41)%** under the nominal independence assumptions (1σ errors). The antiproton result depends strongly on the treatment of time and covariance.\n\n- Omitting the rotations beginning 15 May and 8 July 2011 while retaining the original baseline reduces the negative-channel contrast from 2.7σ to 1.5σ. In the top bin the fitted electron slope is consistent with zero, so the residual tracks the antiproton flux almost directly.\n- Raising an assumed common correlation between rigidity bins from zero to one reduces the nominal significance from 2.7σ to 1.6σ. Inflating errors by the square root of the reduced χ² of each fit gives 2.2σ to 1.3σ. The calculation propagates fit-parameter covariance within each prediction but omits correlations between epochs and between a datum and its own fit.\n- Comparing the same pre-reversal sample with successive early, middle and late 36-epoch windows gives (2.3 ± 0.5)%, (1.2 ± 0.5)% and (−0.8 ± 0.5)%. These comparisons share data. The sign changes while the assigned polarity stays fixed. Matching epochs by sunspot number also gives different contrasts for zero and eight months of lag.\n\n**Physical interpretation.** One reversal cannot separate polarity from elapsed solar-cycle time. A steady added flux at Earth can disappear into the fitted intercept. Even if the smooth background cancels exactly and the fit leaves a small source contribution intact, equation A6 measures the product of its interstellar fraction and its differential transmission between phases. The static GALPROP comparison samples Galactic spatial curvature over 1.39–3.88 pc, a different observable. Neither calculation gives a source flux limit or evidence for a new antimatter component.\n\n##### History\n\n[AMS in 2025](https://doi.org/10.1103/PhysRevLett.134.051002) used 1.1 million antiprotons to measure time dependence over a solar cycle. At 1.00–2.97 GV, 13-rotation moving averages showed hysteresis between antiprotons and protons but an approximately linear relation between antiprotons and electrons. That measurement supplies both the data and the empirical rationale for the present reference choice. The new question concerns the departures left after regression at each rigidity, including where the reference loses predictive power.\n\nIn independent modeling of overlapping AMS data, [John, Cuoco and di Mauro](https://arxiv.org/abs/2602.17759) compared force-field, rigidity-dependent and numerical modulation prescriptions in different activity periods. In their convection model antiprotons favored different low- and high-rigidity modulation potentials even outside solar maximum. They traced the ambiguity to the peaked antiproton spectrum, interstellar flux and production uncertainties as well as possible shortcomings of the modulation approximation. Ge et al. supply a complementary test for those models. A time-dependent prediction must pass through the same regression and reproduce the drift of the residual within a single polarity phase."
+  },
+  "listing_statistics": {
+    "date": "2026-12-29",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 79,
+      "hep-ph": 49,
+      "hep-ex": 3,
+      "hep-th": 52,
+      "gr-qc": 62,
+      "nucl-ex": 0,
+      "nucl-th": 15
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 17,
+      "astro-ph.CO": 8,
+      "astro-ph.EP": 12,
+      "astro-ph.GA": 22,
+      "astro-ph.IM": 6,
+      "astro-ph.SR": 14
+    },
+    "verified_at": "2026-12-29T08:17:33+01:00",
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-th/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-29?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-29?abs=%54rue&"
+    ],
+    "source_audit": {
+      "edition_timezone": "Europe/Berlin",
+      "cutoff": "2026-12-29T08:17:33+01:00",
+      "listing_date_utc": "2026-12-29",
+      "screening": {
+        "unique_listing_ids": 485,
+        "new_primary": 260,
+        "cross_only": 36,
+        "replacements_excluded": 189,
+        "screened": 296,
+        "second_topic_pass": 296,
+        "selected": 5,
+        "full_text_read": 5,
+        "unresolved_high_priority": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 4,
+          "astro-ph.SR": 1
+        },
+        "dispositions": {
+          "screened out": 458,
+          "lower ranked under the cap": 22,
+          "selected/full-text reviewed": 5
+        }
+      },
+      "screening_audit": "content-parts/2026-12-29/arxiv-screening.json",
+      "coverage": "29 December 2026 UTC. Dated arXiv listings for all seven archives and six astro-ph subcategories reconciled by section and ID. Screened 296 unique new or cross-listed titles and abstracts in two automated topic passes with editorial review of matches and close alternatives. Read the five selected v1 papers in full. Earlier cross-listings and replacement-only entries excluded. Dated copies with fewer rows were subsets of the verified listings. The undated new listings still showed 25 December.",
+      "access_gaps": [
+        "All seven /new pages showed 25 December and were excluded. Several dated responses, including astro-ph, astro-ph.CO, hep-ph and gr-qc, returned subsets. Full dated responses were verified twice by section, identifiers and content hash. Unsupported query variants returned HTTP 400.",
+        "Cross-lists outside the tracked primaries were screened for relevance. First announcement dates were not assumed for unselected external cross-lists. No missing abstract in the two-pass inventory.",
+        "The APS journal link for the historical antiproton measurement failed. The APS full-text service supplied the article."
+      ],
+      "revision_provenance": {
+        "edition": "2026-12-29",
+        "revision": 1,
+        "retrospective": false,
+        "carryovers": [],
+        "basis": "Only first announcements in dated new primary sections. Version histories checked against the v1 PDFs and earlier screening records."
+      },
+      "batch_evidence": {
+        "schedule": {
+          "url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+          "resolved_url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+          "http_status": 200,
+          "checked_at": "2026-12-29T07:58:53+01:00",
+          "sha256": "d6993e98802296e16dbd8d8056d015750b8af25796054a51f1b828bc64d80529",
+          "prior_attempts": []
+        },
+        "scheduled_announcement_utc": "2026-12-29T01:00:00+00:00",
+        "scheduled_announcement_eastern": "2026-12-28T20:00:00-05:00",
+        "listing_verification": "All dated section headings and counts matched the retrieved rows. The six subcategory primary ID sets reproduce the aggregate astro-ph set. No primary row in nucl-ex, whose entries are all cross-lists or replacements."
+      },
+      "result_relationships": {
+        "unique_papers": 5,
+        "distinct_studies": 5,
+        "companion_pairs": [],
+        "interpretation": "Five distinct studies. Paper counts are not counts of independent observational detections. Reuse of instruments, events and analysis samples is specified per study."
+      }
+    }
+  },
+  "source_audit": {
+    "edition_timezone": "Europe/Berlin",
+    "cutoff": "2026-12-29T08:17:33+01:00",
+    "listing_date_utc": "2026-12-29",
+    "screening": {
+      "unique_listing_ids": 485,
+      "new_primary": 260,
+      "cross_only": 36,
+      "replacements_excluded": 189,
+      "screened": 296,
+      "second_topic_pass": 296,
+      "selected": 5,
+      "full_text_read": 5,
+      "unresolved_high_priority": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 4,
+        "astro-ph.SR": 1
+      },
+      "dispositions": {
+        "screened out": 458,
+        "lower ranked under the cap": 22,
+        "selected/full-text reviewed": 5
+      }
+    },
+    "screening_audit": "content-parts/2026-12-29/arxiv-screening.json",
+    "coverage": "29 December 2026 UTC. Dated arXiv listings for all seven archives and six astro-ph subcategories reconciled by section and ID. Screened 296 unique new or cross-listed titles and abstracts in two automated topic passes with editorial review of matches and close alternatives. Read the five selected v1 papers in full. Earlier cross-listings and replacement-only entries excluded. Dated copies with fewer rows were subsets of the verified listings. The undated new listings still showed 25 December.",
+    "access_gaps": [
+      "All seven /new pages showed 25 December and were excluded. Several dated responses, including astro-ph, astro-ph.CO, hep-ph and gr-qc, returned subsets. Full dated responses were verified twice by section, identifiers and content hash. Unsupported query variants returned HTTP 400.",
+      "Cross-lists outside the tracked primaries were screened for relevance. First announcement dates were not assumed for unselected external cross-lists. No missing abstract in the two-pass inventory.",
+      "The APS journal link for the historical antiproton measurement failed. The APS full-text service supplied the article."
+    ],
+    "revision_provenance": {
+      "edition": "2026-12-29",
+      "revision": 1,
+      "retrospective": false,
+      "carryovers": [],
+      "basis": "Only first announcements in dated new primary sections. Version histories checked against the v1 PDFs and earlier screening records."
+    },
+    "batch_evidence": {
+      "schedule": {
+        "url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+        "resolved_url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+        "http_status": 200,
+        "checked_at": "2026-12-29T07:58:53+01:00",
+        "sha256": "d6993e98802296e16dbd8d8056d015750b8af25796054a51f1b828bc64d80529",
+        "prior_attempts": []
+      },
+      "scheduled_announcement_utc": "2026-12-29T01:00:00+00:00",
+      "scheduled_announcement_eastern": "2026-12-28T20:00:00-05:00",
+      "listing_verification": "All dated section headings and counts matched the retrieved rows. The six subcategory primary ID sets reproduce the aggregate astro-ph set. No primary row in nucl-ex, whose entries are all cross-lists or replacements."
+    },
+    "result_relationships": {
+      "unique_papers": 5,
+      "distinct_studies": 5,
+      "companion_pairs": [],
+      "interpretation": "Five distinct studies. Paper counts are not counts of independent observational detections. Reuse of instruments, events and analysis samples is specified per study."
+    }
+  }
+}
