@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-30",
+  "part": "news",
+  "status": "partial",
+  "timezone": "Europe/Berlin",
+  "start_exclusive": "2026-12-29T08:09:41+01:00",
+  "cutoff": "2026-12-30T08:06:30+01:00",
+  "previous_part": "content-parts/2026-12-29/news.json",
+  "review_date": "2026-12-30",
+  "base_commit": "5e85a56069687493724dafa6fc6d4cffaa30c47c",
+  "recovery": "29 December assembled and dated page accessible. No earlier complete unassembled trio located. 11 December remains incomplete with Alerts only. No replacement or backfill.",
+  "overlap_check": "The saved Alerts part was checked for overlap. The arXiv part was pending at the last comparison. Prior reports and saved parts checked for related titles, topics and identifiers. No arXiv screening or transient follow-up.",
+  "coverage": "Partial coverage from 2026-12-29T08:09:41+01:00 (exclusive) through 2026-12-30T08:06:30+01:00 in Europe/Berlin. The saved Alerts part was checked for overlap. The arXiv part was pending at the last comparison. Earlier parts and published reports were checked for overlap. The MWISP story follows a 30 December CAS announcement of 11 December research. The balloon and Langevin analyses use full author manuscripts. Journal access was limited to abstracts for canine genetics, memory retrieval and the Paleocene–Eocene study, supplemented by full preprints for the first two. Unverified material includes some AAS, APS, IOP, NRAO, IAS and Broad notices, two earlier A&A full texts and a companion laboratory study. Crossref sampling was incomplete. Date-only records cannot always be placed within the day and indexing may lag. Field checks and limitations are recorded at https://github.com/afesmaeili/J.C./blob/main/content-parts/2026-12-30/news-audit.json",
+  "coverage_by_field": [
+    {
+      "field": "Particle physics and instrumentation",
+      "sources": [
+        "https://home.cern/",
+        "https://atlas.cern/Updates",
+        "https://cms.cern/news",
+        "https://lhcb-outreach.web.cern.ch/",
+        "https://www.desy.de/",
+        "https://news.fnal.gov/",
+        "https://icecube.wisc.edu/news/",
+        "https://www.kek.jp/en/press/",
+        "https://www.ihep.cas.cn/",
+        "https://english.ihep.cas.cn/",
+        "https://www.auger.org/",
+        "https://www.ligo.caltech.edu/news",
+        "https://www.bnl.gov/newsroom/",
+        "https://newscenter.lbl.gov/",
+        "https://www.lanl.gov/media/news",
+        "https://api.crossref.org/works/10.1103/rs1j-1pjs",
+        "https://harvest.aps.org/v2/journals/articles/10.1103/nntw-51l1/fulltext",
+        "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevC.107.034313/fulltext",
+        "https://arxiv.org/pdf/2609.27666",
+        "https://api.crossref.org/works/10.1103/4121-2r9z"
+      ],
+      "assessment": "Collaboration and laboratory news, instrumentation and journal records. Checked shower simulations and isotope shifts against the authors’ analyses."
+    },
+    {
+      "field": "Astronomy and missions",
+      "sources": [
+        "https://www.nasa.gov/news/all-news/",
+        "https://www.jpl.nasa.gov/news/",
+        "https://science.nasa.gov/mission/webb/latestnews/",
+        "https://www.esa.int/Science_Exploration/Space_Science",
+        "https://esawebb.org/news/",
+        "https://www.eso.org/public/news/",
+        "https://www.nao.ac.jp/en/news/",
+        "https://www.almaobservatory.org/en/",
+        "https://global.jaxa.jp/press/2026/",
+        "https://www.isro.gov.in/",
+        "https://www.cnsa.gov.cn",
+        "https://nao.cas.cn/news/ky/",
+        "https://www.cfa.harvard.edu/news",
+        "https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/",
+        "https://www.cas.cn/syky/",
+        "https://english.cas.cn/newsroom/research-news/",
+        "https://www.jpl.nasa.gov/news/nasa-builds-skyfall-missions-heat-shield/",
+        "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+        "https://www.jpl.nasa.gov/news/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+        "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+        "https://www.cas.cn/syky/202612/t20261229_5127550.shtml",
+        "https://iopscience.iop.org/article/10.3847/2041-8213/aec43b/pdf",
+        "https://iopscience.iop.org/article/10.3847/2041-8213/aec43b",
+        "https://nadc.china-vo.org/res/r103228/?lang=en",
+        "https://www.esa.int/Science_Exploration/Space_Science/Euclid",
+        "https://www.skao.int/en/news"
+      ],
+      "assessment": "NASA/JPL mission records, CAS releases and archived observations. The AAS Nova intermediate-mass black hole digest referred to October research. The SkyFall thermal hardware report is distinct from the 18 December policy discussion."
+    },
+    {
+      "field": "Scientific community",
+      "sources": [
+        "https://www.iau.org/Iau/Membership/Deceased-Members.aspx",
+        "https://ras.ac.uk/news-and-press",
+        "https://www.aip.org/fyi",
+        "https://physicsworld.com/",
+        "https://aasnova.org/",
+        "https://www.kavlifoundation.org/news",
+        "https://www.ams.org/news"
+      ],
+      "assessment": "IAU deceased members, society and institutional news, awards, meetings and obituary searches. Society listings were incomplete."
+    },
+    {
+      "field": "Mathematics",
+      "sources": [
+        "https://www.claymath.org/news/",
+        "https://www.mathunion.org/",
+        "https://www.mpim-bonn.mpg.de/",
+        "https://www.maths.ox.ac.uk/news",
+        "https://www.lms.ac.uk/",
+        "https://www.ams.org/news",
+        "https://www.quantamagazine.org/mathematics/",
+        "https://annals.math.princeton.edu/",
+        "https://www.ams.org/proc/0000-000-00/S0002-9939-2026-17966-2/",
+        "https://api.crossref.org/works/10.1090/proc/17966",
+        "https://api.crossref.org/works/10.1090/proc/17976",
+        "https://api.crossref.org/works/10.1090/proc/17954",
+        "https://arxiv.org/pdf/2604.10068",
+        "https://www.simonsfoundation.org/category/mathematics-physical-sciences/"
+      ],
+      "assessment": "Proofs, theorems, journals and society news. Compared the AMS record with the authors’ proof."
+    },
+    {
+      "field": "AI-assisted science",
+      "sources": [
+        "https://deepmind.google/blog/",
+        "https://www.cas.cn/syky/",
+        "https://english.cas.cn/newsroom/research-news/",
+        "https://www.mpg.de/research-news",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2026-12-29,until-online-pub-date:2026-12-30,type:journal-article&rows=1000&select=DOI,title,container-title,created&offset=0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2026-12-29%20TO%202026-12-30%5D%20AND%20(JOURNAL%3A%22Nat%20Neurosci%22%20OR%20JOURNAL%3A%22Nat%20Med%22%20OR%20JOURNAL%3A%22Nat%20Biotechnol%22%20OR%20JOURNAL%3A%22Nat%20Commun%22%20OR%20JOURNAL%3A%22PNAS%22%20OR%20JOURNAL%3A%22Science%22%20OR%20JOURNAL%3A%22Nature%22%20OR%20JOURNAL%3A%22Cell%22%20OR%20TITLE%3A%22genome%22%20OR%20TITLE%3A%22fossil%22%20OR%20TITLE%3A%22neural%22)",
+        "https://harvest.aps.org/v2/journals/articles/10.1103/v7f8-9vf9/fulltext",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=DOI:10.1038/s41593-026-02528-1&resultType=core"
+      ],
+      "assessment": "Separate searches for AI in scientific discovery, chemistry, materials and simulation. The collider study compares analytic expressions on simulated events."
+    },
+    {
+      "field": "Biology and genetics",
+      "sources": [
+        "https://www.riken.jp/en/news_pubs/research_news/",
+        "https://english.cas.cn/newsroom/research-news/",
+        "https://www.mpg.de/research-news",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE:2026-12-29",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE:2026-12-30",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2026-12-29%20TO%202026-12-30%5D%20AND%20(JOURNAL%3A%22Nat%20Neurosci%22%20OR%20JOURNAL%3A%22Nat%20Med%22%20OR%20JOURNAL%3A%22Nat%20Biotechnol%22%20OR%20JOURNAL%3A%22Nat%20Commun%22%20OR%20JOURNAL%3A%22PNAS%22%20OR%20JOURNAL%3A%22Science%22%20OR%20JOURNAL%3A%22Nature%22%20OR%20JOURNAL%3A%22Cell%22%20OR%20TITLE%3A%22genome%22%20OR%20TITLE%3A%22fossil%22%20OR%20TITLE%3A%22neural%22)",
+        "https://api.crossref.org/works/10.1073/pnas.2618455124",
+        "https://api.crossref.org/works/10.1073/pnas.2623245124",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43251693&retmode=xml",
+        "https://www.biorxiv.org/content/10.64898/2026.06.18.729863v2.full.pdf",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.18.729863",
+        "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252877.shtml",
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=43250677&retmode=xml",
+        "https://api.crossref.org/works/10.1093/molbev/msag335"
+      ],
+      "assessment": "Evolution, molecular biology, ancient DNA and genome searches. Compared the published abstract on dog ancestry with the full second preprint."
+    },
+    {
+      "field": "Chemistry and materials",
+      "sources": [
+        "https://www.cas.cn/syky/",
+        "https://english.cas.cn/newsroom/research-news/",
+        "https://www.cas.cn/syky/202612/t20261228_5127471.shtml",
+        "https://api.crossref.org/works/10.1021/jacs.6c17181",
+        "https://apm.cas.cn/ttxw/202612/t20261223_8328689.html",
+        "https://api.crossref.org/works/10.1073/pnas.2624855124",
+        "https://api.crossref.org/works/10.1103/543b-zvzj"
+      ],
+      "assessment": "Spectroscopy, catalysis, ACS and polymer searches. The institutional report on fluorophenol NMR already appeared on 23 December. Limited access to the sulfur dioxide paper."
+    },
+    {
+      "field": "Earth science, geology and palaeontology",
+      "sources": [
+        "https://www.usgs.gov/news",
+        "https://www.nhm.ac.uk/discover/news.html",
+        "https://www.palass.org/",
+        "https://api.crossref.org/works/10.1029/2025PA005371",
+        "https://api.crossref.org/works/10.1029/2026PA005695",
+        "https://www.cas.cn/syky/202612/t20261228_5127468.shtml",
+        "https://api.crossref.org/works/10.1029/2026GL126444"
+      ],
+      "assessment": "Tectonics, volcanism, fossil and palaeoclimate searches. The AGU carbon study was accessible at abstract level."
+    },
+    {
+      "field": "Neuroscience",
+      "sources": [
+        "https://www.cas.cn/syky/",
+        "https://www.riken.jp/en/news_pubs/research_news/",
+        "https://api.crossref.org/works/10.1073/pnas.2626954124",
+        "https://www.biorxiv.org/content/10.1101/2025.03.28.646007v5.full.pdf",
+        "https://api.biorxiv.org/details/biorxiv/10.1101/2025.03.28.646007",
+        "https://news.berkeley.edu/2026/12/29/with-the-aid-of-a-video-game-neuroscientists-map-every-brain-area-we-use-to-navigate-the-world/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=DOI:10.1038/s41593-026-02528-1&resultType=core"
+      ],
+      "assessment": "Memory and navigation. The Berkeley navigation announcement concerned a 15 December paper. Compared the PNAS abstract with the full author preprint."
+    },
+    {
+      "field": "Medicine",
+      "sources": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE:2026-12-29",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2026-12-29&cursorMark=AoIIPwAMACg1NzIzMDkwNw%3D%3D&resultType=lite&pageSize=1000&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE:2026-12-30",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2026-12-29%20TO%202026-12-30%5D%20AND%20(PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20OR%20TITLE%3A%22randomised%22%20OR%20TITLE%3A%22randomized%22%20OR%20TITLE%3A%22phase%203%22)",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2026-12-29%20TO%202026-12-30%5D%20AND%20(JOURNAL%3A%22Nat%20Neurosci%22%20OR%20JOURNAL%3A%22Nat%20Med%22%20OR%20JOURNAL%3A%22Nat%20Biotechnol%22%20OR%20JOURNAL%3A%22Nat%20Commun%22%20OR%20JOURNAL%3A%22PNAS%22%20OR%20JOURNAL%3A%22Science%22%20OR%20JOURNAL%3A%22Nature%22%20OR%20JOURNAL%3A%22Cell%22%20OR%20TITLE%3A%22genome%22%20OR%20TITLE%3A%22fossil%22%20OR%20TITLE%3A%22neural%22)",
+        "https://api.crossref.org/works/10.1001/jamanetworkopen.2026.50730",
+        "https://clinicaltrials.gov/api/v2/studies/NCT05641363",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=DOI:10.1001/jamanetworkopen.2026.50730&resultType=core"
+      ],
+      "assessment": "Dedicated searches for trials, including JAMA, NEJM and Lancet. Checked the full ketorolac trial report against its registry record."
+    }
+  ],
+  "discovery": {
+    "queries": {
+      "math": "mathematics proof theorem geometry combinatorics after:2026-12-28 before:2026-12-30 mathematical research mathematics prize",
+      "ai": "after:2026-12-28 before:2026-12-30 AI-assisted scientific discovery machine learning simulation chemistry new physics scientific discoveries research DeepMind",
+      "bio": "after:2026-12-28 before:2026-12-30 genetics evolution ancient DNA molecular biology species genome researchers Science Nature study",
+      "chem": "after:2026-12-28 before:2026-12-30 chemistry materials reaction catalyst ACS Angewandte Chemie rare molecules research results",
+      "geo": "after:2026-12-28 before:2026-12-30 new fossils volcano geology earthquakes geophysics geoscience study paleontology discovery",
+      "neuro": "after:2026-12-28 before:2026-12-30 new study neuroscience brain neurons research genetics memory neuroscience",
+      "med": "after:2026-12-28 before:2026-12-30 clinical research trial phase 3 randomized journal Lancet JAMA NEJM medicine",
+      "ph": "after:2026-12-28 before:2026-12-31 particle physics astronomical neutrinos results telescope instrument discovery CERN Fermilab IceCube LHC KEK China accelerator",
+      "astro": "after:2026-12-28 before:2026-12-31 site:nasa.gov OR site:esa.int OR site:jaxa.jp OR site:eso.org space astronomy telescope Webb mission news",
+      "com": "after:2026-12-28 before:2026-12-31 physicist prize award new meeting observatory physicist death astronomer obituary APS AAS IAU research",
+      "chs": "after:2026-12-28 before:2026-12-31 天文 物理 观测 望远镜 科学 研究 2026年12月29日 site:cas.cn OR site:news.cn",
+      "ins": "after:2026-12-28 before:2026-12-31 new physics experimental results quantum optics instrumentation condensed matter laboratory institute news",
+      "asia": "after:2026-12-28 before:2026-12-31 astronomy launch ISRO China Japan instrument milestone lunar mission announcement JAXA satellite",
+      "pday": "\"December 29, 2026\" new physics astronomy observation NASA Webb telescope dark matter space missions",
+      "pday2": "\"29 December 2026\" laboratory physics particle physics detector research collaboration physics news telescope",
+      "comday": "\"December 29, 2026\" astronomer obituary physicist dies new science award prize society physics astronomy",
+      "an": "\"December 29, 2026\" AI research machine learning materials design simulations science discovery",
+      "bd": "\"December 29, 2026\" biology genome fossils chemistry discovery study paleontology genetics",
+      "md": "\"December 29, 2026\" trial JAMA medicine neuroscience study findings brain release",
+      "gd": "\"29 December 2026\" earthquake tectonics research geology fossil sediment evolution",
+      "cd": "\"December 29, 2026\" chemistry chemical research catalyst molecule polymer lab university",
+      "mad": "\"29 December 2026\" mathematics researchers theorem proof geometry results new math"
+    },
+    "crossref": [
+      "https://api.crossref.org/works?filter=from-online-pub-date:2026-12-29,until-online-pub-date:2026-12-30,type:journal-article&rows=1000&select=DOI,title,container-title,created&offset=0",
+      "https://api.crossref.org/works?filter=from-online-pub-date:2026-12-29,until-online-pub-date:2026-12-30,type:journal-article&rows=1000&select=DOI,title,container-title,created&sort=created&order=desc&offset=0"
+    ],
+    "europe_pmc": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE:2026-12-29",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2026-12-29&cursorMark=AoIIPwAMACg1NzIzMDkwNw%3D%3D&resultType=lite&pageSize=1000&format=json",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE:2026-12-30",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2026-12-29%20TO%202026-12-30%5D%20AND%20(PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20OR%20TITLE%3A%22randomised%22%20OR%20TITLE%3A%22randomized%22%20OR%20TITLE%3A%22phase%203%22)",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2026-12-29%20TO%202026-12-30%5D%20AND%20(JOURNAL%3A%22Nat%20Neurosci%22%20OR%20JOURNAL%3A%22Nat%20Med%22%20OR%20JOURNAL%3A%22Nat%20Biotechnol%22%20OR%20JOURNAL%3A%22Nat%20Commun%22%20OR%20JOURNAL%3A%22PNAS%22%20OR%20JOURNAL%3A%22Science%22%20OR%20JOURNAL%3A%22Nature%22%20OR%20JOURNAL%3A%22Cell%22%20OR%20TITLE%3A%22genome%22%20OR%20TITLE%3A%22fossil%22%20OR%20TITLE%3A%22neural%22)"
+    ],
+    "scope": "Targeted title and topic searches across dated publication metadata, followed by checks of selected originals. Crossref offsets were limited and requests throttled. Alternative ordering retrieved additional overlapping pages. Title filtering of the available records does not establish exhaustive coverage. Europe PMC queried by first publication date. Publication or announcement dates are distinct from earlier observation and manuscript dates. Date-only 29 December records retained where new to the archive and visible at cutoff. Recheck the boundary for delayed indexing."
+  },
+  "gaps": {
+    "institutional": "AAS press, APS news and PRL feed, IOP, IAS and Broad pages blocked or incomplete after retries. NRAO news service unavailable. EurekAlert yielded insufficient text. Used IHEP home pages, ESA mission page and individual journal and collaboration sources as alternatives. Unchecked updates cannot be ruled out.",
+    "attempted_urls": [
+      "https://aas.org/press",
+      "https://www.aps.org/about/news",
+      "https://journals.aps.org/prl/recent",
+      "https://www.iop.org/about/news",
+      "https://www.ias.edu/news",
+      "https://www.broadinstitute.org/news",
+      "https://www.broadinstitute.org/",
+      "https://public.nrao.edu/news/",
+      "https://www.nrao.edu/",
+      "https://www.eurekalert.org/",
+      "https://english.ihep.cas.cn/nw/han/",
+      "https://www.cosmos.esa.int/web/euclid/news",
+      "https://harvest.aps.org/v2/journals/articles/10.1103/543b-zvzj/fulltext",
+      "https://harvest.aps.org/v2/journals/articles/10.1103/rs1j-1pjs/fulltext",
+      "https://journals.aps.org/prd/abstract/10.1103/rs1j-1pjs",
+      "https://journals.aps.org/prd/pdf/10.1103/rs1j-1pjs",
+      "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025PA005371",
+      "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2025PA005371",
+      "https://onlinelibrary.wiley.com/doi/10.1029/2025PA005371"
+    ],
+    "earlier": "The 21 December Carina and 28 December odd radio circle A&A records were accessible via Crossref but full texts remained unverified. The companion infrared laboratory DOI and PDF remained unresolved. No inference of absence from access failures.",
+    "earlier_sources": [
+      "https://doi.org/10.1051/0004-6361/202664385",
+      "https://api.crossref.org/works/10.1051/0004-6361/202664385",
+      "https://doi.org/10.1051/0004-6361/202662615",
+      "https://api.crossref.org/works/10.1051/0004-6361/202662615",
+      "https://www.nature.com/articles/s41467-026-80206-3.pdf",
+      "https://api.crossref.org/works/10.1038/s41467-026-80206-3"
+    ]
+  },
+  "story_evidence": [
+    {
+      "title": "What a single balloon radio pulse can reveal about a cosmic ray’s energy",
+      "evidence": "Journal publication verified via APS metadata deposited with Crossref. Publisher HTML/PDF unavailable (403/401). Followed this paper to the full corresponding author text, version 2, using its title and authors. Sections III–V and Figs. 6–14 distinguish the ideal validation from composition, pointing, bandwidth and noise tests. No flight reconstruction claimed.",
+      "sources": [
+        "https://doi.org/10.1103/rs1j-1pjs",
+        "https://arxiv.org/pdf/2609.27666v2",
+        "https://doi.org/10.1016/j.astropartphys.2016.01.001"
+      ]
+    },
+    {
+      "title": "The Milky Way’s molecular layer flares without a matching rise in cloud velocity dispersion",
+      "evidence": "Full IOP paper, sections 2–5, Fig. 5 and comparison to McMillan model. New agency report of a prior publication. Archive period is for survey data, not an exposure-by-exposure log. Corrected cloud-centre heights and intercloud velocities are distinct from line widths inside clouds.",
+      "sources": [
+        "https://doi.org/10.3847/2041-8213/aec43b",
+        "https://nadc.china-vo.org/res/r103228/?lang=en",
+        "https://www.cas.cn/syky/202612/t20261229_5127550.shtml"
+      ]
+    },
+    {
+      "title": "Californium spectroscopy extends a nuclear-radius measurement and predicts kilonova lines",
+      "evidence": "Peer-reviewed APS full text, Tables II–III, Figs. 3–4, appendix on optically thin non-LTE level populations and prior APS paper. Laboratory run dates unverified. Separate theoretical and measurement errors on the change in mean-square radius.",
+      "sources": [
+        "https://doi.org/10.1103/nntw-51l1",
+        "https://doi.org/10.5281/zenodo.18661773",
+        "https://doi.org/10.1103/PhysRevC.107.034313"
+      ]
+    },
+    {
+      "title": "An AI search finds compact formulas for Higgs interference measurements",
+      "evidence": "Full APS text, Tables I and IV and appendices. Fractions use the full local score in each truth-level benchmark as reference. No detector-level improvement or experimental CP violation inferred.",
+      "sources": [
+        "https://doi.org/10.1103/v7f8-9vf9",
+        "https://harvest.aps.org/v2/journals/articles/10.1103/v7f8-9vf9/fulltext"
+      ]
+    },
+    {
+      "title": "NASA reports progress on a Mars entry shield for three helicopters",
+      "evidence": "Official project status and photograph date. Distinguished material tests, demonstration hardware and future deployment. Earlier policy discussion of SkyFall on 18 December did not cover this manufacturing report.",
+      "sources": [
+        "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+        "https://www.jpl.nasa.gov/news/nasa-builds-skyfall-missions-heat-shield/",
+        "https://www.nasa.gov/technology/materials-engineered-for-re-entry-using-innovative-needling-operations/"
+      ]
+    },
+    {
+      "title": "A new proof shows how friction controls relaxation in Langevin dynamics",
+      "evidence": "AMS article page, journal abstract and authors’ second manuscript (15 August 2026), Theorem 1 and Eqs. 14–17. The estimate concerns continuous-time dynamics, not a discretised algorithm. Earlier scaling is explicitly credited by the authors. No independent proof certification.",
+      "sources": [
+        "https://doi.org/10.1090/proc/17966",
+        "https://arxiv.org/pdf/2604.10068v2"
+      ]
+    },
+    {
+      "title": "An ancient canid lineage may have contributed the DNA around dogs’ starch-digestion gene",
+      "evidence": "Publisher abstract via OUP deposit and PubMed XML. Journal full text unavailable. Methods and ambiguity about the selected target from the full second bioRxiv version, including Fig. 4 and discussion. The older study supports ancient copy gains, not donor identification.",
+      "sources": [
+        "https://doi.org/10.1093/molbev/msag335",
+        "https://pubmed.ncbi.nlm.nih.gov/43251693/",
+        "https://www.biorxiv.org/content/10.64898/2026.06.18.729863v2.full.pdf",
+        "https://doi.org/10.1098/rsos.160449"
+      ]
+    },
+    {
+      "title": "Ocean chemistry points to an extra carbon source during the Paleocene–Eocene warming",
+      "evidence": "Peer-reviewed publication. Crossref publisher deposit only after Wiley full text and PDF failed. Paired proxies at a single site, not two independent locations. No emissions magnitude inferred. Distinct from 19 December coverage of North Pacific evidence.",
+      "sources": [
+        "https://doi.org/10.1029/2025PA005371",
+        "https://api.crossref.org/works/10.1029/2025PA005371"
+      ]
+    },
+    {
+      "title": "Recognising a cue predicts how faithfully the brain reactivates the next memory",
+      "evidence": "Peer-reviewed PNAS abstract and publication history compared with full bioRxiv version 5, methods, results and limitations. Sample size attributed to that version. No direct measurement of transmitter release. Scan dates unverified.",
+      "sources": [
+        "https://doi.org/10.1073/pnas.2626954124",
+        "https://api.crossref.org/works/10.1073/pnas.2626954124",
+        "https://www.biorxiv.org/content/10.1101/2025.03.28.646007v5.full.pdf"
+      ]
+    },
+    {
+      "title": "A paediatric trial leaves uncertainty about pain relief at lower ketorolac doses",
+      "evidence": "Full journal PDF, Methods, Table 2, limitations and registry API. Article describes registration in April 2023 and screening from May 2023. Registry lists first submission on 7 November 2022 and posting on 7 December 2022. Journal submission date unavailable. Distinct recruitment, primary outcome and completion dates retained.",
+      "sources": [
+        "https://doi.org/10.1001/jamanetworkopen.2026.50730",
+        "https://clinicaltrials.gov/study/NCT05641363"
+      ]
+    }
+  ]
+}
