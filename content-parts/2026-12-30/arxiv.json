@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-30",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2026-12-30T08:12:10+01:00",
+  "coverage": "30 December 2026 UTC. Complete dated listings for astro-ph and all six subdivisions, hep-ph, hep-ex, hep-th, gr-qc, nucl-ex and nucl-th, including cross-listings. Primary announcements checked against the new sections. All selected v1 papers read in full.",
+  "topics": [
+    "cosmic rays",
+    "particle acceleration",
+    "advection",
+    "diffusion",
+    "gamma rays",
+    "Fermi-LAT",
+    "star formation",
+    "neutrinos",
+    "flavor oscillations",
+    "big bang nucleosynthesis",
+    "lepton asymmetry",
+    "cosmology",
+    "dark matter",
+    "pulsar wind nebulae",
+    "synchrotron",
+    "inverse Compton",
+    "eROSITA",
+    "H.E.S.S.",
+    "MeV astronomy",
+    "diffuse emission",
+    "blazars",
+    "Swift-BAT",
+    "COSI",
+    "gamma-ray bursts",
+    "supernovae",
+    "afterglows",
+    "JWST",
+    "GRB 241105A"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-46832",
+      "arxiv": "2612.46832",
+      "title": "Outflow-Driven Cosmic-Ray Transport in the Massive-Star-Forming Complex G140",
+      "authors": "Yuan Li, Gwenael Giacinti, Yang Su, Xinyu Li, and Di Li",
+      "primary_category": "astro-ph.HE",
+      "label": "Cosmic-ray transport",
+      "teaser": "A nearby gas complex tests whether diffusion alone can deliver enough protons to a low-density target.",
+      "tags": [
+        "cosmic rays",
+        "particle acceleration",
+        "advection",
+        "diffusion",
+        "gamma rays",
+        "Fermi-LAT",
+        "star formation"
+      ],
+      "source_audit": {
+        "first_announcement_utc": "2026-12-30",
+        "primary_category": "astro-ph.HE",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-30?abs=%54rue&",
+        "section": "New submissions",
+        "position_in_section": 9,
+        "listing_appearances": {
+          "astro-ph.HE": "new",
+          "astro-ph": "new"
+        },
+        "submission_history": "[v1] Tue, 29 Dec 2026 15:48:00 UTC (4,657 KB)",
+        "submitted_at": "2026-12-29T15:48:00+00:00",
+        "abstract": {
+          "url": "https://arxiv.org/abs/2612.46832",
+          "checked_at": "2026-12-30T07:58:27+01:00",
+          "sha256": "9fb651a42ef24f8b4ba3f2d4bc0d80418b13b53936b9dbe350eca6e9c419ae68"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.46832v1",
+          "checked_at": "2026-12-30T08:08:25+01:00",
+          "sha256": "8e637eef6c1b2374c114adf8f1c297a699beda04f6c332bca5b418ab93ed6374"
+        },
+        "publication_status": "Submitted manuscript. The arXiv record names no journal.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.46832v1",
+          "checked_at": "2026-12-30T07:58:34+01:00",
+          "sha256": "6048031d2d82cedba8fcc206ce44664edc908798c8c6a5f987c6c49d5f7b1073",
+          "status": "read in full",
+          "pages": 12,
+          "checks": "Figures 1–5, gas and source characterization, transport integral and equation 8. The PDF has 12 pages including the final references, although the listing states 11."
+        },
+        "comparison_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2306.03762",
+            "checked_at": "2026-12-30T07:59:24+01:00",
+            "sha256": "2288cc769e45de61cd8517ca0a789cc2413680936f59f7d26c385f3e696c77cb"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2607.15797",
+            "checked_at": "2026-12-30T07:59:11+01:00",
+            "sha256": "1b942bb6619f65e44b01ca5beab743c83080132dd64f9c33a35a8ac1cccf19fa"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1211.1668",
+            "checked_at": "2026-12-30T07:59:18+01:00",
+            "sha256": "78f09feb4f38c4306547c63c28dbe2e521fa8fa371db36fafdaa8a3c3e0a2abe"
+          }
+        ],
+        "comparison_scope": "Relevant sections of primary studies, including methods and results.",
+        "result_group": "arxiv-2612-46832"
+      }
+    },
+    {
+      "id": "arxiv-2612-45430",
+      "arxiv": "2612.45430",
+      "title": "How virtual tau leptons hide large primordial lepton flavor asymmetries",
+      "authors": "Maksym Ovchynnikov",
+      "primary_category": "hep-ph",
+      "label": "Neutrino flavor evolution",
+      "teaser": "A Standard Model loop can keep neutrinos near resonance long enough for collisions to erase an early flavor imbalance.",
+      "tags": [
+        "neutrinos",
+        "flavor oscillations",
+        "big bang nucleosynthesis",
+        "lepton asymmetry",
+        "cosmology",
+        "dark matter"
+      ],
+      "source_audit": {
+        "first_announcement_utc": "2026-12-30",
+        "primary_category": "hep-ph",
+        "primary_listing": "https://arxiv.org/catchup/hep-ph/2026-12-30?abs=%54rue&",
+        "section": "New submissions",
+        "position_in_section": 4,
+        "listing_appearances": {
+          "astro-ph.CO": "cross",
+          "astro-ph": "cross",
+          "hep-ph": "new"
+        },
+        "submission_history": "[v1] Mon, 28 Dec 2026 19:00:09 UTC (1,059 KB)",
+        "submitted_at": "2026-12-28T19:00:09+00:00",
+        "abstract": {
+          "url": "https://arxiv.org/abs/2612.45430",
+          "checked_at": "2026-12-30T07:58:39+01:00",
+          "sha256": "91e0cf300416e721e3da7908d5caeadbed3b4b566b470be0dc3950a133c93831"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.45430v1",
+          "checked_at": "2026-12-30T08:08:30+01:00",
+          "sha256": "87ca11cea3a99523e74b1146d5aa56270f164c2790c6edec78e0880ffc2c6617"
+        },
+        "publication_status": "CERN preprint CERN-TH-2026-381. No journal reference is listed.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.45430v1",
+          "checked_at": "2026-12-30T07:58:45+01:00",
+          "sha256": "464640417f12cb51e06693fd82449f238b374b5238e43c23ccfa186e4dbef040",
+          "status": "read in full",
+          "pages": 21,
+          "checks": "Equations 1–7, Figures 1–3, supplement S1–S5 including Figures S1–S3 and Tables S1–S8. The CMB lower endpoint is supported by Camphuis v1 Table V and Eq. 67, despite the Eq. 73 pointer in S5.1."
+        },
+        "comparison_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2601.22238",
+            "checked_at": "2026-12-30T08:06:39+01:00",
+            "sha256": "72f646a345c36b77211e6035d3a78345498f0766cf9fc0a54932ebe0dd670c6a"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2506.20707v1",
+            "checked_at": "2026-12-30T08:09:17+01:00",
+            "sha256": "62bd8a920c4c4d4180107471b0468af3b32bb605d3e59d9b535f6eeb71a14b8a"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2511.04733",
+            "checked_at": "2026-12-30T08:09:25+01:00",
+            "sha256": "f119d75ef3d9f24ac380c8730f6c1b84ef9428c18a63cc82aa2ba6ee90158d6e"
+          },
+          {
+            "url": "https://arxiv.org/pdf/0907.3674",
+            "checked_at": "2026-12-30T08:00:25+01:00",
+            "sha256": "dddce250a866805f590377690b00261d2d1a36fde962e302b2e5c1bf5352a7ea"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1002.0981",
+            "checked_at": "2026-12-30T08:05:30+01:00",
+            "sha256": "82aaee276e6edc58bc3bbd74348f5808ebbae98766d832c38ddce0c5caa8aff4"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2405.06509",
+            "checked_at": "2026-12-30T07:59:51+01:00",
+            "sha256": "963de942d75bbb531c575d4fe45254b49218adca4f5be7274584e0f580bf661c"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.37933",
+            "checked_at": "2026-12-30T08:02:36+01:00",
+            "sha256": "223dcb736c53a09f4540f40a30ccc7c53d9869abd85abaf352171414767557f9"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.02366",
+            "checked_at": "2026-12-30T08:02:42+01:00",
+            "sha256": "7bd1f22776ca986f75fc94d66d49ff165c50ef097ec0dbe39d19e65806f0b97d"
+          }
+        ],
+        "comparison_scope": "Relevant sections of primary studies, including methods and results.",
+        "result_group": "arxiv-2612-45430"
+      }
+    },
+    {
+      "id": "arxiv-2612-47035",
+      "arxiv": "2612.47035",
+      "title": "Physical characterisation of MSH 15-52 through a joint analysis of 3D Fermi-LAT and eROSITA data with Gammapy",
+      "authors": "Katharina Egg, Alison M. W. Mitchell, and Fabio Acero",
+      "primary_category": "astro-ph.HE",
+      "label": "Pulsar wind nebulae",
+      "teaser": "Separating thermal X-rays from the nebula changes how the electron distribution and magnetic field are inferred.",
+      "tags": [
+        "pulsar wind nebulae",
+        "synchrotron",
+        "inverse Compton",
+        "particle acceleration",
+        "Fermi-LAT",
+        "eROSITA",
+        "H.E.S.S."
+      ],
+      "source_audit": {
+        "first_announcement_utc": "2026-12-30",
+        "primary_category": "astro-ph.HE",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-30?abs=%54rue&",
+        "section": "New submissions",
+        "position_in_section": 12,
+        "listing_appearances": {
+          "astro-ph.HE": "new",
+          "astro-ph": "new"
+        },
+        "submission_history": "[v1] Tue, 29 Dec 2026 17:47:49 UTC (2,754 KB)",
+        "submitted_at": "2026-12-29T17:47:49+00:00",
+        "abstract": {
+          "url": "https://arxiv.org/abs/2612.47035",
+          "checked_at": "2026-12-30T07:58:54+01:00",
+          "sha256": "11045808dc17aa8b2af46dfd23431a540b66e4887b6eee9a11b98954a715ea2c"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.47035v1",
+          "checked_at": "2026-12-30T08:08:35+01:00",
+          "sha256": "fc7212b738fe94135e754a6a13d086e47b4ad908eaa87588071ce11da0ef25e9"
+        },
+        "publication_status": "Conference contribution to the proceedings of the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (31 August–4 September 2026).",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.47035v1",
+          "checked_at": "2026-12-30T07:59:00+01:00",
+          "sha256": "917ce824a957fec0b958730dd7ee9e79631ccac34697982920b04d1f87c3469e",
+          "status": "read in full",
+          "pages": 6,
+          "checks": "Equation 1, Figures 1–3 and Table 1, background treatment and comparison with earlier fits."
+        },
+        "comparison_sources": [
+          {
+            "url": "https://arxiv.org/pdf/1003.3833",
+            "checked_at": "2026-12-30T08:00:13+01:00",
+            "sha256": "0fd8a86a87c55112fb8e92dc5d84b1d504a60f3f0392c0e9ba354323a6494372"
+          },
+          {
+            "url": "https://pos.sissa.it/501/637/pdf",
+            "checked_at": "2026-12-30T08:01:19+01:00",
+            "sha256": "26a85b87df721e6b489998b930a1d2b9ea2d1f3912e16e916d7b97b4b6f2b70e"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2607.29184",
+            "checked_at": "2026-12-30T07:59:31+01:00",
+            "sha256": "fe059981598d0f242e998809cd2df021c1907f6ae9a59e4c3ce9edb3eba016f4"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1408.0174",
+            "checked_at": "2026-12-30T08:00:19+01:00",
+            "sha256": "c8e9586460c9cd06235e05142332c514a6af34629ccb91e13cef3d13006e1058"
+          }
+        ],
+        "comparison_scope": "Relevant sections of primary studies, including methods and results.",
+        "result_group": "arxiv-2612-47035"
+      }
+    },
+    {
+      "id": "arxiv-2612-46306",
+      "arxiv": "2612.46306",
+      "title": "Forecasting the MeV Gamma-ray Sky: A Predicted All-Sky Map and a Promising MeV Source Catalog",
+      "authors": "Minami Urushihara, Naomi Tsuji, Yoshiyuki Inoue, Tsuguo Aramaki, Charles Lefort, Michiyasu Nagasawa, Kanako Narita, Timothy Wessling-Resnick, and Hiroki Yoneda",
+      "primary_category": "astro-ph.HE",
+      "label": "MeV gamma rays",
+      "teaser": "Adding sources seen on just one side of the MeV band changes both the target list and the inferred diffuse sky.",
+      "tags": [
+        "gamma rays",
+        "MeV astronomy",
+        "diffuse emission",
+        "blazars",
+        "Fermi-LAT",
+        "Swift-BAT",
+        "COSI"
+      ],
+      "source_audit": {
+        "first_announcement_utc": "2026-12-30",
+        "primary_category": "astro-ph.HE",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-30?abs=%54rue&",
+        "section": "New submissions",
+        "position_in_section": 4,
+        "listing_appearances": {
+          "astro-ph.HE": "new",
+          "astro-ph": "new"
+        },
+        "submission_history": "[v1] Tue, 29 Dec 2026 09:49:43 UTC (404 KB)",
+        "submitted_at": "2026-12-29T09:49:43+00:00",
+        "abstract": {
+          "url": "https://arxiv.org/abs/2612.46306",
+          "checked_at": "2026-12-30T07:59:05+01:00",
+          "sha256": "2b91458fe326d584321e1ce161b72542b1d630593702d73644bc8dff57e0c0d7"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.46306v1",
+          "checked_at": "2026-12-30T08:08:41+01:00",
+          "sha256": "cd437875c17e52bbe3bdc622e000d3ee97c38afd3ff128ef71547c412e0010d8"
+        },
+        "publication_status": "Conference contribution to the proceedings of the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (31 August–4 September 2026).",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.46306v1",
+          "checked_at": "2026-12-30T07:59:11+01:00",
+          "sha256": "d68080fcda4e0178675c08e03f07d77e252d20fc4a26eceaf876582527eb00df",
+          "status": "read in full",
+          "pages": 6,
+          "checks": "Figures 1–3 and catalogue extrapolations. The comparison with the earlier PoS contribution is qualified in History."
+        },
+        "comparison_sources": [
+          {
+            "url": "https://pos.sissa.it/444/664/pdf",
+            "checked_at": "2026-12-30T08:00:53+01:00",
+            "sha256": "5cbc8fa9811f99412cd945d063e6e0c2e7ece04b76571c1ef3029aa713720271"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2212.05713",
+            "checked_at": "2026-12-30T08:00:51+01:00",
+            "sha256": "38232f8cd91ffb1316ec7dbc800ea396f31aed81748d5fbd3b6a44b1dbb897fa"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2202.04574",
+            "checked_at": "2026-12-30T08:01:03+01:00",
+            "sha256": "251a7c688b4bc29914b1b205205200005815ba69b653f7e9e935036b73ae0464"
+          }
+        ],
+        "comparison_scope": "Relevant sections of primary studies, including methods and results.",
+        "result_group": "arxiv-2612-46306"
+      }
+    },
+    {
+      "id": "arxiv-2612-46647",
+      "arxiv": "2612.46647",
+      "title": "JWST reveals a superluminous supernova associated with merger-candidate GRB 241105A at $z=2.681$",
+      "authors": "Yu-Han Mao, Lei Wang, Hao Wang, Hao Zhou, Yun Wang, Zhi-Ping Jin, Stefano Covino, Yi-Zhong Fan, and Da-Ming Wei",
+      "primary_category": "astro-ph.HE",
+      "label": "Gamma-ray burst progenitors",
+      "teaser": "Two JWST visits isolate a fading component at the site of a burst with a merger-like initial spike and tail.",
+      "tags": [
+        "gamma-ray bursts",
+        "supernovae",
+        "afterglows",
+        "synchrotron",
+        "JWST",
+        "GRB 241105A"
+      ],
+      "source_audit": {
+        "first_announcement_utc": "2026-12-30",
+        "primary_category": "astro-ph.HE",
+        "primary_listing": "https://arxiv.org/catchup/astro-ph.HE/2026-12-30?abs=%54rue&",
+        "section": "New submissions",
+        "position_in_section": 8,
+        "listing_appearances": {
+          "astro-ph.HE": "new",
+          "astro-ph": "new"
+        },
+        "submission_history": "[v1] Tue, 29 Dec 2026 14:06:02 UTC (4,995 KB)",
+        "submitted_at": "2026-12-29T14:06:02+00:00",
+        "abstract": {
+          "url": "https://arxiv.org/abs/2612.46647",
+          "checked_at": "2026-12-30T07:59:17+01:00",
+          "sha256": "162edbdccb85b8ad0d25804cdf7d0ea6ab769215882168b7ac93885f6ce84edb"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.46647v1",
+          "checked_at": "2026-12-30T08:08:46+01:00",
+          "sha256": "8bfa3e22580567b50ef3d1883307f8f945f9fe315da6d5dd3fc0e987b74c22a1"
+        },
+        "publication_status": "Preprint. No journal reference is listed.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.46647v1",
+          "checked_at": "2026-12-30T07:59:23+01:00",
+          "sha256": "f6dc342f58d1dcb10460c880e575e2389a95baa40b7350d568c3274560e2c1e9",
+          "status": "read in full",
+          "pages": 19,
+          "checks": "Figures 1–6, Tables 1–4, equations 1–5, appendices A–D and image-subtraction and template uncertainties."
+        },
+        "comparison_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2507.15940",
+            "checked_at": "2026-12-30T08:00:32+01:00",
+            "sha256": "3b0c35a3664bcbbf9b032542275d8d0db22bfc61c47e32427922e2e7b3de6d98"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2105.05067",
+            "checked_at": "2026-12-30T08:00:45+01:00",
+            "sha256": "4a834b0564b77879bafd2766583ade6e8c7544b3a77dda8d03bbaeeccfc56282"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2105.03829",
+            "checked_at": "2026-12-30T08:00:38+01:00",
+            "sha256": "a9283eaa12d6e5544cd2c78c22fe42b2354c489c9f1c91f2203cdd6c75185f69"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2308.14197",
+            "checked_at": "2026-12-30T08:07:05+01:00",
+            "sha256": "0e2e1961bd7b6efee7ff8a9264ad49dccf4deaa0eebf0caac1912308e8493146"
+          }
+        ],
+        "comparison_scope": "Relevant sections of primary studies, including methods and results.",
+        "result_group": "arxiv-2612-46647"
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-46832 -->\n#### Outflow-Driven Cosmic-Ray Transport in the Massive-Star-Forming Complex G140\n\n**Yuan Li, Gwenael Giacinti, Yang Su, Xinyu Li, and Di Li.** Submitted manuscript. The arXiv record names no journal. Submitted to arXiv on 29 December 2026 and first announced on 30 December 2026 UTC in astro-ph.HE. [arXiv:2612.46832v1](https://arxiv.org/abs/2612.46832v1) · [PDF](https://arxiv.org/pdf/2612.46832v1)\n\n**Can one accelerator illuminate two very different gas targets?** In the G140 star-forming complex, the fainter of two extended gamma-ray sources lies about 42 pc in projection from the brighter one. Its inferred gas density is nearly eight times lower. If both shine through neutral-pion decay, the faint region needs a surprisingly large density of cosmic-ray protons. The ratio of their spectra tests how particles get there.\n\n**The observations.** Li and colleagues fitted Fermi-LAT Pass 8 photons from 4 August 2008 to 4 August 2025 in a 20° square field. Above 500 MeV, replacing two catalogued point sources with two uniform disks improves twice the log likelihood by 221. The fitted 68% containment radii are 0.59° ± 0.10° for SrcA and 0.65° ± 0.04° for SrcB. Across 0.1–1,000 GeV the respective photon fluxes are **(1.49 ± 0.28) × 10⁻⁸ and (5.57 ± 0.33) × 10⁻⁸ cm⁻² s⁻¹**. Log-parabolic spectra improve the likelihood statistics over power laws by 38 and 60.\n\nCO emission concentrates near B. In the 21 cm data a component of neutral atomic hydrogen extends toward A, with a line-of-sight centroid changing from roughly −13 to −10 km s⁻¹. Adopting 1.2 kpc, spherical targets and a spin temperature of 250 K gives mean hydrogen densities of 24 cm⁻³ at A and 190 cm⁻³ at B. The velocity continuity suggests a possible channel. It gives neither a three-dimensional separation nor a measurement of plasma flow along the channel.\n\n**The transport test.** The model injects protons at B continuously for 4 Myr with an E⁻² spectrum from 1 GeV to 3 PeV. It fixes the target separation at 50 pc, takes \\(D(E)=\\chi\\,10^{28}(E/10\\,\\mathrm{GeV})\\,\\mathrm{cm^2\\,s^{-1}}\\), and neglects proton losses during propagation. The authors integrate the transport solution over each target and calculate the photons from inelastic proton collisions. Isotropic diffusion tuned to B underpredicts A. In the alternative model, the Green function for the population assigned to A moves with the flow, while the component assigned to B diffuses without drift.\n\nThe joint grid fit gives **20 km s⁻¹**, χ = 0.00562 and total injected energy 7.33 × 10⁴⁹ erg. The 2.4 Myr crossing time fits inside the assumed source lifetime. The ratio \\(vL/D\\) falls from 5.5 at 10 GeV to 0.55 at 100 GeV, so the low-energy protons carry the clearest signature of bulk motion. At 10% acceleration efficiency the required mean mechanical power is 5.8 × 10³⁶ erg s⁻¹.\n\n**What the fit establishes.** The extended model also introduces a free split of the injected energy. Its fitted 93.7% share for the moving population is a weight in equation 8. The fraction of particles that actually reach A remains unknown. Figure 5 holds that split and the normalization fixed when varying the speed. The paper gives no joint confidence region or calibrated significance for adding drift. Gas geometry, losses in dense material, field-aligned diffusion and a second accelerator could all change the inferred partition.\n\n##### History\n\n[Blasi and Morlino](https://arxiv.org/abs/2306.03762) solved transport downstream of the collective wind termination shock in Cygnus OB2. For their bubble, advection and proton losses mattered below roughly 50 TeV. That crossover depends on the bubble size, flow, gas and diffusion law. Importing it into G140 would miss how the much slower proposed flow competes with diffusion over 50 pc.\n\n[Lemoine-Goumard et al.](https://arxiv.org/abs/2607.15797) linked an asymmetric gamma-ray structure near Westerlund 1 to a possible outflow. Weak correspondence with gas and energy-dependent morphology favored inverse Compton emission from electrons there. G140 instead uses the gas contrast itself to test a proton scenario. An alternative comes from [Nava and Gabici’s W28 calculation](https://arxiv.org/abs/1211.1668). Protons following wandering field lines illuminated three clouds with a much larger parallel diffusion coefficient than an isotropic interpretation required. A measurement of field connectivity between the G140 targets would help distinguish that mechanism from bulk transport.\n\n<!-- paper:arxiv-2612-45430 -->\n#### How virtual tau leptons hide large primordial lepton flavor asymmetries\n\n**Maksym Ovchynnikov.** CERN preprint CERN-TH-2026-381. No journal reference is listed. Submitted to arXiv on 28 December 2026 and first announced on 30 December 2026 UTC in hep-ph. [arXiv:2612.45430v1](https://arxiv.org/abs/2612.45430v1) · [PDF](https://arxiv.org/pdf/2612.45430v1)\n\n**How much of a primordial flavor imbalance survives until nuclei form?** An excess of electron neutrinos converts neutrons into protons, reducing the helium yield. An excess of muon neutrinos affects helium indirectly, through flavor conversion and the expansion rate. Even when the total lepton number vanishes, the time at which the three flavors equilibrate can therefore decide whether a composition is compatible with primordial helium.\n\n**Why a small correction matters.** Let A be the momentum integral of the difference between neutrino and antineutrino density matrices. The leading self-interaction potential is proportional to A, so its commutator with A vanishes. A virtual tau changes the flavor structure of this potential. Its relative coefficient is only \\(G_F m_\\tau^2/(\\sqrt{2}\\,\\pi^2)\\simeq 2.64\\times 10^{-6}\\), yet the correction can dominate the evolution of the integrated imbalance from about 6 to 2.3 MeV for the benchmark net neutrino density of 0.01 times the entropy density (Figure 1). Real taus have long since disappeared.\n\nIn the normal mass ordering, for initially opposite muon and tau charges and zero electron charge, conversion builds an electron asymmetry. The resulting refractive shift opposes the increasing vacuum contribution and prolongs resonant mixing. While scattering on electrons and positrons is still rapid, it damps the electron–muon and electron–tau coherences. Equation 3 shows why this matters. The loss rate of the squared comoving imbalance is proportional to the sum of the **squared magnitudes** of those coherences. Opposite local phases can cancel in a spatial average while both regions lose their imbalance. In the inverted ordering the two frequency shifts reinforce each other in this example.\n\n**Calculation and constraints.** Ovchynnikov evolves three-flavor neutrino spectra with collisions, averaging fast oscillations in most runs and resolving them in selected tests. The standard calculation starts with thermal distributions at a comoving temperature of 20 MeV, samples 31 momenta and follows nucleosynthesis to 0.01 MeV. The dimensionless initial charges \\(L_\\alpha\\) include the corresponding charged leptons per unit entropy, with the normalization fixed at a comoving temperature of 6 MeV. The scan fixes their sum to zero and varies their direction and amplitude \\(L_{\\mathrm{amp}}=\\sqrt{2\\sum_{\\alpha} L_\\alpha^2/3}\\).\n\nFor matched uniform calculations with 0.008 ≤ \\(L_{\\mathrm{amp}}\\) < 0.034, including the loop reduces the median surviving fraction of the initial flavor spread from **17.0% to 3.6%** in normal ordering. In inverted ordering it changes from 9.1% to 9.7% (Table S3). Both comparisons already include refraction from net electron and muon densities.\n\nThe tests require a helium mass fraction of 0.2432–0.2484, twice the quoted uncertainty about 0.2458 from the [LBT helium analysis](https://arxiv.org/abs/2601.22238), and 2.57 ≤ \\(N_{\\mathrm{eff}}\\) ≤ 3.29. The radiation interval spans the outer 2σ edges of two analyses using overlapping Planck, ACT and SPT data. The lower edge comes from [Camphuis et al., v1, Table V and equation 67](https://arxiv.org/abs/2506.20707v1), 2.81 ± 0.12 when helium is not independently varied. The upper edge uses [Tristram et al.](https://arxiv.org/abs/2511.04733), 3.031 ± 0.130, omitting their separate 0.045 foreground uncertainty. The neutron lifetime is fixed at 878.4 s and the final baryon-to-photon ratio at 6.109 × 10⁻¹⁰. These are separate consistency cuts. There is no joint confidence region or marginalization over cosmology or flavor priors.\n\nWith normal ordering, sin²θ₁₂ = 0.307, sin²θ₂₃ = 0.561, sin²θ₁₃ = 0.02195 and δ = 0, the number of uniform compositions passing both tests rises from **7 to 33 of 72** sampled angles at amplitude 0.02. A 3.4% increase in the loop coefficient and a second-order thermal correction reduce 33 to 23 (Table S4). For \\((L_e,L_\\mu,L_\\tau)\\approx(0,-0.02006,0.02006)\\), the spatial calculation raises the helium prediction from 0.216 to 0.244, with \\(N_{\\mathrm{eff}}\\) = 3.049 after the correction.\n\n**Where the boundary is uncertain.** The spatial treatment follows local flavor rotations in a periodic volume using a gradient expansion but keeps the occupation numbers in the local eigenbasis spatially uniform. Resolving rapid oscillations during conversion changes the helium verdict in 6 of 24 uniform tests. Switching from uniform to spatial evolution changes it in 9 of 37 tests with appreciable spatial variation. The median absolute helium shifts of 0.0012 and 0.0011 approach the observational error. Figure 3 interpolates a finite grid. The possibility of large earlier charges matters for resonant sterile-neutrino production and the QCD transition, but neither a dark-matter mass nor a primordial condensate follows from the scan.\n\n##### History\n\n[Mirizzi et al.](https://arxiv.org/abs/0907.3674) derived the non-universal one-loop forward amplitude. Their equation 3.8 singles out the tau row and column, a structure that cannot be absorbed into an overall coupling. [Gava and Volpe](https://arxiv.org/abs/1002.0981) studied a different source of flavor sensitivity. In their damping approximation, equal initial muon and tau spectra and negligible muon refraction let the Dirac phase drop out of electron-flavor evolution. Opposite initial charges violate that symmetry. Here the large change persists even with the phase set to zero.\n\n[Full momentum-dependent transport with nucleosynthesis](https://arxiv.org/abs/2405.06509) showed that a limit on the electron asymmetry during nucleosynthesis need not translate directly into one on the initial charges. [Tran](https://arxiv.org/abs/2611.37933) then found that accounting for the residual charged-lepton potential sharply restricted the opposite muon–tau direction in normal ordering. [Froustey and Pitrou](https://arxiv.org/abs/2612.02366) likewise lost the low-helium-response band near zero initial electron charge and located a cancellation near Lμ ≈ −0.42 Le in normal ordering. The new calculation retains that potential. It opens a broader region by dissipating the flavor differences themselves before freeze-out. The direct comparison is the matched calculation in Table S3. Bounds on a freely varying **total** lepton charge address a different parameter.\n\n<!-- paper:arxiv-2612-47035 -->\n#### Physical characterisation of MSH 15-52 through a joint analysis of 3D Fermi-LAT and eROSITA data with Gammapy\n\n**Katharina Egg, Alison M. W. Mitchell, and Fabio Acero.** Conference contribution to the proceedings of the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (31 August–4 September 2026). Submitted to arXiv on 29 December 2026 and first announced on 30 December 2026 UTC in astro-ph.HE. [arXiv:2612.47035v1](https://arxiv.org/abs/2612.47035v1) · [PDF](https://arxiv.org/pdf/2612.47035v1)\n\n**What determines the inferred electron cutoff in a pulsar wind nebula?** In MSH 15-52, relativistic electrons emit synchrotron X-rays in a magnetic field and upscatter ambient photons to gamma-ray energies. Their shared distribution connects the two spectra. The thermal remnant RCW 89 overlaps the nebula in X-rays, however, so assigning photons to the right component affects both the electron spectrum and the field inferred from it.\n\n**A joint fit in position and energy.** Egg, Mitchell and Acero fit eROSITA early-release data at 1.5–7 keV and Fermi-LAT SOURCE events in the three better angular-resolution classes (PSF1–3) in Gammapy. They add published H.E.S.S. spectral points and an estimated ATCA radio flux. Principal component analysis supplies separate fixed X-ray templates for the nebula and RCW 89, while a generalized Gaussian describes the gamma-ray morphology. Interstellar absorption enters the forward model. The two X-ray background normalizations float, their spectral shapes stay fixed, and the LAT fit includes diffuse emission and nearby catalogue sources.\n\nOne electron distribution supplies both radiation components in the naima calculation. In equation 1 it has the form \\(N(E)=A(E/1\\,\\mathrm{TeV})^{-\\alpha}\\exp[-\\sqrt{E/E_c}]\\). The square root leaves a substantial tail above the cutoff scale. Nested sampling with nautilus explores 16 free parameters.\n\n**Results and limitations.** Table 1 gives **α = 2.58 ± 0.05, cutoff scale 20 ± 6 TeV and B = 10.9 ± 0.6 μG**, with a minimum electron energy of 60 ± 20 GeV and absorbing column (1.65 ± 0.08) × 10²² cm⁻². The errors describe the spread of the samples. The proceedings give neither the full prior ranges nor the LAT exposure dates and energy selection. The eROSITA and LAT spectral points plotted in Figure 2 come from the fit itself. They cannot independently validate it.\n\nThe analysis permits different spatial distributions in the two bands while imposing a uniform magnetic field and a single particle spectrum. The authors expect that simplification to bias the field low. A 20 TeV cutoff scale in this model does not establish a maximum acceleration energy.\n\n##### History\n\nThe [2010 Fermi-LAT study](https://arxiv.org/abs/1003.3833) found that inverse Compton scattering on infrared dust photons could account for the gamma rays with a broken electron spectrum and a mean field of 17 μG. It fixed the infrared energy density at 1.4 eV cm⁻³. [Egg and Mitchell’s 2025 physical fit](https://pos.sissa.it/501/637/pdf) combined eROSITA and H.E.S.S. data cubes with LAT catalogue points, fixed the absorption column and obtained 19.1 ± 1.0 μG and 67 ± 13 TeV. Its exponential was \\(\\exp(-E/E_c)\\). A direct comparison of cutoff values would conflate the change of functional form with the new spatial templates, radiation field and data treatment.\n\nThe [subsequent pipeline study](https://arxiv.org/abs/2607.29184) found that a common Gaussian was driven by the X-ray morphology and left residuals in H.E.S.S. The present analysis separates the morphologies and moves the LAT data into the joint count fit. It still faces the issue demonstrated independently by [An et al. with NuSTAR and Chandra](https://arxiv.org/abs/1408.0174). The nebula shrinks with X-ray energy and its spectrum softens with radius. A fit that resolves this cooling structure could test whether the change in mean field persists.\n\n<!-- paper:arxiv-2612-46306 -->\n#### Forecasting the MeV Gamma-ray Sky: A Predicted All-Sky Map and a Promising MeV Source Catalog\n\n**Minami Urushihara, Naomi Tsuji, Yoshiyuki Inoue, Tsuguo Aramaki, Charles Lefort, Michiyasu Nagasawa, Kanako Narita, Timothy Wessling-Resnick, and Hiroki Yoneda.** Conference contribution to the proceedings of the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (31 August–4 September 2026). Submitted to arXiv on 29 December 2026 and first announced on 30 December 2026 UTC in astro-ph.HE. [arXiv:2612.46306v1](https://arxiv.org/abs/2612.46306v1) · [PDF](https://arxiv.org/pdf/2612.46306v1)\n\n**How many bright MeV sources could be missed by requiring detections on both sides of the band?** Many plausible targets have a hard X-ray counterpart or a GeV counterpart alone. Urushihara and colleagues use these single-band detections to forecast the point-source sky and its contribution to measurements of diffuse radiation.\n\n**Forecast construction.** The 157-month Swift-BAT catalogue supplies 1,888 sources and Fermi-LAT 4FGL-DR4 supplies 7,194. Removing 163 overlaps leaves 8,919 distinct entries. For matched objects, the team interpolates using a log-parabola or two components when the X-rays and gamma rays appear to have different origins. BAT-only Seyferts and binaries get a power law with an exponential cutoff. Other BAT-only sources get a log-parabola. LAT-only spectra are extrapolated downward. If a model predicts a detection by the instrument that missed the source, the authors exclude it from the maps and counts.\n\n**The predicted sky.** Figure 1 places **193 sources above 10⁻¹¹ erg cm⁻² s⁻¹** in integrated 1–10 MeV energy flux, including 139 blazars, 19 pulsars, six binaries and 29 other objects. About 1,500 exceed 10⁻¹² erg cm⁻² s⁻¹. Only 57% of the brighter sample have fractional statistical errors below one third, compared with 89% among bright matched objects. These errors omit spectral-model uncertainty. The distinct MeV emission of LS 5039 and LS I +61 303 illustrates how extrapolation can miss a component. An assumed cutoff or curvature can also leave too many bright extrapolated sources.\n\nThe maps divide the all-sky flux roughly **1 ∶ 2 ∶ 7** among sources, Galactic diffuse emission and the cosmic gamma-ray background. To avoid counting high-latitude sources twice, the authors subtract their summed flux at absolute latitude above 30° from the background, reducing the COMPTEL and Solar Maximum Mission estimates by about 9% and 16%, respectively. The three Galactic models differ by factors of a few because they contain different sub-GeV electron populations. The 1–10 MeV cuts are illustrative. Figure 3 compares spectra with sensitivity curves for two years of COSI and one year of satellite GRAMS, whose passbands differ. The source counts do not predict how many detections either instrument will claim.\n\n##### History\n\nThe [2023 all-sky simulation by Tsuji et al.](https://pos.sissa.it/444/664/pdf) interpolated 145 firm matches between the 105-month BAT catalogue and 4FGL-DR2. It reported 30 sources above 10⁻¹⁰ erg cm⁻² s⁻¹ and projected 125 detectable with a tenfold sensitivity gain. The new proceedings quote 87 for the earlier sample at 10⁻¹¹ erg cm⁻² s⁻¹. The cited text does not reconcile these counts. Catalogue versions also changed, so the numerical increase cannot be attributed solely to adding unmatched sources.\n\n[Tsuji et al.’s inner-Galaxy analysis](https://arxiv.org/abs/2212.05713) already estimated comparable contributions from matched and unmatched objects to the COMPTEL excess. The advance here is an all-sky prediction for individual candidates. An independent [INTEGRAL/SPI analysis by Siegert et al.](https://arxiv.org/abs/2202.04574) found a 20–30% systematic uncertainty in the diffuse flux from changing the inverse Compton morphology at 0.5–8 MeV. Its sky region and band differ, but the result shows why even a richer source catalogue cannot by itself isolate a residual diffuse component.\n\n<!-- paper:arxiv-2612-46647 -->\n#### JWST reveals a superluminous supernova associated with merger-candidate GRB 241105A at $z=2.681$\n\n**Yu-Han Mao, Lei Wang, Hao Wang, Hao Zhou, Yun Wang, Zhi-Ping Jin, Stefano Covino, Yi-Zhong Fan, and Da-Ming Wei.** Preprint. No journal reference is listed. Submitted to arXiv on 29 December 2026 and first announced on 30 December 2026 UTC in astro-ph.HE. [arXiv:2612.46647v1](https://arxiv.org/abs/2612.46647v1) · [PDF](https://arxiv.org/pdf/2612.46647v1)\n\n**Can a burst with a short spike and extended emission come from a collapsing star?** GRB 241105A began on 5 November 2024 at 16:06:04.66 UTC. Its first spike lasted about 1.5 s, but Fermi/GBM measured a total T₉₀ of 69.0 ± 13.5 s at 50–300 keV. The spike and tail resemble some merger events. The new evidence for a massive star comes from light that faded between two visits by JWST.\n\n**The measured excess.** At redshift 2.681, the [NIRCam observations](https://doi.org/10.17909/7g8q-qa43) on 23 December 2024 and 19 September 2025 sampled 12.9 and 86.4 days in the source frame. Mao and colleagues aligned the images, convolved each with the other visit’s point-spread function and calibrated their relative brightness on field sources. Subtraction leaves positive residuals at the burst in all six bands, above 5σ in five and at 3.5σ in F070W. In F277W the measured change is **323 ± 25 nJy**, compared with 0.52 nJy from continuing the early optical decay, \\(F_\\nu \\propto t^{-2.92\\pm0.07}\\), fitted over 0.41–3.54 observer days.\n\nThe difference constrains the change in flux between visits. Fitting the observations with an afterglow alone requires the decay to flatten from a temporal index of −2.78 to −0.22 around day 3.1 and stay shallow through day 318. That is a demanding assumption. In a standard uniform medium, passage of the cooling break would instead steepen the decay by only 0.25.\n\n**From variability to a peak luminosity.** The joint radio through X-ray fit uses a uniform conical jet in a constant-density medium. The model calculates synchrotron emission and self-absorption from the cooling electron distribution, so it can accommodate a rising radio flux while the optical afterglow fades. It adds a fixed-shape Nugent Type Ib/c template with a free normalization and includes light from both components in both visits. With independent Gaussian errors, upper limits omitted, Galactic extinction fixed at 0.03 mag and host extinction fitted at 0.21 ± 0.01 mag, the afterglow supplies less than 5% of the modeled first-visit transient in every NIRCam band.\n\nThe fit gives an electron index of 2.29 ± 0.03 and a jet half-angle of 0.06 ± 0.01 rad. The supernova normalization of 5.75 times the template implies **peak \\(M_V\\) = −21.20 ± 0.05 AB mag** in the rest frame, almost six times the V-band luminosity at the comparison sample’s median. The quoted 68% credible interval on the magnitude reflects normalization uncertainty for that template. The paper does not tabulate the sampling priors. The first visit is about four rest-frame days *before* the assumed peak.\n\nScaling SN 1998bw spectra to the same F150W and F277W differences gives a factor of 4.42 ± 0.28 (photometric errors only) and \\(M_V\\) ≈ −21.0 mag. Only these two bands have sufficient spectral coverage at both epochs. The estimates share data and neither template matches all the colors in Figure 2. Alternative image reductions agree broadly, but the quoted flux errors omit residual host light and point-spread mismatch. A luminous supernova is a persuasive photometric interpretation. Its spectrum, true peak time and power source remain undetermined.\n\n##### History\n\n[Dimple et al.](https://arxiv.org/abs/2507.15940) measured F277W ≈ 23.87 AB mag in a small aperture in the first visit, about 2.4 mag brighter than expected for a redshifted SN 1998bw. Host light dominated the ambiguity. The small projected offset and dense, star-forming environment favored collapse but still admitted a merger. The second visit now isolates a variable component using the same initial exposure.\n\nGRB 200826A provided a more extreme timing precedent. [Ahumada et al.](https://arxiv.org/abs/2105.05067) found that a late Gemini i-band detection following a roughly one-second burst strongly favored a supernova over an afterglow alone. [Rossi et al.](https://arxiv.org/abs/2105.03829) recovered a brighter excess and a second i-band detection using later reference images. That sensitivity to the reference epoch matters here because the second JWST visit can still contain supernova light.\n\nA different level of evidence came from [Blanchard et al. on GRB 221009A](https://arxiv.org/abs/2308.14197). Its JWST spectrum showed broad features near 0.86 and 0.92 μm consistent with Ca II and O I superposed on the afterglow. The new observations extend the photometric case for collapse to a distant burst with merger-like morphology. Broad filters alone cannot provide that spectroscopic identification."
+  },
+  "listing_statistics": {
+    "date": "2026-12-30",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 55,
+      "hep-ph": 38,
+      "hep-ex": 3,
+      "hep-th": 59,
+      "gr-qc": 40,
+      "nucl-ex": 0,
+      "nucl-th": 7
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 13,
+      "astro-ph.CO": 7,
+      "astro-ph.SR": 17,
+      "astro-ph.GA": 9,
+      "astro-ph.EP": 6,
+      "astro-ph.IM": 3
+    },
+    "verified_at": "2026-12-30T08:01:42+01:00",
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ph/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ex/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-th/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/gr-qc/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-ex/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-th/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.HE/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.CO/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.SR/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.GA/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.EP/2026-12-30?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.IM/2026-12-30?abs=%54rue&"
+    ],
+    "source_audit": {
+      "cutoff": "2026-12-30T08:12:10+01:00",
+      "edition_timezone": "Europe/Berlin",
+      "listing_date_utc": "2026-12-30",
+      "coverage": "30 December 2026 UTC. Complete dated listings for astro-ph and all six subdivisions, hep-ph, hep-ex, hep-th, gr-qc, nucl-ex and nucl-th, including cross-listings. Primary announcements checked against the new sections. All selected v1 papers read in full.",
+      "batch_evidence": "Dated arXiv catchup section headings and ID lists, corroborated across two requests. All six astro-ph new sections together exactly match the aggregate. nucl-ex contains five cross-listings and four replacements, with no primary submissions.",
+      "screening": {
+        "inventoried_unique_ids": 322,
+        "new_primary_in_seven": 202,
+        "cross_only": 22,
+        "external_primary_new": 20,
+        "older_cross_only": 2,
+        "replacements_excluded": 98,
+        "screened": 224,
+        "title_and_abstract_screened": 224,
+        "first_pass_matches": 81,
+        "second_pass_screened": 224,
+        "second_pass_matches": 44,
+        "eligible_unique": 222,
+        "selected": 5,
+        "full_text_read": 5,
+        "partial_pdf_inspections": 1,
+        "unresolved_high_priority": 0,
+        "distinct_highlighted_studies": 5,
+        "companion_papers": 0,
+        "selected_by_primary_category": {
+          "astro-ph.HE": 4,
+          "hep-ph": 1
+        }
+      },
+      "screening_audit": "content-parts/2026-12-30/arxiv-screening.json",
+      "coverage_gaps": [],
+      "access_gaps": [],
+      "unresolved_high_priority_ids": [],
+      "revision_provenance": {
+        "edition": "2026-12-30",
+        "revision": 1,
+        "origin": "Current UTC listing only. No retrospective additions.",
+        "previous_arxiv_cutoff": "2026-12-29T08:17:33+01:00",
+        "previous_edition": "2026-12-29"
+      },
+      "result_relationships": "Five distinct studies. The LAT analyses share the observatory and may overlap in photons or catalogue inputs. The two Heidelberg contributions address separate questions. The two supernova template fits share the same JWST images. No combined likelihood or independent confirmation is inferred from these overlaps."
+    }
+  },
+  "source_audit": {
+    "cutoff": "2026-12-30T08:12:10+01:00",
+    "edition_timezone": "Europe/Berlin",
+    "listing_date_utc": "2026-12-30",
+    "coverage": "30 December 2026 UTC. Complete dated listings for astro-ph and all six subdivisions, hep-ph, hep-ex, hep-th, gr-qc, nucl-ex and nucl-th, including cross-listings. Primary announcements checked against the new sections. All selected v1 papers read in full.",
+    "batch_evidence": "Dated arXiv catchup section headings and ID lists, corroborated across two requests. All six astro-ph new sections together exactly match the aggregate. nucl-ex contains five cross-listings and four replacements, with no primary submissions.",
+    "screening": {
+      "inventoried_unique_ids": 322,
+      "new_primary_in_seven": 202,
+      "cross_only": 22,
+      "external_primary_new": 20,
+      "older_cross_only": 2,
+      "replacements_excluded": 98,
+      "screened": 224,
+      "title_and_abstract_screened": 224,
+      "first_pass_matches": 81,
+      "second_pass_screened": 224,
+      "second_pass_matches": 44,
+      "eligible_unique": 222,
+      "selected": 5,
+      "full_text_read": 5,
+      "partial_pdf_inspections": 1,
+      "unresolved_high_priority": 0,
+      "distinct_highlighted_studies": 5,
+      "companion_papers": 0,
+      "selected_by_primary_category": {
+        "astro-ph.HE": 4,
+        "hep-ph": 1
+      }
+    },
+    "screening_audit": "content-parts/2026-12-30/arxiv-screening.json",
+    "coverage_gaps": [],
+    "access_gaps": [],
+    "unresolved_high_priority_ids": [],
+    "revision_provenance": {
+      "edition": "2026-12-30",
+      "revision": 1,
+      "origin": "Current UTC listing only. No retrospective additions.",
+      "previous_arxiv_cutoff": "2026-12-29T08:17:33+01:00",
+      "previous_edition": "2026-12-29"
+    },
+    "result_relationships": "Five distinct studies. The LAT analyses share the observatory and may overlap in photons or catalogue inputs. The two Heidelberg contributions address separate questions. The two supernova template fits share the same JWST images. No combined likelihood or independent confirmation is inferred from these overlaps."
+  }
+}
