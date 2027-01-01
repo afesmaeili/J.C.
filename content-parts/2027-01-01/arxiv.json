@@ -1,0 +1,530 @@
+{
+  "date": "2027-01-01",
+  "part": "arxiv",
+  "status": "complete",
+  "cutoff": "2027-01-01T08:16:36+01:00",
+  "coverage": "All seven dated listings and six astro-ph subdivisions, including cross-lists. Two automated title and abstract passes with editorial review of relevant candidates. Each selection verified in the primary New submissions section and read in full at v1.",
+  "topics": [
+    "Neutrinos",
+    "Cosmic rays",
+    "Gamma rays",
+    "Dark matter",
+    "Multimessenger",
+    "Oscillations",
+    "Particle physics"
+  ],
+  "papers": [
+    {
+      "id": "arxiv-2612-49206",
+      "arxiv": "2612.49206",
+      "title": "Prompt atmospheric neutrinos and the dilute-dense CGC: a reappraisal",
+      "authors": "Maria Vittoria Garzelli, Allencris John Rubesh Rajan, and Pieter Taels",
+      "primary_category": "hep-ph",
+      "label": "Atmospheric neutrinos",
+      "teaser": "Forward charm kinematics control the energy at which prompt atmospheric neutrinos overtake the pion and kaon background.",
+      "tags": [
+        "Prompt neutrinos",
+        "Forward charm",
+        "Cosmic rays",
+        "QCD"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2027-01-01",
+        "listing_positions": {
+          "astro-ph.HE": {
+            "section": "cross",
+            "position": 1,
+            "url": "https://arxiv.org/catchup/astro-ph.HE/2027-01-01?abs=%54rue&"
+          },
+          "astro-ph": {
+            "section": "cross",
+            "position": 2,
+            "url": "https://arxiv.org/catchup/astro-ph/2027-01-01?abs=%54rue&"
+          },
+          "hep-ph": {
+            "section": "new",
+            "position": 5,
+            "url": "https://arxiv.org/catchup/hep-ph/2027-01-01?abs=%54rue&"
+          }
+        },
+        "submission_history": "[v1] Wed, 30 Dec 2026 19:02:40 UTC (400 KB)",
+        "submitted_at": "2026-12-30T19:02:40+00:00",
+        "record": {
+          "url": "https://arxiv.org/abs/2612.49206",
+          "checked_at": "2027-01-01T07:59:07+01:00",
+          "sha256": "d746e1b7f2af61c15be9f55d91bac71c51be75d8f2d22dac73044eea08c24452"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.49206v1",
+          "checked_at": "2027-01-01T07:59:14+01:00",
+          "sha256": "d11a197147acc944cfee3c024fd1a4aa39519948ba11d97a8ec2bb61aa019fd4"
+        },
+        "publication_status": "Preprint prepared for submission to JHEP. No journal reference is listed.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.49206v1",
+          "checked_at": "2027-01-01T07:59:01+01:00",
+          "sha256": "32dece9fd98b14205b167de8f9b0def1e31f8e9257ea9b8a2e3d35429cdcc4e1",
+          "pages": 45,
+          "review": "Full v1 including figures, methods, results and any appendices."
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/0806.0418",
+            "checked_at": "2027-01-01T08:01:05+01:00",
+            "sha256": "a0b66a14c9207cdbb9d77fd67e298565cddb1aff6d6dfd9c8ce0f2023bd3d04f"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1607.00193",
+            "checked_at": "2027-01-01T08:01:19+01:00",
+            "sha256": "40159c9e1e70c637b3bf4b5746f49944197bbd6137e891eaf38d47502c07c545"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1911.13164",
+            "checked_at": "2027-01-01T08:01:12+01:00",
+            "sha256": "adccc988d3edc8fc65e605eaf7b68e0c29a9e3c1e1f57e79ba4638761a2d0dca"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1605.01409",
+            "checked_at": "2027-01-01T08:01:25+01:00",
+            "sha256": "b9d93c2fe3d87b08b41370c486597a95a47ca205401950782a21ef94f07988c1"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2512.17760",
+            "checked_at": "2027-01-01T08:00:59+01:00",
+            "sha256": "85aae2a92ab887c52ca0b7f19a259c24ad7e76899941db136585aadd3ff960b6"
+          }
+        ],
+        "history_scope": "Relevant sections of earlier primary papers checked independently.",
+        "selection_reason": "Collider-calibrated transport prediction with an explicit test of the forward momentum approximation."
+      }
+    },
+    {
+      "id": "arxiv-2612-50549",
+      "arxiv": "2612.50549",
+      "title": "Evaluation of Post-LHC Hadronic Interaction Models Using Muon Multiplicity in EAS Measured with the GRAPES-3 Experiment",
+      "authors": "C.R. Raveena, B. Parida, P.K. Mohanty, F. Varsi, M. Chakraborty, S.R. Dugad, S.K. Gupta, U.D. Goswami, B. Hariharan, Y. Hayashi, P. Jagadeesan, A. Jain, P. Jain, M. Karthik, R. Kataria, S. Kawakami, A.K. Nayak, P.K. Nayak, T. Nonaka, R. Nigam, A. Oshima, D. Pattanaik, S. Rout, R. Sahoo, S. Sarkar, R. Scaria, and M. Talwar (GRAPES-3 Collaboration)",
+      "primary_category": "astro-ph.HE",
+      "label": "Air-shower muons",
+      "teaser": "At fixed shower size, the latest hadronic generators predict more muons on average than GRAPES-3 observes.",
+      "tags": [
+        "Cosmic rays",
+        "Air showers",
+        "Hadronic interactions",
+        "GRAPES-3"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2027-01-01",
+        "listing_positions": {
+          "astro-ph.HE": {
+            "section": "new",
+            "position": 17,
+            "url": "https://arxiv.org/catchup/astro-ph.HE/2027-01-01?abs=%54rue&"
+          },
+          "astro-ph": {
+            "section": "new",
+            "position": 45,
+            "url": "https://arxiv.org/catchup/astro-ph/2027-01-01?abs=%54rue&"
+          }
+        },
+        "submission_history": "[v1] Thu, 31 Dec 2026 14:11:26 UTC (135 KB)",
+        "submitted_at": "2026-12-31T14:11:26+00:00",
+        "record": {
+          "url": "https://arxiv.org/abs/2612.50549",
+          "checked_at": "2027-01-01T07:59:25+01:00",
+          "sha256": "68a62cb7598f20c9b0610318174bef12cd340b199467f3cc751d03fab229cd15"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.50549v1",
+          "checked_at": "2027-01-01T07:59:31+01:00",
+          "sha256": "8d7d19a98fb3915791256633690fa2f433e0bf42afabccb3650063af365e1967"
+        },
+        "publication_status": "Preprint with no journal reference listed on arXiv.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.50549v1",
+          "checked_at": "2027-01-01T07:59:19+01:00",
+          "sha256": "5067348741e8deba5fbee99e9f4d4747b8d5bca248d7d1c2cf217ad60bbd007f",
+          "pages": 11,
+          "review": "Full v1 including figures, methods, results and any appendices."
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2201.12635",
+            "checked_at": "2027-01-01T08:00:46+01:00",
+            "sha256": "6e16edd5b9779223e4c05f05abcb8091be0c7fedc0a7a244a27142102a10ba5a"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2307.14689",
+            "checked_at": "2027-01-01T08:00:53+01:00",
+            "sha256": "b18abc2edd16f3a4247468ff7dd45a47a34dab801565e3941bd64347b5c033b5"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2410.13173",
+            "checked_at": "2027-01-01T08:01:39+01:00",
+            "sha256": "987bfecf2ed935b3d06ba92d57161267b1694bc91ab585dcc77e46588f7a585b"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2609.32649",
+            "checked_at": "2027-01-01T08:01:46+01:00",
+            "sha256": "841a482704d52d99cdb4aa69e4d7d95d1c5c71e18d9b230a100cbf9ba4b545fc"
+          }
+        ],
+        "history_scope": "Relevant sections of earlier primary papers checked independently.",
+        "selection_reason": "Direct, high-statistics test of updated hadronic interaction models near the knee."
+      }
+    },
+    {
+      "id": "arxiv-2612-51057",
+      "arxiv": "2612.51057",
+      "title": "Neutrino-Dark Matter Interactions in Spikes: Matter Potential, Flavor Composition, and Neutrino Mass",
+      "authors": "K. S. Babu, Soumya Bonthu, P. S. Bhupal Dev, and Anil Thapa",
+      "primary_category": "hep-ph",
+      "label": "Neutrino flavor",
+      "teaser": "A dense dark matter spike could alter the flavor signature of a muon-damped neutrino source.",
+      "tags": [
+        "Astrophysical neutrinos",
+        "Dark matter",
+        "Flavor conversion",
+        "Active galaxies"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2027-01-01",
+        "listing_positions": {
+          "astro-ph.HE": {
+            "section": "cross",
+            "position": 12,
+            "url": "https://arxiv.org/catchup/astro-ph.HE/2027-01-01?abs=%54rue&"
+          },
+          "astro-ph": {
+            "section": "cross",
+            "position": 16,
+            "url": "https://arxiv.org/catchup/astro-ph/2027-01-01?abs=%54rue&"
+          },
+          "hep-ph": {
+            "section": "new",
+            "position": 28,
+            "url": "https://arxiv.org/catchup/hep-ph/2027-01-01?abs=%54rue&"
+          }
+        },
+        "submission_history": "[v1] Thu, 31 Dec 2026 18:16:44 UTC (3,382 KB)",
+        "submitted_at": "2026-12-31T18:16:44+00:00",
+        "record": {
+          "url": "https://arxiv.org/abs/2612.51057",
+          "checked_at": "2027-01-01T07:59:44+01:00",
+          "sha256": "1aefc1861cffa1c7821fbcf21ea7dedbe04f0d277e35a220fbfc2f32d36a1326"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.51057v1",
+          "checked_at": "2027-01-01T07:59:50+01:00",
+          "sha256": "ce119351d51e0d22c8660a9aaf6a3cbd226c2759c6c6739c72abe5c5356a8a36"
+        },
+        "publication_status": "Preprint CETUP 2026-010. No journal reference is listed.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.51057v1",
+          "checked_at": "2027-01-01T07:59:38+01:00",
+          "sha256": "3fdddecae7b5a72c5d20753a0ddeb034bed4f70bbfb61ff0b79f5b2e16004a81",
+          "pages": 59,
+          "review": "Full v1 including figures, methods, results and any appendices."
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2301.08756",
+            "checked_at": "2027-01-01T08:07:54+01:00",
+            "sha256": "9c707239d1c440f153aef33fe81ecc93d7ff04c64c4648a73b9a438d8a0d9c70"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2602.06121",
+            "checked_at": "2027-01-01T08:08:15+01:00",
+            "sha256": "f4cc25a8ea115bf7e277f063930ba166cf6c7c9977b22aa7123c2c726dfb5a47"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2609.26773",
+            "checked_at": "2027-01-01T08:07:42+01:00",
+            "sha256": "1f6b908b99224f14e596c0b297cead8447a9002874908e5bcbfa7878b8cfbbe0"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2510.24957",
+            "checked_at": "2027-01-01T08:09:18+01:00",
+            "sha256": "4dc2594488fc711ba837c2fbad2c1be85c92ddf1022451fed5d882d6a4ac4187"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2611.05170",
+            "checked_at": "2027-01-01T08:09:25+01:00",
+            "sha256": "7504d22e9cd841e688ea18a8e3d5c64dc48c69630da969d2531baab67b9e6a4f"
+          }
+        ],
+        "history_scope": "Relevant sections of earlier primary papers checked independently.",
+        "selection_reason": "Links propagation, absorption and particle models to flavor inference with explicit source assumptions."
+      }
+    },
+    {
+      "id": "arxiv-2612-50066",
+      "arxiv": "2612.50066",
+      "title": "A binned likelihood for finite Monte Carlo simulations with correlated events",
+      "authors": "Kozo Fujisue",
+      "primary_category": "astro-ph.IM",
+      "label": "Composition inference",
+      "teaser": "A likelihood that keeps repeated reconstructions of the same air shower together improves the coverage of composition fits.",
+      "tags": [
+        "Air showers",
+        "Monte Carlo",
+        "Cosmic-ray composition"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2027-01-01",
+        "listing_positions": {
+          "astro-ph": {
+            "section": "new",
+            "position": 27,
+            "url": "https://arxiv.org/catchup/astro-ph/2027-01-01?abs=%54rue&"
+          },
+          "hep-ex": {
+            "section": "cross",
+            "position": 4,
+            "url": "https://arxiv.org/catchup/hep-ex/2027-01-01?abs=%54rue&"
+          },
+          "astro-ph.IM": {
+            "section": "new",
+            "position": 3,
+            "url": "https://arxiv.org/catchup/astro-ph.IM/2027-01-01?abs=%54rue&"
+          }
+        },
+        "submission_history": "[v1] Thu, 31 Dec 2026 08:45:02 UTC (84 KB)",
+        "submitted_at": "2026-12-31T08:45:02+00:00",
+        "record": {
+          "url": "https://arxiv.org/abs/2612.50066",
+          "checked_at": "2027-01-01T08:10:45+01:00",
+          "sha256": "615bc1f3590b39eaf6fa428fd429c6de14078111e8e0ae5b5dce2ca6cb502cbe"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.50066v1",
+          "checked_at": "2027-01-01T08:10:51+01:00",
+          "sha256": "34aed7379730f3365c0f2b715bd0d573cb4915cf34c23c649f7c7597e8c95b28"
+        },
+        "publication_status": "Preprint with no journal reference listed on arXiv.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.50066v1",
+          "checked_at": "2027-01-01T08:10:39+01:00",
+          "sha256": "c63817056181fc519fab0815c07c8898f8b640292b8ebdac2d08833ea84e1706",
+          "pages": 18,
+          "review": "Full v1 including figures, methods, results and any appendices."
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/0810.2251",
+            "checked_at": "2027-01-01T08:11:00+01:00",
+            "sha256": "6d40468d1c39ee638dc1bb01624d36cbdb9f91d8f0d741a5946619619cce2b0d"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2206.07945",
+            "checked_at": "2027-01-01T08:13:13+01:00",
+            "sha256": "4a993abf4eb1e35e61121bef1625b88ee775314f6dc1591c45d61d84533c12a4"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1901.04645",
+            "checked_at": "2027-01-01T08:11:06+01:00",
+            "sha256": "2e98959ff58e5171b579582aacd8daf1210ad44b115c5b6b08d985dbb2a0cd9e"
+          }
+        ],
+        "history_scope": "Relevant sections of earlier primary papers checked independently.",
+        "selection_reason": "Quantitative check of interval coverage under shower reuse with direct relevance to composition fits."
+      }
+    },
+    {
+      "id": "arxiv-2612-50730",
+      "arxiv": "2612.50730",
+      "title": "Do Gaia Black Hole Candidates Cluster around LHAASO Sources?",
+      "authors": "Jianli Zhang, Linlong Hao, and Guanhong Lin",
+      "primary_category": "astro-ph.HE",
+      "label": "TeV counterparts",
+      "teaser": "A population test puts the close alignment of Gaia BH17 and a LHAASO source in the context of other possible matches.",
+      "tags": [
+        "Gamma rays",
+        "Gaia",
+        "LHAASO",
+        "Black hole binaries"
+      ],
+      "source_audit": {
+        "first_announced_utc": "2027-01-01",
+        "listing_positions": {
+          "astro-ph.HE": {
+            "section": "new",
+            "position": 20,
+            "url": "https://arxiv.org/catchup/astro-ph.HE/2027-01-01?abs=%54rue&"
+          },
+          "astro-ph": {
+            "section": "new",
+            "position": 53,
+            "url": "https://arxiv.org/catchup/astro-ph/2027-01-01?abs=%54rue&"
+          }
+        },
+        "submission_history": "[v1] Thu, 31 Dec 2026 15:43:33 UTC (159 KB)",
+        "submitted_at": "2026-12-31T15:43:33+00:00",
+        "record": {
+          "url": "https://arxiv.org/abs/2612.50730",
+          "checked_at": "2027-01-01T08:00:21+01:00",
+          "sha256": "2b5e34f80b8c4f51df9d68f4dc36e6905d39afa6d4b8c8c659a2e22a65bb9143"
+        },
+        "version": {
+          "url": "https://arxiv.org/abs/2612.50730v1",
+          "checked_at": "2027-01-01T08:00:27+01:00",
+          "sha256": "f18bf2f536f17c3805df554bd14f387630bb9ed9382e1596cd5d7a653820bae1"
+        },
+        "publication_status": "Preprint with no journal reference listed on arXiv.",
+        "full_text": {
+          "url": "https://arxiv.org/pdf/2612.50730v1",
+          "checked_at": "2027-01-01T08:00:15+01:00",
+          "sha256": "58657a8a58cbd8ac2a85984dcf3e4d8e122694ecad99f9aec0558a35af6d4087",
+          "pages": 6,
+          "review": "Full v1 including figures, methods, results and any appendices."
+        },
+        "history_primary_sources": [
+          {
+            "url": "https://arxiv.org/pdf/2305.17030",
+            "checked_at": "2027-01-01T08:01:52+01:00",
+            "sha256": "95875e25f5ce8cd1de299223ee44d7b6fc764741e92e0e50f0acca04c6ab9829"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2410.08988",
+            "checked_at": "2027-01-01T08:02:01+01:00",
+            "sha256": "1e36f0e29bed2843febbb5ae51f3a7e05837dee1b2162a541e79aa8228d6198e"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2612.30798",
+            "checked_at": "2027-01-01T08:01:52+01:00",
+            "sha256": "5c5864b64ca4d3601dbf60d719fae073b07fdcdcb8d8bacab8a95ca68822341d"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2401.16019",
+            "checked_at": "2027-01-01T08:07:30+01:00",
+            "sha256": "c341aee4d41cdb80ad429ffcd206c06d772942ba1d1d379c9dcbc6c05372914e"
+          }
+        ],
+        "history_scope": "Relevant sections of earlier primary papers checked independently.",
+        "selection_reason": "A calibrated position test and power analysis address claims of a TeV source population."
+      }
+    }
+  ],
+  "alerts_count": 0,
+  "news_count": 0,
+  "science_radar_count": 0,
+  "sections": {
+    "ArXiv Highlights": "<!-- paper:arxiv-2612-49206 -->\n#### Prompt atmospheric neutrinos and the dilute-dense CGC: a reappraisal\n\n**Maria Vittoria Garzelli, Allencris John Rubesh Rajan, and Pieter Taels.** [arXiv:2612.49206v1](https://arxiv.org/abs/2612.49206v1) · [PDF](https://arxiv.org/pdf/2612.49206v1) · hep-ph. Submitted 30 December 2026 at 19:02:40 UTC, first announced 1 January 2027 UTC. Preprint prepared for submission to JHEP. No journal reference is listed.\n\n**How much atmospheric charm survives the steep cosmic-ray spectrum?** For muon neutrinos plus antineutrinos arriving vertically, this calculation places the crossover from conventional pion and kaon decays to prompt charm decays at **0.6–1.5 PeV**. Figure 9 uses the H3a primary spectrum and the MCEq/Sibyll 2.3d conventional flux. This is a crossover between two atmospheric components. Astrophysical neutrinos also contribute to the observed sample.\n\n**The energy carried by a single quark matters.** A projectile gluon carries a nucleon momentum fraction \\(x_p\\). Its charm quark carries \\(z x_p\\), and the charmed hadron takes a further fraction \\(\\xi\\), giving \\(x_E=E_H/E_p\\simeq \\xi z x_p\\). In the atmospheric cascade, an incident spectrum proportional to \\(E^{-\\gamma}\\) weights production approximately as \\(x_E^{\\gamma-1}\\). For \\(\\gamma=3\\), replacing the quark momentum by the pair momentum removes a factor \\(\\langle z^2\\rangle\\simeq0.35\\). This explains why two calculations that reproduce comparable integrated charm yields can predict very different neutrino backgrounds.\n\n**From collider data to air.** The leading-order calculation treats the projectile as dilute and the small-\\(x\\) target as a dense gluon field. It evolves a HERA-based dipole amplitude with the running-coupling Balitsky–Kovchegov equation, constructs nuclear targets with an optical Glauber model and averages over nitrogen, oxygen and argon. The authors keep both heavy-quark momenta when setting the target rapidity scale (Equations 2.21 and 5.2). They fit fragmentation shapes to Belle moments, then fit four constant normalizations to 526 forward LHCb bins from pp collisions at 5.02, 7 and 13 TeV and p–Pb collisions at 5.02 and 8.16 TeV per nucleon pair. The joint fit gives \\(\\chi^2/\\mathrm{ndf}=709/522\\) with experimental and theory shape covariance. The factors for \\(D^0,D^+,D_s^+,\\Lambda_c^+\\) are 2.66, 2.26, 3.50 and 8.63. These absorb missing corrections and differences in hadron formation. The calculation then uses spectrum-weighted production and decay moments to solve the atmospheric cascade approximately.\n\n**What the fit leaves open.** At 13 TeV the measured LHCb sample has median \\(x_E=0.0048\\). The weighted proton–air \\(D^0\\) distributions in Figure 8 have medians of 0.12–0.14, with 82–87% above 0.05. Fragmentation involving the projectile remnant could harden this tail. Assigning the full quark momentum to every hadron would raise the calculated neutrino flux by a factor of 1.6–2.2, an extreme test outside the quoted band. With a broken power-law primary spectrum the theory band at 10 PeV is about −34% to +46%. Important inputs include the charm pole mass (1.3–1.7 GeV), rapidity scale and perturbative scales, with normalizations refitted for the latter. Primary composition introduces separate uncertainty. The authors restrict reliable use to neutrino energies above about 10 TeV.\n\nThe fit also falls short of the observed nuclear suppression in lead. In air the calculated \\(D^0\\) yield per nucleon falls just 1–6% below pp. In a separate H3a test using pp production, refitted normalizations and no D-meson interactions, linear evolution gives 1.06–1.29 times the nonlinear flux at 1 PeV and 1.19–1.67 times at 10 PeV as the dipole cutoff changes (Table 3). The collider fit alone cannot establish saturation.\n\n##### History\n\n[Enberg, Reno and Sarcevic](https://arxiv.org/abs/0806.0418) combined a saturation-inspired dipole cross section with atmospheric transport. Their widely used benchmark lies a factor of 2.4–2.7 above the new central prediction above 10 TeV for the same broken power law. The authors isolate the kinematics by repeating the older calculation with its inputs. Changing only the assignment of the quark momentum moves the weighted \\(D^0\\) integral from 2.3–2.5 to 0.8–0.9 times the new result for projectile energies of \\(10^5\\)–\\(10^9\\) GeV. [Bhattacharya et al.](https://arxiv.org/abs/1607.00193) explored several dipole prescriptions and found a wider spread that accommodates the new flux. [PROSA](https://arxiv.org/abs/1911.13164) used collider constraints on parton densities in next-to-leading-order collinear QCD. With the half-sum of transverse masses as the scale, the central predictions agree to about 15% at 10–100 PeV. The agreement concerns the integrated flux, despite substantial differences in the forward hadron distributions.\n\n[Halzen and Wille](https://arxiv.org/abs/1605.01409) independently varied the energy and Feynman-\\(x\\) dependence of forward charm, including recombination with projectile valence quarks. That sensitivity persists after the new LHCb calibration. [IceCube’s combined cascade and northern-track analysis](https://arxiv.org/abs/2512.17760) found a prompt normalization just 0.65σ from zero. Its 90% confidence upper limit of 2.59 is a dimensionless multiplier of the MCEq/Sibyll 2.3c reference spectrum, with sensitivity concentrated around 2–100 TeV. The likelihood profiles a segmented astrophysical spectrum, atmospheric and detector uncertainties, including a primary spectral tilt and interpolation between H4a and GST. It fixes the baseline neutrino interaction model. Applying this bound directly to a different spectral shape at PeV energies would require a new fit.\n\n<!-- paper:arxiv-2612-50549 -->\n#### Evaluation of Post-LHC Hadronic Interaction Models Using Muon Multiplicity in EAS Measured with the GRAPES-3 Experiment\n\n**C.R. Raveena, B. Parida, P.K. Mohanty, F. Varsi, M. Chakraborty, S.R. Dugad, S.K. Gupta, U.D. Goswami, B. Hariharan, Y. Hayashi, P. Jagadeesan, A. Jain, P. Jain, M. Karthik, R. Kataria, S. Kawakami, A.K. Nayak, P.K. Nayak, T. Nonaka, R. Nigam, A. Oshima, D. Pattanaik, S. Rout, R. Sahoo, S. Sarkar, R. Scaria, and M. Talwar (GRAPES-3 Collaboration).** [arXiv:2612.50549v1](https://arxiv.org/abs/2612.50549v1) · [PDF](https://arxiv.org/pdf/2612.50549v1) · astro-ph.HE. Submitted 31 December 2026 at 14:11:26 UTC, first announced 1 January 2027 UTC. Preprint with no journal reference listed on arXiv.\n\n**How many muons accompany a shower of a given size?** At Ooty (2,200 m altitude), the answer from all three air-shower simulations tends to exceed the measured mean. In Figure 6 the excess is within about 5% for Sibyll 2.3e and 7% for QGSJet III-01. It grows from about 9% to 18% for EPOS LHC-R. The comparison holds the reconstructed electromagnetic shower size fixed. The energy scale above the plot, roughly 100 TeV to 2.5 PeV, gives model-dependent median primary energies for a mixture of nuclei. A discrepancy on that axis cannot be interpreted as a measurement at fixed true energy.\n\n**Measurement and event selection.** GRAPES-3 recorded 69 million selected showers over 300 live days in 2014. The scintillator array measures the lateral particle density. A Nishimura–Kamata–Greisen fit gives the shower size \\(N_e\\), age and core position. The 560 m² tracking telescope counts muons above a direction-dependent threshold of about \\(1\\,\\mathrm{GeV}\\sec\\theta_\\mu\\). The analysis requires zenith angles up to 25°, ages between 0.02 and 1.98, \\(N_e>10^4\\), and cores within 50 m of the array centre and more than 60 m from the telescope centre. The last cut reduces hadron contamination to below 2%.\n\n**Where the models differ.** Two comparisons isolate different effects.\n\n- In vertical showers without detector cuts, the authors count all muons above 1 GeV at observation level. Relative to EPOS LHC, EPOS LHC-R increases the 100 TeV yield by \\(4.91\\pm0.42\\)% for protons and \\(10.76\\pm0.13\\)% for iron. At 1 PeV the increases are \\(2.78\\pm0.37\\)% and \\(6.67\\pm0.11\\)% respectively (Table 1, statistical errors). At 1 PeV the switch from QGSJet II-04 to III-01 instead decreases the proton yield by 1.83% and increases the iron yield by 2.46%. Sibyll 2.3e gives slightly fewer muons than 2.3d.\n- For the comparison with data, CORSIKA 7.8010 uses the three high-energy models above 80 GeV and FLUKA below. The simulation samples 10 TeV to 10 PeV with an inverse-energy spectrum and reuses showers at 50 core positions. Equation 2 reweights events by the ratio of the Global Spline Fit (GSF) flux to the generated flux. Nitrogen represents the oxygen group and the heavy group is split between aluminium and iron at a fixed Al/Fe ratio of 0.8. After detector simulation and reconstruction the authors compare multiplicities in bins of 0.2 in \\(\\log_{10}N_e\\). In the 5.0–5.2 bin the peaks look similar, yet the simulated high-multiplicity tail lifts the mean (Figure 4).\n\nThe percentages describe offsets conditional on the adopted composition and detector response. The analysis does not jointly infer the composition and interaction model or propagate a complete covariance for both. Proximity to the helium simulation alone cannot establish helium dominance. The comparison probes a different energy range, muon threshold and shower selection from the muon deficit reported at ultrahigh energies.\n\n##### History\n\n[IceTop](https://arxiv.org/abs/2201.12635) measured GeV muon densities at 600 m from the core over 2.5–40 PeV and at 800 m over 9–120 PeV. EPOS-LHC and QGSJet II-04 tended to give high densities for standard composition models, while Sibyll 2.1 was closer. [Coincident IceTop and IceCube data](https://arxiv.org/abs/2307.14689) tested much higher-energy muons, above about 500 GeV, in near-vertical 2.5–100 PeV showers and found agreement within uncertainties. A common rescaling of the muon yield across thresholds would miss this distinction.\n\n[LHAASO](https://arxiv.org/abs/2410.13173) measured the decline in muon content with atmospheric depth using constant-intensity cuts. Its attenuation length grew from about 449 to 811 g cm⁻² over 0.3–30 PeV. EPOS-LHC gave a closer description of that slope than QGSJet II-04 or Sibyll 2.3d. A model can reproduce the slope and still miss the normalization. GRAPES-3 now tests the updated generators closer to the shower core and predominantly below the knee, where the revised EPOS yield exacerbates the normalization problem. The recent [GSF composition fit](https://arxiv.org/abs/2609.32649) itself includes GRAPES-3 proton data, so it supplies only a partially independent baseline.\n\n<!-- paper:arxiv-2612-51057 -->\n#### Neutrino-Dark Matter Interactions in Spikes: Matter Potential, Flavor Composition, and Neutrino Mass\n\n**K. S. Babu, Soumya Bonthu, P. S. Bhupal Dev, and Anil Thapa.** [arXiv:2612.51057v1](https://arxiv.org/abs/2612.51057v1) · [PDF](https://arxiv.org/pdf/2612.51057v1) · hep-ph. Submitted 31 December 2026 at 18:16:44 UTC, first announced 1 January 2027 UTC. Preprint CETUP 2026-010. No journal reference is listed.\n\n**Can propagation disguise muon cooling at the source?** When energetic muons lose energy before they decay, charged pions can supply an almost pure muon-neutrino beam. With normal mass ordering, ordinary oscillations then give electron, muon and tau fractions near (0.21, 0.41, 0.38) at Earth. In one of the authors’ extreme examples these become **(0.51, 0.24, 0.25)**. The difference comes from coherent scattering as the beam leaves a hypothetical dark matter spike around a supermassive black hole. It could complicate attempts to infer the source magnetic field from flavor alone.\n\n**How the effect arises.** The paper derives the dispersive potential and mass corrections for isotropic backgrounds of particles with spin 0, ½ or 1. In the model used for the numerical study, a complex scalar couples a neutrino to a Dirac fermion. The lighter dark particle has mass \\(m\\), the heavier mediator mass \\(M\\). For a single mediator the flavor potential projects onto the direction of the Yukawa coupling vector. The target momentum distribution smooths the cold-target pole at \\(E_{\\rm res}=(M^2-m^2)/(2m)\\). Well above this energy the potential falls as \\(1/E_\\nu\\), just like the vacuum oscillation term. A substantial change in flavor can therefore persist over a wide energy band.\n\nThe authors solve the three-flavor evolution including loss from the beam, average the vacuum phases and normalize to the surviving flux (Equations 6.3–6.5). They take equal neutrino and antineutrino contributions and equal weight per logarithmic energy interval from 50 to 200 TeV. Transitions between the first two mass eigenstates can shift fractions by up to 0.07 relative to adiabatic propagation. Averaging over dark particle velocities changes them by less than 0.01 in this band.\n\n**Benchmarks and projected sensitivity.** For the example above, Table 4 uses 12.2 MeV scalar dark matter, \\(M/m=36\\) and dimensionless \\(|Y_e|=0.245\\) with the other flavor couplings zero. The same point applied to a pion-decay source with initial fractions (⅓, ⅔, 0) gives (0.36, 0.31, 0.33), a much smaller departure. With inverted ordering and a pure tau coupling, the 10 MeV scalar example with \\(M/m=46\\) and \\(|Y_\\tau|=0.281\\) instead drives the muon-damped electron fraction down to 0.06. That extreme already falls outside the current diffuse 95% flavor contour under the paper’s common-source assumption.\n\nThe scan varies one coupling and the dark matter mass at a time, choosing the mediator mass on the relic-density curve where antiparticles remain at most 1% as abundant as particles. It fixes the heavy scalar masses at 600 GeV and the mixing sine at 0.2. The authors impose laboratory constraints including kaon decays, weak universality, the W mass and quark mixing, plus thermal-history mass thresholds near 10 MeV for scalars and 13 MeV for fermions. The latter use a two-standard-deviation test of \\(N_{\\rm eff}=3.01\\pm0.11\\) from Planck, ACT, SPT and DESI for a sector equilibrated with neutrinos. They also check supernova cooling and direct detection. Under normal ordering some points between about 10 and 110 MeV lie beyond the **projected** 2040 95% flavor contour (Figures 8, 9 and 14). This is a feasibility scan with fixed source and mixing inputs. It provides no joint confidence interval on the mass or coupling.\n\n**The spike must survive.** A \\(10^7\\)-solar-mass black hole sits inside an assumed \\(r^{-7/3}\\) spike with a capture correction. At the emission radius of about ten Schwarzschild radii the adopted density reaches \\(2.78\\times10^{18}\\) GeV cm⁻³. Moving production out to 100 Schwarzschild radii reduces the largest electron-fraction shifts to less than one third. Even at the smaller radius, a symmetric thermal relic could annihilate away quickly. The authors construct three Majorana and one Dirac radiative neutrino-mass models with an asymmetric relic and a conserved dark charge. This protects the excess of particles, but elastic self-scattering can still flatten the profile. The predictions assume the spike remains intact, potentially requiring cancellations among scattering amplitudes.\n\n##### History\n\n[Cline and Puel](https://arxiv.org/abs/2301.08756) used neutrino transmission from NGC 1068 to constrain scattering, comparing steep and stellar-relaxed spikes. [Dixit, Mohlabeng and Razzaque](https://arxiv.org/abs/2602.06121) stacked four sources and found that uncertainty in emission radius alone could weaken attenuation limits by an order of magnitude. Their constant or linearly rising cross sections cannot be mapped directly onto this portal’s energy dependence. Here the largest electron and tau couplings can remove over half the 1.5–15 TeV muon-neutrino flux. The authors illustrate a 30% maximum loss but omit that condition from the main scan because the intrinsic luminosity is unknown. A stricter emission model would remove some of the largest effects.\n\n[Dev et al.](https://arxiv.org/abs/2609.26773) had already shown that a flavor-dependent potential in an active galaxy can shift the mass-state populations enough to survive cosmic phase averaging. The new calculation ties the potential to the removal of the symmetric relic component and to the interactions that generate neutrino masses. Its observational comparison still relies on population assumptions. [IceCube’s 11.4-year starting-event analysis](https://arxiv.org/abs/2510.24957) obtained a best fit of (0.30, 0.37, 0.33) for the all-sky 5 TeV–10 PeV astrophysical flux with a broken power law. The [future detector projections](https://arxiv.org/abs/2611.05170) combine starting events and through-going muons. Using those diffuse contours here assumes that similar spike-bearing nuclei dominate the sample and that the production mixture is known. Contributions from sources with weaker spikes would dilute the signal.\n\n<!-- paper:arxiv-2612-50066 -->\n#### A binned likelihood for finite Monte Carlo simulations with correlated events\n\n**Kozo Fujisue.** [arXiv:2612.50066v1](https://arxiv.org/abs/2612.50066v1) · [PDF](https://arxiv.org/pdf/2612.50066v1) · astro-ph.IM. Submitted 31 December 2026 at 08:45:02 UTC, first announced 1 January 2027 UTC. Preprint with no journal reference listed on arXiv.\n\n**How many independent showers are in a simulated template?** A detector simulation can reconstruct one air shower many times. The measurements share the shower’s physical fluctuations even when the detector noise differs on every trial. In a simulated composition fit, an interval intended to cover the true yield 68% of the time covers it only **about 35%** of the time in one example that treats these reconstructions as independent (Figure 4, lower left).\n\n**One weight per shower.** In Equations 7–10, all reconstructions of shower \\(j\\) contribute to one vector of bin contents \\(S_j\\). The Poisson mean vector is \\(\\lambda=\\sum_j u_j S_j\\). The empirical likelihood assigns one nonnegative weight \\(u_j\\) to that entire vector. Within each group of \\(N_k\\) independently generated showers under the same conditions, the weights sum to \\(N_k\\). Changing a weight moves several bins together. The paper derives both a profile likelihood and a marginal likelihood with a Bayesian bootstrap over the group weights. Retaining shower identifiers allows this treatment after reconstruction.\n\n**Coverage test.** The simulated depth of shower maximum follows EPOS-LHC parametrizations at \\(10^{18.5}\\) eV for equal fractions of protons, nitrogen and iron. The author holds the simulation budget fixed at 20,000 reconstructions per species and varies reuse from one to 100. At the highest reuse only 200 independent showers per species remain. The example above has 5,000 expected data events, a Gaussian resolution of 5 g cm⁻² and bins 20 g cm⁻² wide. Figure 4 pools the three species over 400 repetitions per configuration, redrawing both simulation and data. For each log yield, the fit profiles the other two and tests whether the true value lies within one unit of the minimum of minus twice the log likelihood.\n\nThe parent-level fit reaches nominal coverage within or at the edge of sampling uncertainty in all 24 configurations. It can cost several hundred times as much as the fastest Gaussian approximation. A Gaussian model for simulation fluctuations with full covariance usually works, but covers only about 60% in the example above. Estimating the covariance from the same few showers that set the template pulls the fit toward bins that fluctuate low. With a broader response, neglecting correlations between bins also becomes costly. These tests use idealized templates, exclude bins empty in all simulated samples and assume independent parent showers within each group. They supply no universal correction to uncertainties in real shower data.\n\n##### History\n\n[Supanitsky and Medina-Tanco](https://arxiv.org/abs/0810.2251) showed that recycling showers preserves expected bin contents while increasing their fluctuations. This matters beyond composition fits. In [Lee et al.’s Cherenkov array study](https://arxiv.org/abs/2206.07945), for example, each gamma or proton shower contributed 20 different core placements over a simulated 0.06–300 TeV range. More placements sample detector geometry without equally improving the sampling of shower physics.\n\n[Argüelles, Schneider and Yuan](https://arxiv.org/abs/1901.04645) incorporated finite weighted simulations into a binned likelihood using the sum of weights and sum of squared weights. Squaring each reconstruction’s weight separately misses products between contributions from a common shower. Grouping contributions before squaring recovers the extra within-bin terms. Fujisue also keeps the correlations between bins, including the anticorrelation from fixing the number of simulated showers, and tests the resulting intervals with repeated experiments.\n\n<!-- paper:arxiv-2612-50730 -->\n#### Do Gaia Black Hole Candidates Cluster around LHAASO Sources?\n\n**Jianli Zhang, Linlong Hao, and Guanhong Lin.** [arXiv:2612.50730v1](https://arxiv.org/abs/2612.50730v1) · [PDF](https://arxiv.org/pdf/2612.50730v1) · astro-ph.HE. Submitted 31 December 2026 at 15:43:33 UTC, first announced 1 January 2027 UTC. Preprint with no journal reference listed on arXiv.\n\n**Does the apparent proximity of Gaia BH17 to a TeV source survive a catalogue-wide test?** The binary lies 0.11405° from the fitted 25–100 TeV centroid of LHAASO J1902+0640. For that pair alone the probability of at least this close an alignment under the authors’ sky shifts is 0.0154. Searching all compiled centroids raises it to 0.0553 for the 26 highest-tier Gaia systems, 0.2425 for the full set of 88 literature systems and 0.439 for an expanded set of 115. None of these probabilities gives the odds that BH17 powers the source.\n\n**What counts as a match.** The 90 sources in the first LHAASO catalogue contribute 144 detected components in the two arrays. For extended components the test uses the radius enclosing 39% of a circular Gaussian intensity profile. For unresolved components it uses the statistical 95% localization radius. A star counts once even if it falls in multiple apertures. The closest-pair search also uses published supplementary fits. BH17 falls within the 0.61° emission width of J1902+0640, while its 0.175° separation from the distinct catalogue fit J1902+0648 exceeds that fit’s 0.10° localization radius (Figure 1 and Table 2).\n\n**The small effective sample.** The authors divide Galactic longitude into 6° sectors. Within each sector all stars receive the same circular shift, preserving their latitudes and relative spacings. Equation 2 determines the allowed longitude interval for each aperture. Combining the sector count distributions gives the null distribution without counting nearby stars as independent trials within a sector. Only nine of the 88 systems can reach a catalogue aperture under these shifts. Three overlap, against 3.64 expected (upper-tail \\(p=0.820\\)). Including 70 further widths and expanding to 115 systems gives six against 5.24 (\\(p=0.424\\)).\n\nA separate spectroscopic selection gives four matches among 152 systems against 6.14 expected. Two have mass functions of 4.010 and 4.568 solar masses and lie inside the 1.29° emission radius of J1945+2424. Both fall outside its 0.37° localization circle. A mass function constrains the total unseen companion mass, which could include multiple stars. The two samples also share some systems.\n\n**Sensitivity.** No comparison survives the Holm correction across 58 reference tests. Only 21 spectroscopic systems can reach an aperture. Forcing matches uniformly among them takes seven injected overlaps to reach 80% power at a single-test threshold of 5%, or eleven at \\(0.05/241\\) in the wider trials audit (Figure 2). The longitude shifts cannot fully model survey selection, extinction or targeted follow-up. The null result gives little leverage on the fraction of binaries emitting TeV photons.\n\n##### History\n\nThe [first LHAASO catalogue](https://arxiv.org/abs/2305.17030) reported J1902+0648 as a point-like water-array detection. A [later LHAASO analysis of jet fields](https://arxiv.org/abs/2410.08988) fitted an extended J1902+0640 component in the SS 433 region, with a Gaussian width of \\(0.61\\pm0.16\\)°. The two geometries answer different questions. [El-Badry et al.](https://arxiv.org/abs/2612.30798) independently reported the 22-day BH17 orbit and a mass function near 5.6 solar masses. The orbital evidence strengthens the case for a massive companion without identifying the gamma-ray emitter.\n\n[H.E.S.S. observations of SS 433](https://arxiv.org/abs/2401.16019) show why this distinction matters. Photons above 10 TeV concentrate at the bases of the outer X-ray jets, while the western brightness peak shifts downstream at lower energy, as expected from electron transport and cooling. The new population test quantifies how often position alone could suggest an association. It leaves individual displaced accelerators possible, especially where energy-resolved morphology could connect a jet to the radiation."
+  },
+  "listing_statistics": {
+    "date": "2027-01-01",
+    "basis": "new_primary_submissions",
+    "counts": {
+      "astro-ph": 60,
+      "hep-ph": 30,
+      "hep-ex": 2,
+      "hep-th": 70,
+      "gr-qc": 38,
+      "nucl-ex": 1,
+      "nucl-th": 8
+    },
+    "astro_subcategories": {
+      "astro-ph.HE": 21,
+      "astro-ph.CO": 7,
+      "astro-ph.SR": 7,
+      "astro-ph.GA": 10,
+      "astro-ph.EP": 7,
+      "astro-ph.IM": 8
+    },
+    "verified_at": "2027-01-01T08:16:36+01:00",
+    "sources": [
+      "https://arxiv.org/catchup/astro-ph/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ph/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-ex/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/hep-th/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/gr-qc/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-ex/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/nucl-th/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.HE/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.CO/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.SR/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.GA/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.EP/2027-01-01?abs=%54rue&",
+      "https://arxiv.org/catchup/astro-ph.IM/2027-01-01?abs=%54rue&"
+    ],
+    "source_audit": {
+      "date": "2027-01-01",
+      "part": "arxiv",
+      "cutoff": "2027-01-01T08:16:36+01:00",
+      "edition_timezone": "Europe/Berlin",
+      "listing_date_utc": "2027-01-01",
+      "coverage": "All seven dated listings and six astro-ph subdivisions, including cross-lists. Two automated title and abstract passes with editorial review of relevant candidates. Each selection verified in the primary New submissions section and read in full at v1.",
+      "status": "complete",
+      "screening": {
+        "unique_listing_ids": 312,
+        "new_primary_submissions": 209,
+        "cross_list_only": 22,
+        "confirmed_external_new": 18,
+        "older_cross_lists": 4,
+        "replacements_excluded": 81,
+        "screened": 231,
+        "second_topic_pass": 231,
+        "eligible": 227,
+        "selected": 5,
+        "full_text_read": 5,
+        "unresolved_high_priority": 0,
+        "selected_by_primary_category": {
+          "hep-ph": 2,
+          "astro-ph.HE": 2,
+          "astro-ph.IM": 1
+        },
+        "distinct_investigations": 5
+      },
+      "screening_audit": "content-parts/2027-01-01/arxiv-screening.json",
+      "batch_evidence": "The 1 January UTC listings correspond to the 31 December 2026 evening announcement in US Eastern time. The 1 January Eastern holiday interruption affects the following cycle. Receipt time alone does not establish eligibility.",
+      "holiday_schedule": {
+        "url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+        "checked_at": "2027-01-01T07:58:33+01:00",
+        "sha256": "1b98ad19de3a0f0f84c920271d6afffabf8c90e7d2262221cee468bfac4f24bc"
+      },
+      "listing_reconciliation": "Two earlier Catchup responses for hep-ph and gr-qc returned 21 and 0 entries respectively, and another variant showed 8 each. Complete dated listings of 60 and 84 entries including cross-lists and replacements matched the 1 January New pages by ordered section IDs. The 1 January blocks of Recent also match the union of new and cross-listed IDs in all seven categories. Superseded responses excluded from totals.",
+      "access_gaps": [],
+      "revision_provenance": "Initial edition. No retrospective additions, substitutions or revised versions. First announcement in a dated primary New submissions section controls eligibility. Submission times are from arXiv version histories.",
+      "result_relationships": "Five separate investigations. The simulation likelihood is methodological and does not reanalyse or supply a correction to the GRAPES-3 data. The two neutrino studies concern different flux components. No companion paper counted twice. The count of investigations is not a detection count."
+    }
+  },
+  "source_audit": {
+    "date": "2027-01-01",
+    "part": "arxiv",
+    "cutoff": "2027-01-01T08:16:36+01:00",
+    "edition_timezone": "Europe/Berlin",
+    "listing_date_utc": "2027-01-01",
+    "coverage": "All seven dated listings and six astro-ph subdivisions, including cross-lists. Two automated title and abstract passes with editorial review of relevant candidates. Each selection verified in the primary New submissions section and read in full at v1.",
+    "status": "complete",
+    "screening": {
+      "unique_listing_ids": 312,
+      "new_primary_submissions": 209,
+      "cross_list_only": 22,
+      "confirmed_external_new": 18,
+      "older_cross_lists": 4,
+      "replacements_excluded": 81,
+      "screened": 231,
+      "second_topic_pass": 231,
+      "eligible": 227,
+      "selected": 5,
+      "full_text_read": 5,
+      "unresolved_high_priority": 0,
+      "selected_by_primary_category": {
+        "hep-ph": 2,
+        "astro-ph.HE": 2,
+        "astro-ph.IM": 1
+      },
+      "distinct_investigations": 5
+    },
+    "screening_audit": "content-parts/2027-01-01/arxiv-screening.json",
+    "batch_evidence": "The 1 January UTC listings correspond to the 31 December 2026 evening announcement in US Eastern time. The 1 January Eastern holiday interruption affects the following cycle. Receipt time alone does not establish eligibility.",
+    "holiday_schedule": {
+      "url": "https://blog.arxiv.org/2026/11/25/holiday-announcement-schedule/",
+      "checked_at": "2027-01-01T07:58:33+01:00",
+      "sha256": "1b98ad19de3a0f0f84c920271d6afffabf8c90e7d2262221cee468bfac4f24bc"
+    },
+    "listing_reconciliation": "Two earlier Catchup responses for hep-ph and gr-qc returned 21 and 0 entries respectively, and another variant showed 8 each. Complete dated listings of 60 and 84 entries including cross-lists and replacements matched the 1 January New pages by ordered section IDs. The 1 January blocks of Recent also match the union of new and cross-listed IDs in all seven categories. Superseded responses excluded from totals.",
+    "access_gaps": [],
+    "revision_provenance": "Initial edition. No retrospective additions, substitutions or revised versions. First announcement in a dated primary New submissions section controls eligibility. Submission times are from arXiv version histories.",
+    "result_relationships": "Five separate investigations. The simulation likelihood is methodological and does not reanalyse or supply a correction to the GRAPES-3 data. The two neutrino studies concern different flux components. No companion paper counted twice. The count of investigations is not a detection count."
+  }
+}
