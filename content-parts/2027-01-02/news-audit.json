@@ -1,0 +1,505 @@
+{
+  "date": "2027-01-02",
+  "part": "news",
+  "status": "partial",
+  "timezone": "Europe/Berlin",
+  "start_exclusive": "2027-01-01T08:10:20+01:00",
+  "cutoff": "2027-01-02T08:12:22+01:00",
+  "previous_part": "content-parts/2027-01-01/news.json",
+  "review_date": "2027-01-02",
+  "base_commit": "843a9ca3030a5b9de4a3335fd88352173ef95c50",
+  "recovery": "1 January report, live page and handoff checked. All prior completed sets matched their assembled fingerprints and had dated pages. The unresolved 11 December 2026 folder contained only alerts. No substitution. Catch-up on 2 January covers two distinct 28 December reports, IC91 and Orion Bar spectroscopy, and the 1 January A&A publication date and revised wind-speed interpretation.",
+  "overlap_check": "Both saved parts for 2 January were checked for overlap with Science News. Prior reports and saved parts checked for related titles, topics and identifiers. No arXiv listing screening or event follow-up.",
+  "coverage": "Partial coverage from 2027-01-01T08:10:20+01:00 (exclusive) through 2027-01-02T08:12:22+01:00 in Europe/Berlin. Both saved parts for 2 January were checked for overlap with Science News. Earlier parts and published reports were checked for overlap. The previously unresolved eROSITA paper and December reports on IC91 and laboratory spectroscopy were checked on 2 January. A&A journal access was abstract-only for eROSITA, as were the new ocean and sleep articles. The two ACS studies had abstracts and full supporting information. Coverage of AAS, APS, IOP, NIH, NRAO, HAWC, Science, Cell, NEJM and some palaeontology and mission feeds is incomplete. Crossref and Europe PMC are selective and may lag. Some release hours, submission dates and observation intervals remain unknown. Field and source audit at https://github.com/afesmaeili/J.C./blob/main/content-parts/2027-01-02/news-audit.json",
+  "coverage_by_field": {
+    "physics": {
+      "detail": "Collaboration, laboratory and facility feeds including CERN and LHC experiments, IHEP, Fermilab, IceCube, KEK, Auger, gravitational-wave facilities and ITER. Checked instrument milestones and primary publication dates. The argon neutrino study (10.1103/ss4t-vqxr) appeared on 30 November 2026. Other first-of-year APS titles were checked at metadata level where abstracts were unavailable. Recovered IC91 from the primary station report.",
+      "feeds": [
+        "https://home.cern/",
+        "https://atlas.cern/Updates",
+        "https://cms.cern/news",
+        "https://lhcb-outreach.web.cern.ch/",
+        "https://www.desy.de/",
+        "https://news.fnal.gov/",
+        "https://icecube.wisc.edu/news/",
+        "https://www.kek.jp/en/press/",
+        "https://www.ihep.cas.cn/",
+        "https://english.ihep.cas.cn/",
+        "https://www.auger.org/",
+        "https://www.ligo.caltech.edu/news",
+        "https://www.bnl.gov/newsroom/",
+        "https://newscenter.lbl.gov/",
+        "https://www.iter.org/news",
+        "https://home.cern/news",
+        "https://www.geo600.org/",
+        "https://www.aei.mpg.de/",
+        "https://www.icrr.u-tokyo.ac.jp/en/",
+        "https://www.ligo.org/",
+        "https://cordis.europa.eu/project/id/101267114",
+        "https://icecube.wisc.edu/news/life-at-the-pole/2026/12/week-51-at-the-pole-7/",
+        "https://faser.web.cern.ch/20260326/"
+      ]
+    },
+    "astronomy": {
+      "detail": "Non-event agency, mission, observatory and survey news, including European, US, Chinese, Indian and Japanese sources. A&A date evidence, prior spectroscopy gap, and facility searches. Selected the cosmic-ray interpretation and the distinct Orion Bar laboratory analysis.",
+      "feeds": [
+        "https://www.nasa.gov/news/all-news/",
+        "https://www.jpl.nasa.gov/news/",
+        "https://science.nasa.gov/mission/webb/latestnews/",
+        "https://www.esa.int/Science_Exploration/Space_Science",
+        "https://esawebb.org/news/",
+        "https://www.eso.org/public/news/",
+        "https://www.nao.ac.jp/en/news/",
+        "https://www.almaobservatory.org/en/",
+        "https://global.jaxa.jp/press/2026/",
+        "https://www.isro.gov.in/",
+        "https://www.cnsa.gov.cn",
+        "https://nao.cas.cn/news/ky/",
+        "https://www.cfa.harvard.edu/news",
+        "https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/",
+        "https://www.cas.cn/syky/",
+        "https://english.cas.cn/newsroom/research-news/",
+        "https://www.esa.int/Science_Exploration/Space_Science/Euclid",
+        "https://www.skao.int/en/news",
+        "https://www.noirlab.edu/public/news/",
+        "https://www.isas.jaxa.jp/en/topics/",
+        "https://rubinobservatory.org/news",
+        "https://www.nao.ac.jp/en/",
+        "https://www.esa.int/Newsroom",
+        "https://www.isro.gov.in/Press.html",
+        "https://www.nature.com/articles/s41467-026-80206-3.pdf",
+        "https://api.openalex.org/works/https://doi.org/10.1051/0004-6361/202662608",
+        "https://api.openalex.org/works/https://doi.org/10.1051/0004-6361/202664320"
+      ]
+    },
+    "scientific_community": {
+      "detail": "Searched awards, leadership, meeting programmes and observatory calls, obituaries and field developments, including AAS 249, ESO, ESA, DPG and AAS Solar Physics Division. Used indexed 1 January SolarNews issue after direct access failed.",
+      "feeds": [
+        "https://www.iau.org/Iau/Membership/Deceased-Members.aspx",
+        "https://ras.ac.uk/news-and-press",
+        "https://www.aip.org/fyi",
+        "https://physicsworld.com/",
+        "https://aasnova.org/",
+        "https://www.kavlifoundation.org/news",
+        "https://www.nobelprize.org/prizes/physics/2026/summary/",
+        "https://www.cas.cn/yw/",
+        "https://www.iau.org/Iau/News/Announcements.aspx",
+        "https://www.dpg-physik.de/veroeffentlichungen/aktuell",
+        "https://solarnews.aas.org/",
+        "https://solarnews.aas.org/past-issues/",
+        "https://sse.buaa.edu.cn/info/1204/6958.htm"
+      ]
+    },
+    "mathematics": {
+      "detail": "Separate proof, geometry, combinatorics, prize and institute queries. Mathematics feeds and journal metadata checked for new results rather than issue reassignments.",
+      "feeds": [
+        "https://www.claymath.org/news/",
+        "https://www.mathunion.org/",
+        "https://www.mpim-bonn.mpg.de/",
+        "https://www.maths.ox.ac.uk/news",
+        "https://www.lms.ac.uk/",
+        "https://www.quantamagazine.org/mathematics/",
+        "https://annals.math.princeton.edu/"
+      ]
+    },
+    "AI_assisted_science": {
+      "detail": "Searched AI applications to scientific discovery and materials, journal papers including asteroid classification and organelle modelling. For electronic structure checked grouped data splits and tenfold band-gap tests.",
+      "feeds": [
+        "https://deepmind.google/blog/",
+        "https://www.mpg.de/research-news",
+        "https://www.jmlr.org/papers/",
+        "https://www.nature.com/nature/research-articles",
+        "https://ndownloader.figshare.com/files/73208879"
+      ]
+    },
+    "biology_genetics": {
+      "detail": "Genome research, molecular biology, evolution and ecology searches, including Europe PMC keyword checks. Considered the C4 commentary and checked publication status. No blanket absence inferred.",
+      "feeds": [
+        "https://www.riken.jp/en/news_pubs/research_news/",
+        "https://www.ebi.ac.uk/about/news/",
+        "https://www.genome.gov/news/",
+        "https://www.sanger.ac.uk/news/",
+        "https://www.nature.com/nature/research-articles"
+      ]
+    },
+    "chemistry": {
+      "detail": "Catalysis, materials, molecular and physical chemistry search with ACS, Wiley and RSC metadata, selected abstracts, and ACS supplements. Checked siderite interpretation and control assays.",
+      "feeds": [
+        "https://www.tohoku.ac.jp/en/press/",
+        "https://www.nature.com/nature/research-articles",
+        "https://ndownloader.figshare.com/files/73203645",
+        "https://api.figshare.com/v2/articles?resource_doi=10.1021/jacs.6c20566",
+        "https://api.figshare.com/v2/articles?resource_doi=10.1021/acs.jpclett.6c03104"
+      ]
+    },
+    "earth_science_palaeontology": {
+      "detail": "Separate geology, geophysics, palaeontology, fossil, tectonics and ocean searches. Compared AGU journal dates and abstract with earlier satellite results and authors’ archive description. ScienceDaily was for discovery only.",
+      "feeds": [
+        "https://www.usgs.gov/news",
+        "https://www.nhm.ac.uk/discover/news.html",
+        "https://www.palass.org/",
+        "https://www.usgs.gov/programs/earthquake-hazards/news",
+        "https://www.sciencedaily.com/news/fossils_ruins/paleontology/",
+        "https://zenodo.org/records/23540476",
+        "https://zenodo.org/api/records/23540476",
+        "https://gmao.gsfc.nasa.gov/gmaoftp/rousseaux/Harvard2023/publications/Del%20Castillo_et_al-2019-Geophysical_Research_Letters.pdf"
+      ]
+    },
+    "neuroscience": {
+      "detail": "Brain, memory, electrophysiology and sleep searches in addition to Europe PMC queries. Checked sleep-stage classification against the journal abstract.",
+      "feeds": [
+        "https://alleninstitute.org/news/",
+        "https://www.bordeaux-neurocampus.fr/en/",
+        "https://www.nature.com/nature/research-articles",
+        "https://api.crossref.org/works/10.1111/jsr.70555"
+      ]
+    },
+    "medicine": {
+      "detail": "Independent trial, phase 3, clinical and medical-journal searches via journal indexes, Crossref and Europe PMC including the IMPACT paper and paediatric polysomnography. Editorial attention to publication timing and human validation. No access to full sleep-study article.",
+      "feeds": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2027-01-01%20TO%202027-01-02%5D%20AND%20%28journal%3A%22JAMA%22%20OR%20journal%3A%22Lancet%22%20OR%20journal%3A%22N%20Engl%20J%20Med%22%29&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2027-01-01%20TO%202027-01-02%5D%20AND%20(PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20OR%20TITLE%3A%22randomised%22%20OR%20TITLE%3A%22randomized%22%20OR%20TITLE%3A%22phase%203%22)",
+        "https://api.crossref.org/works/10.1111/jsr.70555",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI:10.1111/jsr.70555",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=DOI:10.1016/S2468-1253(26)00263-3"
+      ]
+    }
+  },
+  "discovery": {
+    "method": "Dated web and institutional searches with overlapping boundary dates. Verified dates against the publication record or dated notices. First-of-month and issue labels alone are insufficient. Title and keyword searches of metadata were followed by selected abstract, methods and source checks. Dates without a release hour cannot be placed exactly relative to the prior morning’s cutoff. Coverage is selective, including work omitted while a source was unresolved.",
+    "queries": [
+      "mathematics proof theorem geometry combinatorics after:2026-12-31 before:2027-01-03 mathematical research mathematics prize",
+      "after:2026-12-31 before:2027-01-03 AI-assisted scientific discovery machine learning simulation chemistry new physics scientific discoveries research DeepMind",
+      "after:2026-12-31 before:2027-01-03 genetics evolution ancient DNA molecular biology species genome researchers Science Nature study",
+      "after:2026-12-31 before:2027-01-03 chemistry materials reaction catalyst ACS Angewandte Chemie rare molecules research results",
+      "after:2026-12-31 before:2027-01-03 new fossils volcano geology earthquakes geophysics geoscience study paleontology discovery",
+      "after:2026-12-31 before:2027-01-03 new study neuroscience brain neurons research genetics memory neuroscience",
+      "after:2026-12-31 before:2027-01-03 clinical research trial phase 3 randomized journal Lancet JAMA NEJM medicine",
+      "after:2026-12-31 before:2027-01-03 particle physics astronomical neutrinos results telescope instrument discovery CERN Fermilab IceCube LHC KEK China accelerator",
+      "after:2026-12-31 before:2027-01-03 site:nasa.gov OR site:esa.int OR site:jaxa.jp OR site:eso.org space astronomy telescope Webb mission news",
+      "after:2026-12-31 before:2027-01-03 physicist prize award new meeting observatory physicist death astronomer obituary APS AAS IAU research",
+      "after:2026-12-31 before:2027-01-03 天文 物理 观测 望远镜 科学 研究 2027年1月1日 site:cas.cn OR site:news.cn",
+      "after:2026-12-31 before:2027-01-03 new physics experimental results quantum optics instrumentation condensed matter laboratory institute news",
+      "after:2026-12-31 before:2027-01-03 astronomy launch ISRO China Japan instrument milestone lunar mission announcement JAXA satellite",
+      "\"January 1, 2027\" new physics astronomy observation NASA Webb telescope dark matter space missions",
+      "\"1 January 2027\" laboratory physics particle physics detector research collaboration physics news telescope",
+      "\"January 1, 2027\" astronomer obituary physicist dies new science award prize society physics astronomy",
+      "\"January 1, 2027\" AI research machine learning materials design simulations science discovery",
+      "\"January 1, 2027\" biology genome fossils chemistry discovery study paleontology genetics",
+      "\"January 1, 2027\" trial JAMA medicine neuroscience study findings brain release",
+      "\"1 January 2027\" earthquake tectonics research geology fossil sediment evolution",
+      "\"January 1, 2027\" chemistry chemical research catalyst molecule polymer lab university",
+      "\"1 January 2027\" mathematics researchers theorem proof geometry results new math",
+      "\"2 January 2027\" astrophysics research observatory particle physics neutrino astronomy instrument science",
+      "\"January 2, 2027\" new results biology chemistry geology neuroscience medicine math science",
+      "\"GEO600\" shutdown Hannover Abschaltung Gravitationswellen Januar 2027 after:2026-12-30",
+      "site:cas.cn OR site:kek.jp OR site:news.cn OR site:chinadaily.com.cn large science device scientific telescopes physics after:2026-12-31 before:2027-01-03",
+      "January 1 2027 new director president site:eso.org OR site:esa.int OR site:cern.ch OR site:iau.org OR site:aps.org OR site:aas.org president January 2027",
+      "physicist January 1 new research funding 2027 physics change site:energy.gov OR site:nsf.gov OR site:desy.de OR site:home.cern OR site:physicsworld.com 1 January 2027",
+      "IceCube upgrade 505 detectors integrated 5 strings first data site:icecube.wisc.edu OR site:desy.de OR site:icecube.aq OR site:nsf.gov December 2026 January 2027",
+      "site:icecube.wisc.edu \"2026\" \"Upgrade\" pole weekly update January 1 new IceCube upgrade strings data",
+      "\"neutrino capture\" argon dark matter DEAP December 2026 DarkSide neutrino detector indication",
+      "site:deap3600.ca OR site:snolab.ca OR site:darkside.lngs.infn.it argon solar neutrinos detection 2026 first observation",
+      "site:pubmed.ncbi.nlm.nih.gov \"48-week\" pemvidutide IMPACT S2468-1253(26)00263-3 Epub",
+      "site:weizmann.ac.il archaea stabilization RNA Schwartz December 2026 research",
+      "\"the impact of the eROSITA bubbles\" galactic cosmic-ray transport accepted January 2027 A&A 62608 \"online\"",
+      "\"high energy photon source\" China launches open use 1 January 2027 official HEPS dates first data",
+      "site:eso.org OR site:esa.int OR site:nao.ac.jp OR site:skao.int \"1 January 2027\" Observatory new instruments data milestones",
+      "site:nasa.gov OR site:isaacscience.org OR site:jaxa.jp OR site:cnsa.gov.cn OR site:isro.gov.in \"January 1, 2027\" satellite observatory launch 2027 science spacecraft",
+      "site:aps.org OR site:aip.org OR site:ras.ac.uk OR site:iop.org \"January 1, 2027\" physicist prize award presidency physics science news",
+      "site:aps.org OR site:aas.org OR site:lanl.gov \"January 1, 2027\" physicist obituary physics astronomer memorial 2026 december",
+      "site:pubmed.ncbi.nlm.nih.gov \"2027 Jan 1\" \"Online ahead of print\" evolution science genetics neural cell neuroscience cognition study",
+      "\"published 1 January 2027\" fossils chemistry astrophysics neuroscience online scientific research journal Jan 2027",
+      "Jie Jiang (1979-2026) obituary solar cycle 24 tilt flux transport professor Beihang Jiang Dec 17 solarnews",
+      "江杰 教授 太阳物理 讣告 12月 2026年 北京航空航天大学 site:buaa.edu.cn",
+      "Jie Jiang 2015 weak solar cycle 24 anomalous active regions tilted 2015 Astrophysical Journal Letters polar field Jiang Cameron Schussler",
+      "\"Satellite-like motion of a passive Brownian particle near a rotating colloid\" experimental",
+      "\"Correlation-aware fluctuation theorems for nonequilibrium feedback systems\" research",
+      "\"Approximate label symmetries improve data efficiency\" application physics 2027",
+      "\"Infrared spectroscopy of the CN and CD\" Esposito published December 2026 Nature communications",
+      "\"Chlorophyll Trends and Hotspots in the Southern Ocean\" 25 year NASA ocean Del Castillo 2026 satellite",
+      "\"The impact of the eROSITA bubbles on Galactic cosmic-ray transport\" Schroer 10.1051 2027 paper diffusion model 2026 preprint",
+      "\"Classification of asteroid families\" Vujicic 2025 20,550 Durisen 2027 journal",
+      "\"1 January 2027\" site:fast.bao.ac.cn 2027 science call FAST telescope observation invited",
+      "site:aps.org \"January 1, 2027\" president elected 2027 american physical society",
+      "site:esa.int \"1 January 2027\" new directors technology operations astronomy",
+      "\"1 January 2027\" astronomy detector collaboration astroparticle accelerator neutrino change start CERN DESY multimessenger partnership",
+      "UNICORN UNlocking strong interactions with collider neutrinos group ERC FASER researcher Nikhef collider neutrinos 2026 2027",
+      "site:home.cern FASER SND first 2023 collider neutrinos 153 8 collider neutrinos electron muon experiments observation",
+      "site:aps.org FASER SND LHC observation 2023 collider neutrinos first PRL DOI",
+      "site:faser.web.cern.ch 2026 first differential measurement neutrino energy spectrum LHC December 2026",
+      "\"Chlorophyll Trends and Hotspots\" Del Castillo 2026 preprint 1997 2021 Antarctica Southern Ocean",
+      "\"In Situ Ni(II) to Ni(0) Reduction\" Fe(II) generates H2 Tan 2027",
+      "\"Structure-Agnostic Prediction\" DOS Rubtsov density states chemical language model benchmark 6c03104",
+      "\"the hydric handicap\" C4 plants 10.1111 ele.70496",
+      "\"Chlorophyll\" trends 1997 southern ocean 2019 earlier study greening NASA 1997 2010 Del Castillo annual",
+      "\"Infrared spectroscopy of the CN and CD stretches\" nature communications 12589 2026 infrared spectroscopy January Esposito",
+      "site:pubs.acs.org \"6c20566\" Ni(II) Tan mineralogical hydrogen production 2027",
+      "\"How science\" \"1 January 2027\" astrophysical neutrino experiment news astronomy observatory data release DR survey 2027 site:esa.int OR site:ras.ac.uk OR site:eso.org OR site:mpg.de",
+      "site:icecube.wisc.edu \"IC91\" physics start date december 2026 first data 91 strings commissioning",
+      "site:icecube.wisc.edu \"Upgrade\" strings calibration optical 505 2026 ice neutrino oscillations",
+      "\"IC91\" \"IceCube\" run start dates 2026 January 1 new upgrade strings data South Pole physics",
+      "\"Comprehensive Evaluation of Automated Sleep Staging\" paediatric Hanif 2027 polysomnography preprint children MIT",
+      "\"Automated Sleep Staging\" Hanif Wilms 0.790 731 CHAT children sleep automated preprint open data",
+      "\"The Hydric Handicap of C4 Plants\" Bellasio dehydration 2026 paper plant physiology C4 plants critique",
+      "site:ams02.space rigidity changes secondaries primaries 300 GV AMS B/C 2018 2021 hardening carbon secondary boron",
+      "site:mpg.de eROSITA bubbles 2020 Nature galactic wind 2026 speed 1300 km/s",
+      "\"eROSITA\" feedback Galactic outflow wind speed 1300 1500 gamma rays alternative transport velocity ultraviolet observational evidence Fermi bubbles",
+      "site:fast.bao.ac.cn 2027 cycle new \"receiver\" August 2027 FAST Proposal MSP ultra wideband",
+      "site:aa.springer.de OR site:aanda.org \"202662608\" eROSITA hardening volume 2027 January",
+      "\"new data release\" \"1 January 2027\" astrophysics or physics astronomy survey 2027 cosmology and galactic gravitational physics",
+      "\"Automated Sleep Staging\" \"Hanif\" \"70555\" Wiley article Wilms youth",
+      "\"Obituary: Jie Jiang\" 2027 solarnews 1979 2026 Hui Tian site:solarnews.aas.org",
+      "\"s41467-026-80206-3\" CN stretching Orion Bar Esposito infrared spectroscopy PAHs 2026 December",
+      "\"Observation of New Properties of Secondary Cosmic Rays\" 2018 AMS dates PRL secondary hardening boron",
+      "\"202662608\" site:aanda.org OR site:semanticscholar.org OR site:crossref.org Schroer",
+      "\"Structure-Agnostic Prediction\" \"6c03104\" site:acs.org OR site:pubmed.ncbi.nlm.nih.gov OR site:figshare.com",
+      "\"2026JC024781\" Del Castillo 2026 ocean chlorophyll publication AGU",
+      "\"10.1021/jacs.6c20566\" Tan 2027 January nickel catalyst site:pubmed.ncbi.nlm.nih.gov OR site:acs.org",
+      "site:esawebb.org 2023 Orion Bar PDRs4All JWST NIRSpec dates observed Orion 2022 science images September",
+      "\"Orion Bar\" \"NIRSpec\" \"2022\" PDRs4all observed observations date September spectroscopic templates PDRs4all data 1288 observations site:aanda.org OR site:esawebb.org OR site:stsci.edu",
+      "Mat2Spec density of states crystal structure paper date 2022 Nature predicting phonon Zhu materials Mat2Spec DOS",
+      "site:ams02.space \"Observation of New Properties\" boron AMS May 2011 May 2016 192 GV oxygen",
+      "site:chapman.edu December 28 2026 CN-PAH Esposito lab Orion Bar infrared journal 4.5 scientific article 2026",
+      "site:juanrojo.com \"UNICORN ERC AdG awarded\" 23 June",
+      "\"Orion Bar\" \"NIRSpec\" \"observed\" Peeters PDRs4All III 2023 2022 November January February \"mosaic\" date IFU site:aanda.org \"NIR spectroscopic view\"",
+      "\"Orion Bar was observed\" JWST NIRSpec on February 2023 \"PDRs4All\" Peeters IFU PDR 2022 mosaic early release science observations spectra",
+      "\"Orion Bar\" \"4.35\" deuterated nitriles C-D stretching cyano 4.5 astronomical feature aromatic PAHs study 2025 2026 Bialy",
+      "site:nature.com eROSITA hot gas bubbles Galaxy first all sky data survey 2019 2020 observations Predehl date discovery Northern X-rays",
+      "\"2011\" \"2016\" \"Observation of New Properties of Secondary Cosmic Rays\" \"May\"  AMS data collection date five years PRL 2018  Lithium Beryllium measurement ranges  AMS-02",
+      "\"Chlorophyll trends and hotspots in the Southern Ocean\" 6 statistics Zenodo Mocek subregions positive satellite southern 2021",
+      "\"PDRs4All\" \"NIRSpec\" \"Orion Bar\" \"February\" 2023 were taken date 1288 observations September NIRSpec IFU mosaic Webb Orion bar d203-506",
+      "site:solarnews.aas.org \"Volume 2027 Number 01\" 01 January 2027 issue news obituary 2027 archives",
+      "site:mpg.de OR site:esa.int 11 June 2020 December 13 2019 eROSITA all sky survey date eRASS1",
+      "\"Comprehensive Evaluation\" \"Youth\" \"Wilms\" sleep staging \"Hanif\" JSR Denmark automated sleep staging paediatric 2027 January article \"CHAT\""
+    ],
+    "crossref": {
+      "detail": "Journal online dates 1–2 January. First 10,000 rows of the 14,226 returned for the broad query at retrieval, plus prefix-specific views (up to 1,000 per prefix, including 1,000 of 4,520 RSC records) and a 2 January refresh. These counts describe retrieval, not selections or distinct papers. Zero-result indexes can lag.",
+      "urls": [
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1103&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.3847&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1038&rows=1000&select=DOI,title,container-title,created&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1073&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1126&rows=1000&select=DOI,title,container-title,created&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1090&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1029&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1021&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1051&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1056&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1001&rows=1000&select=DOI,title,container-title,created&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.7554&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1088&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1093&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1137&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1039&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1111&rows=1000&select=DOI,title,container-title,created&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1016&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1098&rows=1000&select=DOI,title,container-title,created&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1371&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1007&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1002&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.1140&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article,prefix:10.3846&rows=1000&select=DOI,title,container-title,created,published-online&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created,published-online&sort=created&order=desc&offset=0",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created,published-online&sort=created&order=desc&offset=1000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created,published-online&sort=created&order=desc&offset=2000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created,published-online&sort=created&order=desc&offset=3000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created,published-online&sort=created&order=desc&offset=4000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created&sort=created&order=desc&offset=5000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created&sort=created&order=desc&offset=6000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created&sort=created&order=desc&offset=7000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created&sort=created&order=desc&offset=8000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-01,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created&sort=created&order=desc&offset=9000",
+        "https://api.crossref.org/works?filter=from-online-pub-date:2027-01-02,until-online-pub-date:2027-01-02,type:journal-article&rows=1000&select=DOI,title,container-title,created&sort=created&order=desc"
+      ],
+      "individual_doi_queries": [
+        "10.1103/bbw3-6kkv",
+        "10.1103/jgl7-63gj",
+        "10.1103/pnn8-dkt1",
+        "10.1103/pzhl-h598",
+        "10.1103/t9d9-6rm3",
+        "10.1103/yg67-n2fk",
+        "10.1029/2026jc024781",
+        "10.1029/2026jd048271",
+        "10.1051/0004-6361/202662608",
+        "10.1051/0004-6361/202664320",
+        "10.1016/S2468-1253(26)00263-3",
+        "10.1021/jacs.6c20566",
+        "10.1021/jacs.6c22821",
+        "10.1021/acs.jpclett.6c03104",
+        "10.1021/acs.jpclett.6c04036",
+        "10.1021/acsnano.6c18599",
+        "10.1021/acsnano.6c18032",
+        "10.1103/ss4t-vqxr",
+        "10.1021/jacs.6c25231",
+        "10.1111/ele.70496",
+        "10.1111/jsr.70547",
+        "10.1111/jsr.70555",
+        "10.1002/smmd.70069",
+        "10.1002/smmd.70067",
+        "10.1088/2041-8205/808/1/L28",
+        "10.1021/acs.jctc.6c02184",
+        "10.1002/hyp.70846",
+        "10.1029/2019GL083163",
+        "10.1021/jacs.6c17924"
+      ]
+    },
+    "europe_pmc": {
+      "detail": "At retrieval, FIRST_PDATE returned 6,636 records on 1 January and two on 2 January. Retrieved those pages, used title and keyword filters plus separate topical queries. Metadata coverage and date precision vary. The two-day window includes nominal publication dates of earlier online work.",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE:2027-01-02",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2027-01-01%20TO%202027-01-02%5D%20AND%20(JOURNAL%3A%22Nat%20Neurosci%22%20OR%20JOURNAL%3A%22Nat%20Med%22%20OR%20JOURNAL%3A%22Nat%20Biotechnol%22%20OR%20JOURNAL%3A%22Nat%20Commun%22%20OR%20JOURNAL%3A%22PNAS%22%20OR%20JOURNAL%3A%22Science%22%20OR%20JOURNAL%3A%22Nature%22%20OR%20JOURNAL%3A%22Cell%22%20OR%20TITLE%3A%22genome%22%20OR%20TITLE%3A%22fossil%22%20OR%20TITLE%3A%22neural%22)",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2027-01-01%20TO%202027-01-02%5D%20AND%20(PUB_TYPE%3A%22Randomized%20Controlled%20Trial%22%20OR%20TITLE%3A%22randomised%22%20OR%20TITLE%3A%22randomized%22%20OR%20TITLE%3A%22phase%203%22)",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2027-01-01%20TO%202027-01-02%5D%20AND%20%28journal%3A%22JAMA%22%20OR%20journal%3A%22Lancet%22%20OR%20journal%3A%22N%20Engl%20J%20Med%22%29&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE%3A%5B2027-01-01%20TO%202027-01-02%5D%20AND%20(TITLE%3A%22DNA%22%20OR%20TITLE%3A%22genetics%22%20OR%20TITLE%3A%22evolution%22%20OR%20TITLE%3A%22genetic%22%20OR%20TITLE%3A%22gene%22%20OR%20TITLE%3A%22paleontolog*%22%20OR%20TITLE%3A%22Pleistocene%22%20OR%20TITLE%3A%22protein%20design%22%20OR%20TITLE%3A%22machine%20learning%22)",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=FIRST_PDATE:2027-01-01",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2027-01-01&cursorMark=AoIIPwAMACg1NzI1OTMyMQ%3D%3D&resultType=lite&pageSize=1000&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2027-01-01&cursorMark=AoIIPwAMACg1NzIzMTIwNQ%3D%3D&resultType=lite&pageSize=1000&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2027-01-01&cursorMark=AoIIPwAMACg1NzE3NzM0Ng%3D%3D&resultType=lite&pageSize=1000&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2027-01-01&cursorMark=AoIIPwAMACg1NzA4MTQ4MA%3D%3D&resultType=lite&pageSize=1000&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2027-01-01&cursorMark=AoIIPwAMACg1NjkwMTg5OQ%3D%3D&resultType=lite&pageSize=1000&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2027-01-01&cursorMark=AoIIPwAMACg1NjQ3OTY4Mg%3D%3D&resultType=lite&pageSize=1000&format=json",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A2027-01-01&cursorMark=AoIIPwAMACg1MTUxNDQ2OA%3D%3D&resultType=lite&pageSize=1000&format=json"
+      ]
+    },
+    "earlier_reports": [
+      "https://afesmaeili.github.io/J.C./2027/01/01/",
+      "content-parts/2026-12-29/news.json",
+      "content-parts/2027-01-01/news-audit.json"
+    ]
+  },
+  "gaps": {
+    "incomplete_or_unavailable_feeds": [
+      "https://aas.org/press",
+      "https://www.aps.org/about/news",
+      "https://journals.aps.org/prl/recent",
+      "https://www.iop.org/about/news",
+      "https://www.ias.edu/news",
+      "https://www.broadinstitute.org/news",
+      "https://www.broadinstitute.org/",
+      "https://public.nrao.edu/news/",
+      "https://www.nrao.edu/",
+      "https://www.eurekalert.org/",
+      "https://english.ihep.cas.cn/nw/han/",
+      "https://www.hawc-observatory.org/news/index.php",
+      "https://www.chemistryworld.com/news",
+      "https://www.eurekalert.org/news-releases",
+      "https://www.science.org/content/news",
+      "https://www.lanl.gov/media/news",
+      "https://global.jaxa.jp/press/2027/",
+      "https://www.ams.org/news",
+      "https://www.nih.gov/news-events/news-releases",
+      "https://www.salk.edu/news-release/",
+      "https://www.cell.com/cell/newarticles",
+      "https://www.nejm.org/toc/nejm/medical-journal",
+      "https://www.vertpaleo.org/news/",
+      "https://aas.org/meetings/aas249",
+      "https://www.nasonline.org/news/",
+      "https://www.aps.org/about/news/archive",
+      "https://imap.princeton.edu/news",
+      "https://english.ihep.cas.cn/news/",
+      "https://www.rsc.org/news",
+      "https://www.aps.org/about/leadership",
+      "https://www.aps.org/about/governance/aps-presidents",
+      "https://aas.org/press/aas-press-releases",
+      "https://www.nih.gov/news-events/nih-research-matters",
+      "https://www.nejm.org/recently-published",
+      "https://eventhorizontelescope.org/news",
+      "https://www.simonsfoundation.org/category/mathematics-physical-sciences/",
+      "https://www.ipmu.jp/en/news",
+      "https://www.science.org/toc/science/current"
+    ],
+    "earlier_sources": [
+      "https://doi.org/10.1051/0004-6361/202664385",
+      "https://doi.org/10.1051/0004-6361/202662615",
+      "https://api.crossref.org/works/10.1051/0004-6361/202664385",
+      "https://api.crossref.org/works/10.1051/0004-6361/202662615"
+    ],
+    "access": "Retried or used alternative records. Some sites returned access errors, a shell, or an offline notice. General AAS and APS coverage, IOP, AMS, IAS, Broad, NIH, Salk, LANL, NRAO, HAWC, Princeton IMAP, EHT, Science, Cell, NEJM, Chemistry World, EurekAlert, the JAXA 2027 index and vertebrate palaeontology notices remain incomplete. The older A&A Carina and odd radio circle papers are still limited to deposited abstracts. A&A full text was inaccessible for the eROSITA and asteroid-family papers. ACS supplements retrieved after initial failures. The new AGU and sleep journal papers were checked only at abstract level. Crossref queries for 10.1002/cam4.72572 and 10.1038/s41467-026-80206-3 failed, but the latter was recovered in full directly from the publisher. Exact posting times, some submission and observation dates and many laboratory dates are missing. None of these gaps implies an absence of developments."
+  },
+  "story_evidence": [
+    {
+      "title": "Could the Galactic wind explain a break in cosmic-ray spectra?",
+      "evidence": "Catch-up reviewed 2 January 2027. The 1 January audit left the publication timing and article unresolved. The publisher’s online date and OpenAlex agree on 1 January without a release hour. Distributor record creation on 31 December is distinct. Earlier manuscript used for mechanism and submission only. The journal abstract specifies the geometry correction, revising the v1 speed interpretation. The original observation periods for individual spectra in the fit were not established.",
+      "sources": [
+        "https://doi.org/10.1051/0004-6361/202662608",
+        "https://api.crossref.org/works/10.1051/0004-6361/202662608",
+        "https://arxiv.org/abs/2604.01815v1",
+        "https://doi.org/10.1103/PhysRevLett.120.021101",
+        "https://doi.org/10.1038/s41586-020-2979-0",
+        "https://www.mpe.mpg.de/7461950/erass1-presskit?c=450698"
+      ]
+    },
+    {
+      "title": "IceCube begins its first physics run with all 91 strings",
+      "evidence": "Catch-up reviewed 2 January 2027. Earlier parts and the assembled archive did not cover the December IC91 run. The collaboration’s dated field report takes precedence over later summaries. No exact start time supplied.",
+      "sources": [
+        "https://icecube.wisc.edu/news/life-at-the-pole/2026/12/week-51-at-the-pole-7/",
+        "https://icecube.wisc.edu/news/press-releases/2026/02/the-icecube-neutrino-observatory-gets-a-major-upgrade-beneath-the-ice/"
+      ]
+    },
+    {
+      "title": "UNICORN will use collider neutrinos to test forward particle production",
+      "evidence": "Project milestone, not a results release. Formal start from CORDIS. Earlier dates from the principal investigator and FASER collaboration. FASER public analysis summary read. CERN conference-note PDF served a challenge.",
+      "sources": [
+        "https://cordis.europa.eu/project/id/101267114",
+        "https://juanrojo.com/2026/06/23/unicorn-erc-adg-awarded/",
+        "https://faser.web.cern.ch/20260326/"
+      ]
+    },
+    {
+      "title": "Jie Jiang and the influence of a few sunspot groups on the solar cycle",
+      "evidence": "Obituary in SolarNews volume 2027 number 01, retrieved via indexed AAS issue. Homepage rotates. Beihang profile and earlier ApJL article checked. The latter was received 12 June, accepted 7 July and published 22 July 2015. The article is historical context, not a new paper.",
+      "sources": [
+        "https://solarnews.aas.org/",
+        "https://solarnews.aas.org/past-issues/",
+        "https://sse.buaa.edu.cn/info/1204/6958.htm",
+        "https://doi.org/10.1088/2041-8205/808/1/L28"
+      ]
+    },
+    {
+      "title": "Laboratory spectra separate two possible sources of infrared light in the Orion Bar",
+      "evidence": "Catch-up reviewed 2 January 2027, resolving the previously inaccessible laboratory companion paper. Compared methods, Fig. 5 and discussion with the 29 December account of a different paper on NGC 7027. This entry addresses band discrimination and the Orion Bar only. The exact dates of the individual archival NIRSpec exposures and laboratory runs were not established.",
+      "sources": [
+        "https://www.nature.com/articles/s41467-026-80206-3",
+        "https://doi.org/10.1051/0004-6361/202348244",
+        "https://www.pdrs4all.org/seps/#template-spectra"
+      ]
+    },
+    {
+      "title": "A nickel catalyst can disappear before the reaction products are examined",
+      "evidence": "Publisher online date and abstract verified via Crossref. ACS supporting information posted 1 January 2027 at 12:10:01 UTC. Read the acid-quench analysis, Fe control, triplicates and corrosion comparisons (Figs. S6–S9 and S13–S14). The closed-system imaging conditions differ from the open-system test. Journal submission and laboratory dates unavailable.",
+      "sources": [
+        "https://doi.org/10.1021/jacs.6c20566",
+        "https://doi.org/10.1021/jacs.6c20566.s001"
+      ]
+    },
+    {
+      "title": "How much of a crystal’s electronic spectrum can its formula predict?",
+      "evidence": "Crossref and ACS Figshare dates checked. Supporting information posted 1 January 2027 at 19:03:36 UTC. Sections on Mat2Spec and extended datasets plus Tables S1, S2 and S7 checked. Values are mean absolute errors of the two learned regressions in S7. The earlier submission date comes from indexed manuscript metadata. No journal receipt date verified.",
+      "sources": [
+        "https://doi.org/10.1021/acs.jpclett.6c03104",
+        "https://doi.org/10.1021/acs.jpclett.6c03104.s001",
+        "https://doi.org/10.1038/s41467-022-28543-x"
+      ]
+    },
+    {
+      "title": "A longer satellite record narrows the evidence for Southern Ocean greening",
+      "evidence": "Journal abstract and published-online date from AGU metadata, deposited 2 January 2027 at 04:12:26 UTC. Earlier NASA bibliography entry and code release do not establish online journal publication. No reanalysis of winter sampling or individual significance tests.",
+      "sources": [
+        "https://doi.org/10.1029/2026JC024781",
+        "https://api.crossref.org/works/10.1029/2026JC024781",
+        "https://zenodo.org/records/23540476",
+        "https://doi.org/10.1029/2019GL083163"
+      ]
+    },
+    {
+      "title": "Sleep algorithms often miss the transition into light sleep in children",
+      "evidence": "Wiley article e70555. Publisher metadata deposited 2 January 2027 at 04:49:21 UTC. The abstract reports group sizes, F1 and N1 recall. The full text, recording dates, subgroup distributions, uncertainty and significance of small differences were not verified.",
+      "sources": [
+        "https://doi.org/10.1111/jsr.70555",
+        "https://api.crossref.org/works/10.1111/jsr.70555"
+      ]
+    }
+  ]
+}
